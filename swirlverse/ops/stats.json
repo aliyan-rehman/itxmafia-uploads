@@ -1,18 +1,30 @@
 {
- "updated": "2026-11-28T17:15:08Z",
+ "updated": "2026-11-28T17:36:47Z",
  "channel": {
-  "viewCount": 15090,
+  "viewCount": 15377,
   "subscriberCount": 22,
-  "videoCount": 25
+  "videoCount": 26
  },
  "recent": [
+  {
+   "id": "vQxQbQNVAAU",
+   "title": "Is the 5-SECOND Rule TRUE? 🌀 #Swirlverse",
+   "published": "2026-11-28T17:15:34Z",
+   "duration": "PT45S",
+   "privacy": "public",
+   "viewCount": 155,
+   "likeCount": 4,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "lDkFzonuqcQ",
    "title": "Hot vs Cold Water: Which FREEZES First? 🌀 #Swirlverse",
    "published": "2026-11-28T10:56:32Z",
    "duration": "PT46S",
    "privacy": "public",
-   "viewCount": 1009,
+   "viewCount": 1008,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-11-27T17:15:37Z",
    "duration": "PT42S",
    "privacy": "public",
-   "viewCount": 1193,
+   "viewCount": 1192,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-11-22T17:30:24Z",
    "duration": "PT27S",
    "privacy": "public",
-   "viewCount": 1393,
+   "viewCount": 1392,
    "likeCount": 23,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
-  },
-  {
-   "id": "L2aHvryJSx8",
-   "title": "What If Gravity Was HALF? 🌀 #Swirlverse",
-   "published": "2026-11-14T17:30:39Z",
-   "duration": "PT29S",
-   "privacy": "public",
-   "viewCount": 503,
-   "likeCount": 10,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 3
   }
  ],
  "top28": [
