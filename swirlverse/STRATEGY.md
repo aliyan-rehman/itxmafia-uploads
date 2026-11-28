@@ -45,6 +45,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 ## Data check 2026-11-28 (SHORT-A run, stats.json 11-27 23:43Z)
 - Channel: 13,200 views, 22 subscribers (up from 20), 24 videos. Dog years (IS IT TRUE?, number in title) 1,064 + 18 likes in ~6.5 h: fast start, on par with Tickle/Cats. Lightning 977 + 18 likes at ~30 h; Onion 954; Yawns (MIND HACK) 787 + 9 likes at ~13 h (slower start). Longs: Sunlight 8, Never SLEEP 0. No unanswered comments.
 
+## Data check 2026-11-28 (SHORT-B run, stats.json 17:15Z)
+- Channel: 15,090 views, 22 subscribers, 25 videos. Hot vs Cold (first VS) 1,009 + 18 likes in ~6 h: fast start, VS works. Dog years 1,193 + 16 likes at ~24 h; Yawns 799; Lightning 978; Onion 1,046. Longs still ~0-8 views. No unanswered comments.
+
 ## Rules of thumb (update when the data disagrees)
 1. **Shorts:** 25–40 s. Show the twist on screen within 2 s. Put one CAPS word in the title, ideally with a number.
 2. **Titles:** `What If <thing> Was/Had <CAPS twist>? 🌀 #Swirlverse`. Keep them under 60 characters.
@@ -84,3 +87,4 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | 2026-11-27 | LONG (uploaded 18:38 PKT) | What If Humans Could Eat SUNLIGHT? (nqICFsHke8U) | WHAT IF long on biology with a hunger hook and one concrete payoff number ('= 1 BANANA' a day); real-animal chapter (sea slug, salamander); 2:18. Gate 21/25. Sources: Britannica (photosynthesis efficiency), Smithsonian (Elysia chlorotica), Kerney et al. 2011 PNAS, FDA, USDA. Teaser Short idea: 'This SLUG eats sunlight' | |
 | 2026-11-27 | SHORT-B 22:30 PKT | Is 1 Dog Year REALLY 7 Human Years? (deGxNla_zFc) | 3rd IS IT TRUE? (MYTH! verdict) on pets; tests a NUMBER in the title again (1 and 7) after three no-number titles; age-curve vs x7-line chart; thumbnail 'NOPE!' + 'AGE 1 = 15!' sticker; 42 s; exactly-x7 portal world (dog stays a little kid). Gate 21/25. Sources: AKC (AVMA guideline), Smithsonian Magazine (UC San Diego methylation study), NHGRI genome.gov | |
 | 2026-11-28 | SHORT-A 17:00 PKT | Hot vs Cold Water: Which FREEZES First? (lDkFzonuqcQ) | first VS format (split-screen versus, then IT DEPENDS verdict) on proven everyday physics (Mpemba effect); 'results keep changing' test cards; thumbnail 'HOT WATER WINS?!' + 'IT DEPENDS?!' sticker; 46 s; no number in title. Gate 20/25. Sources: Burridge & Linden 2016 (Sci Rep, Imperial), PBS NOVA, Quanta 2022, Chemistry World, RSC | |
+| 2026-11-28 | SHORT-B 22:30 PKT (live ~22:15) | Is the 5-SECOND Rule TRUE? (vQxQbQNVAAU) | 4th IS IT TRUE? (MYTH! verdict) + first microbes / food-safety family; number in title (5) again; dropped-cookie cold open, germs-jump stopwatch '0.9 SEC', food + floor rankings, patient-germs portal world; thumbnail '5-SECOND RULE? MYTH!' + 'UNDER 1 SEC!'; 44 s. Gate 22/25. Sources: Rutgers (Miranda & Schaffner 2016, Appl Environ Microbiol), Smithsonian, Scientific American, Clemson | |
