@@ -47,7 +47,7 @@ def main(ep_path, mode='all'):
     if mode in ('video', 'all'):
         N = int(LK.TOTAL*LK.FPS); vpath = os.path.join(out, 'video_noaudio.mp4')
         p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{LK.W}x{LK.H}', '-r', str(LK.FPS), '-i', '-',
-                              '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', vpath], stdin=subprocess.PIPE)
+                              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-maxrate', '1500k', '-bufsize', '3000k', '-pix_fmt', 'yuv420p', vpath], stdin=subprocess.PIPE)
         with Pool(os.cpu_count() or 2, initializer=init, initargs=(ep_path,)) as pool:
             for i, b in enumerate(pool.imap(frame, range(N), chunksize=6)):
                 p.stdin.write(b)

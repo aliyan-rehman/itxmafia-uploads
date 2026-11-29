@@ -101,8 +101,20 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
   - Shots: use the kit (`K.hook`, `K.arrive`, `K.twoshot`, `K.kcu`, `K.ncu`, `K.stat`, `K.compare`, `K.words`, `K.custom`, `K.end`). Add 2–4 custom drawings for the topic's key image.
   - Change the camera or shot every 1.5–4 s. Keep the twist visible in the first 2 s after the portal.
   - Thumbnail: `thumbnail(c, K)` with thumbkit (huge text, big character, hero object, arrow/burst).
-- **Long:** copy `swirlverse/episodes/long03_nobody_could_lie.py` to a new file.
-  - 2:15–3:30, 6–7 chapters, each ≥ 10 s. "In our world" is ch2–3, the portal/parallel world is ch4.
+- **Long (16:9 DEEP DIVE, owner decision 2026-11-29):** copy `swirlverse/episodes/long03_nobody_could_lie.py` to a new file.
+  - **5:30–7:30 long**, 8–10 chapters of 30–60 s each (YouTube needs ≥ 3 chapters, each ≥ 10 s). Script: about 70–95 lines (≈ 150 words/min).
+  - **Search-first topic and title:** pick a question people type (FORMATS.md §4c, `audience.json` search terms, the trends files). Put the main search words at the start of the title, e.g. "What Would Happen If Earth Spun Backwards? (Explained)", "How BIG Is the Universe? Size Comparison". Use the same words in the first line of the description and in the tags.
+  - **Retention structure:**
+    1. **0–15 s cold open:** the most shocking result shown on screen, then the promise ("by the end you'll know…").
+    2. Chapter 1 answers the simple version fast. Do not make a 60-second intro.
+    3. **Every 20–30 s, something new**: a new set, prop, number reveal, Kiko joke or mini-question to the viewer.
+    4. **Mid-video re-hook** at about 50%: "but the weirdest part is still coming…".
+    5. Chapters build from small to huge. The biggest wow is in the last 25%.
+    6. Ending: a 15 s recap, the poll question, and a tease of a related video (end screen).
+  - "In our world" and the parallel world still drive what-if topics. For WHY / IS IT TRUE / SPORTS topics, use board, compare and stat scenes instead of the portal.
+  - Mix the shots: wide sets, close-ups, board diagrams, number cards and comparisons. Never hold the same shot for more than 6 s.
+  - Render takes about 60–75 min on 2 CPUs. Start it in the background **immediately after the stills check** and poll every ~5 min. If it isn't done 2 h after the run started, keep the files in `ready/` and notify.
+  - The file must be **< 95 MB** (GitHub limit). build_long encodes with crf 21 and a 1.5 Mbps cap, and QA checks the size.
   - `META.description` must contain `{CHAPTERS}`.
   - Reuse longkit sets and props (room, board, street, office, brain, mouse, people icons, etc.). See examples/ for more scenes.
 - Set `META` title, description (with `#shorts` for Shorts), tags (≤ 15, ≤ 450 characters total), topic and category.
@@ -112,7 +124,7 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 cd /home/claude/itxmafia-uploads/swirlverse/engine
 python3 build_short.py ../episodes/<id>.py stills     # look at /tmp/swirl/<id>/stills/*.png and fix framing, overlaps, empty shots
 python3 build_short.py ../episodes/<id>.py all        # mp4 + thumb + meta.json in /tmp/swirl/<id>/
-# long: python3 build_long.py ../episodes/<id>.py stills / all   (render takes about 25 min; run it in the background and poll)
+# long: python3 build_long.py ../episodes/<id>.py stills / all   (6–7 min video: render takes about 60–75 min; run it in the background and poll)
 ```
 - Look at the stills and the thumbnail with the Read tool before rendering. Fix anything that is:
   - cut-off faces or characters overlapping text
@@ -124,7 +136,7 @@ python3 build_short.py ../episodes/<id>.py all        # mp4 + thumb + meta.json 
 python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tmp/swirl/<id>/meta.json short|long
 ```
 - QA checks:
-  - duration (Short 15–59.5 s, long 2–5 min) and resolution
+  - duration (Short 15–59.5 s, long 5–9 min), resolution and size (< 95 MB)
   - loudness −16..−12 LUFS and true peak
   - black or frozen frames, and silence gaps
   - thumbnail < 2 MB

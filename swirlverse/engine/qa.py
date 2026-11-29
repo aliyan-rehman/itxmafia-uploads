@@ -1,5 +1,6 @@
 """Quality gate. Run before ANY upload:  python3 qa.py <video.mp4> <thumb.png> <meta.json> [short|long]
 Exit code 0 = pass. Prints a JSON report. Also writes <video>_sheet.png (contact sheet) that the agent MUST look at."""
+import os
 import sys, json, subprocess, re, os
 
 def run(cmd): return subprocess.run(cmd, capture_output=True, text=True)
@@ -19,7 +20,8 @@ def main(video, thumb, meta_path, kind='short'):
         if kind == 'short' and (w, h) != (1080, 1920): fails.append(f'short must be 1080x1920, got {w}x{h}')
         if kind == 'long' and (w, h) != (1920, 1080): fails.append(f'long must be 1920x1080, got {w}x{h}')
     if kind == 'short' and not (15 <= dur <= 59.5): fails.append(f'short duration {dur:.1f}s not in 15-59.5 s')
-    if kind == 'long' and not (120 <= dur <= 300): fails.append(f'long duration {dur:.1f}s not in 2-5 min')
+    if kind == 'long' and not (300 <= dur <= 540): fails.append(f'long duration {dur:.1f}s not in 5-9 min')
+    if os.path.getsize(video) > 95e6: fails.append(f'video {os.path.getsize(video)/1e6:.0f} MB > 95 MB (GitHub limit)')
     # loudness
     r = run(['ffmpeg', '-hide_banner', '-nostats', '-i', video, '-af', 'ebur128=peak=true', '-f', 'null', '-'])
     I = re.findall(r'I:\s+(-?[\d.]+) LUFS', r.stderr); TP = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', r.stderr)
