@@ -234,6 +234,76 @@ def run_stats(yt):
     })
 
 
+# ---------------------------------------------------------------- audience + trends
+TREND_REGIONS = ("US", "IN", "PK", "GB")
+NICHE_QUERIES = ("what if science", "why do we science shorts", "is it true myth science",
+                 "space universe facts", "sports science")
+
+
+def run_audience(yt):
+    out = {"updated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds") + "Z"}
+    # what viewers typed in YouTube search before watching us
+    out["search_terms28"] = analytics(yt, dimensions="insightTrafficSourceDetail",
+                                      filters="insightTrafficSourceType==YT_SEARCH",
+                                      metrics="views", sort="-views", maxResults=25)
+    # which videos send us suggested traffic
+    out["suggested_from28"] = analytics(yt, dimensions="insightTrafficSourceDetail",
+                                        filters="insightTrafficSourceType==RELATED_VIDEO",
+                                        metrics="views", sort="-views", maxResults=15)
+    out["age_gender28"] = analytics(yt, dimensions="ageGroup,gender", metrics="viewerPercentage")
+    out["countries28"] = analytics(yt, dimensions="country", metrics="views,averageViewPercentage",
+                                   sort="-views", maxResults=10)
+    out["devices28"] = analytics(yt, dimensions="deviceType", metrics="views")
+    out["subscribed28"] = analytics(yt, dimensions="subscribedStatus", metrics="views,averageViewPercentage")
+    # retention curve for the 6 newest videos: where do viewers drop?
+    stats = load("stats.json", {})
+    ret = {}
+    for v in (stats.get("recent") or [])[:6]:
+        rows = analytics(yt, dimensions="elapsedVideoTimeRatio", metrics="audienceWatchRatio",
+                         filters=f"video=={v['id']}")
+        if isinstance(rows, list) and rows:
+            pts = [(round(r["elapsedVideoTimeRatio"], 2), round(r["audienceWatchRatio"], 2)) for r in rows]
+            ret[v["id"]] = {"title": v["title"], "curve_every_10pct": pts[::10]}
+    out["retention"] = ret
+    save("audience.json", out)
+
+
+def run_trends(yt):
+    after = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = {"updated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds") + "Z",
+           "note": "Public titles: use as signals only, never copy titles or ideas word for word.",
+           "trending": {}, "niche_last7d": {}}
+    for reg in TREND_REGIONS:
+        for cat in ("28", "27"):          # Science & Tech, Education
+            try:
+                r = yt.get("videos", {"part": "snippet,statistics", "chart": "mostPopular",
+                                      "regionCode": reg, "videoCategoryId": cat, "maxResults": 15})
+                out["trending"][f"{reg}-{cat}"] = [
+                    {"title": i["snippet"]["title"], "channel": i["snippet"]["channelTitle"],
+                     "views": int(i["statistics"].get("viewCount", 0))} for i in r.get("items", [])]
+            except Exception as e:
+                out["trending"][f"{reg}-{cat}"] = {"error": str(e)[:120]}
+    ids_by_q = {}
+    for q in NICHE_QUERIES:               # 100 quota units each, 5 per run = 500 of 10,000/day
+        try:
+            r = yt.get("search", {"part": "id", "q": q, "type": "video", "order": "viewCount",
+                                  "publishedAfter": after, "maxResults": 12, "relevanceLanguage": "en"})
+            ids_by_q[q] = [i["id"]["videoId"] for i in r.get("items", [])]
+        except Exception as e:
+            out["niche_last7d"][q] = {"error": str(e)[:120]}
+    all_ids = sorted({i for v in ids_by_q.values() for i in v})
+    info = {}
+    for k in range(0, len(all_ids), 50):
+        r = yt.get("videos", {"part": "snippet,statistics,contentDetails", "id": ",".join(all_ids[k:k + 50])})
+        for i in r.get("items", []):
+            info[i["id"]] = {"title": i["snippet"]["title"], "channel": i["snippet"]["channelTitle"],
+                             "views": int(i["statistics"].get("viewCount", 0)),
+                             "duration": i["contentDetails"]["duration"]}
+    for q, ids in ids_by_q.items():
+        out["niche_last7d"][q] = sorted([info[i] for i in ids if i in info], key=lambda x: -x["views"])
+    save("trends.json", out)
+
+
 # ---------------------------------------------------------------- comments
 def run_comments(yt):
     r = yt.get("commentThreads", {"part": "snippet,replies", "allThreadsRelatedToChannelId": CHANNEL,
@@ -265,7 +335,11 @@ def main():
     if yt is None:
         print("YT_* secrets not set yet: comments/stats skipped (see swirlverse/ops/SETUP.md).")
         return
-    for name, fn in (("stats", run_stats), ("comments", run_comments)):
+    jobs = [("stats", run_stats), ("comments", run_comments)]
+    # audience + trends once a day (the first scheduled run), or when asked
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or dt.datetime.now(dt.timezone.utc).hour < 12:
+        jobs += [("audience", run_audience), ("trends", run_trends)]
+    for name, fn in jobs:
         try:
             fn(yt)
         except Exception as e:
