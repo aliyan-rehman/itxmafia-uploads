@@ -237,7 +237,7 @@ def run_stats(yt):
 # ---------------------------------------------------------------- audience + trends
 TREND_REGIONS = ("US", "IN", "PK", "GB")
 NICHE_QUERIES = ("what if science", "why do we science shorts", "is it true myth science",
-                 "space universe facts", "sports science")
+                 "space universe facts", "athlete body science")
 
 
 def run_audience(yt):
@@ -258,10 +258,15 @@ def run_audience(yt):
     # retention curve for the 6 newest videos: where do viewers drop?
     stats = load("stats.json", {})
     ret = {}
-    for v in (stats.get("recent") or [])[:6]:
+    now = dt.datetime.now(dt.timezone.utc)
+    pick = [v for v in (stats.get("recent") or [])
+            if 3 <= (now - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).days <= 21][:8]
+    for v in pick:   # analytics lags ~2-3 days, so skip the newest uploads
         rows = analytics(yt, dimensions="elapsedVideoTimeRatio", metrics="audienceWatchRatio",
                          filters=f"video=={v['id']}")
-        if isinstance(rows, list) and rows:
+        if not isinstance(rows, list):
+            ret[v["id"]] = {"title": v["title"], "error": rows}
+        elif rows:
             pts = [(round(r["elapsedVideoTimeRatio"], 2), round(r["audienceWatchRatio"], 2)) for r in rows]
             ret[v["id"]] = {"title": v["title"], "curve_every_10pct": pts[::10]}
     out["retention"] = ret
@@ -274,20 +279,23 @@ def run_trends(yt):
            "note": "Public titles: use as signals only, never copy titles or ideas word for word.",
            "trending": {}, "niche_last7d": {}}
     for reg in TREND_REGIONS:
-        for cat in ("28", "27"):          # Science & Tech, Education
+        for cat in ("28", None):          # Science & Tech, and overall
             try:
-                r = yt.get("videos", {"part": "snippet,statistics", "chart": "mostPopular",
-                                      "regionCode": reg, "videoCategoryId": cat, "maxResults": 15})
-                out["trending"][f"{reg}-{cat}"] = [
+                prm = {"part": "snippet,statistics", "chart": "mostPopular", "regionCode": reg, "maxResults": 15}
+                if cat:
+                    prm["videoCategoryId"] = cat
+                r = yt.get("videos", prm)
+                out["trending"][f"{reg}-{cat or 'all'}"] = [
                     {"title": i["snippet"]["title"], "channel": i["snippet"]["channelTitle"],
                      "views": int(i["statistics"].get("viewCount", 0))} for i in r.get("items", [])]
             except Exception as e:
-                out["trending"][f"{reg}-{cat}"] = {"error": str(e)[:120]}
+                out["trending"][f"{reg}-{cat or 'all'}"] = {"error": str(e)[:120]}
     ids_by_q = {}
     for q in NICHE_QUERIES:               # 100 quota units each, 5 per run = 500 of 10,000/day
         try:
             r = yt.get("search", {"part": "id", "q": q, "type": "video", "order": "viewCount",
-                                  "publishedAfter": after, "maxResults": 12, "relevanceLanguage": "en"})
+                                  "publishedAfter": after, "maxResults": 12, "relevanceLanguage": "en",
+                                  "regionCode": "US"})
             ids_by_q[q] = [i["id"]["videoId"] for i in r.get("items", [])]
         except Exception as e:
             out["niche_last7d"][q] = {"error": str(e)[:120]}
