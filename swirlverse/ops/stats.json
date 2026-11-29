@@ -1,11 +1,23 @@
 {
- "updated": "2026-11-29T17:15:33Z",
+ "updated": "2026-11-29T17:55:28Z",
  "channel": {
-  "viewCount": 17408,
-  "subscriberCount": 23,
-  "videoCount": 28
+  "viewCount": 17505,
+  "subscriberCount": 24,
+  "videoCount": 29
  },
  "recent": [
+  {
+   "id": "IhRqpe_f6gU",
+   "title": "Do Goldfish REALLY Have a 3-Second Memory? 🌀 #Swirlverse",
+   "published": "2026-11-29T17:15:54Z",
+   "duration": "PT47S",
+   "privacy": "public",
+   "viewCount": 254,
+   "likeCount": 5,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "5l-Gyy0F5ek",
    "title": "Why Does Time Go FASTER as You Get Older? 🌀 Swirlverse",
@@ -24,7 +36,7 @@
    "published": "2026-11-29T10:57:25Z",
    "duration": "PT47S",
    "privacy": "public",
-   "viewCount": 958,
+   "viewCount": 962,
    "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-11-27T17:15:37Z",
    "duration": "PT42S",
    "privacy": "public",
-   "viewCount": 1286,
+   "viewCount": 1289,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 84,
    "likeCount": 2,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 0
-  },
-  {
-   "id": "dyqOCHfZ6rk",
-   "title": "What If Sound Was 10x SLOWER? 🌀 #Swirlverse",
-   "published": "2026-11-16T17:30:20Z",
-   "duration": "PT29S",
-   "privacy": "public",
-   "viewCount": 755,
-   "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
