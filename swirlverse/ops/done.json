@@ -417,6 +417,37 @@
    "key": "337a69e59bde0adab8aafed702fac5f68ad0b111",
    "ran": "2026-11-28T17:36:44Z",
    "result": "Ugw1jiSHqXJx4TYsVgd4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "BBIG_Fizsic",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "da905d468564e95c21c2dad0e8b400f39a50009d",
+   "ran": "2026-11-29T10:57:45Z",
+   "result": "UExMUWVnOXlBemFTOC5EQUE1NTFDRjcwMDg0NEMz"
+  },
+  {
+   "op": "set_status",
+   "video_id": "BBIG_Fizsic",
+   "key": "2302920ceed15a6c3e577d752ddc80461d656ae9",
+   "ran": "2026-11-29T10:57:46Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "BBIG_Fizsic",
+   "text": "Real fact 🖐️ Fingers with damaged nerves stay smooth in water, so wrinkles are made by your nervous system, not just soggy skin!\n\nWhich world do you pick? 🅰️ Wrinkly grip  🅱️ Smooth fingers 👇",
+   "key": "e85242547a7094195030cdd89eeb754835d135a4",
+   "ran": "2026-11-29T10:57:48Z",
+   "result": "UgxjX4NS1h_tv7J18It4AaABAg"
+  },
+  {
+   "op": "reply",
+   "parent_id": "UgzhyTm05ivnSItdiTN4AaABAg",
+   "text": "Great question! The Rutgers team tested wood too: germs still jumped on, but wood gave more variable results than tile or steel. Carpet passed the fewest 🪵",
+   "key": "94136786fcd70a88dbf6b87feea714dc8f4e5f0b",
+   "ran": "2026-11-29T10:57:49Z",
+   "result": "UgzhyTm05ivnSItdiTN4AaABAg.AdlPKGhDpDiAdnAd4yg9x3"
   }
  ]
 }
