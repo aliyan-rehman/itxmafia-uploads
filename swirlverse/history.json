@@ -287,6 +287,19 @@
    "experiment": "3rd WHY format, back to the proven senses/body family; first STILL TESTING verdict (two studies disagree); number (12%) only inside the video, not the title; 46 s; SHORT-A 17:00 PKT",
    "slot": "SHORT-A",
    "format": "WHY"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "long",
+   "video_id": "5l-Gyy0F5ek",
+   "title": "Why Does Time Go FASTER as You Get Older? 🌀 Swirlverse",
+   "topic": "why time feels faster as you get older / time perception with age (Wittmann & Lehnhoff 2005: 499 people 14-94, last 10 years faster with age up to ~50, hour/week same; ratio theory 20% vs 2%; novelty/memory; Bejan 2019 mental snapshots; holiday paradox; same-day parallel world)",
+   "category": "brain / psychology",
+   "style": "toon v2 long",
+   "thumb": "YEARS SHRINK?! + winged clock + 2024-2026 calendar pages + '2%?!' burst + shocked Kiko",
+   "experiment": "first WHY-format long (not WHAT IF) with a parallel-world test in ch4; Grandpa as side character; 2:30; uploaded 18:44 PKT",
+   "slot": "LONG",
+   "format": "WHY"
   }
  ],
  "ready": [],
@@ -300,7 +313,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-11",
-  "calls": 7,
+  "calls": 8,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
