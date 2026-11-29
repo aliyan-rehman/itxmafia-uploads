@@ -106,3 +106,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Shorts now land at about 950–1,400 views each, so the channel has warmed up. Space what-ifs from mid-November got 30–190 views, but they came out before the warm-up, so test them again now.
 - Plan: about 1 in 3 Shorts from §4c, gaps first, with search-style titles. Compare their views with the biology/everyday "is it true" Shorts after 6 uploads.
 - Long videos still get 0–19 views (no browse traffic; the 2–2.5 min length is awkward). Waiting for the owner to choose: A) vertical 2–3 min, or B) 6–8 min search deep dives.
+
+## 2026-11-29: first automatic audience snapshot (ops/audience.json)
+- **Who:**
+  - US 48% of views (with the best retention, 72%), then PH, PK, GB, ID, IN
+  - ages 25–44 lead (58%); 13–17 are 21%
+  - **TV and tablet ≈ 34% of views** (families watching together), mobile 62%
+  - 99% of views are from non-subscribers
+- **Search terms:** "tickle" (40 views) is the only real one so far. The search-friendly title worked, so use searchable keywords in titles.
+- **Retention lesson:**
+  - Onions, Cats, Tickle and Ice all lose 25–45% of viewers between 10% and 20% of the video (seconds ~4–8). The hook question is asked, then setup talk starts.
+  - Lightning, Water-50°C and Mars stay above 100% there (rewatches): they show the surprising visual or number in the first 5 s.
+  - **Rule:** reveal one shocking fact or visual by second 4, and explain after that.

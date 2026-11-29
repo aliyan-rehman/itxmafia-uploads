@@ -47,6 +47,22 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 
   The worker refreshes it twice a day. If it is missing or older than 3 days (the worker isn't set up yet), decide from history.json and STRATEGY.md only, and add "stats worker not set up" to the notification.
 - Use the uploads list in stats.json (`recent` with `published`) together with history.json for the skip rule.
+- Also read `ops/audience.json` and `ops/trends.json` (refreshed daily, free) and use them in step 3:
+  - `search_terms28`: words viewers typed before finding us. Make more videos and titles around the ones that bring views (e.g. "tickle" brought 40). Ignore unrelated noise (anime, game names).
+  - `retention`: viewers-left-per-10% curves for videos 3–21 days old. Compare the curves:
+    - where most videos drop (e.g. a big fall between 10% and 20% = seconds ~4–8 means the hook pays off too late), fix that part in the next script
+    - copy the structure of the flattest curves
+    - note each lesson in STRATEGY.md
+  - `countries28`, `age_gender28`, `devices28`: who watches.
+    - Write for that audience: simple English, globally known examples, metric plus imperial units when the US leads.
+    - Lots of TV or tablet views means families are watching, so keep it family-friendly.
+  - `subscribed28`: almost all views come from non-subscribers, so every video must work for a stranger in the first 2 seconds.
+  - `trends.json`:
+    - `trending` holds what is hot today in US, IN, PK and GB (Science & Tech, and overall)
+    - `niche_last7d` holds the most-viewed videos from the last 7 days for our niche searches
+    - Use them to spot hot topics and events (eclipses, launches, viral questions) that fit Swirlverse and pass the FORMATS.md gate.
+    - **Never copy another video's title, script or idea angle.** Make our own original take, or skip it.
+  - Owner screenshots of Studio → Research go into FORMATS.md §4c. That page has no API, so §4c is updated by hand.
 - **Do NOT use the Zapier read calls below any more.** They are kept only as a reference for the owner:
 - Top videos (28 days): `execute_zapier_read_action(selected_api="YouTubeV4CLIAPI", action="get_report", tool_name="youtube_get_report", params={report_type:"video_top", report_breakdown:"Channel", start_date:<today-28>, end_date:<today>, metrics:["views","estimatedMinutesWatched","averageViewDuration","averageViewPercentage","likes","comments","shares","subscribersGained"], dynamic_properties:{channel:"UCuUa2n9v57RY3GmgLmSggpQ", sort_by:["-views"], max_results:"50"}})`. Note: `sort_by` needs the leading minus.
 - Traffic sources: the same call with `report_type:"video_traffic_source_type"`, `metrics:["views","estimatedMinutesWatched"]` and no sort.
