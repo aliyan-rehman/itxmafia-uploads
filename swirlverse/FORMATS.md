@@ -90,6 +90,25 @@ Real, famous athletes (Ronaldo, Messi, Bolt, Babar Azam, Virat Kohli, etc.) expl
   - the claim must be answered truthfully in the video
 - **Cadence:** about 2 per week to start (Short or long). Track performance against the other formats in STRATEGY.md.
 
+## 4c. AUDIENCE SEARCHES (from YouTube Studio → Research, 2026-11-29): high priority
+These are what Swirlverse viewers actually search. **"Content gap"** means YouTube says few Shorts answer it, so make those FIRST.
+Rule: about **1 in every 3 Shorts** comes from this list until it is used up. Title it close to the search words, so it can rank, and keep the curiosity hook.
+| Priority | Search (viewer words) | Suggested title |
+|---|---|---|
+| GAP ★ | universe size comparison | "How BIG Is the Universe, Really? (Size Comparison)" |
+| GAP ★ | planets in our solar system | "Every Planet in Our Solar System in 60 Seconds" or "Which Planet Would Kill You FASTEST?" |
+| GAP ★ | are we the universe's way of knowing itself | "Are WE the Universe Knowing ITSELF?" (Carl Sagan's idea, explained honestly: an idea, not a fact) |
+| high | how fast is the universe expanding | "How FAST Is the Universe Expanding?" (Hubble constant ~67–73 km/s/Mpc; explain the Hubble tension) |
+| high | what if earth spins backwards | "What If Earth Spun BACKWARDS?" (2018 climate-model study: Sahara turns green) |
+| high | what if gravity kept getting stronger | "What If Gravity Kept Getting STRONGER?" |
+| high | what if earth was the only planet | "What If Earth Was the ONLY Planet?" (no Jupiter shield, no Moon tides…) |
+| high | what if binary planets collide | "What If Two Planets COLLIDED?" (the Theia impact made our Moon) |
+| med | what would happen if the earth was flat | Short version of LONG01: "What If Earth Was FLAT? (60 s)" (search-titled) |
+| med | interesting planets in the universe | "The WEIRDEST Planets Ever Found" (diamond planet 55 Cancri e, glass-rain HD 189733b…) |
+| med | what happens on other planets | "What Happens to YOU on Every Planet?" |
+| med | slowest things in the universe | "The SLOWEST Things in the Universe" |
+Check every number with 2+ sources (NASA, ESA, peer-reviewed). Re-read Studio → Research when the owner shares new screenshots and update this table.
+
 ## 5. Idea bank (examples from the owner; research before using, then add new ones)
 | Format | Idea |
 |---|---|
