@@ -471,6 +471,41 @@
    "key": "90bb6a698accce3a0dbdd7cbdbef8878552898e4",
    "ran": "2026-11-29T13:45:00Z",
    "result": "Ugw5VOpY-4hGiayStVV4AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep23_goldfish_memory.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep23_goldfish_memory_thumb.png",
+   "title": "Do Goldfish REALLY Have a 3-Second Memory? 🌀 #Swirlverse",
+   "description": "Do goldfish really have a 3-second memory? Myth! Goldfish can remember things for months. Scientists at the University of Plymouth trained goldfish to push a lever for food, then made the lever work for only 1 hour a day, and the fish learned the right time. Goldfish can also learn colours and simple mazes. But in this parallel world, goldfish really forget everything every 3 seconds... 🐠\nForgetful fish or clever fish? Comment below 👇\n\nReal science: fish researchers say goldfish memories last weeks, months and even years, and well-cared-for goldfish can live about 20 years. Nobody knows for sure where the 3-second myth started. Sources: University of Plymouth (Journal of the Experimental Analysis of Behavior, 1994), Live Science, BBC Wildlife.\n\n#shorts #science #goldfish #animals #mythbusting #swirlverse",
+   "tags": [
+    "goldfish memory",
+    "do goldfish have a 3 second memory",
+    "3 second memory",
+    "goldfish",
+    "fish memory",
+    "animal intelligence",
+    "pet fish",
+    "myth or fact",
+    "science myths",
+    "animal science",
+    "parallel world",
+    "science shorts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "Real fact 🐠 Scientists made a food lever work for just 1 hour a day, and goldfish learned the right time to push it!\n\nWhich world do you pick? 🅰️ Forgetful fish  🅱️ Clever fish 👇",
+   "files": [
+    "swirlverse_ep23_goldfish_memory.mp4",
+    "swirlverse_ep23_goldfish_memory_thumb.png"
+   ],
+   "key": "8eee71494b8ce0eeb1b3ed407471cce004426d8a",
+   "ran": "2026-11-29T17:15:16Z",
+   "result": "IhRqpe_f6gU",
+   "privacy": "public",
+   "thumbnail": "ok"
   }
  ]
 }
