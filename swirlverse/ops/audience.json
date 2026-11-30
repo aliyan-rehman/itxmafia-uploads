@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:23:43Z",
+ "updated": "2026-11-30T02:18:00Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -8,6 +8,10 @@
   {
    "insightTrafficSourceDetail": "spider-man",
    "views": 9
+  },
+  {
+   "insightTrafficSourceDetail": "choicer voice",
+   "views": 5
   },
   {
    "insightTrafficSourceDetail": "shorts",
@@ -42,6 +46,10 @@
    "views": 3
   },
   {
+   "insightTrafficSourceDetail": "1000000 villager manhunt",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "bini",
    "views": 2
   },
@@ -54,11 +62,19 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "fabulous beasts",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "gravity manipulation",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "heat",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "how did they build the pyramids",
    "views": 2
   },
   {
@@ -74,31 +90,15 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "needoh",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "new vlog",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "origami",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "path of titans rex",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "ryan lombard",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "songs",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "swlo",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "tickle animation",
    "views": 2
   }
  ],
@@ -109,6 +109,14 @@
   },
   {
    "insightTrafficSourceDetail": "6Z_tghrO7dM",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "POoyGM7Q3FU",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "jvlSsA49T2c",
    "views": 2
   },
   {
@@ -128,11 +136,23 @@
    "views": 1
   },
   {
+   "insightTrafficSourceDetail": "7xRohzQqwnE",
+   "views": 1
+  },
+  {
+   "insightTrafficSourceDetail": "9GP-LAaHK8g",
+   "views": 1
+  },
+  {
    "insightTrafficSourceDetail": "CVoAX4_oJQ4",
    "views": 1
   },
   {
    "insightTrafficSourceDetail": "DCfxpCDo1rU",
+   "views": 1
+  },
+  {
+   "insightTrafficSourceDetail": "J32JLuyBOow",
    "views": 1
   },
   {
@@ -142,33 +162,13 @@
   {
    "insightTrafficSourceDetail": "N6FWDmdkzSY",
    "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "OJnkLPq6eoY",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "P9qTtUbOjhw",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "ULvd50RKs74",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "V26hamw-loM",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "XvW_ETO54EI",
-   "views": 1
   }
  ],
  "age_gender28": [
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 6.2
+   "viewerPercentage": 6.7
   },
   {
    "ageGroup": "age13-17",
@@ -178,52 +178,52 @@
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.3
+   "viewerPercentage": 2.5
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 7.5
+   "viewerPercentage": 6.9
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 11.2
+   "viewerPercentage": 11.1
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 16.2
+   "viewerPercentage": 15.8
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 16.8
+   "viewerPercentage": 16.5
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 13.8
+   "viewerPercentage": 14.1
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 4.5
+   "viewerPercentage": 5
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.5
+   "viewerPercentage": 5.7
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.3
+   "viewerPercentage": 0.2
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.3
+   "viewerPercentage": 0.2
   },
   {
    "ageGroup": "age65-",
@@ -233,19 +233,19 @@
   {
    "ageGroup": "age65-",
    "gender": "male",
-   "viewerPercentage": 0.3
+   "viewerPercentage": 0.2
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 6376,
-   "averageViewPercentage": 72.42
+   "views": 7792,
+   "averageViewPercentage": 69.25
   },
   {
    "country": "PH",
-   "views": 882,
-   "averageViewPercentage": 51.62
+   "views": 927,
+   "averageViewPercentage": 51.05
   },
   {
    "country": "PK",
@@ -254,8 +254,8 @@
   },
   {
    "country": "GB",
-   "views": 388,
-   "averageViewPercentage": 61.62
+   "views": 486,
+   "averageViewPercentage": 56.65
   },
   {
    "country": "ID",
@@ -264,8 +264,8 @@
   },
   {
    "country": "IN",
-   "views": 285,
-   "averageViewPercentage": 59.43000000000001
+   "views": 326,
+   "averageViewPercentage": 59.9
   },
   {
    "country": "RO",
@@ -274,48 +274,48 @@
   },
   {
    "country": "ZA",
-   "views": 176,
-   "averageViewPercentage": 78.64
+   "views": 199,
+   "averageViewPercentage": 73.29
+  },
+  {
+   "country": "DE",
+   "views": 138,
+   "averageViewPercentage": 57.63
   },
   {
    "country": "MY",
    "views": 122,
    "averageViewPercentage": 64.43
-  },
-  {
-   "country": "EG",
-   "views": 114,
-   "averageViewPercentage": 64.36
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 340
+   "views": 392
   },
   {
    "deviceType": "TV",
-   "views": 2045
+   "views": 2530
   },
   {
    "deviceType": "MOBILE",
-   "views": 8309
+   "views": 9464
   },
   {
    "deviceType": "TABLET",
-   "views": 2476
+   "views": 2889
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 13074,
-   "averageViewPercentage": 69.78
+   "views": 15180,
+   "averageViewPercentage": 67.2
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 123,
-   "averageViewPercentage": 44.69
+   "views": 130,
+   "averageViewPercentage": 46.64
   }
  ],
  "retention": {
@@ -328,7 +328,7 @@
     ],
     [
      0.11,
-     1.44
+     1.43
     ],
     [
      0.21,
@@ -356,11 +356,11 @@
     ],
     [
      0.81,
-     0.69
+     0.68
     ],
     [
      0.91,
-     0.63
+     0.62
     ]
    ]
   },
@@ -377,7 +377,7 @@
     ],
     [
      0.21,
-     0.57
+     0.58
     ],
     [
      0.31,
@@ -393,19 +393,19 @@
     ],
     [
      0.61,
-     0.27
+     0.28
     ],
     [
      0.71,
-     0.24
+     0.25
     ],
     [
      0.81,
-     0.23
+     0.24
     ],
     [
      0.91,
-     0.19
+     0.2
     ]
    ]
   },
@@ -540,7 +540,7 @@
     ],
     [
      0.91,
-     0.31
+     0.3
     ]
    ]
   },

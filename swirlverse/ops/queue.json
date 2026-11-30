@@ -1,34 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep24_venus_day_year.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep24_venus_day_year_thumb.png",
-   "title": "Is 1 Day on Venus LONGER Than 1 Year? 🌀 #Swirlverse",
-   "description": "Is a day on Venus longer than a year? It depends! Venus takes about 243 Earth days to spin once, but only about 225 days to go around the Sun, so one spin is longer than its year. Venus also spins backwards, so the Sun rises in the west. But from one sunrise to the next is only about 117 Earth days. In this parallel world, Earth spins as slowly as Venus... 🪐\nVenus days or Earth days? Comment below 👇\n\nReal science: planets in our solar system spin at very different speeds. Venus rotates once every ~243 Earth days, orbits the Sun every ~225 days, and its solar day (sunrise to sunrise) is ~117 Earth days. Sources: NASA Science, NASA Space Place, Encyclopaedia Britannica.\n\n#shorts #science #space #venus #planets #swirlverse",
-   "tags": [
-    "day on venus",
-    "is a day on venus longer than a year",
-    "venus",
-    "planets in our solar system",
-    "solar system",
-    "space facts",
-    "venus day vs year",
-    "sun rises in the west",
-    "myth or fact",
-    "space science",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "Real fact 🪐 On Venus the Sun rises in the WEST, and one spin takes 243 Earth days, longer than its 225-day year!\n\nWhich world do you pick? 🅰️ Venus days  🅱️ Earth days 👇",
-   "files": [
-    "swirlverse_ep24_venus_day_year.mp4",
-    "swirlverse_ep24_venus_day_year_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "WUH8RexgkzE",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "WUH8RexgkzE"
+  },
+  {
+   "op": "comment",
+   "video_id": "WUH8RexgkzE",
+   "text": "Real fact 🪐 On Venus the Sun rises in the WEST, and one spin takes 243 Earth days, longer than its 225-day year!\n\nWhich world do you pick? 🅰️ Venus days  🅱️ Earth days 👇"
   }
  ]
 }
