@@ -324,6 +324,19 @@
    "style": "toon v2",
    "thumb": "1 DAY LONGER THAN 1 YEAR?! + 243 DAYS! sticker + spinning Venus + shocked Kiko",
    "experiment": "first SHORT-C (07:30 PKT = US evening prime time) slot; 6th IS IT TRUE? (IT DEPENDS) on space/planets from FORMATS 4c 'planets in our solar system' gap; numbers in title (1, 1); shocking claim on screen at 0 s; 46 s; via free Pipedream route"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "short",
+   "video_id": "uUNisszLsGI",
+   "title": "Why Do We Get GOOSEBUMPS? 🌀 #Swirlverse",
+   "topic": "why we get goosebumps / goose bumps (arrector pili muscles pull hairs up via sympathetic nerves, fur traps warm air + scared cat looks bigger, vestigial in humans, Harvard 2020 Cell: same nerve+muscle activate hair stem cells, cold mice grew new hair in <2 weeks; furry-humans world)",
+   "category": "senses / body",
+   "style": "toon v2",
+   "thumb": "pro (thumbkit): 'GOOSE BUMPS?!' + puffed cat + FUR?! sticker + bumpy arm + shocked Kiko",
+   "experiment": "4th WHY format, senses/body family (different from the 07:30 space Short); answer ('your body thinks you have FUR') lands by ~3 s per retention rule; no number in title; 45 s; SHORT-A 17:00 PKT",
+   "slot": "SHORT-A",
+   "format": "WHY"
   }
  ],
  "ready": [],
@@ -337,7 +350,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-11",
-  "calls": 8,
+  "calls": 9,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

@@ -13,6 +13,20 @@
    "op": "comment",
    "video_id": "WUH8RexgkzE",
    "text": "Real fact 🪐 On Venus the Sun rises in the WEST, and one spin takes 243 Earth days, longer than its 225-day year!\n\nWhich world do you pick? 🅰️ Venus days  🅱️ Earth days 👇"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "uUNisszLsGI",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "uUNisszLsGI"
+  },
+  {
+   "op": "comment",
+   "video_id": "uUNisszLsGI",
+   "text": "Real fact 🐭 In a 2020 Harvard study, the same nerve + muscle that make goosebumps also woke up hair stem cells, and mice in the cold grew new hair in under 2 weeks!\n\nWhich world do you pick? 🅰️ Fluffy goosebumps  🅱️ Smooth skin 👇"
   }
  ]
 }
