@@ -30,6 +30,8 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PD_WEBHOOK_URL: ${{ secrets.PD_WEBHOOK_URL }}
           PD_SECRET: ${{ secrets.PD_SECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python3 swirlverse/ops/yt_ops.py
       - name: Save results
         run: |

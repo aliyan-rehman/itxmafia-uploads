@@ -106,6 +106,43 @@ def pipedream_upload(job):
     return out
 
 
+# ---------------------------------------------------------------- Instagram Reels (free, Meta Graph API)
+IG_API = "https://graph.facebook.com/v21.0/"
+
+
+def ig_req(method, path, params):
+    data = urllib.parse.urlencode(params).encode() if method == "POST" else None
+    url = IG_API + path + ("" if method == "POST" else "?" + urllib.parse.urlencode(params))
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method), timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"instagram HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+
+
+def ig_post(video_url, caption, cover_url=None):
+    uid, tok = os.environ.get("IG_USER_ID", "").strip(), os.environ.get("IG_TOKEN", "").strip()
+    if not (uid and tok):
+        return {"skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"}
+    prm = {"media_type": "REELS", "video_url": video_url, "caption": caption[:2150],
+           "share_to_feed": "true", "access_token": tok}
+    if cover_url:
+        prm["cover_url"] = cover_url
+    cid = ig_req("POST", f"{uid}/media", prm)["id"]
+    for _ in range(60):                      # up to 10 min of processing
+        time.sleep(10)
+        st = ig_req("GET", cid, {"fields": "status_code,status", "access_token": tok})
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"instagram processing failed: {st.get('status')}")
+    else:
+        raise RuntimeError("instagram processing timed out")
+    mid = ig_req("POST", f"{uid}/media_publish", {"creation_id": cid, "access_token": tok})["id"]
+    link = ig_req("GET", mid, {"fields": "permalink", "access_token": tok}).get("permalink")
+    return {"ig_media_id": mid, "permalink": link}
+
+
 def remove_media(files):
     import subprocess
     for f in files or []:
@@ -138,7 +175,7 @@ def run_queue(yt):
         res = dict(job, key=k, ran=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds") + "Z")
         try:
             op = job["op"]
-            if op != "upload" and yt is None:
+            if op not in ("upload", "ig_reel") and yt is None:
                 keep.append(job); n -= 1; continue
             if op == "upload":
                 out = pipedream_upload(job)
@@ -146,6 +183,11 @@ def run_queue(yt):
                 res["result"] = vid
                 res["privacy"] = out.get("privacy")
                 res["thumbnail"] = out.get("thumbnail")
+                if job.get("ig_caption"):           # cross-post the same Short as a Reel
+                    try:
+                        res["instagram"] = ig_post(job["video_url"], job["ig_caption"], job.get("thumb_url"))
+                    except Exception as e:
+                        res["instagram"] = {"error": str(e)[:300]}
                 remove_media(job.get("files"))
                 # follow-ups (run when the YouTube secrets exist)
                 for extra in ([{"op": "playlist_add", "video_id": vid, "playlist_id": job["playlist_id"]}]
@@ -154,6 +196,11 @@ def run_queue(yt):
                              ([{"op": "comment", "video_id": vid, "text": job["first_comment"]}]
                               if job.get("first_comment") else []):
                     keep.append(extra)
+            elif op == "ig_reel":
+                try:
+                    res["result"] = ig_post(job["video_url"], job["caption"], job.get("cover_url"))
+                finally:
+                    remove_media(job.get("files"))
             elif op == "comment":
                 r = yt.call("POST", "commentThreads", {"part": "snippet"}, {"snippet": {
                     "videoId": job["video_id"],
