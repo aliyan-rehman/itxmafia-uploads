@@ -645,6 +645,29 @@
    "result": "rhoFREtAaUg",
    "privacy": "public",
    "thumbnail": "ok"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "rhoFREtAaUg",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "2d5192dc2f231578917a808e814cccbc83c9ed97",
+   "ran": "2026-11-30T22:40:10Z",
+   "result": "UExMUWVnOXlBemFTOC5ENDU4Q0M4RDExNzM1Mjcy"
+  },
+  {
+   "op": "set_status",
+   "video_id": "rhoFREtAaUg",
+   "key": "6b233a48fcaf566eecc4f1c0bf742882b4f9ac70",
+   "ran": "2026-11-30T22:40:12Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "rhoFREtAaUg",
+   "text": "Real fact 🐂 Bulls have only 2 kinds of colour cones (we have 3), so red doesn't pop for them. In tests they charged whichever cape was MOVING, any colour!\n\nWhich world do you pick? 🅰️ Red-mad bulls  🅱️ Real bulls 👇",
+   "key": "6be0291543040f72e1e27b973c9fc34775c4d234",
+   "ran": "2026-11-30T22:40:13Z",
+   "result": "Ugzc_mCuSvaok29UoIh4AaABAg"
   }
  ]
 }

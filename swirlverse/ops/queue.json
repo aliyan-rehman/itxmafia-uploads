@@ -1,18 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "playlist_add",
-   "video_id": "rhoFREtAaUg",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "rhoFREtAaUg"
-  },
-  {
-   "op": "comment",
-   "video_id": "rhoFREtAaUg",
-   "text": "Real fact 🐂 Bulls have only 2 kinds of colour cones (we have 3), so red doesn't pop for them. In tests they charged whichever cape was MOVING, any colour!\n\nWhich world do you pick? 🅰️ Red-mad bulls  🅱️ Real bulls 👇"
-  }
- ]
+ "jobs": []
 }
