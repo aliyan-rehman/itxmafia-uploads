@@ -44,7 +44,7 @@ Zapier's free plan covers 48 uploads a month: the 5 PM Short and the long videos
    - `PD_SECRET`: the same random text
 7. Tell Claude "Pipedream done". Claude runs one test upload and checks that it comes out public.
 
-## Part C: auto-post every Short as an Instagram Reel (free)
+## Part C: auto-post every Short as an Instagram Reel and a Facebook Reel (free)
 Uses Meta's own publishing API from the GitHub worker, with no Zapier or Pipedream.
 1. **Instagram app:** Settings → *Account type and tools* → **Switch to professional account** → **Creator** (category Education).
 2. **Facebook Page:** at https://www.facebook.com/pages/create, create a Page called **Swirlverse**. Then on the Page go to **Settings → Linked accounts → Instagram → Connect** and log in to @swirl.verse.
@@ -54,14 +54,18 @@ Uses Meta's own publishing API from the GitHub worker, with no Zapier or Pipedre
 4. **Get a token:** open https://developers.facebook.com/tools/explorer.
    1. Pick your app at the top right.
    2. Under *User or Page*, choose **Get User Access Token**.
-   3. Tick these permissions: `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management`.
+   3. Tick these permissions: `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `business_management`.
    4. Click **Generate Access Token** and allow everything for the Swirlverse Page and @swirl.verse.
 5. **Make it permanent:**
    1. Click the ⓘ next to the token → **Open in Access Token Tool** → **Extend Access Token** at the bottom. Copy the long-lived token.
    2. Paste it back into the Explorer's token box and run:
-      `me/accounts?fields=name,access_token,instagram_business_account`
-   3. From the Swirlverse row, copy the **access_token** (a Page token that doesn't expire) and the **instagram_business_account → id** (a number).
+      `me/accounts?fields=id,name,access_token,instagram_business_account`
+   3. From the Swirlverse row, copy three values:
+      - the **access_token** (a Page token that doesn't expire)
+      - the Page **id**
+      - the **instagram_business_account → id**
 6. **Save in GitHub** (Settings → Secrets → Actions):
    - `IG_TOKEN`: the Page access_token
    - `IG_USER_ID`: the instagram_business_account id
-7. Tell Claude "Instagram done". Claude posts one existing Short as a test Reel.
+   - `FB_PAGE_ID`: the Page id
+7. Tell Claude "Instagram done". Claude posts one existing Short as a test Reel on both.

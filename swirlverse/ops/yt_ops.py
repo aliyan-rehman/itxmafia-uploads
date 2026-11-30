@@ -143,6 +143,37 @@ def ig_post(video_url, caption, cover_url=None):
     return {"ig_media_id": mid, "permalink": link}
 
 
+def fb_post(video_url, description):
+    """Facebook Page Reel (Reels Publishing API, hosted-file upload)."""
+    pid, tok = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("IG_TOKEN", "").strip()
+    if not (pid and tok):
+        return {"skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"}
+    vid = ig_req("POST", f"{pid}/video_reels", {"upload_phase": "start", "access_token": tok})["video_id"]
+    req = urllib.request.Request(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", data=b"",
+                                 method="POST", headers={"Authorization": "OAuth " + tok, "file_url": video_url})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            up = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"facebook upload HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+    if not up.get("success"):
+        raise RuntimeError(f"facebook upload: {up}")
+    ig_req("POST", f"{pid}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                          "description": description[:2150], "access_token": tok})
+    return {"fb_video_id": vid, "link": f"https://www.facebook.com/reel/{vid}"}
+
+
+def social_post(video_url, caption, cover_url=None):
+    out = {}
+    for name, fn in (("instagram", lambda: ig_post(video_url, caption, cover_url)),
+                     ("facebook", lambda: fb_post(video_url, caption))):
+        try:
+            out[name] = fn()
+        except Exception as e:
+            out[name] = {"error": str(e)[:300]}
+    return out
+
+
 def remove_media(files):
     import subprocess
     for f in files or []:
@@ -184,10 +215,7 @@ def run_queue(yt):
                 res["privacy"] = out.get("privacy")
                 res["thumbnail"] = out.get("thumbnail")
                 if job.get("ig_caption"):           # cross-post the same Short as a Reel
-                    try:
-                        res["instagram"] = ig_post(job["video_url"], job["ig_caption"], job.get("thumb_url"))
-                    except Exception as e:
-                        res["instagram"] = {"error": str(e)[:300]}
+                    res["social"] = social_post(job["video_url"], job["ig_caption"], job.get("thumb_url"))
                 remove_media(job.get("files"))
                 # follow-ups (run when the YouTube secrets exist)
                 for extra in ([{"op": "playlist_add", "video_id": vid, "playlist_id": job["playlist_id"]}]
@@ -198,7 +226,7 @@ def run_queue(yt):
                     keep.append(extra)
             elif op == "ig_reel":
                 try:
-                    res["result"] = ig_post(job["video_url"], job["caption"], job.get("cover_url"))
+                    res["result"] = social_post(job["video_url"], job["caption"], job.get("cover_url"))
                 finally:
                     remove_media(job.get("files"))
             elif op == "comment":

@@ -32,6 +32,7 @@ jobs:
           PD_SECRET: ${{ secrets.PD_SECRET }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
         run: python3 swirlverse/ops/yt_ops.py
       - name: Save results
         run: |

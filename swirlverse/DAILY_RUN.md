@@ -160,7 +160,7 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 4. OLD reference (do not run, now the `set_status` job): altered-content setting (our videos are clearly animated, so "No"): `execute_zapier_write_action(selected_api="YouTubeV4CLIAPI", action="_zap_raw_request", tool_name="youtube_make_api_mutating_request", params={url:"https://www.googleapis.com/youtube/v3/videos", querystring:{part:"status"}, method:"PUT", headers:{"Content-Type":"application/json"}, body:"{\"id\":\"<id>\",\"status\":{\"privacyStatus\":\"public\",\"license\":\"youtube\",\"embeddable\":true,\"publicStatsViewable\":true,\"selfDeclaredMadeForKids\":false,\"containsSyntheticMedia\":false}}", fail_on_errors:false})`.
 5. OLD reference (do not run): if the upload response shows no custom thumbnail, call `upload_video_thumbnail` (tool_name `youtube_update_video_thumbnail`) with the raw png url.
 6. (Removed: Drive archive costs 2 Zapier calls.) OLD reference: archive to Drive, twice (mp4 and png): `execute_zapier_write_action(selected_api="GoogleDriveCLIAPI", action="file", tool_name="google_drive_upload_file", params={file:<raw url>, folder:"1Feed6O_3r2w7QgPeAGDllh5bl76FClLU", new_name:"<YYYY-MM-DD> <id> <short title>"})`. Leave the extension off the name; Drive adds it.
-7. **Shorts:** do NOT `git rm` the root media yourself. Queue `{"op":"ig_reel","video_url":<raw mp4>,"cover_url":<raw png>,"caption":"<Instagram caption>","files":["swirlverse_<id>.mp4","swirlverse_<id>_thumb.png"]}`. The worker posts the Reel to Instagram (@swirl.verse), then deletes the media, even if Instagram fails or isn't set up.
+7. **Shorts:** do NOT `git rm` the root media yourself. Queue `{"op":"ig_reel","video_url":<raw mp4>,"cover_url":<raw png>,"caption":"<Instagram caption>","files":["swirlverse_<id>.mp4","swirlverse_<id>_thumb.png"]}`. The worker posts the Reel to Instagram (@swirl.verse) and the Facebook Page (Swirlverse), then deletes the media, even if Instagram fails or isn't set up.
    **Long:** delete the 2 media files from the repo root (`git rm`). Always remove them from `swirlverse/ready/` if they came from there. Commit and push.
 
 ### Instagram caption (all Shorts)
@@ -170,7 +170,7 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 - Line 4: "Full deep dives on YouTube 🔗 link in bio".
 - Then 4–6 hashtags: #science #whatif #funfacts #sciencefacts plus 1–2 topic tags.
 - No links in the caption, ≤ 600 characters. Not the YouTube description.
-- Check `done.json` for the `instagram` / `ig_reel` result. Put the permalink or error in the notification ("📸 Reel: <link>" or "📸 Reel failed: <reason>"). If the result says "not set up", don't mention it.
+- Check `done.json` for the `social` / `ig_reel` result (instagram + facebook). Put the links or errors in the notification ("📸 IG: <link> · FB: <link>", or "📸 Reel failed: <reason>"). If the result says "not set up", don't mention it.
 
 ### SHORT-B / SHORT-C route (free, no Zapier)
 1. Push the two media files to the repo root as usual and check that the raw URLs answer 200.
