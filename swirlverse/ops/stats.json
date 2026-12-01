@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-01T01:50:54Z",
+ "updated": "2026-12-01T06:06:00Z",
  "channel": {
-  "viewCount": 20612,
-  "subscriberCount": 26,
-  "videoCount": 32
+  "viewCount": 22714,
+  "subscriberCount": 27,
+  "videoCount": 33
  },
  "recent": [
+  {
+   "id": "BaGaZz9fcNw",
+   "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
+   "published": "2026-12-01T01:51:14Z",
+   "duration": "PT41S",
+   "privacy": "public",
+   "viewCount": 902,
+   "likeCount": 16,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 2
+  },
   {
    "id": "rhoFREtAaUg",
    "title": "Do Bulls REALLY Hate the Color Red? 🌀 #Swirlverse",
    "published": "2026-11-30T17:14:35Z",
    "duration": "PT45S",
    "privacy": "public",
-   "viewCount": 1010,
+   "viewCount": 1017,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-11-30T10:55:58Z",
    "duration": "PT46S",
    "privacy": "public",
-   "viewCount": 1077,
+   "viewCount": 1078,
    "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-11-30T02:18:15Z",
    "duration": "PT46S",
    "privacy": "public",
-   "viewCount": 1006,
+   "viewCount": 1008,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-11-27T17:15:37Z",
    "duration": "PT42S",
    "privacy": "public",
-   "viewCount": 1314,
+   "viewCount": 1322,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -264,7 +276,7 @@
    "published": "2026-11-22T17:30:24Z",
    "duration": "PT27S",
    "privacy": "public",
-   "viewCount": 1396,
+   "viewCount": 1398,
    "likeCount": 23,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
-  },
-  {
-   "id": "wIGxm8uL9sE",
-   "title": "What If Time Ran Faster UPSTAIRS? 🌀 #Swirlverse",
-   "published": "2026-11-20T17:34:19Z",
-   "duration": "PT34S",
-   "privacy": "public",
-   "viewCount": 1268,
-   "likeCount": 19,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 2
   }
  ],
  "top28": [
