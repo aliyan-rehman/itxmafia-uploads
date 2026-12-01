@@ -359,6 +359,17 @@
    "style": "toon v2",
    "thumb": "'EARTH SPINS BACKWARDS?!' + shocked Kiko + globe with reverse arrow + 'SAHARA GREEN!' sticker",
    "experiment": "SHORT-C slot; first WHAT IF Short since 11-24 after 12 non-portal Shorts; FORMATS 4c search-titled; green Sahara reveal by ~s4; 41 s; no number in title"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "short",
+   "video_id": "n6NSG8pfm4I",
+   "title": "Does Cracking Your Knuckles Cause ARTHRITIS? 🌀 #Swirlverse",
+   "topic": "does cracking your knuckles cause arthritis / knuckle cracking (doctor cracked left hand 2x a day for 50+ years, never right, ~36,500 cracks, no arthritis in either hand; 2011 study 18% vs 21%; pop = gas cavity forming in joint fluid, MRI 2015; firework-loud knuckles world)",
+   "category": "body / joints",
+   "style": "toon v2 + pro thumb",
+   "thumb": "CRACKED 36,500 TIMES! + ARTHRITIS?! sticker",
+   "experiment": "IS IT TRUE? (MYTH!) on a body habit; one-person 50-year self-test as the hook; number in thumbnail not title"
   }
  ],
  "ready": [],
@@ -371,8 +382,8 @@
   "allowed_calls": [
    "upload_video (1 per video)"
   ],
-  "month": "2026-11",
-  "calls": 9,
+  "month": "2026-12",
+  "calls": 1,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
