@@ -72,6 +72,10 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 ## Data check 2026-12-01 (SHORT-A run, stats.json 06:06Z)
 - Channel: 22,714 views, 27 subscribers (up from 26), 33 videos. Earth BACKWARDS (first WHAT IF since 11-24, §4c search title) 902 + 16 likes in ~4.3 h: fast start, portal format still works; Bulls red 1,017 + 18; Goosebumps 1,078 + 17; Venus 1,008; Dog years 1,322. Longs: Time faster 5. 1 unanswered comment (Sahara), replied. Zapier ledger reset for December.
 
+## Data check 2026-12-01 (LONG run, stats.json 10:57Z)
+- Channel: 22,714 views, 27 subscribers, 34 videos. Wrinkly fingers 1,201 + 11 likes; Goosebumps 1,080 + 17; Goldfish 1,041 + 16; Bulls red 1,020 + 18; Earth BACKWARDS 986 + 16 at ~9 h; Venus 1,008. Long Time faster: 5 views at ~2 days. No unanswered comments.
+- First 16:9 DEEP DIVE (owner decision 11-29): 5:43, 10 chapters, search-first title from the §4c GAP list ('universe size comparison').
+
 ## Rules of thumb (update when the data disagrees)
 1. **Shorts:** 25–40 s. Show the twist on screen within 2 s. Put one CAPS word in the title, ideally with a number.
 2. **Titles:** `What If <thing> Was/Had <CAPS twist>? 🌀 #Swirlverse`. Keep them under 60 characters.
@@ -91,8 +95,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
    - a 2-part series ("Part 2 in my next Short")
    - a "Which world would you pick?" poll ending vs. a question ending
    - topic families: space, body, animals, everyday objects, history-science
-6. **Long videos** (every 2 days, 2–4 min, 16:9, chapters ≥ 10 s):
-   - Use a big curiosity question everyone has, then the real science, then the parallel world, then the catch, then the good side, then a poll.
+6. **Long videos** (every 2 days, 16:9 DEEP DIVES of 5:30–7:30 with 8–10 chapters since 2026-12-01; the old 2–4 min longs got 0–19 views):
+   - Search-first title (a question people type), 15 s cold open with the result, something new every 20–30 s, a mid-video re-hook, the biggest wow in the last 25%, recap + poll.
+   - Size-comparison / zoom-out ladders suit the format: each step is a new set and a new number.
    - Each long should also be cut into a Short teaser later. Note it here as an idea; don't make extra uploads.
 7. **Never repeat** a topic in history.json, or a close variant of one (e.g. "gravity x3" after "gravity half"), within 60 days.
 
