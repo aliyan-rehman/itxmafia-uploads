@@ -668,6 +668,57 @@
    "key": "6be0291543040f72e1e27b973c9fc34775c4d234",
    "ran": "2026-11-30T22:40:13Z",
    "result": "Ugzc_mCuSvaok29UoIh4AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep27_earth_backwards.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep27_earth_backwards_thumb.png",
+   "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
+   "description": "What if Earth spun backwards? Scientists actually tested it on a supercomputer: the Sun rises in the west, winds and ocean currents flip, and the Sahara Desert turns GREEN! Deserts shrink by about 4 million square miles... but Europe gets freezing winters, and new deserts grow in the southern US and Brazil. 🌍\nBackwards Earth or our Earth? Comment below 👇\n\nReal science: today Earth spins east at about 1,040 mph (1,670 km/h) at the equator. A 2018 Max Planck Institute climate-model study (Earth System Dynamics) reversed Earth's spin: global desert area fell from about 42 to 31 million km² and the Atlantic ocean 'conveyor' moved to the Pacific. Sources: Max Planck Institute for Meteorology, Live Science, AGU Eos.\n\n#shorts #science #whatif #earth #climate #swirlverse",
+   "tags": [
+    "what if earth spun backwards",
+    "what if earth spins backwards",
+    "earth spinning backwards",
+    "earth rotation reversed",
+    "what if",
+    "sahara green",
+    "earth science",
+    "climate science",
+    "planet earth",
+    "science shorts",
+    "parallel world",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "Real fact 🌍 In a 2018 supercomputer test, flipping Earth's spin turned the Sahara GREEN and shrank deserts by about 4 million sq mi, but Europe got freezing winters!\n\nWhich world do you pick? 🅰️ Backwards Earth  🅱️ Our Earth 👇",
+   "ig_caption": "What if Earth spun BACKWARDS? 🌍\nA 2018 supercomputer test says the Sahara would turn green!\nWhich world? 🅰️ Backwards Earth 🅱️ Our Earth 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #earth #climate",
+   "files": [
+    "swirlverse_ep27_earth_backwards.mp4",
+    "swirlverse_ep27_earth_backwards_thumb.png"
+   ],
+   "key": "ac2fe130f0e01cfaf7045c80261c6a06e2294eef",
+   "ran": "2026-12-01T01:50:36Z",
+   "result": "BaGaZz9fcNw",
+   "privacy": "public",
+   "thumbnail": "ok",
+   "social": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
+  },
+  {
+   "op": "reply",
+   "parent_id": "UgxPjKOjx4pF7YJpDhx4AaABAg",
+   "text": "Yes, they do! 🦟 Female mosquitoes even squirt out extra water while drinking blood, to make room for more. Great idea, it's going on our idea list!",
+   "key": "49116b728a069152b424a147df0652620830a66b",
+   "ran": "2026-12-01T01:50:52Z",
+   "result": "UgxPjKOjx4pF7YJpDhx4AaABAg.AdqdctGHky0AdrLcr2ESNH"
   }
  ]
 }
