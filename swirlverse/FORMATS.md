@@ -116,5 +116,6 @@ Check every number with 2+ sources (NASA, ESA, peer-reviewed). Re-read Studio â†
 | IS IT TRUE / VS | Do different-size tyres travel the same 100 km? (odometer, revolutions per km, why the speedometer reads wrong with the wrong tyre size) |
 | WHY / MIND HACK | Why you shouldn't make decisions when very happy or very angry |
 | WHAT IF | What if humans never needed sleep? |
+| IS IT TRUE / WHY | Do mosquitoes poop? (viewer suggestion 2026-11-30; females release fluid while feeding, research before using) |
 
 More directions: why we yawn when others yawn, why time feels faster as you get older, is 5-second rule true, why onions make you cry, cold vs hot water freezing faster (Mpemba), why cats always land on feet, what if the internet stopped for a day, what if we could photosynthesise, why we can't tickle ourselves, is a dog year really 7 human years.
