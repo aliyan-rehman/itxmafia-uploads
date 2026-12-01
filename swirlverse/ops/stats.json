@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-01T06:06:00Z",
+ "updated": "2026-12-01T10:57:09Z",
  "channel": {
   "viewCount": 22714,
   "subscriberCount": 27,
-  "videoCount": 33
+  "videoCount": 34
  },
  "recent": [
+  {
+   "id": "n6NSG8pfm4I",
+   "title": "Does Cracking Your Knuckles Cause ARTHRITIS? 🌀 #Swirlverse",
+   "published": "2026-12-01T10:56:48Z",
+   "duration": "PT48S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "BaGaZz9fcNw",
    "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
    "published": "2026-12-01T01:51:14Z",
    "duration": "PT41S",
    "privacy": "public",
-   "viewCount": 902,
+   "viewCount": 986,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 2
+   "commentCount": 3
   },
   {
    "id": "rhoFREtAaUg",
@@ -24,7 +36,7 @@
    "published": "2026-11-30T17:14:35Z",
    "duration": "PT45S",
    "privacy": "public",
-   "viewCount": 1017,
+   "viewCount": 1020,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-11-30T10:55:58Z",
    "duration": "PT46S",
    "privacy": "public",
-   "viewCount": 1078,
+   "viewCount": 1080,
    "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-11-29T17:15:54Z",
    "duration": "PT47S",
    "privacy": "public",
-   "viewCount": 1039,
+   "viewCount": 1041,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,8 +96,8 @@
    "published": "2026-11-29T10:57:25Z",
    "duration": "PT47S",
    "privacy": "public",
-   "viewCount": 988,
-   "likeCount": 6,
+   "viewCount": 1201,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -120,7 +132,7 @@
    "published": "2026-11-27T17:15:37Z",
    "duration": "PT42S",
    "privacy": "public",
-   "viewCount": 1322,
+   "viewCount": 1325,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-11-25T10:56:02Z",
    "duration": "PT41S",
    "privacy": "public",
-   "viewCount": 1361,
+   "viewCount": 1362,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 19,
    "likeCount": 1,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 0
-  },
-  {
-   "id": "gZd3j5IETMk",
-   "title": "What If You Could SEE HEAT? 🌀 #Swirlverse",
-   "published": "2026-11-21T17:30:24Z",
-   "duration": "PT30S",
-   "privacy": "public",
-   "viewCount": 680,
-   "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 551,
-   "estimatedMinutesWatched": 125
+   "views": 560,
+   "estimatedMinutesWatched": 128
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,7 +612,7 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 53,
+   "views": 52,
    "estimatedMinutesWatched": 10
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 16714,
-   "estimatedMinutesWatched": 4472
+   "views": 16687,
+   "estimatedMinutesWatched": 4465
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

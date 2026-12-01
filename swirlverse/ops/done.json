@@ -742,6 +742,57 @@
    "key": "4e14558355ec84da014df4eb7f16588298b2bf4e",
    "ran": "2026-12-01T06:05:58Z",
    "result": "UgwMiBWtouvavKdhhEp4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "n6NSG8pfm4I",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "f69b1d0475f413a606fa3cd549cc31012200d156",
+   "ran": "2026-12-01T10:57:02Z",
+   "result": "UExMUWVnOXlBemFTOC5GM0Q3M0MzMzY5NTJFNTdE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "n6NSG8pfm4I",
+   "key": "392b30f9570b3ec3d2e716b36e219c99e6db753c",
+   "ran": "2026-12-01T10:57:03Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "n6NSG8pfm4I",
+   "text": "Real fact 🖐️ One doctor cracked ONLY his left hand's knuckles twice a day for 50+ years (36,500+ cracks). X-rays: no arthritis in either hand!\n\nWhich world do you pick? 🅰️ Firework-loud knuckles  🅱️ Quiet pops 👇",
+   "key": "9758a69ffc359e5284091ecfe21306e92189c093",
+   "ran": "2026-12-01T10:57:05Z",
+   "result": "Ugwn_w4Dknrlt6ilgOl4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep28_knuckle_crack.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep28_knuckle_crack_thumb.png",
+   "caption": "Does cracking your knuckles cause arthritis? 🖐️\nOne doctor cracked only his LEFT hand for 50+ years (36,500+ cracks) and X-rays found no arthritis in either hand!\nCrack them 🅰️ or leave them alone 🅱️? 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #humanbody #mythbusting",
+   "files": [
+    "swirlverse_ep28_knuckle_crack.mp4",
+    "swirlverse_ep28_knuckle_crack_thumb.png"
+   ],
+   "key": "8a5ee4f7b6927ad5bea4d87b40b6c9af78c04cd6",
+   "ran": "2026-12-01T10:57:06Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
+  },
+  {
+   "op": "reply",
+   "parent_id": "UgzWii2iu9BZtQm-8kx4AaABAg",
+   "text": "Front-row seat! 🌍 In that backwards-spin model, much of the Sahara turns green, so your view would change a lot.",
+   "key": "7f13417e61b8339f2690ec21aa02d40119ac19f6",
+   "ran": "2026-12-01T10:57:07Z",
+   "result": "UgzWii2iu9BZtQm-8kx4AaABAg.AdrVPpIlM_8AdsK8jMi8di"
   }
  ]
 }

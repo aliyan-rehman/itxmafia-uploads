@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:06:01Z",
+ "updated": "2026-12-01T10:57:10Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -10,12 +10,12 @@
    "views": 9
   },
   {
-   "insightTrafficSourceDetail": "tickling",
+   "insightTrafficSourceDetail": "choicer voice",
    "views": 6
   },
   {
-   "insightTrafficSourceDetail": "choicer voice",
-   "views": 5
+   "insightTrafficSourceDetail": "tickling",
+   "views": 6
   },
   {
    "insightTrafficSourceDetail": "shorts",
@@ -78,6 +78,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "funny videos",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "gravity manipulation",
    "views": 2
   },
@@ -90,15 +94,11 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "how to tame nautilus",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "humping dogs",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "hush hush",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "i got so mad videos",
    "views": 2
   }
  ],
@@ -295,30 +295,75 @@
   },
   {
    "deviceType": "TV",
-   "views": 2812
+   "views": 2805
   },
   {
    "deviceType": "MOBILE",
-   "views": 10967
+   "views": 10956
   },
   {
    "deviceType": "TABLET",
-   "views": 3261
+   "views": 3260
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 17371,
-   "averageViewPercentage": 68.63
+   "views": 17353,
+   "averageViewPercentage": 68.65
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 133,
+   "views": 132,
    "averageViewPercentage": 47.77
   }
  ],
  "retention": {
+  "lDkFzonuqcQ": {
+   "title": "Hot vs Cold Water: Which FREEZES First? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.48
+    ],
+    [
+     0.11,
+     1.43
+    ],
+    [
+     0.21,
+     1.19
+    ],
+    [
+     0.31,
+     1.06
+    ],
+    [
+     0.41,
+     0.96
+    ],
+    [
+     0.51,
+     0.9
+    ],
+    [
+     0.61,
+     0.85
+    ],
+    [
+     0.71,
+     0.8
+    ],
+    [
+     0.81,
+     0.76
+    ],
+    [
+     0.91,
+     0.66
+    ]
+   ]
+  },
   "deGxNla_zFc": {
    "title": "Is 1 Dog Year REALLY 7 Human Years? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -389,7 +434,7 @@
     ],
     [
      0.51,
-     0.44
+     0.43
     ],
     [
      0.61,
@@ -541,51 +586,6 @@
     [
      0.91,
      0.3
-    ]
-   ]
-  },
-  "XT-0LoOVxo8": {
-   "title": "Why Can't You TICKLE Yourself? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.18
-    ],
-    [
-     0.11,
-     1.11
-    ],
-    [
-     0.21,
-     0.82
-    ],
-    [
-     0.31,
-     0.64
-    ],
-    [
-     0.41,
-     0.56
-    ],
-    [
-     0.51,
-     0.5
-    ],
-    [
-     0.61,
-     0.46
-    ],
-    [
-     0.71,
-     0.42
-    ],
-    [
-     0.81,
-     0.35
-    ],
-    [
-     0.91,
-     0.31
     ]
    ]
   }

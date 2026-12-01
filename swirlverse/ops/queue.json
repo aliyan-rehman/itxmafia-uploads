@@ -1,33 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "playlist_add",
-   "video_id": "n6NSG8pfm4I",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "n6NSG8pfm4I"
-  },
-  {
-   "op": "comment",
-   "video_id": "n6NSG8pfm4I",
-   "text": "Real fact 🖐️ One doctor cracked ONLY his left hand's knuckles twice a day for 50+ years (36,500+ cracks). X-rays: no arthritis in either hand!\n\nWhich world do you pick? 🅰️ Firework-loud knuckles  🅱️ Quiet pops 👇"
-  },
-  {
-   "op": "ig_reel",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep28_knuckle_crack.mp4",
-   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep28_knuckle_crack_thumb.png",
-   "caption": "Does cracking your knuckles cause arthritis? 🖐️\nOne doctor cracked only his LEFT hand for 50+ years (36,500+ cracks) and X-rays found no arthritis in either hand!\nCrack them 🅰️ or leave them alone 🅱️? 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #humanbody #mythbusting",
-   "files": [
-    "swirlverse_ep28_knuckle_crack.mp4",
-    "swirlverse_ep28_knuckle_crack_thumb.png"
-   ]
-  },
-  {
-   "op": "reply",
-   "parent_id": "UgzWii2iu9BZtQm-8kx4AaABAg",
-   "text": "Front-row seat! 🌍 In that backwards-spin model, much of the Sahara turns green, so your view would change a lot."
-  }
- ]
+ "jobs": []
 }
