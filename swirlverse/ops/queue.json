@@ -1,18 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "playlist_add",
-   "video_id": "abvvVdilsEs",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "abvvVdilsEs"
-  },
-  {
-   "op": "comment",
-   "video_id": "abvvVdilsEs",
-   "text": "🦌 Real fact: Arctic reindeer eyes are GOLDEN in summer and deep BLUE in winter. Pressure in the eye squeezes the mirror layer at the back so it reflects blue and catches more dim light!\nWhich world? 🅰️ Gold all year 🅱️ Blue for winter 👇"
-  }
- ]
+ "jobs": []
 }

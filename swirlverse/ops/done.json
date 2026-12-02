@@ -927,6 +927,29 @@
      "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "abvvVdilsEs",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "3c40c02b5b9aeb076d804ea9643791d422c109a4",
+   "ran": "2026-12-02T06:59:31Z",
+   "result": "UExMUWVnOXlBemFTOC45NzUwQkI1M0UxNThBMkU0"
+  },
+  {
+   "op": "set_status",
+   "video_id": "abvvVdilsEs",
+   "key": "409ac8ee2eae5d10790b369a7bb1b80d5027bf57",
+   "ran": "2026-12-02T06:59:33Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "abvvVdilsEs",
+   "text": "🦌 Real fact: Arctic reindeer eyes are GOLDEN in summer and deep BLUE in winter. Pressure in the eye squeezes the mirror layer at the back so it reflects blue and catches more dim light!\nWhich world? 🅰️ Gold all year 🅱️ Blue for winter 👇",
+   "key": "83ea08fd313f2151ea6ee4090ac1455f3809c281",
+   "ran": "2026-12-02T06:59:34Z",
+   "result": "Ugz73-WS-dl2_mfAGy94AaABAg"
   }
  ]
 }
