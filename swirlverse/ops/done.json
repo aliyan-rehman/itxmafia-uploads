@@ -950,6 +950,57 @@
    "key": "83ea08fd313f2151ea6ee4090ac1455f3809c281",
    "ran": "2026-12-02T06:59:34Z",
    "result": "Ugz73-WS-dl2_mfAGy94AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "EBpZrBB77LA",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "1a9ad597a429f97a8cf38f6fe6410425f6cdc47a",
+   "ran": "2026-12-02T10:54:28Z",
+   "result": "UExMUWVnOXlBemFTOC5DNzE1RjZEMUZCMjA0RDBB"
+  },
+  {
+   "op": "set_status",
+   "video_id": "EBpZrBB77LA",
+   "key": "1e715c9e9beb17a1e0e731da234791d5ac956d3c",
+   "ran": "2026-12-02T10:54:30Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "EBpZrBB77LA",
+   "text": "🌕 Real fact: about 4.5 billion years ago a Mars-sized planet, Theia, smashed into baby Earth, and the splash became our Moon, maybe in just a few hours (NASA simulation)!\nWhich world? 🅰️ Moon Earth 🅱️ No-Moon Earth 👇",
+   "key": "331c09566e3e0e42f597614cff627cd15b64884f",
+   "ran": "2026-12-02T10:54:31Z",
+   "result": "Ugw3VDVaTQx5DyXa6Xh4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep31_planets_collide.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep31_planets_collide_thumb.png",
+   "caption": "What if two planets COLLIDED? 🌕\nIt already happened: a Mars-sized planet hit baby Earth 4.5 billion years ago, and the splash became our Moon.\nWhich world? 🅰️ Moon Earth 🅱️ No-Moon Earth 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #space #moon",
+   "files": [
+    "swirlverse_ep31_planets_collide.mp4",
+    "swirlverse_ep31_planets_collide_thumb.png"
+   ],
+   "key": "98bf76f1ffacf6e6fab48dbad9f52546106b4d90",
+   "ran": "2026-12-02T10:54:32Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
+  },
+  {
+   "op": "reply",
+   "parent_id": "Ugx6mE5f_XATo6VjP1Z4AaABAg",
+   "text": "Thank you so much! 😊 We're just getting started: a new parallel world every day.",
+   "key": "169d6c85f4f1ec34183d160920f569e7059a670f",
+   "ran": "2026-12-02T10:54:33Z",
+   "result": "Ugx6mE5f_XATo6VjP1Z4AaABAg.Adtrwxq76J3AdutdqLwMPa"
   }
  ]
 }
