@@ -407,6 +407,17 @@
    "experiment": "5th WHY, first seasonal December hook in the US prime-time slot, animal eyes / Arctic family",
    "slot": "SHORT-C 07:30 PKT",
    "format": "WHY"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "short",
+   "video_id": "EBpZrBB77LA",
+   "title": "What If Two Planets COLLIDED? 🌀 #Swirlverse",
+   "topic": "what if two planets collided / giant impact Theia made the Moon (Mars-sized Theia hit baby Earth ~4.5 billion years ago, debris became the Moon maybe within hours - NASA Ames 2022 sim; no-Moon world: darker nights, much smaller tides, tilt could wobble more)",
+   "category": "space / planets",
+   "style": "toon v2",
+   "thumb": "TWO PLANETS COLLIDED?! + IT MADE OUR MOON! sticker",
+   "experiment": "WHAT IF portal with an \"it already happened\" twist; §4c search title; space after morning animals Short; 40 s; category 28"
   }
  ],
  "ready": [],
@@ -420,7 +431,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 2,
+  "calls": 3,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
