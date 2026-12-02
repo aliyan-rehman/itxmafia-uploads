@@ -1,34 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep32_recorded_voice.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep32_recorded_voice_thumb.png",
-   "title": "Why Does Your Voice Sound WEIRD on Recordings? 🌀 #Swirlverse",
-   "description": "Why does your voice sound weird on recordings? Because the voice you hear in your head is not the one everyone else hears! When you talk, the sound reaches your ears two ways: through the air AND through the bones of your skull. Your head boosts the deep, low sounds, so you sound richer to yourself. A microphone only catches the air part, which is what everyone else hears. Try it: plug your ears and hum! Good news: in a 2013 study of 80 people, they rated their own recorded voice as MORE attractive when they didn't know it was theirs. But in this parallel world, sound only travels through bones... 🎤\nDo you like your recorded voice? Yes or cringe? Comment below 👇\n\nReal science: Scientific American (Dr. Timothy Hullar, Washington University in St. Louis), Hughes & Harrison 2013 (Perception, Albright College). Also: Wonderopolis.\n\n#shorts #science #voice #sound #funfacts #swirlverse",
-   "tags": [
-    "why does my voice sound weird on recordings",
-    "recorded voice",
-    "why do i hate my voice",
-    "voice on recording",
-    "bone conduction",
-    "own voice",
-    "voice confrontation",
-    "sound science",
-    "how hearing works",
-    "body facts",
-    "science shorts",
-    "parallel world",
-    "swirlverse"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🎤 Real fact: you hear your own voice through the air AND through the bones of your skull, which boost the deep sounds. A mic only catches the air part, the voice everyone else hears!\nYour recorded voice: 🅰️ I like it 🅱️ I cringe 👇",
-   "ig_caption": "Why does your voice sound WEIRD on recordings? 🎤\nYour skull boosts the deep sounds you hear when you talk, but a mic only catches the air part.\nYour recorded voice: 🅰️ I like it 🅱️ I cringe 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #voice #sound",
-   "files": [
-    "swirlverse_ep32_recorded_voice.mp4",
-    "swirlverse_ep32_recorded_voice_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "4AJteuM-dWw",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "4AJteuM-dWw"
+  },
+  {
+   "op": "comment",
+   "video_id": "4AJteuM-dWw",
+   "text": "🎤 Real fact: you hear your own voice through the air AND through the bones of your skull, which boost the deep sounds. A mic only catches the air part, the voice everyone else hears!\nYour recorded voice: 🅰️ I like it 🅱️ I cringe 👇"
   }
  ]
 }
