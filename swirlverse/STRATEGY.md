@@ -176,3 +176,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
   - Onions, Cats, Tickle and Ice all lose 25–45% of viewers between 10% and 20% of the video (seconds ~4–8). The hook question is asked, then setup talk starts.
   - Lightning, Water-50°C and Mars stay above 100% there (rewatches): they show the surprising visual or number in the first 5 s.
   - **Rule:** reveal one shocking fact or visual by second 4, and explain after that.
+
+## 2026-12-04: the "1k wall"
+- 25 of the last 25 Shorts landed between 750 and 1,330 views. That means YouTube's first test batch passes, but the second wave never comes.
+- Weak signals:
+  - shares ≈ 0
+  - likes ≈ 1–1.8% of views (breakout Shorts usually reach 4%+)
+  - % viewed swings from 42% to 94%
+  - 99% of viewers are strangers, so the first second decides
+- Best % viewed: Hot vs Cold Water 94%, Lightning 92%, Earth Backwards 89%. All open on a striking visual or number, and both "hot vs cold" and "backwards" invite debate.
+- Worst: Fingers 43%, Onions 43%, Goosebumps 46%. Common body myths with slow setups.
+- Long videos: 4–9 views each. They get no browse traffic at 34 subs, so they depend on search plus the funnel from Shorts.
+- New rules are in DAILY_RUN §4 ("Breakout rules") and the long-video "Funnel first" rule.

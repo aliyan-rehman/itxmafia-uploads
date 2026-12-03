@@ -98,12 +98,21 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 
 ## 4. Write the episode
 - **Short:** copy `swirlverse/episodes/ep13_ice_sinks.py` to `swirlverse/episodes/<id>.py`.
-  - Script: 8–11 lines, 25–45 s total.
+  - Script: 6–9 lines, **25–38 s total** (2026-12-04 rule: shorter means higher % viewed and more rewatches).
+  - **Breakout rules (2026-12-04):** every Short lands at about 1k views, so they pass YouTube's first test batch but not the second. To get past it:
+    1. **Frame 1 = the payoff picture.** The craziest visual or number is on screen at 0.0 s with ≤ 4 big words (e.g. a planet raining glass, "−200°C"). The question comes after it, not before.
+    2. **Novelty filter:** skip classic myths that dozens of channels already did (10% brain, goldfish memory, knuckles, 5-second rule) unless we have a genuinely new angle. Prefer "I've never heard that!" facts with a strong visual.
+    3. **Share trigger:** end on something people send to a friend: a debate ("Team A or Team B?"), a "send this to someone who…" moment, or a mind-bending last line.
+    4. **Loop ending:** the last line flows back into the first frame, so replays count.
+    5. **Seasonal and timely:** in December, use winter, snow, Christmas and New Year science. Check trends.json for live events.
+    6. **One experiment per day:** change ONE variable (hook style, length, topic family, voice speed) and log it in STRATEGY.md with the 48-hour views, % viewed and likes/views.
   - Shots: use the kit (`K.hook`, `K.arrive`, `K.twoshot`, `K.kcu`, `K.ncu`, `K.stat`, `K.compare`, `K.words`, `K.custom`, `K.end`). Add 2–4 custom drawings for the topic's key image.
   - Change the camera or shot every 1.5–4 s. Keep the twist visible in the first 2 s after the portal.
   - Thumbnail: `thumbnail(c, K)` with thumbkit (huge text, big character, hero object, arrow/burst).
 - **Long (16:9 DEEP DIVE, owner decision 2026-11-29):** copy `swirlverse/episodes/long03_nobody_could_lie.py` to a new file.
   - **5:30–7:30 long**, 8–10 chapters of 30–60 s each (YouTube needs ≥ 3 chapters, each ≥ 10 s). Script: about 70–95 lines (≈ 150 words/min).
+  - **Funnel first:** prefer a deep dive on the topic of a recent Short that scored ≥ 80% viewed (e.g. "What If Earth Spun Backwards?" at 89%). Notify the owner to set the long video as that Short's Related video.
+  - **Low competition:** search YouTube (search.list or WebSearch). If the top results are huge channels (Kurzgesagt, Vsauce…) with millions of views, pick a narrower, less-covered question.
   - **Search-first topic and title:** pick a question people type (FORMATS.md §4c, `audience.json` search terms, the trends files). Put the main search words at the start of the title, e.g. "What Would Happen If Earth Spun Backwards? (Explained)", "How BIG Is the Universe? Size Comparison". Use the same words in the first line of the description and in the tags.
   - **Retention structure:**
     1. **0–15 s cold open:** the most shocking result shown on screen, then the promise ("by the end you'll know…").
