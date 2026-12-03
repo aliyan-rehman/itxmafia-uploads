@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:55:07Z",
+ "updated": "2026-12-03T11:41:52Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -319,6 +319,51 @@
   }
  ],
  "retention": {
+  "uUNisszLsGI": {
+   "title": "Why Do We Get GOOSEBUMPS? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.09
+    ],
+    [
+     0.11,
+     1.03
+    ],
+    [
+     0.21,
+     0.7
+    ],
+    [
+     0.31,
+     0.53
+    ],
+    [
+     0.41,
+     0.45
+    ],
+    [
+     0.51,
+     0.37
+    ],
+    [
+     0.61,
+     0.32
+    ],
+    [
+     0.71,
+     0.27
+    ],
+    [
+     0.81,
+     0.25
+    ],
+    [
+     0.91,
+     0.18
+    ]
+   ]
+  },
   "WUH8RexgkzE": {
    "title": "Is 1 Day on Venus LONGER Than 1 Year? 🌀 #Swirlverse",
    "curve_every_10pct": [
