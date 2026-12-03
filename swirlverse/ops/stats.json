@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-03T11:41:51Z",
+ "updated": "2026-12-03T12:04:03Z",
  "channel": {
   "viewCount": 28825,
   "subscriberCount": 33,
-  "videoCount": 41
+  "videoCount": 42
  },
  "recent": [
+  {
+   "id": "nnSxJZAx2AA",
+   "title": "The WEIRDEST Planets in the Universe (Explained) 🌀",
+   "published": "2026-12-03T12:03:59Z",
+   "duration": "PT6M25S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "IBpTrDm7T_U",
    "title": "How Much Would You WEIGH on Every Planet? 🌀 #Swirlverse",
    "published": "2026-12-03T10:54:57Z",
    "duration": "PT46S",
    "privacy": "public",
-   "viewCount": 266,
-   "likeCount": 5,
+   "viewCount": 487,
+   "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -36,7 +48,7 @@
    "published": "2026-12-02T17:25:03Z",
    "duration": "PT48S",
    "privacy": "public",
-   "viewCount": 1017,
+   "viewCount": 1014,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 0,
    "likeCount": 0,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "XT-0LoOVxo8",
-   "title": "Why Can't You TICKLE Yourself? 🌀 #Swirlverse",
-   "published": "2026-11-25T10:56:02Z",
-   "duration": "PT41S",
-   "privacy": "public",
-   "viewCount": 1367,
-   "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1

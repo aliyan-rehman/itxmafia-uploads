@@ -1177,6 +1177,29 @@
      "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "nnSxJZAx2AA",
+   "playlist_id": "PLD1ZRgAZqkno",
+   "key": "2bc61df1be143115d96882c811f29ae6440f7179",
+   "ran": "2026-12-03T12:03:58Z",
+   "result": "UExEMVpSZ0FacWtuby5DQUNERDQ2NkIzRUQxNTY1"
+  },
+  {
+   "op": "set_status",
+   "video_id": "nnSxJZAx2AA",
+   "key": "611ebe3663ed45f63fd54f456e521c4e084af5b8",
+   "ran": "2026-12-03T12:04:00Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "nnSxJZAx2AA",
+   "text": "🪐 Wild but true: TrES-2b reflects less than 1% of the light that hits it, darker than coal! Which planet would you visit for 1 minute in a magic spacesuit? 🅰️ the glass rain planet or 🅱️ the giant rings? 👇",
+   "key": "ce253227e3c30ceecd307ec5b58d81dcf7073146",
+   "ran": "2026-12-03T12:04:01Z",
+   "result": "Ugw9sa8O5dwOxnlxmH54AaABAg"
   }
  ]
 }
