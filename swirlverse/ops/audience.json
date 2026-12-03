@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-02T10:54:36Z",
+ "updated": "2026-12-03T01:47:08Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
-   "views": 40
+   "views": 41
   },
   {
    "insightTrafficSourceDetail": "venus",
-   "views": 10
+   "views": 11
   },
   {
    "insightTrafficSourceDetail": "spider-man",
    "views": 9
   },
   {
-   "insightTrafficSourceDetail": "choicer voice",
-   "views": 6
+   "insightTrafficSourceDetail": "goldfish",
+   "views": 8
   },
   {
-   "insightTrafficSourceDetail": "goldfish",
+   "insightTrafficSourceDetail": "choicer voice",
    "views": 6
   },
   {
@@ -30,8 +30,20 @@
    "views": 5
   },
   {
+   "insightTrafficSourceDetail": "bulls",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "dogs",
    "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "a fire without end",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "asgore runs over dress",
+   "views": 3
   },
   {
    "insightTrafficSourceDetail": "chained soldier edit",
@@ -43,6 +55,10 @@
   },
   {
    "insightTrafficSourceDetail": "give me",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "red",
    "views": 3
   },
   {
@@ -66,6 +82,14 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "aphmau one block",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "baldi's basics funk",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "bini",
    "views": 2
   },
@@ -74,31 +98,7 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "dandys world",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "deck the halls",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "dinosaur",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "dog years",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "earth x venus",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "fabulous beasts",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "funny videos",
+   "insightTrafficSourceDetail": "cornrows for boys",
    "views": 2
   }
  ],
@@ -168,7 +168,7 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 6.8
+   "viewerPercentage": 6.5
   },
   {
    "ageGroup": "age13-17",
@@ -178,22 +178,22 @@
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.5
+   "viewerPercentage": 2.7
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 7.3
+   "viewerPercentage": 7.6
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 10.7
+   "viewerPercentage": 10.5
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 16
+   "viewerPercentage": 16.1
   },
   {
    "ageGroup": "age35-44",
@@ -203,140 +203,140 @@
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 13.3
+   "viewerPercentage": 12.8
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5
+   "viewerPercentage": 5.1
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 5.7
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.4
+   "viewerPercentage": 0.5
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.4
+   "viewerPercentage": 0.5
   },
   {
    "ageGroup": "age65-",
    "gender": "female",
+   "viewerPercentage": 0.4
+  },
+  {
+   "ageGroup": "age65-",
+   "gender": "male",
    "viewerPercentage": 0.3
-  },
-  {
-   "ageGroup": "age65-",
-   "gender": "male",
-   "viewerPercentage": 0.2
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 11790,
-   "averageViewPercentage": 68.74
+   "views": 13544,
+   "averageViewPercentage": 68.67
   },
   {
    "country": "PH",
-   "views": 1215,
-   "averageViewPercentage": 49.21
+   "views": 1512,
+   "averageViewPercentage": 46.92
   },
   {
    "country": "GB",
-   "views": 582,
-   "averageViewPercentage": 53.510000000000005
+   "views": 732,
+   "averageViewPercentage": 54.81
   },
   {
    "country": "PK",
-   "views": 564,
-   "averageViewPercentage": 60.199999999999996
+   "views": 582,
+   "averageViewPercentage": 59.64
   },
   {
    "country": "ID",
-   "views": 491,
-   "averageViewPercentage": 54.06999999999999
+   "views": 558,
+   "averageViewPercentage": 60.29
   },
   {
    "country": "IN",
-   "views": 405,
-   "averageViewPercentage": 56.28999999999999
+   "views": 550,
+   "averageViewPercentage": 53.6
   },
   {
    "country": "ZA",
-   "views": 227,
-   "averageViewPercentage": 66.3
+   "views": 318,
+   "averageViewPercentage": 59.29
   },
   {
    "country": "RO",
-   "views": 216,
-   "averageViewPercentage": 58.68
+   "views": 246,
+   "averageViewPercentage": 55.730000000000004
   },
   {
    "country": "MY",
-   "views": 144,
-   "averageViewPercentage": 63.96999999999999
+   "views": 183,
+   "averageViewPercentage": 56.04
   },
   {
    "country": "DE",
-   "views": 138,
-   "averageViewPercentage": 57.63
+   "views": 165,
+   "averageViewPercentage": 56.76
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 484
+   "views": 545
   },
   {
    "deviceType": "TV",
-   "views": 3420
+   "views": 3790
   },
   {
    "deviceType": "MOBILE",
-   "views": 12823
+   "views": 15115
   },
   {
    "deviceType": "TABLET",
-   "views": 3831
+   "views": 4448
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 20462,
-   "averageViewPercentage": 66.3
+   "views": 23802,
+   "averageViewPercentage": 65.34
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 137,
-   "averageViewPercentage": 48.44
+   "views": 142,
+   "averageViewPercentage": 48.78
   }
  ],
  "retention": {
-  "vQxQbQNVAAU": {
-   "title": "Is the 5-SECOND Rule TRUE? 🌀 #Swirlverse",
+  "IhRqpe_f6gU": {
+   "title": "Do Goldfish REALLY Have a 3-Second Memory? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.13
+     1.22
     ],
     [
      0.11,
-     1.04
+     1.11
     ],
     [
      0.21,
-     0.88
+     0.9
     ],
     [
      0.31,
-     0.77
+     0.78
     ],
     [
      0.41,
@@ -348,19 +348,109 @@
     ],
     [
      0.61,
-     0.48
+     0.52
     ],
     [
      0.71,
-     0.46
+     0.48
     ],
     [
      0.81,
-     0.43
+     0.44
     ],
     [
      0.91,
-     0.31
+     0.37
+    ]
+   ]
+  },
+  "BBIG_Fizsic": {
+   "title": "Why Do Your Fingers WRINKLE in Water? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.09
+    ],
+    [
+     0.11,
+     0.99
+    ],
+    [
+     0.21,
+     0.69
+    ],
+    [
+     0.31,
+     0.52
+    ],
+    [
+     0.41,
+     0.41
+    ],
+    [
+     0.51,
+     0.33
+    ],
+    [
+     0.61,
+     0.27
+    ],
+    [
+     0.71,
+     0.21
+    ],
+    [
+     0.81,
+     0.18
+    ],
+    [
+     0.91,
+     0.16
+    ]
+   ]
+  },
+  "vQxQbQNVAAU": {
+   "title": "Is the 5-SECOND Rule TRUE? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.1
+    ],
+    [
+     0.11,
+     1.01
+    ],
+    [
+     0.21,
+     0.84
+    ],
+    [
+     0.31,
+     0.74
+    ],
+    [
+     0.41,
+     0.69
+    ],
+    [
+     0.51,
+     0.57
+    ],
+    [
+     0.61,
+     0.45
+    ],
+    [
+     0.71,
+     0.43
+    ],
+    [
+     0.81,
+     0.39
+    ],
+    [
+     0.91,
+     0.28
     ]
    ]
   },
@@ -369,7 +459,7 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.48
+     1.49
     ],
     [
      0.11,
@@ -381,7 +471,7 @@
     ],
     [
      0.31,
-     1.06
+     1.07
     ],
     [
      0.41,
@@ -389,7 +479,7 @@
     ],
     [
      0.51,
-     0.9
+     0.91
     ],
     [
      0.61,
@@ -397,7 +487,7 @@
     ],
     [
      0.71,
-     0.8
+     0.81
     ],
     [
      0.81,
@@ -405,7 +495,7 @@
     ],
     [
      0.91,
-     0.66
+     0.67
     ]
    ]
   },
@@ -422,7 +512,7 @@
     ],
     [
      0.21,
-     0.87
+     0.86
     ],
     [
      0.31,
@@ -442,11 +532,11 @@
     ],
     [
      0.71,
-     0.39
+     0.38
     ],
     [
      0.81,
-     0.36
+     0.35
     ],
     [
      0.91,
@@ -496,141 +586,6 @@
     [
      0.91,
      0.16
-    ]
-   ]
-  },
-  "QkPOzIthKN4": {
-   "title": "Is Lightning HOTTER Than the Sun? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.48
-    ],
-    [
-     0.11,
-     1.41
-    ],
-    [
-     0.21,
-     1.19
-    ],
-    [
-     0.31,
-     1.1
-    ],
-    [
-     0.41,
-     0.99
-    ],
-    [
-     0.51,
-     0.91
-    ],
-    [
-     0.61,
-     0.79
-    ],
-    [
-     0.71,
-     0.73
-    ],
-    [
-     0.81,
-     0.66
-    ],
-    [
-     0.91,
-     0.6
-    ]
-   ]
-  },
-  "DAYEA77L28Q": {
-   "title": "Why Do ONIONS Make You Cry? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.11
-    ],
-    [
-     0.11,
-     1.01
-    ],
-    [
-     0.21,
-     0.58
-    ],
-    [
-     0.31,
-     0.44
-    ],
-    [
-     0.41,
-     0.4
-    ],
-    [
-     0.51,
-     0.32
-    ],
-    [
-     0.61,
-     0.28
-    ],
-    [
-     0.71,
-     0.25
-    ],
-    [
-     0.81,
-     0.24
-    ],
-    [
-     0.91,
-     0.2
-    ]
-   ]
-  },
-  "8baOPxw0Qf0": {
-   "title": "Do Cats ALWAYS Land on Their Feet? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.16
-    ],
-    [
-     0.11,
-     1.07
-    ],
-    [
-     0.21,
-     0.83
-    ],
-    [
-     0.31,
-     0.7
-    ],
-    [
-     0.41,
-     0.58
-    ],
-    [
-     0.51,
-     0.47
-    ],
-    [
-     0.61,
-     0.41
-    ],
-    [
-     0.71,
-     0.38
-    ],
-    [
-     0.81,
-     0.36
-    ],
-    [
-     0.91,
-     0.3
     ]
    ]
   }
