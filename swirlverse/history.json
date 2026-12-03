@@ -440,6 +440,17 @@
    "style": "toon v2 (shortkit), IS IT TRUE? + portal twist",
    "thumb": "'HEAT ESCAPES HERE?!' + arrow to steaming head + 'ONLY 10%!' sticker",
    "experiment": "SHORT-C 07:30 slot (live ~06:47 PKT): first winter / clothing myth aimed at US cold season; IS IT TRUE? MYTH! verdict; NOPE + 7% body map by ~s3; 1950s bare-head test reveal; no number in title; 44 s"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "short",
+   "video_id": "IBpTrDm7T_U",
+   "title": "How Much Would You WEIGH on Every Planet? 🌀 #Swirlverse",
+   "topic": "how much would you weigh on every planet / planet surface gravity (100 lb on Earth: Mercury + Mars ~38, Moon ~16, Jupiter ~236, Saturn ~92 = about the same despite 95x Earth mass because its cloud tops are far from the center, Uranus ~89, Neptune ~112; gas giants have no ground)",
+   "category": "space / planets",
+   "style": "toon v2 (shortkit), portal planet-tour with scale readouts",
+   "thumb": "YOUR WEIGHT ON SATURN?! + 95x HEAVIER! sticker + 92 LB scale + ABOUT THE SAME!",
+   "experiment": "SHORT-A: §4c GAP planets-in-solar-system search title; planet-tour ranking with a twist (Saturn ~same); all-planets bar chart; category 28; 46 s"
   }
  ],
  "ready": [],
@@ -453,7 +464,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 3,
+  "calls": 4,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
