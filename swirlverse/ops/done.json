@@ -1244,6 +1244,29 @@
      "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "r3rMXxaNsUo",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "a1040d641077c0b7f074529eee6e9e207015e209",
+   "ran": "2026-12-03T17:29:48Z",
+   "result": "UExMUWVnOXlBemFTOC5DMkU4NTY1QUFGQTYwMDE3"
+  },
+  {
+   "op": "set_status",
+   "video_id": "r3rMXxaNsUo",
+   "key": "6da2d093190a577b9e01ac01c8d00da2d360f431",
+   "ran": "2026-12-03T17:29:49Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "r3rMXxaNsUo",
+   "text": "🦟 TRUE: a mosquito keeps one tiny drop of pee on its tail while it drinks your blood, and as it dries it cools the bug by about 2°C. Built-in AC! Gross or genius? 🅰️ GROSS 🅱️ GENIUS 👇",
+   "key": "9fd7cd0afcf91d6a2a972945ec329f4fa882913a",
+   "ran": "2026-12-03T17:29:51Z",
+   "result": "UgwDMc24jm3U6NLVU9d4AaABAg"
   }
  ]
 }
