@@ -1,35 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep35_mosquito_pee.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep35_mosquito_pee_thumb.png",
-   "title": "Do Mosquitoes PEE on You While They Bite? 🌀 #Swirlverse",
-   "description": "Do mosquitoes really pee on you while they bite? TRUE! While a mosquito is still drinking, it squeezes out drops of pee, and even a little blood, from its tail. Your blood is hot and it gulps a lot, fast, so it keeps one drop on its tail: as the drop dries, it cools the mosquito by about 2°C. Built-in air conditioning! And only female mosquitoes bite; males drink flower nectar. But in this parallel world, mosquitoes can't pee at all... 🎈\nGross or genius? Comment below 👇\n\nReal science: 'prediuresis' = mosquitoes excreting fluid while blood-feeding; Anopheles mosquitoes keep a drop on the abdomen that cools it by about 2°C (Lahondère & Lazzari, Current Biology 2012). Sources: ScienceDaily / Cell Press, Scientific American, Briegel 1990 (J Med Entomol), ASU Ask A Biologist.\n\n#shorts #science #mosquito #insects #funfacts #swirlverse",
-   "tags": [
-    "do mosquitoes pee",
-    "mosquito pee",
-    "mosquitoes pee on you",
-    "mosquito facts",
-    "why mosquitoes bite",
-    "do mosquitoes poop",
-    "insect facts",
-    "bug science",
-    "myth or fact",
-    "science facts",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🦟 TRUE: a mosquito keeps one tiny drop of pee on its tail while it drinks your blood, and as it dries it cools the bug by about 2°C. Built-in AC! Gross or genius? 🅰️ GROSS 🅱️ GENIUS 👇",
-   "ig_caption": "Do mosquitoes PEE on you while they bite? 🦟\nTRUE: they squeeze out drops while still drinking, and one drop on the tail cools them by about 2°C.\nGross or genius? 🅰️ GROSS 🅱️ GENIUS 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #mosquito #insects",
-   "files": [
-    "swirlverse_ep35_mosquito_pee.mp4",
-    "swirlverse_ep35_mosquito_pee_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "r3rMXxaNsUo",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "r3rMXxaNsUo"
+  },
+  {
+   "op": "comment",
+   "video_id": "r3rMXxaNsUo",
+   "text": "🦟 TRUE: a mosquito keeps one tiny drop of pee on its tail while it drinks your blood, and as it dries it cools the bug by about 2°C. Built-in AC! Gross or genius? 🅰️ GROSS 🅱️ GENIUS 👇"
   }
  ]
 }
