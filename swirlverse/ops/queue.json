@@ -1,3 +1,18 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "nnSxJZAx2AA",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "nnSxJZAx2AA"
+  },
+  {
+   "op": "comment",
+   "video_id": "nnSxJZAx2AA",
+   "text": "🪐 Wild but true: TrES-2b reflects less than 1% of the light that hits it, darker than coal! Which planet would you visit for 1 minute in a magic spacesuit? 🅰️ the glass rain planet or 🅱️ the giant rings? 👇"
+  }
+ ]
 }

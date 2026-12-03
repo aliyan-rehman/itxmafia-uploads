@@ -451,6 +451,19 @@
    "style": "toon v2 (shortkit), portal planet-tour with scale readouts",
    "thumb": "YOUR WEIGHT ON SATURN?! + 95x HEAVIER! sticker + 92 LB scale + ABOUT THE SAME!",
    "experiment": "SHORT-A: §4c GAP planets-in-solar-system search title; planet-tour ranking with a twist (Saturn ~same); all-planets bar chart; category 28; 46 s"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "long",
+   "video_id": "nnSxJZAx2AA",
+   "title": "The WEIRDEST Planets in the Universe (Explained) 🌀",
+   "topic": "weirdest planets in the universe / exoplanet tour (6,000+ found, transit dip; HD 189733 b blue glass rain 4,500 mph; WASP-76b iron rain 2,400 C; TrES-2b <1% light darker than coal; 55 Cancri e lava world <18 h year + diamond-planet myth check, JWST 2024 atmosphere; 1992 pulsar planets; WASP-12b egg planet eaten in ~3 million yr; J1407b rings 100x+ Saturn, parallel-world sky; trillions of rogue planets; Earth only known life)",
+   "category": "28",
+   "style": "16:9 deep dive 6:24, 10 chapters, toon v2",
+   "thumb": "IT RAINS GLASS?! + cobalt planet with sideways glass shards + '4,500 MPH!' sticker + shocked Kiko",
+   "experiment": "2nd 16:9 DEEP DIVE (6:24, 10 chapters); §4c 'interesting planets in the universe' search title; countdown-of-planets structure (new world + set every ~35-45 s), myth check mid-video, re-hook at ~50%, parallel-world sky + rogue-planet trillions in last 30%; published ~17:03 PKT",
+   "slot": "LONG",
+   "format": "WHY / IS IT TRUE? tour"
   }
  ],
  "ready": [],
@@ -464,7 +477,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 4,
+  "calls": 5,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
