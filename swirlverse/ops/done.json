@@ -1111,6 +1111,72 @@
      "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "27XK5N0spDo",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "d907efc5dd2d993c3a11a2da7e347d00868bbcb8",
+   "ran": "2026-12-03T10:54:56Z",
+   "result": "UExMUWVnOXlBemFTOC5DQ0MyQ0Y4Mzg0M0VGOEYw"
+  },
+  {
+   "op": "set_status",
+   "video_id": "27XK5N0spDo",
+   "key": "695a6440a803a8656991b1107928f88a59763dcf",
+   "ran": "2026-12-03T10:54:58Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "27XK5N0spDo",
+   "text": "🧢 Real fact: your head is only about 7% of your skin, so it loses roughly 7-10% of your heat, not half! The myth came from 1950s cold tests where only the heads were bare.\nWhat goes on first? 🅰️ Hat 🅱️ Gloves 👇",
+   "key": "092c96defb5da01850bfa65f9ae99e691e0b796c",
+   "ran": "2026-12-03T10:54:59Z",
+   "result": "UgwZP3qxh-1_mUz4jcp4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "IBpTrDm7T_U",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "04ca17c28cf5a9829b6f83865e76a5d8cb161a09",
+   "ran": "2026-12-03T10:55:00Z",
+   "result": "UExMUWVnOXlBemFTOC4yQUE2Q0JEMTk4NTM3RTZC"
+  },
+  {
+   "op": "set_status",
+   "video_id": "IBpTrDm7T_U",
+   "key": "609fa2a543fbeba5ffb6b4516876d653c70a647c",
+   "ran": "2026-12-03T10:55:02Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "IBpTrDm7T_U",
+   "text": "🪐 Real fact: Saturn is about 95 times heavier than Earth, yet at its cloud tops you'd weigh about the same as here, because they're so far from its center! (No ground to stand on, though.)\nPick one: 🅰️ Super-jump Mars 🅱️ Heavy Jupiter 👇",
+   "key": "2a476983fbe8f6ad3bf941e9bcc4524ac1946b3e",
+   "ran": "2026-12-03T10:55:03Z",
+   "result": "UgxTLTtB5kedEvsTH7p4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep34_planet_weight.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep34_planet_weight_thumb.png",
+   "caption": "How much would you weigh on every planet? 🪐\nGiant Saturn is 95x heavier than Earth, but you'd weigh about the SAME there.\nWhich world? 🅰️ Super-jump Mars 🅱️ Heavy Jupiter 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #space #planets",
+   "files": [
+    "swirlverse_ep34_planet_weight.mp4",
+    "swirlverse_ep34_planet_weight_thumb.png"
+   ],
+   "key": "f14358f025279aed79e54525d3aa55507370522f",
+   "ran": "2026-12-03T10:55:05Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
   }
  ]
 }
