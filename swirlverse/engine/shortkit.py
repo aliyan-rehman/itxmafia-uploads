@@ -384,6 +384,33 @@ class Kit:
         return self.add(t0, f, None)
 
     # ----- non-"what if" formats (why / myth-or-true / versus / mind hacks)
+    def punch(self, t0, words, sub='', hero=None, bg=('#ff3d6e', '#2b0f3a'), kiko_pose=None, who='kiko'):
+        """FRAME-0 HOOK (2026-12-04 rule): fully visible from the very first frame, with no pop-in.
+        Giant 2-4 word payoff text + an extreme close-up reaction + a hero visual hero(T, t, x, y, k).
+        Use it as the first shot (t0=0) for about 1.0-1.6 s, before hook/cold_open."""
+        self.sfx += [(t0 + 0.02, 'pop2', 0.3)]
+        def f(T, t):
+            u = t - t0
+            c = T.c
+            g = cairo.RadialGradient(540, 900, 50, 540, 900, 1300)
+            g.add_color_stop_rgb(0, *hexc(bg[0])[:3]); g.add_color_stop_rgb(1, *hexc(bg[1])[:3])
+            c.set_source(g); c.paint()
+            for i in range(18):                       # speed burst behind
+                a = i*math.pi/9 + u*0.4
+                c.move_to(540, 1000); c.line_to(540 + 1600*math.cos(a), 1000 + 1600*math.sin(a))
+                c.line_to(540 + 1600*math.cos(a + 0.09), 1000 + 1600*math.sin(a + 0.09)); c.close_path()
+                c.set_source_rgba(1, 1, 1, 0.07); c.fill()
+            sh = 6*math.sin(u*40)*math.exp(-u*3)      # tiny impact shake, still readable at frame 0
+            T.cx, T.cy, T.z = 540 + sh, 960, 1.0 + 0.03*u
+            if hero:
+                hero(T, t, 540, 860, 1.0 + 0.05*u)
+            P = kiko_pose or pose('shock', 'hands_head', look=(-0.3, -0.2))
+            (self.kiko if who == 'kiko' else self.nova)(T, t, **dict(P, x=760, y=1900, s=1.0))
+            T.cx, T.cy, T.z = 540, 960, 1.0
+            label(c, words, 540, 300, 150 if len(words) < 10 else 1500/len(words), '#ffffff', -0.04, 1.0 + 0.03*math.sin(u*6))
+            if sub:
+                label(c, sub, 540, 470, 80 if len(sub) < 16 else 1250/len(sub), '#ffd43b', 0.03, 1.0)
+        return self.add(t0, f, None)
     def cold_open(self, t0, question, par=False, nova=None, kiko=None, z0=1.15, q_col='#ffd43b'):
         """no portal: both in our world, the big question pops on screen at once (for WHY / IS IT TRUE / VS videos)"""
         self.sfx += [(t0 + 0.15, 'pop', 0.22)]

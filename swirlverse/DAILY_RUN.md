@@ -100,6 +100,9 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 - **Short:** copy `swirlverse/episodes/ep13_ice_sinks.py` to `swirlverse/episodes/<id>.py`.
   - Script: 6–9 lines, **25–38 s total** (2026-12-04 rule: shorter means higher % viewed and more rewatches).
   - **Breakout rules (2026-12-04):** every Short lands at about 1k views, so they pass YouTube's first test batch but not the second. To get past it:
+    0. **MANDATORY first shot:** `K.punch(0.0, '<2-4 WORD CLAIM>', sub='<short tease>', hero=<fn(T,t,x,y,k) drawing the topic's hero object>)`, lasting 1.0–1.5 s, then the normal hook or cold_open. Every word and object is fully visible at frame 0 (no pop-in).
+       - Owner data (Studio, 2026-12-04): only 56–59% "stayed to watch" while the old first frame was a calm room with text still popping in. The target is ≥ 70%.
+       - Check `stills/00_00.00.png`: it must read clearly as a thumbnail.
     1. **Frame 1 = the payoff picture.** The craziest visual or number is on screen at 0.0 s with ≤ 4 big words (e.g. a planet raining glass, "−200°C"). The question comes after it, not before.
     2. **Novelty filter:** skip classic myths that dozens of channels already did (10% brain, goldfish memory, knuckles, 5-second rule) unless we have a genuinely new angle. Prefer "I've never heard that!" facts with a strong visual.
     3. **Share trigger:** end on something people send to a friend: a debate ("Team A or Team B?"), a "send this to someone who…" moment, or a mind-bending last line.

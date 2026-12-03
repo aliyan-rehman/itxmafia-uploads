@@ -188,3 +188,10 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Worst: Fingers 43%, Onions 43%, Goosebumps 46%. Common body myths with slow setups.
 - Long videos: 4–9 views each. They get no browse traffic at 34 subs, so they depend on search plus the funnel from Shorts.
 - New rules are in DAILY_RUN §4 ("Breakout rules") and the long-video "Funnel first" rule.
+
+## 2026-12-04: Studio "viewed vs swiped away" (owner screenshots)
+- Weigh-on-planets 56.3% stayed; Voice-on-recordings 59.3%; Reindeer eyes 59.4% (but 107% avg viewed once people stayed!).
+- Diagnosis: the content holds people, but the FIRST FRAME loses about 40%. The old hook opened on a calm room two-shot, with the text popping in after 0.1–0.4 s, so frame 0 had no text.
+- Fix: new `K.punch()` frame-0 hook (giant claim + hero visual + shocked character, all visible at 0.0 s). Mandatory from now on.
+- Shares are still 0 on every video, so keep testing share triggers.
+- Track "stayed to watch" by asking the owner for screenshots (the API doesn't provide it). Goal ≥ 70%.
