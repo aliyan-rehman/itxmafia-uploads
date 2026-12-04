@@ -1,3 +1,28 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "TVzGYYTa-K0",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "TVzGYYTa-K0"
+  },
+  {
+   "op": "comment",
+   "video_id": "TVzGYYTa-K0",
+   "text": "🍌 TRUE: a whole truckload of bananas can set off the radiation alarm at a port, but YOUR body is about 300x more radioactive than one banana! Still eating bananas? 🅰️ YES, STILL! 🅱️ NO WAY! 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep38_radioactive_bananas.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep38_radioactive_bananas_thumb.png",
+   "caption": "Are bananas REALLY radioactive? 🍌\nA truckload of bananas can set off a port's radiation alarm, but your body is about 300x more radioactive than one banana!\nStill eating them? 🅰️ YES or 🅱️ NO WAY 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #bananas #radiation",
+   "files": [
+    "swirlverse_ep38_radioactive_bananas.mp4",
+    "swirlverse_ep38_radioactive_bananas_thumb.png"
+   ]
+  }
+ ]
 }

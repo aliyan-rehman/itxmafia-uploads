@@ -501,30 +501,21 @@
    "style": "toon v2, K.punch frame-0 hook, WHY format, MYTH! twist",
    "thumb": "KOALA LIKE YOU?! + print = print + TWINS?! sticker",
    "experiment": "explicit share trigger in the last line (Send this to a friend) + Cool or Creepy poll; 35 s"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep38_radioactive_bananas",
+   "date": "2026-12-05",
    "kind": "short",
-   "made": "2026-12-04",
-   "episode": "swirlverse/episodes/ep38_radioactive_bananas.py",
-   "files": [
-    "swirlverse/ready/swirlverse_ep38_radioactive_bananas.mp4",
-    "swirlverse/ready/swirlverse_ep38_radioactive_bananas_thumb.png"
-   ],
+   "video_id": "TVzGYYTa-K0",
    "title": "Are Bananas REALLY Radioactive? 🌀 #Swirlverse",
-   "duration_s": 32.4,
-   "qa": "passed 2026-12-04 (LUFS -13.8, TP -3.8)",
    "topic": "are bananas radioactive / banana radioactivity (potassium-40; ~0.1 microsievert per banana, ~100 bananas = 1 day natural background - EPA; truckload can trip port radiation monitors; body keeps potassium steady; adult body ~280-360x a banana)",
    "category": "food / everyday physics (radiation)",
-   "format": "IS IT TRUE? (TRUE!)",
-   "experiment": "LENGTH ~32 s (shortest yet) + plot-twist line 'YOU = ~300 bananas'; K.punch frame-0 RADIOACTIVE?! hook; loop ending",
-   "first_comment": "🍌 TRUE: a whole truckload of bananas can set off the radiation alarm at a port, but YOUR body is about 300x more radioactive than one banana! Still eating bananas? 🅰️ YES, STILL! 🅱️ NO WAY! 👇",
-   "ig_caption": "Are bananas REALLY radioactive? 🍌\nA truckload of bananas can set off a port's radiation alarm, but your body is about 300x more radioactive than one banana!\nStill eating them? 🅰️ YES or 🅱️ NO WAY 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #bananas #radiation",
-   "note": "SHORT-B 2026-12-04 upload job failed (Pipedream HTTP 503 at 17:16Z); channel still 45 videos, so it was NOT uploaded. Next Short slot may use it: re-run QA, push media to root, queue upload."
+   "style": "toon v2, K.punch frame-0 hook, IS IT TRUE? (TRUE!), loop=True ending (punch frame rebuilt with poll chips)",
+   "thumb": "RADIOACTIVE BANANAS?! + TRUE! sticker + glowing banana + counter",
+   "experiment": "LENGTH ~32 s (shortest yet) + plot-twist line; first Short with a true seamless loop (last frame = frame 0); made 12-04 for SHORT-B (Pipedream 503), loop ending added and re-QA'd 12-05",
+   "slot": "SHORT-A 02:30 PKT (live ~01:55 PKT)"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -535,7 +526,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 6,
+  "calls": 7,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
