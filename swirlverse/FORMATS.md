@@ -109,6 +109,26 @@ Rule: about **1 in every 3 Shorts** comes from this list until it is used up. Ti
 | med | slowest things in the universe | "The SLOWEST Things in the Universe" |
 Check every number with 2+ sources (NASA, ESA, peer-reviewed). Re-read Studio → Research when the owner shares new screenshots and update this table.
 
+## 4d. LADDER + "YOU" EXTREMES (from Studio → Research outliers in our niche, 2026-12-04)
+The niche outliers that beat their channel average by 20–100x share two shapes:
+1. **LADDER / RANKING:** one question asked across 5–9 items, revealed one by one, with the biggest last. Examples: "How far animals can smell" (3 m → 15 km) 1.1M; "What actually rains on each planet" 20M; "How HIGH could you jump on other worlds" 1.2M.
+   - Frame 0 shows the WHOLE ladder with the values hidden (blanks or "?"), so viewers stay to fill it in.
+   - Every 3–4 s a new rung is revealed with a number pop and a sound. The craziest rung is last, then loop.
+   - Our version: Kiko tries each rung (jumps on each planet, smells like each animal…). Nova gives the number.
+2. **"YOU" EXTREMES:** a second-person, physical, high-stakes hypothetical with one giant image. Examples: "What happens if you jump into Saturn?" 951K; "What if the Earth was actually flat?" 1.5M from an 8.7K-sub channel; "Someday Earth will have rings?" 13M.
+   - Title starts "What Happens If YOU…" / "How HIGH Could YOU…". Kiko is the "you" who experiences it step by step, falling, burning or floating (show it happening).
+Idea seeds (check facts and our history before use):
+- What rains on each planet
+- How long you'd survive on each planet
+- How far animals hear
+- How loud animals are
+- What happens if you fall into Jupiter
+- What if you drilled through the Earth and jumped in
+- What if Earth had rings
+- How fast you'd fall on each planet
+- Which animal sleeps the most (ladder)
+Target: at least 1 Short per day from §4d for the next 6 days, then compare "stayed to watch" and views in STRATEGY.md.
+
 ## 5. Idea bank (examples from the owner; research before using, then add new ones)
 | Format | Idea |
 |---|---|

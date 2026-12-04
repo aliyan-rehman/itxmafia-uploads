@@ -221,3 +221,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
   7. loop: the punch frame again plus GOLD/BLUE poll chips; the last line "...reindeer eyes turn" flows into frame 0
 - 29.5 s (old version 45 s), 7 lines, 1 board, no portal.
 - Checking the cuts caught two faults: the last frame faded to black (breaking the loop) and the final shot opened on an almost empty frame. Both fixed in the engine (`loop=True`, punch zoom capped).
+
+## 2026-12-04 23:57: owner Studio screenshots (28 days)
+- Channel: 33.1K views (+), 18.5K engaged views, 484 likes, +46 subs (36 total). Monthly audience 13.6K and rising. 98.8% new viewers.
+- Shorts feed 95.7%, search 3.2%. Stayed-to-watch averages 55.2% over 28 days.
+- **First punch-era Shorts:** Snowflakes 62.1% (1.0K), Koala fingerprints 61.8%, Mosquito 61.4% (1.0K, 22 likes, +3 subs). Earlier: Planet weight 56.1%, Voice 59.3%. That's about +3–6 points, but still under the 70% goal.
+- Shares are still 0 on every Short.
+- "Videos growing your audience": Dead Sea (High), Lightning (High), Time Upstairs, Fire No Up, Tickle. These are WHAT-IF / extreme physical topics.
+- Audience:
+  - US 47.6%, PH 5.7%, UK 5.0%, IN 2.2%
+  - ages 13–17 22.7%, 25–34 25.9%, 35–44 28.2%; male 58%
+  - **TV 30% + tablet 17%** (co-view rate 1.47, so families watch together)
+- Viewers are most active from about 11 PM to 7 AM PKT (US daytime/evening); weakest around 12–5 PM PKT. The 5 PM Short moved to about 2:30 AM PKT.
+- Research outliers in our niche: LADDER/ranking formats and "YOU" extreme what-ifs dominate (see FORMATS.md §4d). Next experiment: 1 per day for 6 days.
