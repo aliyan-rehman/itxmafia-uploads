@@ -26,7 +26,7 @@ The owner is not watching, so never ask questions. If something blocks the run, 
   - If Zapier returns a task-limit or plan error, skip and notify. Never suggest paying.
 
 ## Slots (Asia/Karachi)
-- SHORT-A publishes around 02:30 PKT (moved 2026-12-04: US evening, when our viewers are online; the run starts about 01:47) (run starts about 16:00).
+- SHORT-A publishes around 02:30 PKT (moved 2026-12-04: US evening, when our viewers are online; the run starts about 01:47) .
 - SHORT-C publishes around 07:30 PKT (≈ 9:30 PM US Eastern, prime time for our biggest audience; run starts about 06:40). **SHORT-C uses the same free Pipedream route as SHORT-B, never Zapier.**
 - SHORT-B publishes around 22:30 PKT (run starts about 22:00). **SHORT-B never uses Zapier.** It uploads through the free Pipedream route (step 7, "SHORT-B route").
 - LONG publishes around 20:00 PKT every 2nd day.
