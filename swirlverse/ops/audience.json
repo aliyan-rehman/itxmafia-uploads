@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:49:38Z",
+ "updated": "2026-12-04T10:56:30Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -299,17 +299,17 @@
   },
   {
    "deviceType": "MOBILE",
-   "views": 16705
+   "views": 16704
   },
   {
    "deviceType": "TABLET",
-   "views": 5024
+   "views": 5023
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 26536,
+   "views": 26534,
    "averageViewPercentage": 65.52
   },
   {
@@ -319,6 +319,51 @@
   }
  ],
  "retention": {
+  "BaGaZz9fcNw": {
+   "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.39
+    ],
+    [
+     0.11,
+     1.33
+    ],
+    [
+     0.21,
+     1.17
+    ],
+    [
+     0.31,
+     0.93
+    ],
+    [
+     0.41,
+     0.86
+    ],
+    [
+     0.51,
+     0.84
+    ],
+    [
+     0.61,
+     0.81
+    ],
+    [
+     0.71,
+     0.77
+    ],
+    [
+     0.81,
+     0.74
+    ],
+    [
+     0.91,
+     0.68
+    ]
+   ]
+  },
   "rhoFREtAaUg": {
    "title": "Do Bulls REALLY Hate the Color Red? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -389,7 +434,7 @@
     ],
     [
      0.51,
-     0.37
+     0.38
     ],
     [
      0.61,
@@ -586,51 +631,6 @@
     [
      0.91,
      0.28
-    ]
-   ]
-  },
-  "lDkFzonuqcQ": {
-   "title": "Hot vs Cold Water: Which FREEZES First? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.49
-    ],
-    [
-     0.11,
-     1.43
-    ],
-    [
-     0.21,
-     1.19
-    ],
-    [
-     0.31,
-     1.07
-    ],
-    [
-     0.41,
-     0.96
-    ],
-    [
-     0.51,
-     0.91
-    ],
-    [
-     0.61,
-     0.85
-    ],
-    [
-     0.71,
-     0.81
-    ],
-    [
-     0.81,
-     0.76
-    ],
-    [
-     0.91,
-     0.67
     ]
    ]
   }

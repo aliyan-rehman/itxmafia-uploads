@@ -1310,6 +1310,72 @@
      "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "wTO8s5SK_K4",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "87ebc285357ad3d90ed8e02d7ac1c7cf1931a37a",
+   "ran": "2026-12-04T10:56:19Z",
+   "result": "UExMUWVnOXlBemFTOC44Mjc5REFBRUE2MTdFRDU0"
+  },
+  {
+   "op": "set_status",
+   "video_id": "wTO8s5SK_K4",
+   "key": "59843a1b73aa56b04cfa9886607b2186b3e6070d",
+   "ran": "2026-12-04T10:56:21Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "wTO8s5SK_K4",
+   "text": "❄️ TRUE: in 1988 a scientist found two matching snow crystals in a Wisconsin storm, and today twin snowflakes are even grown side by side in a lab! Team UNIQUE or team TWINS? 🅰️ UNIQUE 🅱️ TWINS 👇",
+   "key": "b82a27922b5adb0ddd586587cf448488d35ead4e",
+   "ran": "2026-12-04T10:56:23Z",
+   "result": "UgzMI67SYkxdoC572-N4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "7GiVKkWLQlk",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "70a37dff3329798cbea54505b88bb8c1616f5f50",
+   "ran": "2026-12-04T10:56:24Z",
+   "result": "UExMUWVnOXlBemFTOC43NDhFRTgwOTRERTU4Rjg3"
+  },
+  {
+   "op": "set_status",
+   "video_id": "7GiVKkWLQlk",
+   "key": "7a32bde8c289098d4eb3232c8033cedc6a4edaa3",
+   "ran": "2026-12-04T10:56:25Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "7GiVKkWLQlk",
+   "text": "🐨 TRUE: koalas are the only known animals besides primates with fingerprints, and ours split from theirs 70+ million years ago! Cool or creepy? 🅰️ COOL 🅱️ CREEPY 👇",
+   "key": "6107b8ab5f944471e3b06d3f016446cd88d3b58d",
+   "ran": "2026-12-04T10:56:27Z",
+   "result": "UgwGYAyIlXaV87zUnvx4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep37_koala_fingerprints.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep37_koala_fingerprints_thumb.png",
+   "caption": "Why do koalas have fingerprints like OURS? 🐨\nEven under a microscope, koala and human prints are super hard to tell apart.\nCool or creepy? 🅰️ COOL 🅱️ CREEPY 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #koala #animals",
+   "files": [
+    "swirlverse_ep37_koala_fingerprints.mp4",
+    "swirlverse_ep37_koala_fingerprints_thumb.png"
+   ],
+   "key": "bf0b12ca826881e5dd0c4078ecf0a60065fbd76e",
+   "ran": "2026-12-04T10:56:28Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
   }
  ]
 }
