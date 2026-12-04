@@ -41,7 +41,7 @@ LINES = [
          cap="Still eating bananas? Comment below. A new parallel world, every day.", gap=1.3),
 ]
 META = dict(
-    id='ep38_radioactive_bananas', our_set='room', par_set='room', our_palette=OUR, par_palette=PAR,
+    id='ep38_radioactive_bananas', loop=True, our_set='room', par_set='room', our_palette=OUR, par_palette=PAR,
     title="Are Bananas REALLY Radioactive? \U0001F300 #Swirlverse",
     description=("Are bananas really radioactive? TRUE! Bananas are full of potassium, and a tiny bit of natural potassium "
                  "is radioactive potassium-40. A whole truckload of bananas can even set off the radiation alarms at a port! "
@@ -57,7 +57,7 @@ META = dict(
           'swirlverse', 'animation'],
     topic='are bananas radioactive / banana radioactivity (potassium-40 is ~0.0117% of natural potassium; one banana ~0.1 microsievert, ~100 bananas = 1 day of natural background - EPA; a truckload can trip port radiation portal monitors; body keeps potassium steady, no build-up; adult body ~280-360x a banana -> about 300x)',
     category='food / everyday physics (radiation)',
-    hook='K.punch RADIOACTIVE?! glowing banana + clicking counter at frame 0 -> kitchen question, counter clicking at the banana -> TRUE! stamp -> potassium board with one glowing K-40 -> banana truck at the port gate, ALARM! -> Kiko worried -> tiny dose meter + FLUSHED OUT -> plot twist: Kiko glows, YOU = ~300 BANANAS -> poll ending (loops to frame 0)',
+    hook='K.punch RADIOACTIVE?! glowing banana + clicking counter at frame 0 -> kitchen question, counter clicking at the banana -> TRUE! stamp -> potassium board with one glowing K-40 -> banana truck at the port gate, ALARM! -> Kiko worried -> tiny dose meter + FLUSHED OUT -> plot twist: Kiko glows, YOU = ~300 BANANAS -> punch frame rebuilt with YES, STILL! / NO WAY! poll chips (loop=True, last frame = frame 0)',
 )
 DROPS = []
 
@@ -227,7 +227,20 @@ def shots(K):
     K.kcu(K.L(3), par=False, emo='worried', gest='hands_head')
     K.custom(K.L(4), sh_tiny, sfx='pop')
     K.custom(K.L(5), sh_twist, sfx='whistle_up')
-    K.end(K.L(6), poll=('YES, STILL!', 'NO WAY!'), par=False)
+    # LOOP ending (2026-12-04 rule): rebuild the punch frame; the punch eases back to its exact frame-0 state at the end,
+    # with the poll chips bottom-left, clear of Kiko, the hero and the caption.
+    t_end = K.L(6)
+    PUNCH_BG = ('#7a3cff', '#140a2a')
+    K.punch(t_end, 'RADIOACTIVE?!', sub='YOUR BANANA!', hero=banana_hero, bg=PUNCH_BG)
+    t_shot, f_punch = K.edl[-1]
+    def loop_shot(T, t):
+        back_t = t_shot + min(1.5, max(0.0, K.TOTAL - 1.0/30 - t))   # zoom/shake run backwards -> last frame == frame 0
+        f_punch(T, back_t)
+        u = t - t_shot
+        poll_chip(T.c, 300, 1410, 'YES, STILL!', '#ff4fa3', back((u - 0.5)/0.3, 1.6))
+        poll_chip(T.c, 300, 1550, 'NO WAY!', '#3a8fd8', back((u - 1.0)/0.3, 1.6))
+    K.edl[-1] = (t_shot, loop_shot)
+    K.sfx += [(t_end + 0.5, 'pop', 0.22), (t_end + 1.0, 'pop', 0.22)]
 
 def _ticks(t0, t1, rate):
     out, t = [], t0
