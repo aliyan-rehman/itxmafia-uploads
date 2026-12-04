@@ -490,6 +490,17 @@
    "experiment": "LENGTH: 37 s (shortest Short so far, under the new 25-38 s rule; recent ones 40-49 s); first K.punch frame-0 hook; no portal; loop ending (team TWINS -> TWIN SNOWFLAKES first frame); new snow / winter weather family; IT DEPENDS verdict; uploaded via free Pipedream route ~06:49 PKT",
    "slot": "SHORT-C",
    "format": "IS IT TRUE?"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "short",
+   "video_id": "7GiVKkWLQlk",
+   "title": "Why Do KOALAS Have Fingerprints Like Ours? \ud83c\udf00 #Swirlverse",
+   "topic": "why do koalas have fingerprints like ours / koala fingerprints (loops, whorls, ridges hard to tell apart even under a microscope - Henneberg et al. 1997 Univ. Adelaide; only known non-primates with prints; lineages split 70+ million years ago = convergent evolution; grip + touch for eucalyptus leaves; viral crime-scene confusion story has no evidence - Snopes)",
+   "category": "animals / evolution + fingerprints",
+   "style": "toon v2, K.punch frame-0 hook, WHY format, MYTH! twist",
+   "thumb": "KOALA LIKE YOU?! + print = print + TWINS?! sticker",
+   "experiment": "explicit share trigger in the last line (Send this to a friend) + Cool or Creepy poll; 35 s"
   }
  ],
  "ready": [],
@@ -503,7 +514,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 5,
+  "calls": 6,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
