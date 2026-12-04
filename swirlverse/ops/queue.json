@@ -1,34 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep36_twin_snowflakes.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep36_twin_snowflakes_thumb.png",
-   "title": "Are No Two Snowflakes REALLY Alike? 🌀 #Swirlverse",
-   "description": "Is it true that no two snowflakes are alike? IT DEPENDS! In 1988, a scientist found two matching snow crystals in a Wisconsin snowstorm. Every flake takes its own path through the cloud, and each change in cold and wetness reshapes its arms, so fancy flakes almost never match. One man photographed over 5,000 of them. Today a scientist even grows 'twin' snowflakes side by side in the same air... but zoom in close enough and even twins differ a tiny bit. ❄️\nTeam UNIQUE or team TWINS? Comment below 👇\n\nReal science: Nancy Knight (NCAR), 'No Two Alike?', 1988, two matching hollow-column crystals; Ken Libbrecht (Caltech) grows 'identical twin' snowflakes; Wilson Bentley photographed 5,000+ snow crystals from 1885. Sources: UCAR/NCAR News, KQED Deep Look, McGill Office for Science and Society, Mental Floss.\n\n#shorts #science #snowflake #snow #winter #funfacts #swirlverse",
-   "tags": [
-    "no two snowflakes are alike",
-    "are snowflakes unique",
-    "identical snowflakes",
-    "snowflake facts",
-    "how snowflakes form",
-    "snow science",
-    "winter science",
-    "myth or fact",
-    "science facts",
-    "christmas science",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "❄️ TRUE: in 1988 a scientist found two matching snow crystals in a Wisconsin storm, and today twin snowflakes are even grown side by side in a lab! Team UNIQUE or team TWINS? 🅰️ UNIQUE 🅱️ TWINS 👇",
-   "ig_caption": "Are no two snowflakes REALLY alike? ❄️\nIn 1988 a scientist found two matching snow crystals in a Wisconsin snowstorm.\nTeam UNIQUE 🅰️ or team TWINS 🅱️? 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #snowflake #winter",
-   "files": [
-    "swirlverse_ep36_twin_snowflakes.mp4",
-    "swirlverse_ep36_twin_snowflakes_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "wTO8s5SK_K4",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "wTO8s5SK_K4"
+  },
+  {
+   "op": "comment",
+   "video_id": "wTO8s5SK_K4",
+   "text": "❄️ TRUE: in 1988 a scientist found two matching snow crystals in a Wisconsin storm, and today twin snowflakes are even grown side by side in a lab! Team UNIQUE or team TWINS? 🅰️ UNIQUE 🅱️ TWINS 👇"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T11:41:52Z",
+ "updated": "2026-12-04T01:49:38Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
-   "views": 41
+   "views": 43
   },
   {
    "insightTrafficSourceDetail": "venus",
@@ -34,7 +34,19 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "cracking",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "dogs",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "sus",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "tickle animation",
    "views": 4
   },
   {
@@ -54,6 +66,10 @@
    "views": 3
   },
   {
+   "insightTrafficSourceDetail": "elf on the shelf",
+   "views": 3
+  },
+  {
    "insightTrafficSourceDetail": "give me",
    "views": 3
   },
@@ -63,10 +79,6 @@
   },
   {
    "insightTrafficSourceDetail": "sunki",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "tickle animation",
    "views": 3
   },
   {
@@ -87,18 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "baldi's basics funk",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "bini",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "but i have a gun",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "cornrows for boys",
    "views": 2
   }
  ],
@@ -168,7 +168,7 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 6.5
+   "viewerPercentage": 6.4
   },
   {
    "ageGroup": "age13-17",
@@ -188,42 +188,42 @@
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 10.5
+   "viewerPercentage": 10.6
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 16.1
+   "viewerPercentage": 15.6
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 15.5
+   "viewerPercentage": 15.7
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12.8
+   "viewerPercentage": 12.5
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.1
+   "viewerPercentage": 5.2
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.7
+   "viewerPercentage": 5.8
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.8
   },
   {
    "ageGroup": "age65-",
@@ -239,18 +239,28 @@
  "countries28": [
   {
    "country": "US",
-   "views": 13544,
-   "averageViewPercentage": 68.67
+   "views": 14480,
+   "averageViewPercentage": 72.03
   },
   {
    "country": "PH",
-   "views": 1512,
-   "averageViewPercentage": 46.92
+   "views": 1690,
+   "averageViewPercentage": 45.6
   },
   {
    "country": "GB",
-   "views": 732,
-   "averageViewPercentage": 54.81
+   "views": 1231,
+   "averageViewPercentage": 47.93
+  },
+  {
+   "country": "IN",
+   "views": 625,
+   "averageViewPercentage": 49.99
+  },
+  {
+   "country": "ID",
+   "views": 586,
+   "averageViewPercentage": 58.25
   },
   {
    "country": "PK",
@@ -258,67 +268,102 @@
    "averageViewPercentage": 59.64
   },
   {
-   "country": "ID",
-   "views": 558,
-   "averageViewPercentage": 60.29
-  },
-  {
-   "country": "IN",
-   "views": 550,
-   "averageViewPercentage": 53.6
-  },
-  {
    "country": "ZA",
-   "views": 318,
-   "averageViewPercentage": 59.29
+   "views": 386,
+   "averageViewPercentage": 53.97
   },
   {
    "country": "RO",
-   "views": 246,
-   "averageViewPercentage": 55.730000000000004
-  },
-  {
-   "country": "MY",
-   "views": 183,
-   "averageViewPercentage": 56.04
+   "views": 267,
+   "averageViewPercentage": 55.1
   },
   {
    "country": "DE",
-   "views": 165,
-   "averageViewPercentage": 56.76
+   "views": 226,
+   "averageViewPercentage": 54.59
+  },
+  {
+   "country": "MY",
+   "views": 214,
+   "averageViewPercentage": 54.63
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 545
+   "views": 607
   },
   {
    "deviceType": "TV",
-   "views": 3790
+   "views": 4306
   },
   {
    "deviceType": "MOBILE",
-   "views": 15106
+   "views": 16705
   },
   {
    "deviceType": "TABLET",
-   "views": 4447
+   "views": 5024
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 23792,
-   "averageViewPercentage": 65.35
+   "views": 26536,
+   "averageViewPercentage": 65.52
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 142,
-   "averageViewPercentage": 48.78
+   "views": 157,
+   "averageViewPercentage": 50.63999999999999
   }
  ],
  "retention": {
+  "rhoFREtAaUg": {
+   "title": "Do Bulls REALLY Hate the Color Red? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.1
+    ],
+    [
+     0.11,
+     0.99
+    ],
+    [
+     0.21,
+     0.82
+    ],
+    [
+     0.31,
+     0.72
+    ],
+    [
+     0.41,
+     0.66
+    ],
+    [
+     0.51,
+     0.58
+    ],
+    [
+     0.61,
+     0.48
+    ],
+    [
+     0.71,
+     0.45
+    ],
+    [
+     0.81,
+     0.37
+    ],
+    [
+     0.91,
+     0.23
+    ]
+   ]
+  },
   "uUNisszLsGI": {
    "title": "Why Do We Get GOOSEBUMPS? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -401,7 +446,7 @@
     ],
     [
      0.81,
-     0.36
+     0.35
     ],
     [
      0.91,
@@ -471,7 +516,7 @@
     ],
     [
      0.31,
-     0.52
+     0.51
     ],
     [
      0.41,
@@ -586,51 +631,6 @@
     [
      0.91,
      0.67
-    ]
-   ]
-  },
-  "deGxNla_zFc": {
-   "title": "Is 1 Dog Year REALLY 7 Human Years? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.12
-    ],
-    [
-     0.11,
-     1.07
-    ],
-    [
-     0.21,
-     0.86
-    ],
-    [
-     0.31,
-     0.73
-    ],
-    [
-     0.41,
-     0.6
-    ],
-    [
-     0.51,
-     0.52
-    ],
-    [
-     0.61,
-     0.43
-    ],
-    [
-     0.71,
-     0.38
-    ],
-    [
-     0.81,
-     0.35
-    ],
-    [
-     0.91,
-     0.28
     ]
    ]
   }
