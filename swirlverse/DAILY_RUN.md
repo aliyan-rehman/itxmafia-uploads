@@ -99,6 +99,19 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 ## 4. Write the episode
 - **Short:** copy `swirlverse/episodes/ep13_ice_sinks.py` to `swirlverse/episodes/<id>.py`.
   - Script: 6–9 lines, **25–38 s total** (2026-12-04 rule: shorter means higher % viewed and more rewatches).
+  - **Film rules (from the make-the-film skill, 2026-12-04):**
+    1. **Story spine first:** before writing lines, put one comment at the top of the episode file: `# SPINE: <this happens>, so <that happens>`. It names the ONE transformation the viewer watches (e.g. "the reindeer's eye shifts gold → deep blue as winter darkness comes, so it can see in the dark"). Every line serves it, and the order can't be shuffled.
+    2. **Show it happening:** at least half the runtime shows the phenomenon acting or changing on screen (the eye changing colour, the bolt heating the air, the planets colliding). Characters react to it; they don't just talk next to a board. Stat and board cards are max 2 per Short.
+    3. **Proof the biggest doubt first:** before building everything, render the hardest shot (the hero visual) as 2–3 stills at phone size and check that it reads instantly. Redesign it if not.
+    4. **Look where films break** (in the stills and contact sheet, at full size):
+       - the first frame (punch) and the last frame (it must loop into the first)
+       - **both sides of every cut**, by extracting frames at cut−0.04 s and cut+0.04 s: no jump in the character position or the caption, no blank frame
+       - the fastest motion
+       - every piece of small text, which must be ≥ 48 px tall at 1080 wide and never covered by captions or characters
+
+       For each problem, name what the viewer would miss, fix the cause, and look again.
+    5. **Check the delivered file**, not the source: decode check (`ffmpeg -v error -xerror -i video.mp4 -f null -`), true peak measured on the final mp4 (AAC can exceed the WAV), and a frame grab at each place checked in step 4. In the notification, say the sound balance is "measured, not heard".
+    6. **Long videos:** make a low-res workprint first (every 4th frame at half size, or the stills plus a contact sheet across ALL chapters). Fix what's wrong there before the 60–75 min full render.
   - **Breakout rules (2026-12-04):** every Short lands at about 1k views, so they pass YouTube's first test batch but not the second. To get past it:
     0. **MANDATORY first shot:** `K.punch(0.0, '<2-4 WORD CLAIM>', sub='<short tease>', hero=<fn(T,t,x,y,k) drawing the topic's hero object>)`, lasting 1.0–1.5 s, then the normal hook or cold_open. Every word and object is fully visible at frame 0 (no pop-in).
        - Owner data (Studio, 2026-12-04): only 56–59% "stayed to watch" while the old first frame was a calm room with text still popping in. The target is ≥ 70%.
