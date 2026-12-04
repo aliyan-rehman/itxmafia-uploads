@@ -1409,6 +1409,49 @@
    "key": "10060287124fe57dac8dbaf8f74dd7bf19f54c50",
    "ran": "2026-12-04T17:16:42Z",
    "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "TVzGYYTa-K0",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "4a62b466f09100b330068aae0836c9c8003873dc",
+   "ran": "2026-12-04T20:53:28Z",
+   "result": "UExMUWVnOXlBemFTOC41QUZGQTY5OTE4QTREQUU4"
+  },
+  {
+   "op": "set_status",
+   "video_id": "TVzGYYTa-K0",
+   "key": "105706cd583a70875d5ea2aba47932a541d2a465",
+   "ran": "2026-12-04T20:53:29Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "TVzGYYTa-K0",
+   "text": "🍌 TRUE: a whole truckload of bananas can set off the radiation alarm at a port, but YOUR body is about 300x more radioactive than one banana! Still eating bananas? 🅰️ YES, STILL! 🅱️ NO WAY! 👇",
+   "key": "3be25f2c911899785ff6791d0653a20cea44e5c0",
+   "ran": "2026-12-04T20:53:31Z",
+   "result": "Ugxxb5CrDfuXANBhdKF4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep38_radioactive_bananas.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep38_radioactive_bananas_thumb.png",
+   "caption": "Are bananas REALLY radioactive? 🍌\nA truckload of bananas can set off a port's radiation alarm, but your body is about 300x more radioactive than one banana!\nStill eating them? 🅰️ YES or 🅱️ NO WAY 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #bananas #radiation",
+   "files": [
+    "swirlverse_ep38_radioactive_bananas.mp4",
+    "swirlverse_ep38_radioactive_bananas_thumb.png"
+   ],
+   "key": "2541ced9f7f45da4a1557e993ebec0b5eb9cb220",
+   "ran": "2026-12-04T20:53:33Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
   }
  ]
 }

@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-04T18:03:56Z",
+ "updated": "2026-12-04T20:53:34Z",
  "channel": {
-  "viewCount": 31788,
+  "viewCount": 33262,
   "subscriberCount": 37,
-  "videoCount": 45
+  "videoCount": 46
  },
  "recent": [
+  {
+   "id": "TVzGYYTa-K0",
+   "title": "Are Bananas REALLY Radioactive? 🌀 #Swirlverse",
+   "published": "2026-12-04T20:53:13Z",
+   "duration": "PT33S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "7GiVKkWLQlk",
    "title": "Why Do KOALAS Have Fingerprints Like Ours? 🌀 #Swirlverse",
    "published": "2026-12-04T10:56:06Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1005,
+   "viewCount": 1040,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,8 +36,8 @@
    "published": "2026-12-04T01:50:00Z",
    "duration": "PT38S",
    "privacy": "public",
-   "viewCount": 1049,
-   "likeCount": 13,
+   "viewCount": 1057,
+   "likeCount": 14,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -36,7 +48,7 @@
    "published": "2026-12-03T17:18:44Z",
    "duration": "PT44S",
    "privacy": "public",
-   "viewCount": 1103,
+   "viewCount": 1084,
    "likeCount": 22,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-03T01:47:35Z",
    "duration": "PT45S",
    "privacy": "public",
-   "viewCount": 1029,
+   "viewCount": 1028,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +96,7 @@
    "published": "2026-12-02T17:25:03Z",
    "duration": "PT48S",
    "privacy": "public",
-   "viewCount": 1021,
+   "viewCount": 1022,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-02T02:08:12Z",
    "duration": "PT45S",
    "privacy": "public",
-   "viewCount": 967,
+   "viewCount": 968,
    "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +132,7 @@
    "published": "2026-12-01T17:16:30Z",
    "duration": "PT50S",
    "privacy": "public",
-   "viewCount": 902,
+   "viewCount": 903,
    "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -156,7 +168,7 @@
    "published": "2026-12-01T01:51:14Z",
    "duration": "PT41S",
    "privacy": "public",
-   "viewCount": 1012,
+   "viewCount": 1013,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -264,7 +276,7 @@
    "published": "2026-11-27T17:15:37Z",
    "duration": "PT42S",
    "privacy": "public",
-   "viewCount": 1329,
+   "viewCount": 1331,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "QkPOzIthKN4",
-   "title": "Is Lightning HOTTER Than the Sun? 🌀 #Swirlverse",
-   "published": "2026-11-26T17:22:29Z",
-   "duration": "PT47S",
-   "privacy": "public",
-   "viewCount": 1050,
-   "likeCount": 19,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -321,7 +321,7 @@
   },
   {
    "video": "XT-0LoOVxo8",
-   "views": 1365,
+   "views": 1367,
    "estimatedMinutesWatched": 346,
    "averageViewDuration": 23,
    "averageViewPercentage": 57.03,
@@ -365,10 +365,10 @@
   },
   {
    "video": "BBIG_Fizsic",
-   "views": 1209,
-   "estimatedMinutesWatched": 254,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 42.59,
+   "views": 1213,
+   "estimatedMinutesWatched": 255,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 42.54,
    "likes": 11,
    "comments": 1,
    "shares": 1,
@@ -386,6 +386,17 @@
    "subscribersGained": 3
   },
   {
+   "video": "EBpZrBB77LA",
+   "views": 1127,
+   "estimatedMinutesWatched": 283,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 55.06999999999999,
+   "likes": 11,
+   "comments": 1,
+   "shares": 1,
+   "subscribersGained": 2
+  },
+  {
    "video": "UkD2WkqXiAY",
    "views": 1087,
    "estimatedMinutesWatched": 298,
@@ -398,7 +409,7 @@
   },
   {
    "video": "uUNisszLsGI",
-   "views": 1082,
+   "views": 1084,
    "estimatedMinutesWatched": 262,
    "averageViewDuration": 21,
    "averageViewPercentage": 46.16,
@@ -431,12 +442,23 @@
   },
   {
    "video": "IhRqpe_f6gU",
-   "views": 1042,
+   "views": 1043,
    "estimatedMinutesWatched": 363,
    "averageViewDuration": 30,
-   "averageViewPercentage": 65.4,
+   "averageViewPercentage": 65.32,
    "likes": 16,
    "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
+   "video": "rhoFREtAaUg",
+   "views": 1034,
+   "estimatedMinutesWatched": 280,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 58.10999999999999,
+   "likes": 18,
+   "comments": 2,
    "shares": 0,
    "subscribersGained": 1
   },
@@ -452,13 +474,13 @@
    "subscribersGained": 1
   },
   {
-   "video": "rhoFREtAaUg",
-   "views": 1027,
-   "estimatedMinutesWatched": 279,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 58.08,
-   "likes": 18,
-   "comments": 2,
+   "video": "4AJteuM-dWw",
+   "views": 1014,
+   "estimatedMinutesWatched": 308,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 56.71000000000001,
+   "likes": 15,
+   "comments": 1,
    "shares": 0,
    "subscribersGained": 1
   },
@@ -486,7 +508,7 @@
   },
   {
    "video": "BaGaZz9fcNw",
-   "views": 1001,
+   "views": 1002,
    "estimatedMinutesWatched": 371,
    "averageViewDuration": 36,
    "averageViewPercentage": 88.93,
@@ -497,32 +519,43 @@
   },
   {
    "video": "abvvVdilsEs",
-   "views": 927,
-   "estimatedMinutesWatched": 650,
+   "views": 958,
+   "estimatedMinutesWatched": 658,
    "averageViewDuration": 48,
-   "averageViewPercentage": 108.47,
+   "averageViewPercentage": 107.27,
    "likes": 18,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
   },
   {
+   "video": "27XK5N0spDo",
+   "views": 909,
+   "estimatedMinutesWatched": 206,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 45.71,
+   "likes": 10,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "-TBeuV31Ewg",
-   "views": 891,
-   "estimatedMinutesWatched": 187,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 37.99,
-   "likes": 4,
+   "views": 897,
+   "estimatedMinutesWatched": 188,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 38.1,
+   "likes": 5,
    "comments": 2,
    "shares": 0,
    "subscribersGained": 1
   },
   {
    "video": "n6NSG8pfm4I",
-   "views": 870,
-   "estimatedMinutesWatched": 238,
+   "views": 873,
+   "estimatedMinutesWatched": 239,
    "averageViewDuration": 27,
-   "averageViewPercentage": 56.63,
+   "averageViewPercentage": 56.53,
    "likes": 4,
    "comments": 1,
    "shares": 0,
@@ -549,50 +582,17 @@
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0
-  },
-  {
-   "video": "dyqOCHfZ6rk",
-   "views": 755,
-   "estimatedMinutesWatched": 132,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 66.93,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "gZd3j5IETMk",
-   "views": 680,
-   "estimatedMinutesWatched": 118,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 63.73,
-   "likes": 15,
-   "comments": 0,
-   "shares": 0,
-   "subscribersGained": 2
-  },
-  {
-   "video": "UHogEIO5o0g",
-   "views": 612,
-   "estimatedMinutesWatched": 142,
-   "averageViewDuration": 27,
-   "averageViewPercentage": 64.91,
-   "likes": 9,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 2
   }
  ],
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 5,
-   "estimatedMinutesWatched": 4
+   "views": 10,
+   "estimatedMinutesWatched": 21
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 18,
+   "views": 19,
    "estimatedMinutesWatched": 9
   },
   {
@@ -602,18 +602,18 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 873,
-   "estimatedMinutesWatched": 224
+   "views": 981,
+   "estimatedMinutesWatched": 258
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 34,
+   "views": 36,
    "estimatedMinutesWatched": 28
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 79,
-   "estimatedMinutesWatched": 15
+   "views": 93,
+   "estimatedMinutesWatched": 18
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 25537,
-   "estimatedMinutesWatched": 7329
+   "views": 28518,
+   "estimatedMinutesWatched": 8084
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
