@@ -208,3 +208,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Fix: new `K.punch()` frame-0 hook (giant claim + hero visual + shocked character, all visible at 0.0 s). Mandatory from now on.
 - Shares are still 0 on every video, so keep testing share triggers.
 - Track "stayed to watch" by asking the owner for screenshots (the API doesn't provide it). Goal ≥ 70%.
+
+## 2026-12-04: SAMPLE v2 (reindeer remake with the make-the-film rules), shown to the owner
+- Spine: "the Arctic goes dark → pressure squeezes the eye mirror gold→blue → it spots the wolf gold eyes would miss".
+- Shots:
+  1. punch: a split GOLD|BLUE eye and "GOLD TO BLUE / EVERY WINTER?!"
+  2. one continuous summer→winter shot where the eye shifts colour on screen
+  3. Kiko "how?!"
+  4. eye cross-section: pupil opens, pressure arrows, fibres squeeze and turn blue
+  5. split POV: gold side stays dark, blue side lights up and the wolf appears
+  6. Kiko reacts
+  7. loop: the punch frame again plus GOLD/BLUE poll chips; the last line "...reindeer eyes turn" flows into frame 0
+- 29.5 s (old version 45 s), 7 lines, 1 board, no portal.
+- Checking the cuts caught two faults: the last frame faded to black (breaking the loop) and the final shot opened on an almost empty frame. Both fixed in the engine (`loop=True`, punch zoom capped).

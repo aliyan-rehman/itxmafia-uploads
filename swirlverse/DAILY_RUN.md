@@ -111,6 +111,8 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 
        For each problem, name what the viewer would miss, fix the cause, and look again.
     5. **Check the delivered file**, not the source: decode check (`ffmpeg -v error -xerror -i video.mp4 -f null -`), true peak measured on the final mp4 (AAC can exceed the WAV), and a frame grab at each place checked in step 4. In the notification, say the sound balance is "measured, not heard".
+    5b. **Seamless loop:** set `loop=True` in META (no fade to black at the end) and make the last shot rebuild the punch frame. Reuse the same `K.punch(...)` with the poll chips placed clear of the character. Check that frame 0 and the last frame look the same.
+       Reference: /tmp/sample was not committed. See the "SAMPLE v2" notes in STRATEGY.md (split gold|blue eye, POV split reveal, 29.5 s).
     6. **Long videos:** make a low-res workprint first (every 4th frame at half size, or the stills plus a contact sheet across ALL chapters). Fix what's wrong there before the 60–75 min full render.
   - **Breakout rules (2026-12-04):** every Short lands at about 1k views, so they pass YouTube's first test batch but not the second. To get past it:
     0. **MANDATORY first shot:** `K.punch(0.0, '<2-4 WORD CLAIM>', sub='<short tease>', hero=<fn(T,t,x,y,k) drawing the topic's hero object>)`, lasting 1.0–1.5 s, then the normal hook or cold_open. Every word and object is fully visible at frame 0 (no pop-in).

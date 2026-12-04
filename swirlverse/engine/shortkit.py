@@ -401,9 +401,9 @@ class Kit:
                 c.line_to(540 + 1600*math.cos(a + 0.09), 1000 + 1600*math.sin(a + 0.09)); c.close_path()
                 c.set_source_rgba(1, 1, 1, 0.07); c.fill()
             sh = 6*math.sin(u*40)*math.exp(-u*3)      # tiny impact shake, still readable at frame 0
-            T.cx, T.cy, T.z = 540 + sh, 960, 1.0 + 0.03*u
+            T.cx, T.cy, T.z = 540 + sh, 960, 1.0 + 0.03*min(u, 1.5)
             if hero:
-                hero(T, t, 540, 860, 1.0 + 0.05*u)
+                hero(T, t, 540, 860, 1.0 + 0.05*min(u, 1.5))
             P = kiko_pose or pose('shock', 'hands_head', look=(-0.3, -0.2))
             (self.kiko if who == 'kiko' else self.nova)(T, t, **dict(P, x=760, y=1900, s=1.0))
             T.cx, T.cy, T.z = 540, 960, 1.0
@@ -469,5 +469,5 @@ class Kit:
             swirl(c, W/2, 70, 34, 0.95, t)
             if i > 0 and abs(self.edl[i][0] - (self.wipe_t or -9)) > 0.05: flash(c, t, self.edl[i][0], 0.08, 0.22)
             if self.wipe_t: swirl_wipe(c, t, self.wipe_t)
-            if t > self.TOTAL - 0.35: c.set_source_rgba(0, 0, 0, clamp((t - (self.TOTAL - 0.35))/0.35)); c.paint()
+            if not self.meta.get('loop') and t > self.TOTAL - 0.35: c.set_source_rgba(0, 0, 0, clamp((t - (self.TOTAL - 0.35))/0.35)); c.paint()
         return surf
