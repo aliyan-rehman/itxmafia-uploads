@@ -1,34 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep38_radioactive_bananas.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep38_radioactive_bananas_thumb.png",
-   "title": "Are Bananas REALLY Radioactive? 🌀 #Swirlverse",
-   "description": "Are bananas really radioactive? TRUE! Bananas are full of potassium, and a tiny bit of natural potassium is radioactive potassium-40. A whole truckload of bananas can even set off the radiation alarms at a port! But one banana is a super tiny dose (about 0.1 microsievert; about 100 bananas = 1 day of natural background radiation), and your body keeps its potassium steady and flushes the extra out. Plot twist: your own body is about 300 times more radioactive than a banana! 🍌\nStill eating bananas? Comment below 👇\n\nSources: US EPA (RadTown: natural radioactivity in food), McGill Office for Science and Society, BBC Science Focus, 'Banana equivalent dose'.\n\n#shorts #science #bananas #radiation #funfacts #mythorfact #swirlverse",
-   "tags": [
-    "are bananas radioactive",
-    "radioactive bananas",
-    "banana radiation",
-    "potassium 40",
-    "banana equivalent dose",
-    "is it true",
-    "myth or fact",
-    "science facts",
-    "food science",
-    "radiation explained",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🍌 TRUE: a whole truckload of bananas can set off the radiation alarm at a port, but YOUR body is about 300x more radioactive than one banana! Still eating bananas? 🅰️ YES, STILL! 🅱️ NO WAY! 👇",
-   "ig_caption": "Are bananas REALLY radioactive? 🍌\nA truckload of bananas can set off a port's radiation alarm, but your body is about 300x more radioactive than one banana!\nStill eating them? 🅰️ YES or 🅱️ NO WAY 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #bananas #radiation",
-   "files": [
-    "swirlverse_ep38_radioactive_bananas.mp4",
-    "swirlverse_ep38_radioactive_bananas_thumb.png"
-   ]
-  }
- ]
+ "jobs": []
 }
