@@ -513,6 +513,18 @@
    "thumb": "RADIOACTIVE BANANAS?! + TRUE! sticker + glowing banana + counter",
    "experiment": "LENGTH ~32 s (shortest yet) + plot-twist line; first Short with a true seamless loop (last frame = frame 0); made 12-04 for SHORT-B (Pipedream 503), loop ending added and re-QA'd 12-05",
    "slot": "SHORT-A 02:30 PKT (live ~01:55 PKT)"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "long",
+   "video_id": "X0WlIewIPPM",
+   "title": "What Is the Weather Like on Other Planets? (Every Planet) 🌀",
+   "topic": "weather on other planets / weather report for every planet (Mercury 430/-180 C, no air; Venus 465 C, 90x pressure, sulfuric acid clouds, rain evaporates; Mars <1% air, -65 C, 2018 global dust storm, Phoenix 2008 snow, dry-ice snow; Jupiter Great Red Spot wider than Earth 150+ yrs, Juno mushballs, lightning; Saturn hexagon each side > Earth, 1,800 km/h winds vs 900 jet; Uranus 98 deg tilt, 42 yrs light/42 dark, coldest -224 C; Neptune 2,000+ km/h supersonic winds, diamond rain (SLAC 2017))",
+   "category": "28",
+   "style": "16:9 deep dive, toon v2, Kiko weather-girl in magic spacesuit, planet-by-planet ladder, wind-speed bar ladder",
+   "thumb": "IT RAINS DIAMONDS?! + Neptune + diamonds + NEPTUNE! sticker",
+   "length": "6:40, 9 chapters",
+   "experiment": "WEATHER-REPORT LADDER long (FORMATS 4d ladder shape in a deep dive) with search title 'weather on other planets'; first deep dive inside our solar system"
   }
  ],
  "ready": [
@@ -545,7 +557,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 7,
+  "calls": 8,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

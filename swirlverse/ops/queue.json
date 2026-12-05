@@ -1,3 +1,18 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "X0WlIewIPPM",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "X0WlIewIPPM"
+  },
+  {
+   "op": "comment",
+   "video_id": "X0WlIewIPPM",
+   "text": "🌪️ Neptune's winds top 2,000 km/h (1,200 mph), faster than sound on Earth, and scientists think it may rain DIAMONDS deep inside! Which forecast would you visit? 🅰️ Snow on Mars 🅱️ Diamond rain on Neptune 👇"
+  }
+ ]
 }
