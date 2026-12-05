@@ -1508,6 +1508,18 @@
    "key": "24a555765fb9b4af81c8d19e02f2bf8cd9973efd",
    "ran": "2026-12-05T12:11:04Z",
    "result": "Ugz8Jjmj0PL5DxtgY-14AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://invalid.invalid/probe.mp4",
+   "title": "PROBE - not a real upload",
+   "description": "probe",
+   "tags": [],
+   "category_id": "27",
+   "probe": "2026-12-05T16:10",
+   "key": "3ec11914a788245fc742f410b4ad32c8490ac455",
+   "ran": "2026-12-05T16:03:06Z",
+   "error": "pipedream HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
   }
  ]
 }
