@@ -525,28 +525,20 @@
    "thumb": "IT RAINS DIAMONDS?! + Neptune + diamonds + NEPTUNE! sticker",
    "length": "6:40, 9 chapters",
    "experiment": "WEATHER-REPORT LADDER long (FORMATS 4d ladder shape in a deep dive) with search title 'weather on other planets'; first deep dive inside our solar system"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep39_fall_through_earth",
+   "date": "2026-12-06",
    "kind": "short",
-   "made": "2026-12-05",
-   "for_slot": "SHORT-C 07:30 PKT 12-05 + SHORT-B 22:30 PKT 12-05 (both Pipedream 503)",
+   "video_id": "6CVZY49vTu4",
    "title": "What Happens If YOU Fall Through the EARTH? 🌀 #Swirlverse",
-   "episode": "swirlverse/episodes/ep39_fall_through_earth.py",
-   "files": [
-    "swirlverse/ready/swirlverse_ep39_fall_through_earth.mp4",
-    "swirlverse/ready/swirlverse_ep39_fall_through_earth_thumb.png",
-    "swirlverse/ready/ep39_fall_through_earth_meta.json"
-   ],
-   "qa": "passed 2026-12-05 (28.7 s, -13.6 LUFS, TP -1.5 dBFS, loop=True); re-run 2026-12-05 SHORT-B: passed (28.67 s, -13.6 LUFS, TP -1.5), decode OK, sheet + thumb checked",
-   "category_id": "28",
-   "first_comment": "🌍 With no air in the tunnel, you'd hit about 18,000 mph at Earth's core and stop at the other side ~38 minutes later. With air? Over a YEAR just to reach the center! Would you jump in? 🅰️ YES! 🅱️ NO WAY! 👇",
    "topic": "what happens if you fall through the earth / gravity tunnel (38 min real density Klotz 2015 AJP, 42 min uniform; ~8 km/s ~18,000 mph at core; pendulum forever without air/friction; with air ~1.8 years to the centre)",
-   "experiment": "first FORMATS.md §4d 'YOU EXTREME' Short (title 'What Happens If YOU...', frame 0 = Kiko mid-fall in a cut-away Earth), physics-built loop ending"
+   "category": "28",
+   "style": "toon v2, K.punch frame 0, loop=True",
+   "thumb": "FALL THROUGH THE EARTH?! + 38 MIN! burst",
+   "experiment": "first FORMATS.md §4d 'YOU EXTREME' Short (title 'What Happens If YOU...', frame 0 = Kiko mid-fall in a cut-away Earth), physics-built loop ending; uploaded SHORT-A 02:30 PKT slot via Zapier after 2 Pipedream 503s"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -557,7 +549,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 8,
+  "calls": 9,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
