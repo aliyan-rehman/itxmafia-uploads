@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:56:30Z",
+ "updated": "2026-12-05T01:49:31Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -18,6 +18,10 @@
    "views": 8
   },
   {
+   "insightTrafficSourceDetail": "shorts",
+   "views": 7
+  },
+  {
    "insightTrafficSourceDetail": "choicer voice",
    "views": 6
   },
@@ -26,7 +30,11 @@
    "views": 6
   },
   {
-   "insightTrafficSourceDetail": "shorts",
+   "insightTrafficSourceDetail": "detroit smash",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "shifts",
    "views": 5
   },
   {
@@ -39,6 +47,10 @@
   },
   {
    "insightTrafficSourceDetail": "dogs",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "may moon may moon",
    "views": 4
   },
   {
@@ -55,6 +67,10 @@
   },
   {
    "insightTrafficSourceDetail": "asgore runs over dress",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "aviation is corny",
    "views": 3
   },
   {
@@ -78,28 +94,12 @@
    "views": 3
   },
   {
+   "insightTrafficSourceDetail": "sex",
+   "views": 3
+  },
+  {
    "insightTrafficSourceDetail": "sunki",
    "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "tickle tickle",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "uno",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "1000000 villager manhunt",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "aphmau one block",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "baldi's basics funk",
-   "views": 2
   }
  ],
  "suggested_from28": [
@@ -109,6 +109,10 @@
   },
   {
    "insightTrafficSourceDetail": "6Z_tghrO7dM",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "LlV894dPVPA",
    "views": 2
   },
   {
@@ -158,22 +162,18 @@
   {
    "insightTrafficSourceDetail": "J32JLuyBOow",
    "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "JAT2mH-swrk",
-   "views": 1
   }
  ],
  "age_gender28": [
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 6.4
+   "viewerPercentage": 6.6
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 15.9
+   "viewerPercentage": 16.1
   },
   {
    "ageGroup": "age18-24",
@@ -183,27 +183,27 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 7.6
+   "viewerPercentage": 7.4
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 10.6
+   "viewerPercentage": 10.5
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
+   "viewerPercentage": 15.3
+  },
+  {
+   "ageGroup": "age35-44",
+   "gender": "female",
    "viewerPercentage": 15.6
   },
   {
    "ageGroup": "age35-44",
-   "gender": "female",
-   "viewerPercentage": 15.7
-  },
-  {
-   "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12.5
+   "viewerPercentage": 12.6
   },
   {
    "ageGroup": "age45-54",
@@ -213,112 +213,202 @@
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 5.9
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.6
+   "viewerPercentage": 0.5
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.8
+   "viewerPercentage": 0.7
   },
   {
    "ageGroup": "age65-",
    "gender": "female",
+   "viewerPercentage": 0.5
+  },
+  {
+   "ageGroup": "age65-",
+   "gender": "male",
    "viewerPercentage": 0.4
-  },
-  {
-   "ageGroup": "age65-",
-   "gender": "male",
-   "viewerPercentage": 0.3
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 14480,
-   "averageViewPercentage": 72.03
+   "views": 15788,
+   "averageViewPercentage": 70.43
   },
   {
    "country": "PH",
-   "views": 1690,
-   "averageViewPercentage": 45.6
+   "views": 1901,
+   "averageViewPercentage": 47.03
   },
   {
    "country": "GB",
-   "views": 1231,
-   "averageViewPercentage": 47.93
+   "views": 1661,
+   "averageViewPercentage": 50.42
   },
   {
    "country": "IN",
-   "views": 625,
-   "averageViewPercentage": 49.99
+   "views": 736,
+   "averageViewPercentage": 48.38
   },
   {
    "country": "ID",
-   "views": 586,
-   "averageViewPercentage": 58.25
+   "views": 642,
+   "averageViewPercentage": 56.830000000000005
   },
   {
    "country": "PK",
-   "views": 582,
-   "averageViewPercentage": 59.64
+   "views": 612,
+   "averageViewPercentage": 57.86
   },
   {
    "country": "ZA",
-   "views": 386,
-   "averageViewPercentage": 53.97
+   "views": 437,
+   "averageViewPercentage": 52.52
   },
   {
    "country": "RO",
-   "views": 267,
-   "averageViewPercentage": 55.1
+   "views": 293,
+   "averageViewPercentage": 54.75
   },
   {
    "country": "DE",
-   "views": 226,
-   "averageViewPercentage": 54.59
+   "views": 266,
+   "averageViewPercentage": 52.78
   },
   {
    "country": "MY",
-   "views": 214,
-   "averageViewPercentage": 54.63
+   "views": 264,
+   "averageViewPercentage": 50.93
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 607
+   "views": 668
   },
   {
    "deviceType": "TV",
-   "views": 4306
+   "views": 4915
   },
   {
    "deviceType": "MOBILE",
-   "views": 16704
+   "views": 18481
   },
   {
    "deviceType": "TABLET",
-   "views": 5023
+   "views": 5684
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 26534,
-   "averageViewPercentage": 65.52
+   "views": 29633,
+   "averageViewPercentage": 64.02
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 157,
-   "averageViewPercentage": 50.63999999999999
+   "views": 169,
+   "averageViewPercentage": 52.82
   }
  ],
  "retention": {
+  "-TBeuV31Ewg": {
+   "title": "Do We REALLY Only Use 10% of Our Brain? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.07
+    ],
+    [
+     0.11,
+     0.92
+    ],
+    [
+     0.21,
+     0.61
+    ],
+    [
+     0.31,
+     0.47
+    ],
+    [
+     0.41,
+     0.35
+    ],
+    [
+     0.51,
+     0.28
+    ],
+    [
+     0.61,
+     0.21
+    ],
+    [
+     0.71,
+     0.16
+    ],
+    [
+     0.81,
+     0.14
+    ],
+    [
+     0.91,
+     0.11
+    ]
+   ]
+  },
+  "n6NSG8pfm4I": {
+   "title": "Does Cracking Your Knuckles Cause ARTHRITIS? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.12
+    ],
+    [
+     0.11,
+     0.95
+    ],
+    [
+     0.21,
+     0.8
+    ],
+    [
+     0.31,
+     0.73
+    ],
+    [
+     0.41,
+     0.66
+    ],
+    [
+     0.51,
+     0.57
+    ],
+    [
+     0.61,
+     0.48
+    ],
+    [
+     0.71,
+     0.39
+    ],
+    [
+     0.81,
+     0.31
+    ],
+    [
+     0.91,
+     0.24
+    ]
+   ]
+  },
   "BaGaZz9fcNw": {
    "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -381,7 +471,7 @@
     ],
     [
      0.31,
-     0.72
+     0.73
     ],
     [
      0.41,
@@ -516,7 +606,7 @@
     ],
     [
      0.31,
-     0.79
+     0.78
     ],
     [
      0.41,
@@ -541,96 +631,6 @@
     [
      0.91,
      0.37
-    ]
-   ]
-  },
-  "BBIG_Fizsic": {
-   "title": "Why Do Your Fingers WRINKLE in Water? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.09
-    ],
-    [
-     0.11,
-     0.99
-    ],
-    [
-     0.21,
-     0.69
-    ],
-    [
-     0.31,
-     0.51
-    ],
-    [
-     0.41,
-     0.41
-    ],
-    [
-     0.51,
-     0.33
-    ],
-    [
-     0.61,
-     0.27
-    ],
-    [
-     0.71,
-     0.21
-    ],
-    [
-     0.81,
-     0.18
-    ],
-    [
-     0.91,
-     0.16
-    ]
-   ]
-  },
-  "vQxQbQNVAAU": {
-   "title": "Is the 5-SECOND Rule TRUE? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.1
-    ],
-    [
-     0.11,
-     1.01
-    ],
-    [
-     0.21,
-     0.84
-    ],
-    [
-     0.31,
-     0.74
-    ],
-    [
-     0.41,
-     0.69
-    ],
-    [
-     0.51,
-     0.57
-    ],
-    [
-     0.61,
-     0.45
-    ],
-    [
-     0.71,
-     0.43
-    ],
-    [
-     0.81,
-     0.39
-    ],
-    [
-     0.91,
-     0.28
     ]
    ]
   }
