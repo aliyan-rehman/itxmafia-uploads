@@ -99,8 +99,11 @@ def pipedream_upload(job):
     body.update(secret=secret, privacy="public")
     req = urllib.request.Request(url, json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=330) as r:
-        out = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=330) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"pipedream HTTP {e.code}: {e.read().decode(errors='replace')[:400]}")
     if not out.get("video_id"):
         raise RuntimeError("pipedream: " + json.dumps(out)[:300])
     return out
