@@ -532,7 +532,7 @@
    "id": "ep39_fall_through_earth",
    "kind": "short",
    "made": "2026-12-05",
-   "for_slot": "SHORT-C 07:30 PKT (Pipedream 503)",
+   "for_slot": "SHORT-C 07:30 PKT 12-05 + SHORT-B 22:30 PKT 12-05 (both Pipedream 503)",
    "title": "What Happens If YOU Fall Through the EARTH? 🌀 #Swirlverse",
    "episode": "swirlverse/episodes/ep39_fall_through_earth.py",
    "files": [
@@ -540,7 +540,7 @@
     "swirlverse/ready/swirlverse_ep39_fall_through_earth_thumb.png",
     "swirlverse/ready/ep39_fall_through_earth_meta.json"
    ],
-   "qa": "passed 2026-12-05 (28.7 s, -13.6 LUFS, TP -1.5 dBFS, loop=True)",
+   "qa": "passed 2026-12-05 (28.7 s, -13.6 LUFS, TP -1.5 dBFS, loop=True); re-run 2026-12-05 SHORT-B: passed (28.67 s, -13.6 LUFS, TP -1.5), decode OK, sheet + thumb checked",
    "category_id": "28",
    "first_comment": "🌍 With no air in the tunnel, you'd hit about 18,000 mph at Earth's core and stop at the other side ~38 minutes later. With air? Over a YEAR just to reach the center! Would you jump in? 🅰️ YES! 🅱️ NO WAY! 👇",
    "topic": "what happens if you fall through the earth / gravity tunnel (38 min real density Klotz 2015 AJP, 42 min uniform; ~8 km/s ~18,000 mph at core; pendulum forever without air/friction; with air ~1.8 years to the centre)",

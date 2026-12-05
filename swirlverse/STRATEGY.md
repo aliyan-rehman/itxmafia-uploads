@@ -121,6 +121,10 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 ## Data check 2026-12-05 (LONG run, stats.json 01:49Z)
 - Channel: 33,262 views, 38 subscribers, 46 videos (worker not refreshed since 01:49Z). Bananas 1,062 + 12 likes; Koalas 1,075 + 18; Snowflakes 1,065 + 15; Mosquito pee 1,085 + 22. Longs: Universe 4 views, Weirdest planets 9. No unanswered comments. ep39 (fall through Earth) still waits in ready/ for a Short slot.
 
+## Data check 2026-12-05 (SHORT-B run, stats.json 16:03Z)
+- Channel: 34,340 views, 38 subscribers, 47 videos. Koalas 1,101 + 18 likes; Bananas 1,096 + 12 likes at ~20 h; Weather on other planets long 0 views at ~4 h. No unanswered comments (0 replies queued).
+- SHORT-B upload job failed: Pipedream HTTP 503 at 17:10Z, the 4th 503 in a row (12-04 17:16Z, 12-05 01:49Z, probe 16:03Z, now). The Pipedream workflow is down: the owner needs to open it on pipedream.com and check whether it is still deployed/active (see ops/SETUP.md Part B). Until then every SHORT-B/SHORT-C slot will be skipped. ep39 (fall through Earth, QA re-passed) is back in swirlverse/ready/; no new Short was built so nothing piles up.
+
 ## Rules of thumb (update when the data disagrees)
 1. **Shorts:** 25–40 s. Show the twist on screen within 2 s. Put one CAPS word in the title, ideally with a number.
 2. **Titles:** `What If <thing> Was/Had <CAPS twist>? 🌀 #Swirlverse`. Keep them under 60 characters.
