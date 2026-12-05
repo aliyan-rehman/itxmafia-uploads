@@ -1553,6 +1553,49 @@
    "key": "7786d6a90a2a67783eaf71a65583935098be787d",
    "ran": "2026-12-05T17:10:15Z",
    "error": "pipedream HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "6CVZY49vTu4",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "2733ee41a0d7d2c6a1e9acd76714651b39387001",
+   "ran": "2026-12-05T20:50:15Z",
+   "result": "UExMUWVnOXlBemFTOC4zRDBDOEZDOUM0MDY5NEEz"
+  },
+  {
+   "op": "set_status",
+   "video_id": "6CVZY49vTu4",
+   "key": "5783395d992f3090e15ae3a9f98b61fe39e6ccc1",
+   "ran": "2026-12-05T20:50:16Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "6CVZY49vTu4",
+   "text": "🌍 With no air in the tunnel, you'd hit about 18,000 mph at Earth's core and stop at the other side ~38 minutes later. With air? Over a YEAR just to reach the center! Would you jump in? 🅰️ YES! 🅱️ NO WAY! 👇",
+   "key": "07db50f340a01bbf3a9e908317320ccf5ef37add",
+   "ran": "2026-12-05T20:50:18Z",
+   "result": "UgxE5QxP9lw-OUY9-RB4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep39_fall_through_earth.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep39_fall_through_earth_thumb.png",
+   "caption": "What happens if YOU fall through the Earth? 🌍\nWith no air in the tunnel you'd hit ~18,000 mph at the core and pop up on the other side ~38 minutes later.\nWould you jump in? 🅰️ YES! 🅱️ NO WAY! 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #physics #earth",
+   "files": [
+    "swirlverse_ep39_fall_through_earth.mp4",
+    "swirlverse_ep39_fall_through_earth_thumb.png"
+   ],
+   "key": "dd987f94077f94483c170047e1b4307c1f745bba",
+   "ran": "2026-12-05T20:50:19Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
   }
  ]
 }
