@@ -196,6 +196,10 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Channel: 35,479 views, 38 subscribers, 48 videos. Fall through EARTH (YOU-EXTREME, 28.7 s) 759 + 8 likes in ~1.6 h; Bananas 1,104 + 12; Koalas 1,103 + 18; Snowflakes 1,072 + 15. Long Weather 6 views. No unanswered comments (0 replies queued).
 - SHORT-C upload job failed: Pipedream HTTP 503 again (probe 01:42Z and real job 01:49Z = 6th 503 in a row since 12-04 17:16Z). The Pipedream workflow is still down; the owner must open it on pipedream.com and check it is deployed/active (ops/SETUP.md Part B). Finished ep40 'Which Animal Sleeps the MOST?' (25.9 s, QA passed, first §4d LADDER Short: hidden ladder at frame 0, elephant 2 H -> you 8 -> sloth 10 (NOPE, 16 in zoos) -> bat 20 -> koala 22) is in swirlverse/ready/ for the next Zapier SHORT-A slot. Gate 21/25. Sources: Gravett 2017 PLOS ONE, Rattenborg 2008 Biology Letters / Max Planck, National Geographic, San Diego Zoo, Guinness.
 
+## Data check 2026-12-06 (SHORT-B run, stats.json 17:10Z)
+- Channel: 36,574 views (+1,095 since 01:49Z), 38 subscribers, 48 videos. Fall through EARTH 1,027 + 5 likes (~20 h): YOU-EXTREME also stops at the 1k wall, likes only ~0.5%. Bananas 1,107 + 12. Long Weather 7 views. No unanswered comments (0 replies queued).
+- SHORT-B upload job failed: Pipedream HTTP 503 again (17:10Z, 7th 503 in a row since 12-04 17:16Z). The Pipedream workflow is down; the owner must open it on pipedream.com and check it is deployed/active (ops/SETUP.md Part B). Ready ep40 LADDER Short re-QA'd and kept in swirlverse/ready/ for the next Zapier SHORT-A slot; no new Short was built (the ready one is still unused, so no need for a second copy-in-waiting).
+
 ## 2026-11-29: audience search trend (owner screenshot of Studio → Research)
 - The audience searches **space / universe / planets / Earth what-ifs** (FORMATS.md §4c). Three are flagged "content gap for Shorts".
 - Shorts now land at about 950–1,400 views each, so the channel has warmed up. Space what-ifs from mid-November got 30–190 views, but they came out before the warm-up, so test them again now.

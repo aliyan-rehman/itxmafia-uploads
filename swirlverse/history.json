@@ -543,7 +543,7 @@
    "id": "ep40_sleep_ladder",
    "kind": "short",
    "made": "2026-12-06",
-   "for_slot": "SHORT-C 07:30 PKT 12-06 (Pipedream 503)",
+   "for_slot": "SHORT-C 07:30 PKT 12-06 + SHORT-B 22:30 PKT 12-06 (Pipedream 503 both)",
    "title": "Which Animal Sleeps the MOST? 🌀 #Swirlverse",
    "episode": "swirlverse/episodes/ep40_sleep_ladder.py",
    "files": [
@@ -551,7 +551,7 @@
     "swirlverse/ready/swirlverse_ep40_sleep_ladder_thumb.png",
     "swirlverse/ready/ep40_sleep_ladder_meta.json"
    ],
-   "qa": "passed 2026-12-06 (25.9 s, -14.2 LUFS, TP -2.7 dBFS, loop=True), decode OK, cuts + first/last frame + thumb checked",
+   "qa": "passed 2026-12-06 (25.9 s, -14.2 LUFS, TP -2.7 dBFS, loop=True), decode OK, cuts + first/last frame + thumb checked; re-QA passed 2026-12-06 SHORT-B (decode OK, contact sheet checked)",
    "category_id": "27",
    "first_comment": "😴 Sloths only sleep about 10 hours in the wild, but koalas snooze up to 22 hours a day and wild elephants get just 2! Which life would you pick? 🅰️ KOALA 🅱️ ELEPHANT 👇",
    "ig_caption": "Which animal sleeps the MOST? 😴\nWild elephants sleep only about 2 hours a day, and the 'lazy' sloth only about 10!\nKoala life or elephant life? 🅰️ KOALA 🅱️ ELEPHANT 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #animals #sleep",
