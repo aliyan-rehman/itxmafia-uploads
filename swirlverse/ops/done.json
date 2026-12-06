@@ -1675,6 +1675,49 @@
    "key": "660750afc079d790dcc4539eb4b8647dd98ff0c6",
    "ran": "2026-12-06T17:10:09Z",
    "error": "pipedream HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "E_sINTyxx3E",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "2b61a4124f8b8c241b93dd11252d7b3928444e39",
+   "ran": "2026-12-06T20:50:13Z",
+   "result": "UExMUWVnOXlBemFTOC5CMEQ2Mjk5NTc3NDZFRUNB"
+  },
+  {
+   "op": "set_status",
+   "video_id": "E_sINTyxx3E",
+   "key": "d1590c3aa8ae6822d984b5724265d98b68b7766c",
+   "ran": "2026-12-06T20:50:14Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "E_sINTyxx3E",
+   "text": "😴 Sloths only sleep about 10 hours in the wild, but koalas snooze up to 22 hours a day and wild elephants get just 2! Which life would you pick? 🅰️ KOALA 🅱️ ELEPHANT 👇",
+   "key": "d63ead755625c2df422248c1a8497da58d222795",
+   "ran": "2026-12-06T20:50:15Z",
+   "result": "Ugx-NmxjgLW5Z9Eb8qd4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep40_sleep_ladder.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep40_sleep_ladder_thumb.png",
+   "caption": "Which animal sleeps the MOST? 😴\nWild elephants sleep only about 2 hours a day, and the 'lazy' sloth only about 10!\nKoala life or elephant life? 🅰️ KOALA 🅱️ ELEPHANT 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #animals #sleep",
+   "files": [
+    "swirlverse_ep40_sleep_ladder.mp4",
+    "swirlverse_ep40_sleep_ladder_thumb.png"
+   ],
+   "key": "4fede02173b8349f0973a678298462d763dc1a11",
+   "ran": "2026-12-06T20:50:17Z",
+   "result": {
+    "instagram": {
+     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
+    },
+    "facebook": {
+     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
+    }
+   }
   }
  ]
 }
