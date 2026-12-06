@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:50:19Z",
+ "updated": "2026-12-06T22:28:18Z",
  "channel": {
   "viewCount": 36574,
   "subscriberCount": 39,
@@ -12,8 +12,8 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 648,
+   "likeCount": 14,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -25,7 +25,7 @@
    "duration": "PT29S",
    "privacy": "public",
    "viewCount": 1027,
-   "likeCount": 5,
+   "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -49,7 +49,7 @@
    "duration": "PT33S",
    "privacy": "public",
    "viewCount": 1107,
-   "likeCount": 12,
+   "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -61,7 +61,7 @@
    "duration": "PT36S",
    "privacy": "public",
    "viewCount": 1108,
-   "likeCount": 18,
+   "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -73,7 +73,7 @@
    "duration": "PT38S",
    "privacy": "public",
    "viewCount": 1080,
-   "likeCount": 15,
+   "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -85,7 +85,7 @@
    "duration": "PT44S",
    "privacy": "public",
    "viewCount": 1090,
-   "likeCount": 22,
+   "likeCount": 23,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -109,7 +109,7 @@
    "duration": "PT46S",
    "privacy": "public",
    "viewCount": 1052,
-   "likeCount": 14,
+   "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -121,7 +121,7 @@
    "duration": "PT45S",
    "privacy": "public",
    "viewCount": 1030,
-   "likeCount": 10,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -133,7 +133,7 @@
    "duration": "PT48S",
    "privacy": "public",
    "viewCount": 1027,
-   "likeCount": 14,
+   "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -145,7 +145,7 @@
    "duration": "PT40S",
    "privacy": "public",
    "viewCount": 1161,
-   "likeCount": 12,
+   "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -157,7 +157,7 @@
    "duration": "PT45S",
    "privacy": "public",
    "viewCount": 975,
-   "likeCount": 19,
+   "likeCount": 20,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -169,7 +169,7 @@
    "duration": "PT50S",
    "privacy": "public",
    "viewCount": 907,
-   "likeCount": 5,
+   "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
@@ -193,7 +193,7 @@
    "duration": "PT48S",
    "privacy": "public",
    "viewCount": 879,
-   "likeCount": 4,
+   "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -205,7 +205,7 @@
    "duration": "PT41S",
    "privacy": "public",
    "viewCount": 1014,
-   "likeCount": 18,
+   "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
@@ -217,7 +217,7 @@
    "duration": "PT45S",
    "privacy": "public",
    "viewCount": 1042,
-   "likeCount": 18,
+   "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
@@ -229,7 +229,7 @@
    "duration": "PT46S",
    "privacy": "public",
    "viewCount": 1089,
-   "likeCount": 17,
+   "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -241,7 +241,7 @@
    "duration": "PT46S",
    "privacy": "public",
    "viewCount": 1016,
-   "likeCount": 12,
+   "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -253,7 +253,7 @@
    "duration": "PT47S",
    "privacy": "public",
    "viewCount": 1046,
-   "likeCount": 16,
+   "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -277,7 +277,7 @@
    "duration": "PT47S",
    "privacy": "public",
    "viewCount": 1213,
-   "likeCount": 11,
+   "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -289,7 +289,7 @@
    "duration": "PT45S",
    "privacy": "public",
    "viewCount": 1013,
-   "likeCount": 11,
+   "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
@@ -301,7 +301,7 @@
    "duration": "PT46S",
    "privacy": "public",
    "viewCount": 1042,
-   "likeCount": 18,
+   "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
