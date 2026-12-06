@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:42:30Z",
+ "updated": "2026-12-06T01:49:36Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -319,6 +319,51 @@
   }
  ],
  "retention": {
+  "27XK5N0spDo": {
+   "title": "Do You REALLY Lose Most Heat Through Your HEAD? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.12
+    ],
+    [
+     0.11,
+     1.04
+    ],
+    [
+     0.21,
+     0.66
+    ],
+    [
+     0.31,
+     0.47
+    ],
+    [
+     0.41,
+     0.45
+    ],
+    [
+     0.51,
+     0.41
+    ],
+    [
+     0.61,
+     0.33
+    ],
+    [
+     0.71,
+     0.27
+    ],
+    [
+     0.81,
+     0.25
+    ],
+    [
+     0.91,
+     0.2
+    ]
+   ]
+  },
   "4AJteuM-dWw": {
    "title": "Why Does Your Voice Sound WEIRD on Recordings? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -586,51 +631,6 @@
     [
      0.91,
      0.7
-    ]
-   ]
-  },
-  "rhoFREtAaUg": {
-   "title": "Do Bulls REALLY Hate the Color Red? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.1
-    ],
-    [
-     0.11,
-     0.99
-    ],
-    [
-     0.21,
-     0.82
-    ],
-    [
-     0.31,
-     0.73
-    ],
-    [
-     0.41,
-     0.66
-    ],
-    [
-     0.51,
-     0.58
-    ],
-    [
-     0.61,
-     0.48
-    ],
-    [
-     0.71,
-     0.45
-    ],
-    [
-     0.81,
-     0.37
-    ],
-    [
-     0.91,
-     0.23
     ]
    ]
   }
