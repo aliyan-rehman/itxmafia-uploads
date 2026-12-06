@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-05T01:49:31Z",
+ "updated": "2026-12-06T01:42:30Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
    "views": 43
+  },
+  {
+   "insightTrafficSourceDetail": "planets",
+   "views": 13
   },
   {
    "insightTrafficSourceDetail": "venus",
@@ -50,7 +54,19 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "family tub",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "may moon may moon",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "mpemba effect",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "snowflakes",
    "views": 4
   },
   {
@@ -84,22 +100,6 @@
   {
    "insightTrafficSourceDetail": "elf on the shelf",
    "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "give me",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "red",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "sex",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "sunki",
-   "views": 3
   }
  ],
  "suggested_from28": [
@@ -124,6 +124,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "emc_6as3Koo",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "jvlSsA49T2c",
    "views": 2
   },
@@ -140,27 +144,23 @@
    "views": 1
   },
   {
+   "insightTrafficSourceDetail": "11KXX_bdUr0",
+   "views": 1
+  },
+  {
    "insightTrafficSourceDetail": "1VfoLTqDFXg",
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "7xRohzQqwnE",
+   "insightTrafficSourceDetail": "1ebHJgrdSIQ",
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "9GP-LAaHK8g",
+   "insightTrafficSourceDetail": "3zv9owtNbG4",
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "CVoAX4_oJQ4",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "DCfxpCDo1rU",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "J32JLuyBOow",
+   "insightTrafficSourceDetail": "5rUtolp1q_U",
    "views": 1
   }
  ],
@@ -173,37 +173,37 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 16.1
+   "viewerPercentage": 17.6
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.7
+   "viewerPercentage": 2.5
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 7.4
+   "viewerPercentage": 7
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 10.5
+   "viewerPercentage": 10.1
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 15.3
+   "viewerPercentage": 15.1
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 15.6
+   "viewerPercentage": 15.4
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12.6
+   "viewerPercentage": 12.4
   },
   {
    "ageGroup": "age45-54",
@@ -213,17 +213,17 @@
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.9
+   "viewerPercentage": 5.8
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.7
+   "viewerPercentage": 0.8
   },
   {
    "ageGroup": "age65-",
@@ -239,13 +239,13 @@
  "countries28": [
   {
    "country": "US",
-   "views": 15788,
-   "averageViewPercentage": 70.43
+   "views": 18902,
+   "averageViewPercentage": 68.49
   },
   {
    "country": "PH",
-   "views": 1901,
-   "averageViewPercentage": 47.03
+   "views": 1925,
+   "averageViewPercentage": 47.05
   },
   {
    "country": "GB",
@@ -259,8 +259,8 @@
   },
   {
    "country": "ID",
-   "views": 642,
-   "averageViewPercentage": 56.830000000000005
+   "views": 664,
+   "averageViewPercentage": 55.720000000000006
   },
   {
    "country": "PK",
@@ -291,34 +291,169 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 668
+   "views": 739
   },
   {
    "deviceType": "TV",
-   "views": 4915
+   "views": 5368
   },
   {
    "deviceType": "MOBILE",
-   "views": 18481
+   "views": 20558
   },
   {
    "deviceType": "TABLET",
-   "views": 5684
+   "views": 6399
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 29633,
-   "averageViewPercentage": 64.02
+   "views": 32954,
+   "averageViewPercentage": 63.190000000000005
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 169,
-   "averageViewPercentage": 52.82
+   "views": 168,
+   "averageViewPercentage": 53.5
   }
  ],
  "retention": {
+  "4AJteuM-dWw": {
+   "title": "Why Does Your Voice Sound WEIRD on Recordings? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.16
+    ],
+    [
+     0.11,
+     1.11
+    ],
+    [
+     0.21,
+     0.88
+    ],
+    [
+     0.31,
+     0.64
+    ],
+    [
+     0.41,
+     0.56
+    ],
+    [
+     0.51,
+     0.5
+    ],
+    [
+     0.61,
+     0.45
+    ],
+    [
+     0.71,
+     0.39
+    ],
+    [
+     0.81,
+     0.34
+    ],
+    [
+     0.91,
+     0.26
+    ]
+   ]
+  },
+  "EBpZrBB77LA": {
+   "title": "What If Two Planets COLLIDED? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.1
+    ],
+    [
+     0.11,
+     1.06
+    ],
+    [
+     0.21,
+     0.8
+    ],
+    [
+     0.31,
+     0.64
+    ],
+    [
+     0.41,
+     0.52
+    ],
+    [
+     0.51,
+     0.46
+    ],
+    [
+     0.61,
+     0.42
+    ],
+    [
+     0.71,
+     0.4
+    ],
+    [
+     0.81,
+     0.35
+    ],
+    [
+     0.91,
+     0.28
+    ]
+   ]
+  },
+  "abvvVdilsEs": {
+   "title": "Why Do Reindeer Eyes Turn BLUE in Winter? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.8
+    ],
+    [
+     0.11,
+     1.72
+    ],
+    [
+     0.21,
+     1.25
+    ],
+    [
+     0.31,
+     1.08
+    ],
+    [
+     0.41,
+     1.01
+    ],
+    [
+     0.51,
+     0.95
+    ],
+    [
+     0.61,
+     0.92
+    ],
+    [
+     0.71,
+     0.9
+    ],
+    [
+     0.81,
+     0.89
+    ],
+    [
+     0.91,
+     0.85
+    ]
+   ]
+  },
   "-TBeuV31Ewg": {
    "title": "Do We REALLY Only Use 10% of Our Brain? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -332,11 +467,11 @@
     ],
     [
      0.21,
-     0.61
+     0.62
     ],
     [
      0.31,
-     0.47
+     0.48
     ],
     [
      0.41,
@@ -344,11 +479,11 @@
     ],
     [
      0.51,
-     0.28
+     0.29
     ],
     [
      0.61,
-     0.21
+     0.22
     ],
     [
      0.71,
@@ -360,7 +495,7 @@
     ],
     [
      0.91,
-     0.11
+     0.12
     ]
    ]
   },
@@ -393,7 +528,7 @@
     ],
     [
      0.61,
-     0.48
+     0.49
     ],
     [
      0.71,
@@ -401,7 +536,7 @@
     ],
     [
      0.81,
-     0.31
+     0.32
     ],
     [
      0.91,
@@ -414,43 +549,43 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.39
+     1.41
     ],
     [
      0.11,
-     1.33
+     1.35
     ],
     [
      0.21,
-     1.17
+     1.18
     ],
     [
      0.31,
-     0.93
+     0.95
     ],
     [
      0.41,
-     0.86
+     0.88
     ],
     [
      0.51,
-     0.84
+     0.86
     ],
     [
      0.61,
-     0.81
+     0.83
     ],
     [
      0.71,
-     0.77
+     0.78
     ],
     [
      0.81,
-     0.74
+     0.76
     ],
     [
      0.91,
-     0.68
+     0.7
     ]
    ]
   },
@@ -496,141 +631,6 @@
     [
      0.91,
      0.23
-    ]
-   ]
-  },
-  "uUNisszLsGI": {
-   "title": "Why Do We Get GOOSEBUMPS? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.09
-    ],
-    [
-     0.11,
-     1.03
-    ],
-    [
-     0.21,
-     0.7
-    ],
-    [
-     0.31,
-     0.53
-    ],
-    [
-     0.41,
-     0.45
-    ],
-    [
-     0.51,
-     0.38
-    ],
-    [
-     0.61,
-     0.32
-    ],
-    [
-     0.71,
-     0.27
-    ],
-    [
-     0.81,
-     0.25
-    ],
-    [
-     0.91,
-     0.18
-    ]
-   ]
-  },
-  "WUH8RexgkzE": {
-   "title": "Is 1 Day on Venus LONGER Than 1 Year? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.17
-    ],
-    [
-     0.11,
-     1.07
-    ],
-    [
-     0.21,
-     0.86
-    ],
-    [
-     0.31,
-     0.78
-    ],
-    [
-     0.41,
-     0.68
-    ],
-    [
-     0.51,
-     0.58
-    ],
-    [
-     0.61,
-     0.51
-    ],
-    [
-     0.71,
-     0.4
-    ],
-    [
-     0.81,
-     0.35
-    ],
-    [
-     0.91,
-     0.3
-    ]
-   ]
-  },
-  "IhRqpe_f6gU": {
-   "title": "Do Goldfish REALLY Have a 3-Second Memory? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.22
-    ],
-    [
-     0.11,
-     1.11
-    ],
-    [
-     0.21,
-     0.9
-    ],
-    [
-     0.31,
-     0.78
-    ],
-    [
-     0.41,
-     0.72
-    ],
-    [
-     0.51,
-     0.6
-    ],
-    [
-     0.61,
-     0.52
-    ],
-    [
-     0.71,
-     0.48
-    ],
-    [
-     0.81,
-     0.44
-    ],
-    [
-     0.91,
-     0.37
     ]
    ]
   }
