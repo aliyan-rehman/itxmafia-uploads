@@ -1641,6 +1641,40 @@
    "key": "660750afc079d790dcc4539eb4b8647dd98ff0c6",
    "ran": "2026-12-06T01:49:34Z",
    "error": "pipedream HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep40_sleep_ladder.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep40_sleep_ladder_thumb.png",
+   "title": "Which Animal Sleeps the MOST? 🌀 #Swirlverse",
+   "description": "Which animal sleeps the most? Let's climb the sleep ladder! 😴\n• Wild African elephants: only about 2 hours a day (2017 study, the least of any mammal measured)\n• You: adults need 7+ hours, around 8\n• Sloths: only about 10 hours in the wild (about 16 in zoos) - not so lazy!\n• Little brown bats: about 20 hours\n• Koalas: up to 22 hours, saving energy because eucalyptus leaves give so little\nKoala life or elephant life? Comment below 👇 Send this to your sleepiest friend!\n\nSources: PLOS ONE (Gravett et al. 2017), Biology Letters (Rattenborg et al. 2008, Max Planck), National Geographic, San Diego Zoo, Guinness World Records.\n\n#shorts #science #animals #sleep #funfacts #koala #swirlverse",
+   "tags": [
+    "which animal sleeps the most",
+    "animals that sleep the most",
+    "how much do animals sleep",
+    "koala sleep",
+    "sloth sleep",
+    "elephant sleep 2 hours",
+    "bat sleep 20 hours",
+    "animal facts",
+    "sleep ladder",
+    "science facts",
+    "science shorts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "😴 Sloths only sleep about 10 hours in the wild, but koalas snooze up to 22 hours a day and wild elephants get just 2! Which life would you pick? 🅰️ KOALA 🅱️ ELEPHANT 👇",
+   "ig_caption": "Which animal sleeps the MOST? 😴\nWild elephants sleep only about 2 hours a day, and the 'lazy' sloth only about 10!\nKoala life or elephant life? 🅰️ KOALA 🅱️ ELEPHANT 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #animals #sleep",
+   "files": [
+    "swirlverse_ep40_sleep_ladder.mp4",
+    "swirlverse_ep40_sleep_ladder_thumb.png"
+   ],
+   "slot": "SHORT-B 2026-12-06",
+   "key": "660750afc079d790dcc4539eb4b8647dd98ff0c6",
+   "ran": "2026-12-06T17:10:09Z",
+   "error": "pipedream HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
   }
  ]
 }
