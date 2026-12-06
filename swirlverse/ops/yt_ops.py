@@ -177,6 +177,96 @@ def social_post(video_url, caption, cover_url=None):
     return out
 
 
+# ---------------------------------------------------------------- Buffer (free plan API) for Shorts
+BUF_GQL = "https://api.buffer.com"
+
+
+def bq(query):
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    req = urllib.request.Request(BUF_GQL, json.dumps({"query": query}).encode(), method="POST",
+                                 headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"buffer HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+    if out.get("errors"):
+        raise RuntimeError("buffer: " + json.dumps(out["errors"])[:400])
+    return out["data"]
+
+
+def gq(s):
+    return json.dumps(s, ensure_ascii=False)       # safe GraphQL string literal
+
+
+def yt_thumb(yt, vid, url):
+    with urllib.request.urlopen(url, timeout=60) as r:
+        png = r.read()
+    req = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}&uploadType=media",
+                                 data=png, method="POST", headers={"Authorization": "Bearer " + yt.tok, "Content-Type": "image/png"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        r.read()
+    return "ok"
+
+
+def buffer_upload(job, yt):
+    """Shorts via Buffer (its YouTube app is verified, so uploads go public). Returns {video_id, privacy, thumbnail}."""
+    org = bq("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+    chans = bq(f"query {{ channels(input: {{organizationId: {gq(org)}}}) {{ id service name }} }}")["channels"]
+    ch = next((c for c in chans if c["service"].lower() == "youtube"), None)
+    if not ch:
+        raise RuntimeError(f"buffer: no YouTube channel connected (channels: {[c['service'] for c in chans]})")
+    body = json.dumps({"url": job["video_url"], "metadata": {"name": os.path.basename(job["video_url"]), "organizationId": org}}).encode()
+    req = urllib.request.Request("https://uploads.buffer.com/uploads/url", body, method="POST",
+                                 headers={"Authorization": "Bearer " + os.environ["BUFFER_API_KEY"].strip(),
+                                          "Content-Type": "application/json", "Prefer": "wait=55"})
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            asset = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"buffer upload HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+    aid, wait = asset["id"], 5
+    for _ in range(15):
+        if asset.get("status") == "ready":
+            break
+        if asset.get("status") == "failed":
+            raise RuntimeError("buffer: asset processing failed")
+        time.sleep(wait); wait = min(wait*2, 60)
+        e = bq(f"query {{ assets(input: {{organizationId: {gq(org)}, ids: [{gq(aid)}]}}) {{ edges {{ node {{ id status type }} }} }} }}")
+        asset = e["assets"]["edges"][0]["node"]
+    else:
+        raise RuntimeError("buffer: asset still processing after waiting")
+    due = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    title = job["title"][:100]
+    m = (f"mutation {{ createPost(input: {{ text: {gq(job.get('description', title)[:4900])}, channelId: {gq(ch['id'])}, "
+         f"schedulingType: automatic, mode: customScheduled, dueAt: {gq(due)}, "
+         f"assets: [{{ video: {{ id: {gq(aid)} }} }}], "
+         f"metadata: {{ youtube: {{ title: {gq(title)}, categoryId: {gq(str(job.get('category_id', '27')))}, privacy: public, "
+         f"madeForKids: false, notifySubscribers: true }} }} }}) "
+         f"{{ ... on PostActionSuccess {{ post {{ id }} }} ... on MutationError {{ message }} }} }}")
+    r = bq(m)["createPost"]
+    if r.get("message"):
+        raise RuntimeError("buffer createPost: " + r["message"])
+    # find the published video on our channel (needs the free YT_* secrets)
+    if yt is None:
+        return {"video_id": None, "buffer_post": r["post"]["id"], "privacy": "unknown (YT secrets missing)"}
+    for _ in range(40):                       # up to ~13 min
+        time.sleep(20)
+        pl = yt.get("playlistItems", {"part": "snippet", "playlistId": UPLOADS, "maxResults": 5})
+        hit = next((i for i in pl.get("items", []) if i["snippet"]["title"].strip() == title.strip()), None)
+        if hit:
+            vid = hit["snippet"]["resourceId"]["videoId"]
+            st = yt.get("videos", {"part": "status", "id": vid})["items"][0]["status"]
+            thumb = "skipped"
+            if job.get("thumb_url"):
+                try:
+                    thumb = yt_thumb(yt, vid, job["thumb_url"])
+                except Exception as e:
+                    thumb = f"error: {str(e)[:120]}"
+            return {"video_id": vid, "privacy": st.get("privacyStatus"), "thumbnail": thumb, "buffer_post": r["post"]["id"]}
+    raise RuntimeError(f"buffer post {r['post']['id']} created, but the video didn't appear on the channel within 13 min")
+
+
 def remove_media(files):
     import subprocess
     for f in files or []:
@@ -212,7 +302,12 @@ def run_queue(yt):
             if op not in ("upload", "ig_reel") and yt is None:
                 keep.append(job); n -= 1; continue
             if op == "upload":
-                out = pipedream_upload(job)
+                if os.environ.get("BUFFER_API_KEY", "").strip():
+                    out = buffer_upload(job, yt); res["via"] = "buffer"
+                else:
+                    out = pipedream_upload(job); res["via"] = "pipedream"
+                if not out.get("video_id"):
+                    raise RuntimeError("upload: " + json.dumps(out)[:300])
                 vid = out["video_id"]
                 res["result"] = vid
                 res["privacy"] = out.get("privacy")

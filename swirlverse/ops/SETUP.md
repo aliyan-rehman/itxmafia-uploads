@@ -69,3 +69,12 @@ Uses Meta's own publishing API from the GitHub worker, with no Zapier or Pipedre
    - `IG_USER_ID`: the instagram_business_account id
    - `FB_PAGE_ID`: the Page id
 7. Tell Claude "Instagram done". Claude posts one existing Short as a test Reel on both.
+
+## Part D: Buffer for the 7:30 AM and 10:30 PM Shorts (free, replaces Pipedream)
+Pipedream started answering 503 on 2026-12-04. Buffer's free plan can publish YouTube Shorts and includes an API key.
+1. Sign up at https://buffer.com (free plan) with your Google account.
+2. Go to **Channels → Connect a channel → YouTube** and pick the **Swirlverse** channel. Log in to the Google account that owns it in another tab first.
+3. Go to **Settings → API** (https://publish.buffer.com/settings/api), click **Create API key**, and copy it.
+4. In GitHub (Settings → Secrets → Actions), add `BUFFER_API_KEY`.
+5. Tell Claude "Buffer done". Claude posts the waiting Short as a live test.
+The worker then uses Buffer automatically: it uploads the Short, finds it on the channel, sets the custom thumbnail with your own Google access, and does the playlist, first comment and Reels as before.

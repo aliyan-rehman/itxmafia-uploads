@@ -204,7 +204,7 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 2. Append one job to `swirlverse/ops/queue.json`:
    `{"op":"upload","video_url":<raw mp4>,"thumb_url":<raw png>,"title","description","tags":[...],"category_id":"27","playlist_id":"PLLQeg9yAzaS8","first_comment":"<first comment>","ig_caption":"<Instagram caption>","files":["swirlverse_<id>.mp4","swirlverse_<id>_thumb.png"]}`
 3. Commit and push. The push starts the worker, which uploads through Pipedream, posts the Reel to Instagram, deletes the media and queues the playlist, status and comment jobs.
-4. Poll `git pull` every 60 s for up to 15 min until `ops/done.json` has this upload job.
+4. Poll `git pull` every 60 s for **up to 30 min** until `ops/done.json` has this upload job. Since 2026-12-06 the worker uses **Buffer** (free plan, verified YouTube app) when the BUFFER_API_KEY secret exists, otherwise Pipedream. The result's `via` says which; Buffer takes about 10–15 min.
    - On a `result` (video id): record it.
    - If `privacy` is not "public", notify "⚠️ uploaded but YouTube locked it private".
    - On an `error`, or no answer after 15 min: move the media into `swirlverse/ready/` (so a later run can use it), remove the media from the root, and notify "⚠️ … skipped: <error>". Never fall back to Zapier for SHORT-B.
