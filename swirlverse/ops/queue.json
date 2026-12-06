@@ -1,3 +1,28 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "E_sINTyxx3E",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "E_sINTyxx3E"
+  },
+  {
+   "op": "comment",
+   "video_id": "E_sINTyxx3E",
+   "text": "😴 Sloths only sleep about 10 hours in the wild, but koalas snooze up to 22 hours a day and wild elephants get just 2! Which life would you pick? 🅰️ KOALA 🅱️ ELEPHANT 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep40_sleep_ladder.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep40_sleep_ladder_thumb.png",
+   "caption": "Which animal sleeps the MOST? 😴\nWild elephants sleep only about 2 hours a day, and the 'lazy' sloth only about 10!\nKoala life or elephant life? 🅰️ KOALA 🅱️ ELEPHANT 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #animals #sleep",
+   "files": [
+    "swirlverse_ep40_sleep_ladder.mp4",
+    "swirlverse_ep40_sleep_ladder_thumb.png"
+   ]
+  }
+ ]
 }

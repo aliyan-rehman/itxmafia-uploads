@@ -536,29 +536,22 @@
    "style": "toon v2, K.punch frame 0, loop=True",
    "thumb": "FALL THROUGH THE EARTH?! + 38 MIN! burst",
    "experiment": "first FORMATS.md §4d 'YOU EXTREME' Short (title 'What Happens If YOU...', frame 0 = Kiko mid-fall in a cut-away Earth), physics-built loop ending; uploaded SHORT-A 02:30 PKT slot via Zapier after 2 Pipedream 503s"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep40_sleep_ladder",
+   "date": "2026-12-07",
    "kind": "short",
-   "made": "2026-12-06",
-   "for_slot": "SHORT-C 07:30 PKT 12-06 + SHORT-B 22:30 PKT 12-06 (Pipedream 503 both)",
+   "video_id": "E_sINTyxx3E",
    "title": "Which Animal Sleeps the MOST? 🌀 #Swirlverse",
-   "episode": "swirlverse/episodes/ep40_sleep_ladder.py",
-   "files": [
-    "swirlverse/ready/swirlverse_ep40_sleep_ladder.mp4",
-    "swirlverse/ready/swirlverse_ep40_sleep_ladder_thumb.png",
-    "swirlverse/ready/ep40_sleep_ladder_meta.json"
-   ],
-   "qa": "passed 2026-12-06 (25.9 s, -14.2 LUFS, TP -2.7 dBFS, loop=True), decode OK, cuts + first/last frame + thumb checked; re-QA passed 2026-12-06 SHORT-B (decode OK, contact sheet checked)",
-   "category_id": "27",
-   "first_comment": "😴 Sloths only sleep about 10 hours in the wild, but koalas snooze up to 22 hours a day and wild elephants get just 2! Which life would you pick? 🅰️ KOALA 🅱️ ELEPHANT 👇",
-   "ig_caption": "Which animal sleeps the MOST? 😴\nWild elephants sleep only about 2 hours a day, and the 'lazy' sloth only about 10!\nKoala life or elephant life? 🅰️ KOALA 🅱️ ELEPHANT 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #animals #sleep",
    "topic": "which animal sleeps the most / animal sleep ladder (wild elephants ~2 h Gravett 2017; you ~8; wild sloths ~9.6 h vs ~16 captive Rattenborg 2008; little brown bat ~19.9 h; koala 18-22 h)",
-   "experiment": "first §4d LADDER Short: whole ladder hidden at frame 0, one rung revealed every ~3 s, biggest last; 25.9 s; animals / sleep family"
+   "category": "27",
+   "style": "toon v2, K.punch frame 0, §4d LADDER, loop=True",
+   "thumb": "SLEEPS 22 HOURS?! + sleeping koala + NOT SLOTH! burst + 5-bar ladder",
+   "experiment": "first §4d LADDER Short: whole ladder hidden at frame 0, one rung revealed every ~3 s, biggest last; 25.9 s; animals / sleep family; made 12-06 for SHORT-C/B (Pipedream 503 x2), uploaded SHORT-A 02:30 PKT slot (live ~01:50 PKT) via Zapier",
+   "slot": "SHORT-A",
+   "format": "LADDER"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -569,7 +562,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 9,
+  "calls": 10,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
