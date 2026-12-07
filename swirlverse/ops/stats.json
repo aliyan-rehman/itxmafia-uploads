@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-07T01:56:35Z",
+ "updated": "2026-12-07T12:05:39Z",
  "channel": {
-  "viewCount": 36574,
+  "viewCount": 36583,
   "subscriberCount": 39,
-  "videoCount": 49
+  "videoCount": 50
  },
  "recent": [
+  {
+   "id": "1B-9G4LP6P4",
+   "title": "What If Earth Spun BACKWARDS? (Explained) 🌀",
+   "published": "2026-12-07T12:05:27Z",
+   "duration": "PT5M38S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "E_sINTyxx3E",
    "title": "Which Animal Sleeps the MOST? 🌀 #Swirlverse",
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 872,
+   "viewCount": 894,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-05T20:50:16Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1027,
+   "viewCount": 1029,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-05T12:10:50Z",
    "duration": "PT6M41S",
    "privacy": "public",
-   "viewCount": 8,
+   "viewCount": 10,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,8 +60,8 @@
    "published": "2026-12-04T20:53:13Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1107,
-   "likeCount": 13,
+   "viewCount": 1114,
+   "likeCount": 14,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -72,7 +84,7 @@
    "published": "2026-12-04T01:50:00Z",
    "duration": "PT38S",
    "privacy": "public",
-   "viewCount": 1086,
+   "viewCount": 1102,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-03T10:54:57Z",
    "duration": "PT46S",
    "privacy": "public",
-   "viewCount": 1052,
+   "viewCount": 1053,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +132,7 @@
    "published": "2026-12-03T01:47:35Z",
    "duration": "PT45S",
    "privacy": "public",
-   "viewCount": 1030,
+   "viewCount": 1032,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-02T17:25:03Z",
    "duration": "PT48S",
    "privacy": "public",
-   "viewCount": 1027,
+   "viewCount": 1028,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-12-01T12:05:19Z",
    "duration": "PT5M44S",
    "privacy": "public",
-   "viewCount": 4,
+   "viewCount": 5,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-01T01:51:14Z",
    "duration": "PT41S",
    "privacy": "public",
-   "viewCount": 1014,
+   "viewCount": 1015,
    "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
-  },
-  {
-   "id": "lDkFzonuqcQ",
-   "title": "Hot vs Cold Water: Which FREEZES First? 🌀 #Swirlverse",
-   "published": "2026-11-28T10:56:32Z",
-   "duration": "PT46S",
-   "privacy": "public",
-   "viewCount": 1042,
-   "likeCount": 19,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -423,7 +423,7 @@
    "views": 1089,
    "estimatedMinutesWatched": 309,
    "averageViewDuration": 24,
-   "averageViewPercentage": 55.94,
+   "averageViewPercentage": 56.10000000000001,
    "likes": 22,
    "comments": 1,
    "shares": 0,
@@ -456,7 +456,7 @@
    "views": 1080,
    "estimatedMinutesWatched": 289,
    "averageViewDuration": 22,
-   "averageViewPercentage": 60.36,
+   "averageViewPercentage": 60.370000000000005,
    "likes": 15,
    "comments": 1,
    "shares": 0,
@@ -489,7 +489,7 @@
    "views": 1049,
    "estimatedMinutesWatched": 275,
    "averageViewDuration": 24,
-   "averageViewPercentage": 54.1,
+   "averageViewPercentage": 54.059999999999995,
    "likes": 14,
    "comments": 1,
    "shares": 0,
@@ -602,7 +602,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1162,
+   "views": 1168,
    "estimatedMinutesWatched": 300
   },
   {
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 108,
-   "estimatedMinutesWatched": 22
+   "views": 107,
+   "estimatedMinutesWatched": 21
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 33896,
-   "estimatedMinutesWatched": 9453
+   "views": 33871,
+   "estimatedMinutesWatched": 9451
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
