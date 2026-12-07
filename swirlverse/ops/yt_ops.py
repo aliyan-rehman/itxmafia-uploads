@@ -167,6 +167,11 @@ def fb_post(video_url, description):
 
 
 def social_post(video_url, caption, cover_url=None):
+    if os.environ.get("BUFFER_API_KEY", "").strip() and not os.environ.get("IG_TOKEN", "").strip():
+        try:
+            return buffer_social(caption, video_url=video_url)
+        except Exception as e:
+            return {"buffer": {"error": str(e)[:300]}}
     out = {}
     for name, fn in (("instagram", lambda: ig_post(video_url, caption, cover_url)),
                      ("facebook", lambda: fb_post(video_url, caption))):
@@ -209,14 +214,11 @@ def yt_thumb(yt, vid, url):
     return "ok"
 
 
-def buffer_upload(job, yt):
-    """Shorts via Buffer (its YouTube app is verified, so uploads go public). Returns {video_id, privacy, thumbnail}."""
+def buffer_asset(video_url):
+    """upload a public video URL to Buffer; returns (org, asset_id, channels)"""
     org = bq("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
     chans = bq(f"query {{ channels(input: {{organizationId: {gq(org)}}}) {{ id service name }} }}")["channels"]
-    ch = next((c for c in chans if c["service"].lower() == "youtube"), None)
-    if not ch:
-        raise RuntimeError(f"buffer: no YouTube channel connected (channels: {[c['service'] for c in chans]})")
-    body = json.dumps({"url": job["video_url"], "metadata": {"name": os.path.basename(job["video_url"]), "organizationId": org}}).encode()
+    body = json.dumps({"url": video_url, "metadata": {"name": os.path.basename(video_url), "organizationId": org}}).encode()
     req = urllib.request.Request("https://uploads.buffer.com/uploads/url", body, method="POST",
                                  headers={"Authorization": "Bearer " + os.environ["BUFFER_API_KEY"].strip(),
                                           "Content-Type": "application/json", "Prefer": "wait=55"})
@@ -236,6 +238,45 @@ def buffer_upload(job, yt):
         asset = e["assets"]["edges"][0]["node"]
     else:
         raise RuntimeError("buffer: asset still processing after waiting")
+    return org, aid, chans
+
+
+def buffer_post(ch_id, aid, text, meta, minutes=2):
+    due = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=minutes)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    m = (f"mutation {{ createPost(input: {{ text: {gq(text[:2150])}, channelId: {gq(ch_id)}, "
+         f"schedulingType: automatic, mode: customScheduled, dueAt: {gq(due)}, "
+         f"assets: [{{ video: {{ id: {gq(aid)} }} }}], metadata: {{ {meta} }} }}) "
+         f"{{ ... on PostActionSuccess {{ post {{ id }} }} ... on MutationError {{ message }} }} }}")
+    r = bq(m)["createPost"]
+    if r.get("message"):
+        raise RuntimeError("buffer createPost: " + r["message"])
+    return r["post"]["id"]
+
+
+def buffer_social(caption, aid=None, chans=None, video_url=None):
+    """Instagram + Facebook Reels through the same free Buffer account (if those channels are connected)."""
+    if aid is None:
+        _, aid, chans = buffer_asset(video_url)
+    out = {}
+    for c in chans:
+        svc = c["service"].lower()
+        meta = {"instagram": "instagram: { type: reel, shouldShareToFeed: true }",
+                "facebook": "facebook: { type: reel }"}.get(svc)
+        if not meta:
+            continue
+        try:
+            out[svc] = {"buffer_post": buffer_post(c["id"], aid, caption, meta)}
+        except Exception as e:
+            out[svc] = {"error": str(e)[:300]}
+    return out or {"skipped": "no Instagram/Facebook channel connected in Buffer"}
+
+
+def buffer_upload(job, yt):
+    """Shorts via Buffer (its YouTube app is verified, so uploads go public). Returns {video_id, privacy, thumbnail}."""
+    org, aid, chans = buffer_asset(job["video_url"])
+    ch = next((c for c in chans if c["service"].lower() == "youtube"), None)
+    if not ch:
+        raise RuntimeError(f"buffer: no YouTube channel connected (channels: {[c['service'] for c in chans]})")
     due = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     title = job["title"][:100]
     m = (f"mutation {{ createPost(input: {{ text: {gq(job.get('description', title)[:4900])}, channelId: {gq(ch['id'])}, "
@@ -247,9 +288,11 @@ def buffer_upload(job, yt):
     r = bq(m)["createPost"]
     if r.get("message"):
         raise RuntimeError("buffer createPost: " + r["message"])
+    # only after YouTube is accepted: the same video as Instagram/Facebook Reels
+    social = buffer_social(job["ig_caption"], aid, chans) if job.get("ig_caption") else None
     # find the published video on our channel (needs the free YT_* secrets)
     if yt is None:
-        return {"video_id": None, "buffer_post": r["post"]["id"], "privacy": "unknown (YT secrets missing)"}
+        return {"video_id": None, "buffer_post": r["post"]["id"], "privacy": "unknown (YT secrets missing)", "social": social}
     for _ in range(40):                       # up to ~13 min
         time.sleep(20)
         pl = yt.get("playlistItems", {"part": "snippet", "playlistId": UPLOADS, "maxResults": 5})
@@ -263,7 +306,7 @@ def buffer_upload(job, yt):
                     thumb = yt_thumb(yt, vid, job["thumb_url"])
                 except Exception as e:
                     thumb = f"error: {str(e)[:120]}"
-            return {"video_id": vid, "privacy": st.get("privacyStatus"), "thumbnail": thumb, "buffer_post": r["post"]["id"]}
+            return {"video_id": vid, "privacy": st.get("privacyStatus"), "thumbnail": thumb, "buffer_post": r["post"]["id"], "social": social}
     raise RuntimeError(f"buffer post {r['post']['id']} created, but the video didn't appear on the channel within 13 min")
 
 
@@ -312,7 +355,9 @@ def run_queue(yt):
                 res["result"] = vid
                 res["privacy"] = out.get("privacy")
                 res["thumbnail"] = out.get("thumbnail")
-                if job.get("ig_caption"):           # cross-post the same Short as a Reel
+                if out.get("social") is not None:
+                    res["social"] = out["social"]
+                elif job.get("ig_caption"):           # cross-post the same Short as a Reel
                     res["social"] = social_post(job["video_url"], job["ig_caption"], job.get("thumb_url"))
                 remove_media(job.get("files"))
                 # follow-ups (run when the YouTube secrets exist)

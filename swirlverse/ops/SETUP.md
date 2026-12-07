@@ -76,5 +76,6 @@ Pipedream started answering 503 on 2026-12-04. Buffer's free plan can publish Yo
 2. Go to **Channels → Connect a channel → YouTube** and pick the **Swirlverse** channel. Log in to the Google account that owns it in another tab first.
 3. Go to **Settings → API** (https://publish.buffer.com/settings/api), click **Create API key**, and copy it.
 4. In GitHub (Settings → Secrets → Actions), add `BUFFER_API_KEY`.
-5. Tell Claude "Buffer done". Claude posts the waiting Short as a live test.
+5. **Instagram and Facebook (optional, same free account; the free plan allows 3 channels):** Channels → Connect → **Instagram → Professional account via Instagram login** (@swirl.verse), and → **Facebook Page** (Swirlverse). Every Short then also goes out as a Reel on both. Meta API Part C is not needed.
+6. Tell Claude "Buffer done". Claude posts the waiting Short as a live test.
 The worker then uses Buffer automatically: it uploads the Short, finds it on the channel, sets the custom thumbnail with your own Google access, and does the playlist, first comment and Reels as before.
