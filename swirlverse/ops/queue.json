@@ -1,3 +1,18 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "1B-9G4LP6P4",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "1B-9G4LP6P4"
+  },
+  {
+   "op": "comment",
+   "video_id": "1B-9G4LP6P4",
+   "text": "🌍 In a 2018 supercomputer test, flipping Earth's spin turned the Sahara GREEN, but made southern Brazil and Argentina the biggest deserts on Earth! Which would you pick? 🅰️ BACKWARDS EARTH 🅱️ OUR EARTH 👇"
+  }
+ ]
 }
