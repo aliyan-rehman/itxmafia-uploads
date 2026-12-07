@@ -1831,6 +1831,29 @@
      "buffer_post": "6b16e3c9ab7aa782acb0a21e"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "APmIO08SI-Q",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "fd9e70add41842b77af836015e0ee8ce5482927f",
+   "ran": "2026-12-07T16:53:58Z",
+   "result": "UExMUWVnOXlBemFTOC42MTI4Njc2QjM1RjU1MjlG"
+  },
+  {
+   "op": "set_status",
+   "video_id": "APmIO08SI-Q",
+   "key": "816a3c2401c56a3c22b7b34e12131077344ff62c",
+   "ran": "2026-12-07T16:54:00Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "APmIO08SI-Q",
+   "text": "❄️ In a 2026 test, scientists stuck 84 pig tongues to a frozen lamppost, and pulling tore them in 54% of the tests! Never pull: warm water frees it. Have you ever been stuck? 🅰️ YES, ONCE 🅱️ NEVER 👇",
+   "key": "51aaa0b89ba6733545e9abe6ecc22205186eaeb9",
+   "ran": "2026-12-07T16:54:02Z",
+   "result": "Ugz8kgzRwxgs4XExMOx4AaABAg"
   }
  ]
 }

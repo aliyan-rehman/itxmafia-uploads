@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:56:36Z",
+ "updated": "2026-12-07T16:54:04Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -66,10 +66,6 @@
    "views": 4
   },
   {
-   "insightTrafficSourceDetail": "family tub",
-   "views": 4
-  },
-  {
    "insightTrafficSourceDetail": "mpemba effect",
    "views": 4
   },
@@ -99,6 +95,10 @@
   },
   {
    "insightTrafficSourceDetail": "dead sea",
+   "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "elf on the shelf",
    "views": 3
   }
  ],
@@ -295,22 +295,22 @@
   },
   {
    "deviceType": "TV",
-   "views": 5623
+   "views": 5619
   },
   {
    "deviceType": "MOBILE",
-   "views": 22143
+   "views": 22131
   },
   {
    "deviceType": "TABLET",
-   "views": 6857
+   "views": 6853
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 35322,
-   "averageViewPercentage": 62.95
+   "views": 35302,
+   "averageViewPercentage": 62.96000000000001
   },
   {
    "subscribedStatus": "SUBSCRIBED",
@@ -319,12 +319,57 @@
   }
  ],
  "retention": {
+  "7GiVKkWLQlk": {
+   "title": "Why Do KOALAS Have Fingerprints Like Ours? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.15
+    ],
+    [
+     0.11,
+     1.1
+    ],
+    [
+     0.21,
+     0.83
+    ],
+    [
+     0.31,
+     0.66
+    ],
+    [
+     0.41,
+     0.55
+    ],
+    [
+     0.51,
+     0.49
+    ],
+    [
+     0.61,
+     0.44
+    ],
+    [
+     0.71,
+     0.37
+    ],
+    [
+     0.81,
+     0.32
+    ],
+    [
+     0.91,
+     0.2
+    ]
+   ]
+  },
   "wTO8s5SK_K4": {
    "title": "Are No Two Snowflakes REALLY Alike? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.09
+     1.1
     ],
     [
      0.11,
@@ -385,15 +430,15 @@
     ],
     [
      0.41,
-     0.63
+     0.64
     ],
     [
      0.51,
-     0.51
+     0.52
     ],
     [
      0.61,
-     0.4
+     0.41
     ],
     [
      0.71,
@@ -586,51 +631,6 @@
     [
      0.91,
      0.28
-    ]
-   ]
-  },
-  "abvvVdilsEs": {
-   "title": "Why Do Reindeer Eyes Turn BLUE in Winter? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.79
-    ],
-    [
-     0.11,
-     1.72
-    ],
-    [
-     0.21,
-     1.24
-    ],
-    [
-     0.31,
-     1.08
-    ],
-    [
-     0.41,
-     1.0
-    ],
-    [
-     0.51,
-     0.95
-    ],
-    [
-     0.61,
-     0.91
-    ],
-    [
-     0.71,
-     0.89
-    ],
-    [
-     0.81,
-     0.89
-    ],
-    [
-     0.91,
-     0.84
     ]
    ]
   }
