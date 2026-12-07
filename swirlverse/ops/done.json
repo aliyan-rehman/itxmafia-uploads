@@ -1854,6 +1854,49 @@
    "key": "51aaa0b89ba6733545e9abe6ecc22205186eaeb9",
    "ran": "2026-12-07T16:54:02Z",
    "result": "Ugz8kgzRwxgs4XExMOx4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "MF1spkRjfKM",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "3d7d02da05aff98930d48398f175c117796d0dec",
+   "ran": "2026-12-07T20:58:43Z",
+   "result": "UExMUWVnOXlBemFTOC45RjNFMDhGQ0Q2RkFCQTc1"
+  },
+  {
+   "op": "set_status",
+   "video_id": "MF1spkRjfKM",
+   "key": "41d40f915886af5e25ab22df49a804bd1b9272ab",
+   "ran": "2026-12-07T20:58:44Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "MF1spkRjfKM",
+   "text": "🪐 NASA's Galileo probe dove into Jupiter in 1995 at 106,000 mph and sent data for 58 minutes before the heat and pressure beat it. And there's no ground at all! Would you jump in? 🅰️ JUMP IN! 🅱️ NO WAY! 👇",
+   "key": "d485cc9b60e662ccad6f37f0bebfd8e1d72a1b9e",
+   "ran": "2026-12-07T20:58:46Z",
+   "result": "Ugxcrg8pL_0L2mD6k1J4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep42_fall_into_jupiter.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep42_fall_into_jupiter_thumb.png",
+   "caption": "What happens if YOU fall into Jupiter? 🪐\nNASA's probe hit its clouds at 106,000 mph and lasted only 58 minutes. There's no ground at all!\nWould you jump in? 🅰️ JUMP IN! 🅱️ NO WAY! 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #jupiter #space",
+   "files": [
+    "swirlverse_ep42_fall_into_jupiter.mp4",
+    "swirlverse_ep42_fall_into_jupiter_thumb.png"
+   ],
+   "key": "b97cf6b1fb127e1bf0f51a7c5a6109d30a0f4541",
+   "ran": "2026-12-07T20:58:48Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b171e0a509b37cfc281c7a8"
+    },
+    "instagram": {
+     "buffer_post": "6b171e0abbabb1bf77b4096b"
+    }
+   }
   }
  ]
 }
