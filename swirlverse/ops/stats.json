@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:28:18Z",
+ "updated": "2026-12-07T01:42:36Z",
  "channel": {
   "viewCount": 36574,
   "subscriberCount": 39,
@@ -12,8 +12,8 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 648,
-   "likeCount": 14,
+   "viewCount": 872,
+   "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -36,7 +36,7 @@
    "published": "2026-12-05T12:10:50Z",
    "duration": "PT6M41S",
    "privacy": "public",
-   "viewCount": 7,
+   "viewCount": 8,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -376,8 +376,8 @@
   },
   {
    "video": "EBpZrBB77LA",
-   "views": 1147,
-   "estimatedMinutesWatched": 287,
+   "views": 1146,
+   "estimatedMinutesWatched": 288,
    "averageViewDuration": 21,
    "averageViewPercentage": 54.89000000000001,
    "likes": 12,
@@ -530,8 +530,8 @@
   },
   {
    "video": "27XK5N0spDo",
-   "views": 1037,
-   "estimatedMinutesWatched": 236,
+   "views": 1029,
+   "estimatedMinutesWatched": 235,
    "averageViewDuration": 20,
    "averageViewPercentage": 45.95,
    "likes": 10,
@@ -541,7 +541,7 @@
   },
   {
    "video": "4AJteuM-dWw",
-   "views": 1027,
+   "views": 1024,
    "estimatedMinutesWatched": 313,
    "averageViewDuration": 27,
    "averageViewPercentage": 56.940000000000005,

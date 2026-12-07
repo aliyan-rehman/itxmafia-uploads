@@ -1,13 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "upload",
-   "video_url": "https://invalid.invalid/probe.mp4",
-   "title": "PROBE - not a real upload",
-   "description": "probe",
-   "tags": [],
-   "category_id": "27",
-   "probe": "2026-12-07T06:45"
-  }
- ]
+ "jobs": []
 }

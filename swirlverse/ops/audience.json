@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-06T01:49:36Z",
+ "updated": "2026-12-07T01:42:36Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
    "views": 43
+  },
+  {
+   "insightTrafficSourceDetail": "koala",
+   "views": 18
   },
   {
    "insightTrafficSourceDetail": "planets",
@@ -23,10 +27,18 @@
   },
   {
    "insightTrafficSourceDetail": "shorts",
+   "views": 8
+  },
+  {
+   "insightTrafficSourceDetail": "snowflake",
    "views": 7
   },
   {
    "insightTrafficSourceDetail": "choicer voice",
+   "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "snowflakes",
    "views": 6
   },
   {
@@ -58,15 +70,7 @@
    "views": 4
   },
   {
-   "insightTrafficSourceDetail": "may moon may moon",
-   "views": 4
-  },
-  {
    "insightTrafficSourceDetail": "mpemba effect",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "snowflakes",
    "views": 4
   },
   {
@@ -95,10 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "dead sea",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "elf on the shelf",
    "views": 3
   }
  ],
@@ -173,47 +173,47 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 17.6
+   "viewerPercentage": 18.2
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.5
+   "viewerPercentage": 2.4
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 7
+   "viewerPercentage": 6.9
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 10.1
+   "viewerPercentage": 9.9
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
+   "viewerPercentage": 14.9
+  },
+  {
+   "ageGroup": "age35-44",
+   "gender": "female",
    "viewerPercentage": 15.1
   },
   {
    "ageGroup": "age35-44",
-   "gender": "female",
-   "viewerPercentage": 15.4
-  },
-  {
-   "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12.4
+   "viewerPercentage": 12.3
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.2
+   "viewerPercentage": 5.4
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 5.7
   },
   {
    "ageGroup": "age55-64",
@@ -223,29 +223,29 @@
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.8
+   "viewerPercentage": 0.7
   },
   {
    "ageGroup": "age65-",
    "gender": "female",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age65-",
    "gender": "male",
-   "viewerPercentage": 0.4
+   "viewerPercentage": 0.5
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 18902,
-   "averageViewPercentage": 68.49
+   "views": 20819,
+   "averageViewPercentage": 68.06
   },
   {
    "country": "PH",
-   "views": 1925,
-   "averageViewPercentage": 47.05
+   "views": 2014,
+   "averageViewPercentage": 46.8
   },
   {
    "country": "GB",
@@ -253,14 +253,14 @@
    "averageViewPercentage": 50.42
   },
   {
+   "country": "ID",
+   "views": 748,
+   "averageViewPercentage": 55.38000000000001
+  },
+  {
    "country": "IN",
    "views": 736,
    "averageViewPercentage": 48.38
-  },
-  {
-   "country": "ID",
-   "views": 664,
-   "averageViewPercentage": 55.720000000000006
   },
   {
    "country": "PK",
@@ -291,40 +291,40 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 739
+   "views": 808
   },
   {
    "deviceType": "TV",
-   "views": 5368
+   "views": 5623
   },
   {
    "deviceType": "MOBILE",
-   "views": 20558
+   "views": 22143
   },
   {
    "deviceType": "TABLET",
-   "views": 6399
+   "views": 6857
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 32954,
-   "averageViewPercentage": 63.190000000000005
+   "views": 35322,
+   "averageViewPercentage": 62.95
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 168,
-   "averageViewPercentage": 53.5
+   "views": 170,
+   "averageViewPercentage": 54.22
   }
  ],
  "retention": {
-  "27XK5N0spDo": {
-   "title": "Do You REALLY Lose Most Heat Through Your HEAD? 🌀 #Swirlverse",
+  "r3rMXxaNsUo": {
+   "title": "Do Mosquitoes PEE on You While They Bite? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.12
+     1.1
     ],
     [
      0.11,
@@ -332,11 +332,101 @@
     ],
     [
      0.21,
-     0.66
+     0.82
     ],
     [
      0.31,
-     0.47
+     0.7
+    ],
+    [
+     0.41,
+     0.63
+    ],
+    [
+     0.51,
+     0.51
+    ],
+    [
+     0.61,
+     0.4
+    ],
+    [
+     0.71,
+     0.34
+    ],
+    [
+     0.81,
+     0.31
+    ],
+    [
+     0.91,
+     0.25
+    ]
+   ]
+  },
+  "IBpTrDm7T_U": {
+   "title": "How Much Would You WEIGH on Every Planet? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.12
+    ],
+    [
+     0.11,
+     0.99
+    ],
+    [
+     0.21,
+     0.78
+    ],
+    [
+     0.31,
+     0.59
+    ],
+    [
+     0.41,
+     0.5
+    ],
+    [
+     0.51,
+     0.48
+    ],
+    [
+     0.61,
+     0.45
+    ],
+    [
+     0.71,
+     0.41
+    ],
+    [
+     0.81,
+     0.37
+    ],
+    [
+     0.91,
+     0.34
+    ]
+   ]
+  },
+  "27XK5N0spDo": {
+   "title": "Do You REALLY Lose Most Heat Through Your HEAD? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.11
+    ],
+    [
+     0.11,
+     1.03
+    ],
+    [
+     0.21,
+     0.68
+    ],
+    [
+     0.31,
+     0.48
     ],
     [
      0.41,
@@ -360,7 +450,7 @@
     ],
     [
      0.91,
-     0.2
+     0.19
     ]
    ]
   },
@@ -418,7 +508,7 @@
     ],
     [
      0.11,
-     1.06
+     1.05
     ],
     [
      0.21,
@@ -426,7 +516,7 @@
     ],
     [
      0.31,
-     0.64
+     0.65
     ],
     [
      0.41,
@@ -459,7 +549,7 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.8
+     1.79
     ],
     [
      0.11,
@@ -467,7 +557,7 @@
     ],
     [
      0.21,
-     1.25
+     1.24
     ],
     [
      0.31,
@@ -475,7 +565,7 @@
     ],
     [
      0.41,
-     1.01
+     1.0
     ],
     [
      0.51,
@@ -483,11 +573,11 @@
     ],
     [
      0.61,
-     0.92
+     0.91
     ],
     [
      0.71,
-     0.9
+     0.89
     ],
     [
      0.81,
@@ -495,7 +585,7 @@
     ],
     [
      0.91,
-     0.85
+     0.84
     ]
    ]
   },
@@ -512,7 +602,7 @@
     ],
     [
      0.21,
-     0.62
+     0.61
     ],
     [
      0.31,
@@ -541,96 +631,6 @@
     [
      0.91,
      0.12
-    ]
-   ]
-  },
-  "n6NSG8pfm4I": {
-   "title": "Does Cracking Your Knuckles Cause ARTHRITIS? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.12
-    ],
-    [
-     0.11,
-     0.95
-    ],
-    [
-     0.21,
-     0.8
-    ],
-    [
-     0.31,
-     0.73
-    ],
-    [
-     0.41,
-     0.66
-    ],
-    [
-     0.51,
-     0.57
-    ],
-    [
-     0.61,
-     0.49
-    ],
-    [
-     0.71,
-     0.39
-    ],
-    [
-     0.81,
-     0.32
-    ],
-    [
-     0.91,
-     0.24
-    ]
-   ]
-  },
-  "BaGaZz9fcNw": {
-   "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.41
-    ],
-    [
-     0.11,
-     1.35
-    ],
-    [
-     0.21,
-     1.18
-    ],
-    [
-     0.31,
-     0.95
-    ],
-    [
-     0.41,
-     0.88
-    ],
-    [
-     0.51,
-     0.86
-    ],
-    [
-     0.61,
-     0.83
-    ],
-    [
-     0.71,
-     0.78
-    ],
-    [
-     0.81,
-     0.76
-    ],
-    [
-     0.91,
-     0.7
     ]
    ]
   }
