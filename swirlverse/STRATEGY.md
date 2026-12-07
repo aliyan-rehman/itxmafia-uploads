@@ -271,3 +271,8 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 ## Data check 2026-12-07 (LONG run, stats.json 01:56Z)
 - Channel: latest Shorts sit at the ~1k wall (Sleep ladder 872 + 10 likes at ~15 h; Fall through Earth 1,027; Bananas 1,107; Koalas 1,108). Longs still get almost no reach (Weather on other planets 8 views at ~2 days, Weirdest planets 13, Universe ~4). Search terms: 'tickle' 43, 'koala' 18, 'planets' 13, 'venus' 13. Today's long tests the funnel idea (deep dive on a high-retention Short's topic + Related-video link). No unanswered comments (0 replies queued). Pipedream route still 503 (ep41 waits in ready/).
+
+## 2026-12-07: Buffer route LIVE
+- The Buffer free plan (key in the BUFFER_API_KEY secret) uploaded ep41 "Tongue STICK to a Frozen Pole" → APmIO08SI-Q: public, custom thumbnail set, and Instagram + Facebook Reels created from the same upload.
+- SHORT-B and SHORT-C now go through Buffer automatically (Pipedream has answered 503 since 12-04).
+- Watch the Buffer daily posting limit on the free plan. If a post is refused, the error lands in done.json.
