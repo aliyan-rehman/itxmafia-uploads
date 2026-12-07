@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:42:36Z",
+ "updated": "2026-12-07T01:56:36Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -319,6 +319,51 @@
   }
  ],
  "retention": {
+  "wTO8s5SK_K4": {
+   "title": "Are No Two Snowflakes REALLY Alike? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.09
+    ],
+    [
+     0.11,
+     1.05
+    ],
+    [
+     0.21,
+     0.79
+    ],
+    [
+     0.31,
+     0.67
+    ],
+    [
+     0.41,
+     0.63
+    ],
+    [
+     0.51,
+     0.59
+    ],
+    [
+     0.61,
+     0.54
+    ],
+    [
+     0.71,
+     0.5
+    ],
+    [
+     0.81,
+     0.48
+    ],
+    [
+     0.91,
+     0.3
+    ]
+   ]
+  },
   "r3rMXxaNsUo": {
    "title": "Do Mosquitoes PEE on You While They Bite? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -586,51 +631,6 @@
     [
      0.91,
      0.84
-    ]
-   ]
-  },
-  "-TBeuV31Ewg": {
-   "title": "Do We REALLY Only Use 10% of Our Brain? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.07
-    ],
-    [
-     0.11,
-     0.92
-    ],
-    [
-     0.21,
-     0.61
-    ],
-    [
-     0.31,
-     0.48
-    ],
-    [
-     0.41,
-     0.35
-    ],
-    [
-     0.51,
-     0.29
-    ],
-    [
-     0.61,
-     0.22
-    ],
-    [
-     0.71,
-     0.16
-    ],
-    [
-     0.81,
-     0.14
-    ],
-    [
-     0.91,
-     0.12
     ]
    ]
   }
