@@ -570,6 +570,17 @@
    "topic": "why does your tongue stick to a frozen pole (metal conducts heat ~400x; spit ice lock; NTNU 2026 pig tongues)",
    "route": "buffer (YouTube + Instagram + Facebook Reels)",
    "experiment": "first Buffer upload; hook: Kiko already stuck at frame 0"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "short",
+   "video_id": "MF1spkRjfKM",
+   "title": "What Happens If YOU Fall Into JUPITER? 🌀 #Swirlverse",
+   "topic": "what happens if you fall into jupiter / Jupiter depth ladder (Galileo probe 1995 entry ~106,000 mph, ~58 min of data, ~23 bar and ~152 C at last signal; no solid surface; hydrogen liquid ~1,000 mi / 1,600 km down; liquid metallic hydrogen at millions of bar; core ~20,000 C, 3x+ the Sun surface)",
+   "category": 28,
+   "style": "toon v2, K.punch frame 0 (hidden depth ladder), §4d LADDER + YOU combined, loop=True",
+   "thumb": "FALL INTO JUPITER?! + Kiko in magic-suit bubble above Jupiter + NO GROUND! sticker",
+   "experiment": "first Short combining §4d LADDER + YOU-EXTREME (hidden 5-rung depth ladder at frame 0, faller sinks rung by rung); space family after winter-physics tongue Short; 33 s; SHORT-A 02:30 PKT slot (live ~01:58 PKT) via Zapier"
   }
  ],
  "ready": [],
@@ -583,7 +594,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 11,
+  "calls": 12,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
