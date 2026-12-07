@@ -1,35 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep41_tongue_frozen_pole.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep41_tongue_frozen_pole_thumb.png",
-   "title": "Why Does Your Tongue STICK to a Frozen Pole? 🌀 #Swirlverse",
-   "description": "Why does your tongue stick to a frozen metal pole? Metal moves heat up to about 400 times better than your tongue, so it pulls the heat out faster than your blood can bring it back. The wet spit freezes into tiny bits of ice inside the bumps of your tongue and the metal, and that ice locks them together. Wood moves heat very slowly, so your spit stays wet and nothing sticks. ❄️\nNever pull! In a 2026 study in Norway, scientists stuck 84 pig tongues to a frozen lamppost, and pulling tore part of the tongue in 54% of the tests. Pour warm (not hot) water on the metal and the tongue, and get help if it won't come free.\nEver been stuck? Comment below 👇\n\nSources: Live Science (Cornell's Frank DiSalvo), Wonderopolis, Alberta Health Services MyHealth, NTNU / EurekAlert 2026 (Head & Face Medicine), Discover Magazine, University of Illinois Physics Van.\n\n#shorts #science #winter #physics #funfacts #whyfacts #swirlverse",
-   "tags": [
-    "tongue stuck to pole",
-    "why does your tongue stick to frozen metal",
-    "frozen pole",
-    "tongue stuck to metal",
-    "winter science",
-    "heat conduction",
-    "why facts",
-    "science facts",
-    "physics for kids",
-    "science shorts",
-    "christmas science",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "❄️ In a 2026 test, scientists stuck 84 pig tongues to a frozen lamppost, and pulling tore them in 54% of the tests! Never pull: warm water frees it. Have you ever been stuck? 🅰️ YES, ONCE 🅱️ NEVER 👇",
-   "ig_caption": "Why does your tongue STICK to a frozen pole? ❄️\nMetal steals heat so fast that your spit freezes into tiny ice hooks!\nEver been stuck? 🅰️ YES, ONCE 🅱️ NEVER 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #winter #physics",
-   "files": [
-    "swirlverse_ep41_tongue_frozen_pole.mp4",
-    "swirlverse_ep41_tongue_frozen_pole_thumb.png"
-   ],
-   "test": "buffer-live-test 2026-12-07"
+   "op": "playlist_add",
+   "video_id": "APmIO08SI-Q",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "APmIO08SI-Q"
+  },
+  {
+   "op": "comment",
+   "video_id": "APmIO08SI-Q",
+   "text": "❄️ In a 2026 test, scientists stuck 84 pig tongues to a frozen lamppost, and pulling tore them in 54% of the tests! Never pull: warm water frees it. Have you ever been stuck? 🅰️ YES, ONCE 🅱️ NEVER 👇"
   }
  ]
 }
