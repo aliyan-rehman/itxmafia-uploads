@@ -562,43 +562,7 @@
    "experiment": "FUNNEL: first deep dive built on a high-%-viewed Short's topic (Earth spun backwards, ~89% viewed) with the same search title words; winners-vs-losers structure; biggest wow 'Earth's real spin is already slowing' in the last 25%"
   }
  ],
- "ready": [
-  {
-   "id": "ep41_tongue_frozen_pole",
-   "kind": "short",
-   "made": "2026-12-07",
-   "for_slot": "SHORT-C 07:30 PKT 12-07 (Pipedream 503)",
-   "title": "Why Does Your Tongue STICK to a Frozen Pole? 🌀 #Swirlverse",
-   "episode": "swirlverse/episodes/ep41_tongue_frozen_pole.py",
-   "files": [
-    "swirlverse/ready/swirlverse_ep41_tongue_frozen_pole.mp4",
-    "swirlverse/ready/swirlverse_ep41_tongue_frozen_pole_thumb.png",
-    "swirlverse/ready/ep41_tongue_frozen_pole_meta.json"
-   ],
-   "qa": "passed 2026-12-07 (34.0 s, -14.0 LUFS, TP -3.4 dBFS, loop=True), decode OK, both sides of every cut + first/last frame + thumb checked",
-   "category_id": "27",
-   "first_comment": "❄️ In a 2026 test, scientists stuck 84 pig tongues to a frozen lamppost, and pulling tore them in 54% of the tests! Never pull: warm water frees it. Have you ever been stuck? 🅰️ YES, ONCE 🅱️ NEVER 👇",
-   "ig_caption": "Why does your tongue STICK to a frozen pole? ❄️\nMetal steals heat so fast that your spit freezes into tiny ice hooks!\nEver been stuck? 🅰️ YES, ONCE 🅱️ NEVER 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #winter #physics",
-   "description": "Why does your tongue stick to a frozen metal pole? Metal moves heat up to about 400 times better than your tongue, so it pulls the heat out faster than your blood can bring it back. The wet spit freezes into tiny bits of ice inside the bumps of your tongue and the metal, and that ice locks them together. Wood moves heat very slowly, so your spit stays wet and nothing sticks. ❄️\nNever pull! In a 2026 study in Norway, scientists stuck 84 pig tongues to a frozen lamppost, and pulling tore part of the tongue in 54% of the tests. Pour warm (not hot) water on the metal and the tongue, and get help if it won't come free.\nEver been stuck? Comment below 👇\n\nSources: Live Science (Cornell's Frank DiSalvo), Wonderopolis, Alberta Health Services MyHealth, NTNU / EurekAlert 2026 (Head & Face Medicine), Discover Magazine, University of Illinois Physics Van.\n\n#shorts #science #winter #physics #funfacts #whyfacts #swirlverse",
-   "tags": [
-    "tongue stuck to pole",
-    "why does your tongue stick to frozen metal",
-    "frozen pole",
-    "tongue stuck to metal",
-    "winter science",
-    "heat conduction",
-    "why facts",
-    "science facts",
-    "physics for kids",
-    "science shorts",
-    "christmas science",
-    "swirlverse",
-    "animation"
-   ],
-   "topic": "why does your tongue stick to a frozen pole / tundra tongue (metal conducts heat up to ~400x better than the tongue; spit freezes in tiny pores = ice lock; wood conducts poorly; NTNU 2026: 84 pig tongues, pulling tore tissue in 54%; fix: warm water, don't pull)",
-   "experiment": "HOOK: main character already IN the problem at frame 0 (Kiko frozen to the pole) instead of a claim card + reacting Kiko; 8th WHY; winter physics / heat family; 34 s; poll YES, ONCE! vs NEVER!; share line 'send this to the friend who would lick it'. Gate 22/25. Sources: Live Science (Cornell), Wonderopolis, Alberta Health MyHealth, EurekAlert/NTNU 2026, Discover, Illinois Physics Van"
-  }
- ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
