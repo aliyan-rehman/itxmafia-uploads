@@ -1943,6 +1943,29 @@
      "buffer_post": "6b1762018f7a00e624e184ed"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "3MxLSYrIWyA",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "5970a9de0b5c51b0b8c6b6beb24904f7f1f20b72",
+   "ran": "2026-12-08T04:37:12Z",
+   "result": "UExMUWVnOXlBemFTOC40QTA3NTU2RkM1QzlCMzYx"
+  },
+  {
+   "op": "set_status",
+   "video_id": "3MxLSYrIWyA",
+   "key": "10a547e59ec6a3880bb1cfa38dbe1db508d2f328",
+   "ran": "2026-12-08T04:37:13Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "3MxLSYrIWyA",
+   "text": "❄️ Mint doesn't make your mouth even a little colder! Menthol just switches on your cold sensors, and chili does the same trick with heat. The scientists who found these sensors won a Nobel Prize. Which team are you? 🅰️ TEAM MINT 🅱️ TEAM CHILI 👇",
+   "key": "93c0f5b9ff1d4923fccb5edad16a0aa8a56a6818",
+   "ran": "2026-12-08T04:37:15Z",
+   "result": "UgwYwq9ZqNIa3UasjS94AaABAg"
   }
  ]
 }
