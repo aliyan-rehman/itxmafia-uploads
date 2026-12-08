@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-08T17:16:55Z",
+ "updated": "2026-12-08T20:56:03Z",
  "channel": {
-  "viewCount": 37578,
-  "subscriberCount": 41,
-  "videoCount": 53
+  "viewCount": 40531,
+  "subscriberCount": 43,
+  "videoCount": 55
  },
  "recent": [
   {
-   "id": "xoK0T6rOT6U",
-   "title": "Why Don't PENGUIN Feet Freeze? 🌀 #Swirlverse",
-   "published": "2026-12-08T17:16:30Z",
-   "duration": "PT28S",
+   "id": "jwHY1PRoMl4",
+   "title": "What If Earth Had RINGS? 🌀 #Swirlverse",
+   "published": "2026-12-08T20:55:23Z",
+   "duration": "PT32S",
    "privacy": "public",
    "viewCount": 0,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
+  },
+  {
+   "id": "xoK0T6rOT6U",
+   "title": "Why Don't PENGUIN Feet Freeze? 🌀 #Swirlverse",
+   "published": "2026-12-08T17:16:57Z",
+   "duration": "PT28S",
+   "privacy": "public",
+   "viewCount": 657,
+   "likeCount": 19,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
   },
   {
    "id": "3MxLSYrIWyA",
@@ -24,7 +36,7 @@
    "published": "2026-12-08T01:51:28Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 999,
+   "viewCount": 1003,
    "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-07T20:58:31Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 1036,
+   "viewCount": 1037,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +96,7 @@
    "published": "2026-12-05T20:50:16Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1034,
+   "viewCount": 1036,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-02T10:54:12Z",
    "duration": "PT40S",
    "privacy": "public",
-   "viewCount": 1162,
+   "viewCount": 1163,
    "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -264,7 +276,7 @@
    "published": "2026-12-01T01:51:14Z",
    "duration": "PT41S",
    "privacy": "public",
-   "viewCount": 1016,
+   "viewCount": 1017,
    "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1090,
    "likeCount": 18,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "WUH8RexgkzE",
-   "title": "Is 1 Day on Venus LONGER Than 1 Year? 🌀 #Swirlverse",
-   "published": "2026-11-30T02:18:15Z",
-   "duration": "PT46S",
-   "privacy": "public",
-   "viewCount": 1018,
-   "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -336,7 +336,7 @@
    "estimatedMinutesWatched": 377,
    "averageViewDuration": 24,
    "averageViewPercentage": 57.82000000000001,
-   "likes": 18,
+   "likes": 19,
    "comments": 1,
    "shares": 1,
    "subscribersGained": 1
@@ -369,18 +369,18 @@
    "estimatedMinutesWatched": 255,
    "averageViewDuration": 19,
    "averageViewPercentage": 42.54,
-   "likes": 11,
+   "likes": 12,
    "comments": 1,
    "shares": 1,
    "subscribersGained": 0
   },
   {
    "video": "EBpZrBB77LA",
-   "views": 1157,
-   "estimatedMinutesWatched": 291,
+   "views": 1161,
+   "estimatedMinutesWatched": 292,
    "averageViewDuration": 21,
    "averageViewPercentage": 54.85,
-   "likes": 12,
+   "likes": 13,
    "comments": 1,
    "shares": 1,
    "subscribersGained": 2
@@ -397,34 +397,45 @@
    "subscribersGained": 3
   },
   {
+   "video": "TVzGYYTa-K0",
+   "views": 1114,
+   "estimatedMinutesWatched": 256,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 66.91,
+   "likes": 14,
+   "comments": 1,
+   "shares": 1,
+   "subscribersGained": 2
+  },
+  {
    "video": "7GiVKkWLQlk",
    "views": 1107,
    "estimatedMinutesWatched": 247,
    "averageViewDuration": 20,
    "averageViewPercentage": 55.63,
-   "likes": 18,
+   "likes": 19,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
   },
   {
-   "video": "TVzGYYTa-K0",
-   "views": 1107,
-   "estimatedMinutesWatched": 254,
+   "video": "wTO8s5SK_K4",
+   "views": 1101,
+   "estimatedMinutesWatched": 298,
    "averageViewDuration": 22,
-   "averageViewPercentage": 66.79,
-   "likes": 12,
+   "averageViewPercentage": 60.49,
+   "likes": 16,
    "comments": 1,
-   "shares": 1,
-   "subscribersGained": 2
+   "shares": 0,
+   "subscribersGained": 1
   },
   {
    "video": "r3rMXxaNsUo",
    "views": 1090,
    "estimatedMinutesWatched": 310,
    "averageViewDuration": 24,
-   "averageViewPercentage": 55.88999999999999,
-   "likes": 22,
+   "averageViewPercentage": 56.05,
+   "likes": 23,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 3
@@ -435,7 +446,7 @@
    "estimatedMinutesWatched": 264,
    "averageViewDuration": 21,
    "averageViewPercentage": 46.29,
-   "likes": 17,
+   "likes": 18,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
@@ -452,11 +463,11 @@
    "subscribersGained": 1
   },
   {
-   "video": "wTO8s5SK_K4",
-   "views": 1076,
-   "estimatedMinutesWatched": 289,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 60.41,
+   "video": "IBpTrDm7T_U",
+   "views": 1053,
+   "estimatedMinutesWatched": 276,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 53.86,
    "likes": 15,
    "comments": 1,
    "shares": 0,
@@ -468,7 +479,7 @@
    "estimatedMinutesWatched": 217,
    "averageViewDuration": 19,
    "averageViewPercentage": 42.8,
-   "likes": 9,
+   "likes": 10,
    "comments": 2,
    "shares": 0,
    "subscribersGained": 0
@@ -485,23 +496,12 @@
    "subscribersGained": 5
   },
   {
-   "video": "IBpTrDm7T_U",
-   "views": 1046,
-   "estimatedMinutesWatched": 274,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 53.97,
-   "likes": 14,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
    "video": "IhRqpe_f6gU",
    "views": 1046,
    "estimatedMinutesWatched": 364,
    "averageViewDuration": 30,
    "averageViewPercentage": 65.07,
-   "likes": 16,
+   "likes": 17,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
@@ -512,7 +512,7 @@
    "estimatedMinutesWatched": 450,
    "averageViewDuration": 43,
    "averageViewPercentage": 94.14,
-   "likes": 18,
+   "likes": 19,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
@@ -523,40 +523,40 @@
    "estimatedMinutesWatched": 282,
    "averageViewDuration": 26,
    "averageViewPercentage": 58.31000000000001,
-   "likes": 18,
+   "likes": 19,
    "comments": 2,
    "shares": 0,
    "subscribersGained": 1
   },
   {
-   "video": "27XK5N0spDo",
-   "views": 1030,
-   "estimatedMinutesWatched": 235,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 45.89,
-   "likes": 10,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
    "video": "6CVZY49vTu4",
-   "views": 1029,
-   "estimatedMinutesWatched": 234,
+   "views": 1035,
+   "estimatedMinutesWatched": 235,
    "averageViewDuration": 21,
-   "averageViewPercentage": 73.12,
-   "likes": 5,
+   "averageViewPercentage": 72.97,
+   "likes": 6,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
   },
   {
+   "video": "27XK5N0spDo",
+   "views": 1032,
+   "estimatedMinutesWatched": 236,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 45.8,
+   "likes": 11,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "4AJteuM-dWw",
-   "views": 1027,
-   "estimatedMinutesWatched": 313,
+   "views": 1028,
+   "estimatedMinutesWatched": 314,
    "averageViewDuration": 27,
-   "averageViewPercentage": 56.99000000000001,
-   "likes": 14,
+   "averageViewPercentage": 56.940000000000005,
+   "likes": 15,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
@@ -567,18 +567,18 @@
    "estimatedMinutesWatched": 342,
    "averageViewDuration": 28,
    "averageViewPercentage": 61.13000000000001,
-   "likes": 12,
+   "likes": 13,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
   },
   {
    "video": "BaGaZz9fcNw",
-   "views": 1014,
+   "views": 1015,
    "estimatedMinutesWatched": 379,
    "averageViewDuration": 36,
    "averageViewPercentage": 90.19,
-   "likes": 18,
+   "likes": 19,
    "comments": 2,
    "shares": 0,
    "subscribersGained": 2
@@ -592,33 +592,33 @@
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 25,
+   "views": 28,
    "estimatedMinutesWatched": 6
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 230,
+   "views": 231,
    "estimatedMinutesWatched": 68
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1219,
-   "estimatedMinutesWatched": 308
+   "views": 1254,
+   "estimatedMinutesWatched": 316
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 52,
+   "views": 53,
    "estimatedMinutesWatched": 54
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 112,
+   "views": 117,
    "estimatedMinutesWatched": 23
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 12,
-   "estimatedMinutesWatched": 4
+   "views": 14,
+   "estimatedMinutesWatched": 5
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 34894,
-   "estimatedMinutesWatched": 9686
+   "views": 35800,
+   "estimatedMinutesWatched": 9870
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
