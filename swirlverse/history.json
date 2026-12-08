@@ -603,6 +603,17 @@
    "style": "toon v2, K.punch frame 0 (ICE FEET! penguin on ice), WHY, loop=True, no portal",
    "thumb": "ICE FEET / NEVER FREEZE?! + penguin with red/blue leg window + HEAT SWAP! sticker",
    "experiment": "FIRST PAYOFF BY ~3.5 s: 1.4 s question, answer card JUST ABOVE 0 C at ~1.7 s, NEVER FROZEN by ~2.4 s; 27.8 s; animals / winter biology family; SHORT-B 22:30 PKT slot (live ~22:14 PKT) via free Buffer route"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "short",
+   "video_id": "jwHY1PRoMl4",
+   "title": "What If Earth Had RINGS? 🌀 #Swirlverse",
+   "topic": "what if earth had rings / earth ring hypothesis (arch across the sky day and night from mid-latitudes - Live Science/Space.com; asteroid inside the Roche limit torn apart into a ring; ring shadow could cool winters; Monash/EPSL 2024 Tomkins et al.: 21 craters ~466 million years ago all within 30 deg of the ancient equator suggest a ring; hypothesis)",
+   "category": 28,
+   "style": "toon v2, K.punch frame 0 ('EARTH RINGS?!' / 'IT MAY BE REAL!'), loop=True, no portal",
+   "thumb": "EARTH HAD RINGS?! + ringed Earth + shocked Kiko + 466M YRS AGO? sticker",
+   "experiment": "frame-0 sub-tease promises a twist ('IT MAY BE REAL!') paid off at ~s20 (craters + 466 MILLION); WHAT IF with an 'it may have really happened' twist; space / Earth history family; 31 s; SHORT-A 02:30 PKT slot (live ~01:55 PKT) via Zapier"
   }
  ],
  "ready": [],
@@ -616,7 +627,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 12,
+  "calls": 13,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

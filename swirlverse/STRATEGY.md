@@ -298,6 +298,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Experiment: FIRST PAYOFF BY ~3.5 s. The question takes 1.4 s and the answer card (JUST ABOVE 0°C) lands at ~1.7 s, NEVER FROZEN at ~2.4 s; the heat-swap animation runs from ~6 s. Compare its 11–21% retention drop with Jupiter (first rung ~5.2 s) and Mint.
 - Uploaded through the free Buffer route in ~1 min (job ran 17:14Z): public, thumbnail ok, IG + FB Reels created. Zapier not used (12/48 this month).
 
+## Data check 2026-12-09 (SHORT-A run, stats.json 12-08 17:16Z)
+- Channel: 37,578 views, 41 subscribers, 53 videos. Mint 999 + 17 likes (~15 h, 1.7%); Jupiter (LADDER + YOU) 1,036 + 7 (~20 h); Tongue 899 + 11; Sleep LADDER 1,008 + 10; Fall through EARTH 1,034 + 6. Penguin feet (17:16Z) not counted yet. All still at the ~1k wall. YouTube search 1,219 views in 28 days. No unanswered comments (0 replies queued).
+- Made ep45 "What If Earth Had RINGS?" (WHAT IF with an "it may have REALLY happened" twist, space / Earth history after yesterday's penguin animals Short, §4d seed, 31 s, category 28). Gate 20/25 (curiosity 5, relatable 3, visual 5, certainty 4, freshness 3). Sources: Monash University 2024 (Tomkins et al., EPSL), Smithsonian Magazine, Live Science / Space.com. The ancient ring is stated as a hypothesis ("scientists think", "maybe").
+- Experiment: the frame-0 sub-tease PROMISES a twist ("IT MAY BE REAL!") that pays off at ~20 s (21 craters + 466 MILLION YEARS AGO). Compare the 31-71% part of its retention curve with Mint/Penguin.
+- Uploaded via Zapier (13/48 this month) → jwHY1PRoMl4, public, custom thumbnail set.
+
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-08 | ep44 Penguin feet (xoK0T6rOT6U) | answer on screen by ~1.7 s (first payoff ≤ 3.5 s), 27.8 s, animals / winter biology | (fill at 48 h) |
+| 2026-12-09 | ep45 Earth RINGS (jwHY1PRoMl4) | frame-0 sub-tease promising a twist ('IT MAY BE REAL!') paid off at ~20 s; WHAT IF + real-hypothesis twist; space / Earth history; 31 s | (fill at 48 h) |

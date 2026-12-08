@@ -13,6 +13,30 @@
    "op": "comment",
    "video_id": "xoK0T6rOT6U",
    "text": "🐧 A penguin's feet really are ice cold: kept just above freezing! The warm blood going down hands its heat to the cold blood coming back up, so the body keeps its heat. Ducks do it too. Which team are you? 🅰️ PENGUIN FEET 🅱️ SNOW BOOTS 👇"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "jwHY1PRoMl4",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "jwHY1PRoMl4"
+  },
+  {
+   "op": "comment",
+   "video_id": "jwHY1PRoMl4",
+   "text": "🪐 Scientists found 21 craters from 466 million years ago, all lined up near the equator of that time. Their idea: a broken asteroid made a RING around Earth! (Still being tested.) Would you want one? 🅰️ RINGS! 🅱️ NO RINGS! 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep45_earth_rings.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep45_earth_rings_thumb.png",
+   "caption": "What if Earth had rings like Saturn? 🪐\n21 craters from 466 million years ago hint Earth may really have had one!\nWould you want rings? 🅰️ RINGS! 🅱️ NO RINGS! 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
+   "files": [
+    "swirlverse_ep45_earth_rings.mp4",
+    "swirlverse_ep45_earth_rings_thumb.png"
+   ]
   }
  ]
 }
