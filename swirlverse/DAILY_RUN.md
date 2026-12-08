@@ -111,6 +111,7 @@ git config user.name "Swirlverse uploader"; git config user.email "swirlverse-bo
 
        For each problem, name what the viewer would miss, fix the cause, and look again.
     5. **Check the delivered file**, not the source: decode check (`ffmpeg -v error -xerror -i video.mp4 -f null -`), true peak measured on the final mp4 (AAC can exceed the WAV), and a frame grab at each place checked in step 4. In the notification, say the sound balance is "measured, not heard".
+    5a. **Follow badge (owner rule 2026-12-08):** the engine draws a silent "FOLLOW FOR MORE 🌀" pill over the last 2 s automatically (`follow_badge`). Do NOT add a spoken follow/subscribe line, because it breaks the loop and costs retention. Turn the badge off only with `follow=False` in META.
     5b. **Seamless loop:** set `loop=True` in META (no fade to black at the end) and make the last shot rebuild the punch frame. Reuse the same `K.punch(...)` with the poll chips placed clear of the character. Check that frame 0 and the last frame look the same.
        Reference: /tmp/sample was not committed. See the "SAMPLE v2" notes in STRATEGY.md (split gold|blue eye, POV split reveal, 29.5 s).
     6. **Long videos:** make a low-res workprint first (every 4th frame at half size, or the stills plus a contact sheet across ALL chapters). Fix what's wrong there before the 60–75 min full render.
@@ -194,7 +195,7 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 - Line 1: the hook question with 1 emoji.
 - Line 2: one surprising true line from the video.
 - Line 3: the poll question (🅰️/🅱️ + 👇).
-- Line 4: "Full deep dives on YouTube 🔗 link in bio".
+- Line 4: "Follow @swirl.verse for a new science mystery every day 🌀" (owner rule 2026-12-08; the same line works on Facebook).
 - Then 4–6 hashtags: #science #whatif #funfacts #sciencefacts plus 1–2 topic tags.
 - No links in the caption, ≤ 600 characters. Not the YouTube description.
 - Check `done.json` for the `social` / `ig_reel` result (instagram + facebook). Put the links or errors in the notification ("📸 IG: <link> · FB: <link>", or "📸 Reel failed: <reason>"). If the result says "not set up", don't mention it.

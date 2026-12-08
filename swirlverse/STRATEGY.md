@@ -287,3 +287,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 ## Data check 2026-12-08 (SHORT-C run, stats.json 12-07 22:56Z)
 - Channel: 37,519 views, 41 subscribers (up from 39), 52 videos. Jupiter (LADDER + YOU) 658 + 7 likes in ~2 h; Tongue (Buffer) 473 + 8 at ~6 h; Sleep LADDER 900 + 10 at ~2 days; Mosquito 1,091 + 23. YouTube search 1,216 views in 28 days (up from 873 on 12-04): searchable titles keep paying. Longs: Earth backwards 5, Weirdest planets 13. No unanswered comments (0 replies queued).
 - Made ep43 'Why Does MINT Feel Cold?' (WHY, senses / food chemistry, 32 s). Uploaded through the free Buffer route in ~1 min (job ran 01:48Z): public, thumbnail ok, IG + FB Reels created. Zapier not used (12/48 this month).
+
+## 2026-12-08: follow CTA experiment (owner request)
+- Every Short now has a silent "FOLLOW FOR MORE" badge over its last 2 s (no voice, loop kept). Instagram and Facebook captions end with "Follow @swirl.verse for a new science mystery every day 🌀".
+- Track: Instagram and Facebook follower growth vs. YouTube "stayed to watch" and % viewed. If % viewed drops by 3+ points over 6 Shorts, set follow=False and log it.

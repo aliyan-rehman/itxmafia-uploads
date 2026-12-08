@@ -191,6 +191,20 @@ def poll_chip(c, x, y, txt, col, k):
     c.set_source_rgba(*hexc(col)); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(8); c.stroke()
     c.move_to(-w/2 + 45, 20); c.text_path(txt); c.set_source_rgb(*LINE); c.set_line_width(10); c.stroke_preserve(); c.set_source_rgb(1, 1, 1); c.fill(); c.restore()
 
+def follow_badge(c, t, total, dur=2.0, y=610, txt='FOLLOW FOR MORE'):
+    """2026-12-08 owner rule: silent on-screen CTA over the last ~2 s (no voice, loop stays intact)."""
+    u = t - (total - dur)
+    if u <= 0: return
+    k = back(u/0.3, 1.7)
+    c.save(); c.translate(W/2, y); c.scale(k, k); c.set_font_face(CAP_FACE); c.set_font_size(54)
+    tw = c.text_extents(txt).x_advance; w = tw + 150; r = 52
+    c.new_path(); c.arc(-w/2 + r, 0, r, math.pi/2, 3*math.pi/2); c.arc(w/2 - r, 0, r, -math.pi/2, math.pi/2); c.close_path()
+    c.set_source_rgba(*hexc('#5a1f9a')); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(8); c.stroke()
+    c.move_to(-w/2 + 115, 19); c.text_path(txt); c.set_source_rgb(*LINE); c.set_line_width(9); c.stroke_preserve()
+    c.set_source_rgb(1, 1, 1); c.fill(); c.restore()
+    if k > 0.3: swirl(c, W/2 - (w/2 - 62)*k, y, 30*k, 1.0, t)
+
+
 def board(T, t, col='#2a1f4a', grid='#3a2e63'):
     T.flat(rect(-2000, -2000, 6000, 6000), col)
     for k in range(-12, 30): T.flat(rect(-2000, 200*k + (tq(t)*30 % 200), 6000, 3), grid)
@@ -469,5 +483,6 @@ class Kit:
             swirl(c, W/2, 70, 34, 0.95, t)
             if i > 0 and abs(self.edl[i][0] - (self.wipe_t or -9)) > 0.05: flash(c, t, self.edl[i][0], 0.08, 0.22)
             if self.wipe_t: swirl_wipe(c, t, self.wipe_t)
+            if self.meta.get('follow', True): follow_badge(c, t, self.TOTAL)
             if not self.meta.get('loop') and t > self.TOTAL - 0.35: c.set_source_rgba(0, 0, 0, clamp((t - (self.TOTAL - 0.35))/0.35)); c.paint()
         return surf
