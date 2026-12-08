@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-07T22:56:46Z",
+ "updated": "2026-12-08T01:51:35Z",
  "channel": {
   "viewCount": 37519,
-  "subscriberCount": 41,
-  "videoCount": 52
+  "subscriberCount": 40,
+  "videoCount": 53
  },
  "recent": [
+  {
+   "id": "3MxLSYrIWyA",
+   "title": "Why Does MINT Feel Cold? 🌀 #Swirlverse",
+   "published": "2026-12-08T01:51:28Z",
+   "duration": "PT33S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "MF1spkRjfKM",
    "title": "What Happens If YOU Fall Into JUPITER? 🌀 #Swirlverse",
    "published": "2026-12-07T20:58:31Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 658,
+   "viewCount": 939,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,8 +36,8 @@
    "published": "2026-12-07T16:52:50Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 473,
-   "likeCount": 8,
+   "viewCount": 649,
+   "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -48,7 +60,7 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 902,
+   "viewCount": 900,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-05T20:50:16Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1032,
+   "viewCount": 1034,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-12-02T10:54:12Z",
    "duration": "PT40S",
    "privacy": "public",
-   "viewCount": 1161,
+   "viewCount": 1162,
    "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1047,
    "likeCount": 17,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "5l-Gyy0F5ek",
-   "title": "Why Does Time Go FASTER as You Get Older? 🌀 Swirlverse",
-   "published": "2026-11-29T13:44:51Z",
-   "duration": "PT2M31S",
-   "privacy": "public",
-   "viewCount": 7,
-   "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1

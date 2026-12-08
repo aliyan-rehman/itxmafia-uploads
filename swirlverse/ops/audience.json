@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:54:04Z",
+ "updated": "2026-12-08T01:51:36Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -7,7 +7,7 @@
   },
   {
    "insightTrafficSourceDetail": "koala",
-   "views": 18
+   "views": 19
   },
   {
    "insightTrafficSourceDetail": "planets",
@@ -90,15 +90,15 @@
    "views": 3
   },
   {
+   "insightTrafficSourceDetail": "bananas",
+   "views": 3
+  },
+  {
    "insightTrafficSourceDetail": "chained soldier edit",
    "views": 3
   },
   {
    "insightTrafficSourceDetail": "dead sea",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "elf on the shelf",
    "views": 3
   }
  ],
@@ -168,12 +168,12 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 6.6
+   "viewerPercentage": 6.7
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 18.2
+   "viewerPercentage": 18.6
   },
   {
    "ageGroup": "age18-24",
@@ -183,7 +183,7 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 6.9
+   "viewerPercentage": 6.7
   },
   {
    "ageGroup": "age25-34",
@@ -239,8 +239,8 @@
  "countries28": [
   {
    "country": "US",
-   "views": 20819,
-   "averageViewPercentage": 68.06
+   "views": 21868,
+   "averageViewPercentage": 68.21
   },
   {
    "country": "PH",
@@ -291,26 +291,26 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 808
+   "views": 839
   },
   {
    "deviceType": "TV",
-   "views": 5619
+   "views": 5862
   },
   {
    "deviceType": "MOBILE",
-   "views": 22131
+   "views": 22744
   },
   {
    "deviceType": "TABLET",
-   "views": 6853
+   "views": 7062
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 35302,
-   "averageViewPercentage": 62.96000000000001
+   "views": 36400,
+   "averageViewPercentage": 63.029999999999994
   },
   {
    "subscribedStatus": "SUBSCRIBED",
@@ -319,6 +319,51 @@
   }
  ],
  "retention": {
+  "TVzGYYTa-K0": {
+   "title": "Are Bananas REALLY Radioactive? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.17
+    ],
+    [
+     0.11,
+     1.09
+    ],
+    [
+     0.21,
+     0.89
+    ],
+    [
+     0.31,
+     0.74
+    ],
+    [
+     0.41,
+     0.68
+    ],
+    [
+     0.51,
+     0.64
+    ],
+    [
+     0.61,
+     0.59
+    ],
+    [
+     0.71,
+     0.55
+    ],
+    [
+     0.81,
+     0.52
+    ],
+    [
+     0.91,
+     0.39
+    ]
+   ]
+  },
   "7GiVKkWLQlk": {
    "title": "Why Do KOALAS Have Fingerprints Like Ours? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -340,7 +385,7 @@
     ],
     [
      0.41,
-     0.55
+     0.56
     ],
     [
      0.51,
@@ -360,7 +405,7 @@
     ],
     [
      0.91,
-     0.2
+     0.21
     ]
    ]
   },
@@ -377,11 +422,11 @@
     ],
     [
      0.21,
-     0.79
+     0.8
     ],
     [
      0.31,
-     0.67
+     0.68
     ],
     [
      0.41,
@@ -434,7 +479,7 @@
     ],
     [
      0.51,
-     0.52
+     0.51
     ],
     [
      0.61,
@@ -467,7 +512,7 @@
     ],
     [
      0.21,
-     0.78
+     0.77
     ],
     [
      0.31,
@@ -524,7 +569,7 @@
     ],
     [
      0.51,
-     0.41
+     0.4
     ],
     [
      0.61,
@@ -586,51 +631,6 @@
     [
      0.91,
      0.26
-    ]
-   ]
-  },
-  "EBpZrBB77LA": {
-   "title": "What If Two Planets COLLIDED? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.1
-    ],
-    [
-     0.11,
-     1.05
-    ],
-    [
-     0.21,
-     0.8
-    ],
-    [
-     0.31,
-     0.65
-    ],
-    [
-     0.41,
-     0.52
-    ],
-    [
-     0.51,
-     0.46
-    ],
-    [
-     0.61,
-     0.42
-    ],
-    [
-     0.71,
-     0.4
-    ],
-    [
-     0.81,
-     0.35
-    ],
-    [
-     0.91,
-     0.28
     ]
    ]
   }
