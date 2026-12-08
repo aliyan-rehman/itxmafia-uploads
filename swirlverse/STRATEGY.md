@@ -291,3 +291,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 ## 2026-12-08: follow CTA experiment (owner request)
 - Every Short now has a silent "FOLLOW FOR MORE" badge over its last 2 s (no voice, loop kept). Instagram and Facebook captions end with "Follow @swirl.verse for a new science mystery every day 🌀".
 - Track: Instagram and Facebook follower growth vs. YouTube "stayed to watch" and % viewed. If % viewed drops by 3+ points over 6 Shorts, set follow=False and log it.
+
+## Data check 2026-12-08 (SHORT-B run, stats.json 04:37Z)
+- Channel: 37,519 views, 41 subscribers, 53 videos (same snapshot as SHORT-C). Mint 717 + 18 likes at ~3 h (best likes/views of the week, 2.5%); Jupiter 980 + 7; Tongue 722 + 9; Sleep LADDER 905; Fall through EARTH 1,034. No unanswered comments (0 replies queued).
+- Made ep44 "Why Don't PENGUIN Feet Freeze?" (WHY, animals / winter biology, 27.8 s). Gate 20/25 (curiosity 4, relatable 4, visual 5, certainty 4, freshness 3). Sources: NIEHS Kids, Cool Antarctica, BBC Discover Wildlife.
+- Experiment: FIRST PAYOFF BY ~3.5 s. The question takes 1.4 s and the answer card (JUST ABOVE 0°C) lands at ~1.7 s, NEVER FROZEN at ~2.4 s; the heat-swap animation runs from ~6 s. Compare its 11–21% retention drop with Jupiter (first rung ~5.2 s) and Mint.
+- Uploaded through the free Buffer route in ~1 min (job ran 17:14Z): public, thumbnail ok, IG + FB Reels created. Zapier not used (12/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-08 | ep44 Penguin feet (xoK0T6rOT6U) | answer on screen by ~1.7 s (first payoff ≤ 3.5 s), 27.8 s, animals / winter biology | (fill at 48 h) |
