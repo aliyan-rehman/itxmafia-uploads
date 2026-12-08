@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-08T04:37:17Z",
+ "updated": "2026-12-08T17:16:55Z",
  "channel": {
-  "viewCount": 37519,
+  "viewCount": 37578,
   "subscriberCount": 41,
   "videoCount": 53
  },
  "recent": [
+  {
+   "id": "xoK0T6rOT6U",
+   "title": "Why Don't PENGUIN Feet Freeze? 🌀 #Swirlverse",
+   "published": "2026-12-08T17:16:30Z",
+   "duration": "PT28S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "3MxLSYrIWyA",
    "title": "Why Does MINT Feel Cold? 🌀 #Swirlverse",
    "published": "2026-12-08T01:51:28Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 717,
-   "likeCount": 18,
+   "viewCount": 999,
+   "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -24,7 +36,7 @@
    "published": "2026-12-07T20:58:31Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 980,
+   "viewCount": 1036,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,8 +48,8 @@
    "published": "2026-12-07T16:52:50Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 722,
-   "likeCount": 9,
+   "viewCount": 899,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -48,7 +60,7 @@
    "published": "2026-12-07T12:05:27Z",
    "duration": "PT5M38S",
    "privacy": "public",
-   "viewCount": 6,
+   "viewCount": 7,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 905,
+   "viewCount": 1008,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -96,7 +108,7 @@
    "published": "2026-12-04T20:53:13Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1115,
+   "viewCount": 1117,
    "likeCount": 14,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-04T10:56:06Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1109,
+   "viewCount": 1108,
    "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-12-02T17:25:03Z",
    "duration": "PT48S",
    "privacy": "public",
-   "viewCount": 1029,
+   "viewCount": 1031,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "IhRqpe_f6gU",
-   "title": "Do Goldfish REALLY Have a 3-Second Memory? 🌀 #Swirlverse",
-   "published": "2026-11-29T17:15:54Z",
-   "duration": "PT47S",
-   "privacy": "public",
-   "viewCount": 1047,
-   "likeCount": 17,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -398,10 +398,10 @@
   },
   {
    "video": "7GiVKkWLQlk",
-   "views": 1109,
+   "views": 1107,
    "estimatedMinutesWatched": 247,
    "averageViewDuration": 20,
-   "averageViewPercentage": 55.67999999999999,
+   "averageViewPercentage": 55.63,
    "likes": 18,
    "comments": 1,
    "shares": 0,
@@ -420,8 +420,8 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1092,
-   "estimatedMinutesWatched": 309,
+   "views": 1090,
+   "estimatedMinutesWatched": 310,
    "averageViewDuration": 24,
    "averageViewPercentage": 55.88999999999999,
    "likes": 22,
@@ -453,8 +453,8 @@
   },
   {
    "video": "wTO8s5SK_K4",
-   "views": 1086,
-   "estimatedMinutesWatched": 291,
+   "views": 1076,
+   "estimatedMinutesWatched": 289,
    "averageViewDuration": 22,
    "averageViewPercentage": 60.41,
    "likes": 15,
@@ -474,17 +474,6 @@
    "subscribersGained": 0
   },
   {
-   "video": "IBpTrDm7T_U",
-   "views": 1051,
-   "estimatedMinutesWatched": 275,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 53.97,
-   "likes": 14,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
    "video": "QkPOzIthKN4",
    "views": 1050,
    "estimatedMinutesWatched": 497,
@@ -494,6 +483,17 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 5
+  },
+  {
+   "video": "IBpTrDm7T_U",
+   "views": 1046,
+   "estimatedMinutesWatched": 274,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 53.97,
+   "likes": 14,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
   },
   {
    "video": "IhRqpe_f6gU",
@@ -530,7 +530,7 @@
   },
   {
    "video": "27XK5N0spDo",
-   "views": 1031,
+   "views": 1030,
    "estimatedMinutesWatched": 235,
    "averageViewDuration": 20,
    "averageViewPercentage": 45.89,
@@ -597,13 +597,13 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 229,
-   "estimatedMinutesWatched": 67
+   "views": 230,
+   "estimatedMinutesWatched": 68
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1216,
-   "estimatedMinutesWatched": 307
+   "views": 1219,
+   "estimatedMinutesWatched": 308
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 34900,
-   "estimatedMinutesWatched": 9688
+   "views": 34894,
+   "estimatedMinutesWatched": 9686
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
