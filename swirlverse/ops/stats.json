@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-09T12:09:12Z",
+ "updated": "2026-12-09T17:23:33Z",
  "channel": {
   "viewCount": 41535,
   "subscriberCount": 43,
-  "videoCount": 57
+  "videoCount": 58
  },
  "recent": [
+  {
+   "id": "eskORYoerdE",
+   "title": "Why Do Your Ears POP on a Plane? 🌀 #Swirlverse",
+   "published": "2026-12-09T17:23:31Z",
+   "duration": "PT27S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "8QpAddUoKcI",
    "title": "How Do Snowflakes Form? Why Do They Have 6 Sides? 🌀",
    "published": "2026-12-09T12:08:44Z",
    "duration": "PT6M11S",
    "privacy": "public",
-   "viewCount": 0,
+   "viewCount": 1,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-09T01:52:12Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 1009,
+   "viewCount": 1023,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-08T20:55:23Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 996,
+   "viewCount": 997,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,7 +60,7 @@
    "published": "2026-12-08T17:16:57Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 923,
+   "viewCount": 926,
    "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-08T01:51:28Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1009,
+   "viewCount": 1011,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-07T20:58:31Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 1047,
+   "viewCount": 1048,
    "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1010,
+   "viewCount": 1012,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "BaGaZz9fcNw",
-   "title": "What If Earth Spun BACKWARDS? 🌀 #Swirlverse",
-   "published": "2026-12-01T01:51:14Z",
-   "duration": "PT41S",
-   "privacy": "public",
-   "viewCount": 1019,
-   "likeCount": 19,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 3
   }
  ],
  "top28": [
