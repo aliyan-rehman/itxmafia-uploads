@@ -308,3 +308,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 |---|---|---|---|
 | 2026-12-08 | ep44 Penguin feet (xoK0T6rOT6U) | answer on screen by ~1.7 s (first payoff ≤ 3.5 s), 27.8 s, animals / winter biology | (fill at 48 h) |
 | 2026-12-09 | ep45 Earth RINGS (jwHY1PRoMl4) | frame-0 sub-tease promising a twist ('IT MAY BE REAL!') paid off at ~20 s; WHAT IF + real-hypothesis twist; space / Earth history; 31 s | (fill at 48 h) |
+
+## Data check 2026-12-09 (SHORT-C run, stats.json 01:27Z)
+- Channel: 40,531 views (+3k since 12-08), 44 subscribers (up from 41), 55 videos. Earth RINGS 977 + 12 likes in ~4.5 h (fastest start of the week); Penguin feet 907 + 18 (2.0% likes); Mint 1,003 + 18; Jupiter 1,038 + 8. Still the ~1k wall, but the newest Shorts get there sooner. Search terms: 'tickle' 43, 'koala' 22, 'planets' 13, 'venus' 13. No unanswered comments (0 replies queued).
+- Made ep46 "Why Is It So QUIET After It Snows?" (WHY, sound / everyday physics, winter; a different family from penguin animals + rings space; 34.9 s, category 27). Gate 20/25 (curiosity 4, relatable 5, visual 4, certainty 4, freshness 3). Sources: AccuWeather (Prof. David Herrin, Univ. of Kentucky), Louisville Public Media, Fox Weather, CBC Quirks & Quarks, Forest Preserve District of Will County (MSU Extension).
+- Experiment: MUSIC DROP. The music cuts to near-silence while the sound wave fades inside the snow (end of line 3), so the viewer hears the hush. Compare likes/views and the 31-71% retention with Mint / Penguin / Rings. Sound balance measured (−14.2 LUFS, TP −2.5 dB), not heard.
+- Uploaded through the free Buffer route (SHORT-C) → dJceZ_DAVdE: public, thumbnail ok, IG + FB Reels created. Zapier not used (13/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-09 | ep46 Snow QUIET (dJceZ_DAVdE) | music drop (near-silence) during the payoff; sound / everyday physics + winter; WHY; 34.9 s | (fill at 48 h) |
