@@ -626,6 +626,17 @@
    "thumb": "SNOW EATS SOUND?! + snow bank swallowing sound rings + shocked Kiko + SHHH sticker",
    "experiment": "music drop (near-silence) while the sound fades inside the snow; sound / everyday physics family",
    "route": "buffer (SHORT-C free route)"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "long",
+   "video_id": "8QpAddUoKcI",
+   "title": "How Do Snowflakes Form? Why Do They Have 6 Sides? 🌀",
+   "topic": "how do snowflakes form + why 6 sides, deep dive (dust/pollen nucleus, vapour->ice deposition, supercooled droplets, hexagonal lattice/hydrogen bonds, corner branching instability, synchronized arms, Nakaya temperature ladder -2 plates/-5 needles/-15 stellar dendrites/-30 mix + humidity, Bentley 1885 photo 5,000+, Nakaya 1936 rabbit-hair lab crystal, snow white, 90-95% air, 1-4 mph ~1 h fall, ~10^18 molecules, 10^24 crystals/yr, 12-sided + triangle crystals, 1887 Montana 15-inch clumps)",
+   "category": "28",
+   "style": "16:9 deep dive, 6:11, 10 chapters, funnel from Short wTO8s5SK_K4 (snowflakes)",
+   "thumb": "giant star snowflake + 'PERFECT SNOWFLAKE?!' + '-15°C!' sticker + shocked Kiko",
+   "experiment": "Long-tail angle inside a crowded search topic: 'how do snowflakes form' title + temperature-LADDER ride (Kiko rides a flake through -2/-5/-15/-30 layers) as the core; funnel from our own search terms 'snowflake(s)'; biggest wow (septillion/yr, 12-sided + triangle crystals, 1887 clumps) at 74-88%"
   }
  ],
  "ready": [],
@@ -639,7 +650,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 13,
+  "calls": 14,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

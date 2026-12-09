@@ -13,6 +13,20 @@
    "op": "comment",
    "video_id": "dJceZ_DAVdE",
    "text": "❄️ Fresh snow soaks up more than half the sound that hits it, like the foam on a studio wall! But once it melts and freezes into ice, sound bounces right back. Which snow day do you like? 🅰️ FLUFFY SNOW 🅱️ ICY SNOW 👇"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "8QpAddUoKcI",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "8QpAddUoKcI"
+  },
+  {
+   "op": "comment",
+   "video_id": "8QpAddUoKcI",
+   "text": "❄️ A snowflake's shape is a thermometer: around -2°C you get flat plates, at -5°C needles, and the classic star grows near -15°C (5°F)! Some flakes even have 12 sides. Which would you rather catch? 🅰️ PERFECT STAR 🅱️ 12-SIDED 👇"
   }
  ]
 }
