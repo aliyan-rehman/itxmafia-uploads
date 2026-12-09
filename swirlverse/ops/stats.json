@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-09T01:27:02Z",
+ "updated": "2026-12-09T01:52:18Z",
  "channel": {
   "viewCount": 40531,
   "subscriberCount": 44,
-  "videoCount": 55
+  "videoCount": 56
  },
  "recent": [
+  {
+   "id": "dJceZ_DAVdE",
+   "title": "Why Is It So QUIET After It Snows? 🌀 #Swirlverse",
+   "published": "2026-12-09T01:52:12Z",
+   "duration": "PT35S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "jwHY1PRoMl4",
    "title": "What If Earth Had RINGS? 🌀 #Swirlverse",
    "published": "2026-12-08T20:55:23Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 977,
+   "viewCount": 978,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
-  },
-  {
-   "id": "uUNisszLsGI",
-   "title": "Why Do We Get GOOSEBUMPS? 🌀 #Swirlverse",
-   "published": "2026-11-30T10:55:58Z",
-   "duration": "PT46S",
-   "privacy": "public",
-   "viewCount": 1090,
-   "likeCount": 18,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [

@@ -1,36 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep46_snow_quiet.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep46_snow_quiet_thumb.png",
-   "title": "Why Is It So QUIET After It Snows? 🌀 #Swirlverse",
-   "description": "Why is it so quiet after it snows? ❄️ Because fresh snow EATS sound! Fluffy snow is full of tiny air gaps, so sound waves dive in, bounce around and fade away, just like the foam on a music studio wall. Acoustics experts measure fresh snow soaking up more than half the sound that hits it, and a thick fresh blanket up to about 90%. A couple of inches (about 5 cm) is enough to hush a street.\nBut when snow melts and refreezes into a hard, icy crust, it flips: ice bounces sound back, so noises travel farther and sound clearer.\nTeam FLUFFY snow or team ICY snow? Comment below 👇\n\nSources: AccuWeather (Prof. David Herrin, University of Kentucky), Louisville Public Media, Fox Weather, CBC Quirks & Quarks, Forest Preserve District of Will County.\n\n#shorts #science #snow #winter #funfacts #swirlverse",
-   "tags": [
-    "why is it so quiet after it snows",
-    "why is it quiet when it snows",
-    "snow absorbs sound",
-    "snow science",
-    "winter science",
-    "sound waves",
-    "acoustics",
-    "snow day",
-    "why facts",
-    "science facts",
-    "science shorts",
-    "christmas science",
-    "physics",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "❄️ Fresh snow soaks up more than half the sound that hits it, like the foam on a studio wall! But once it melts and freezes into ice, sound bounces right back. Which snow day do you like? 🅰️ FLUFFY SNOW 🅱️ ICY SNOW 👇",
-   "ig_caption": "Why is it so quiet after it snows? ❄️\nFresh snow is full of tiny air gaps that soak up sound, up to 90% for thick fresh snow!\nWhich do you like? 🅰️ FLUFFY SNOW 🅱️ ICY SNOW 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #snow #winter",
-   "files": [
-    "swirlverse_ep46_snow_quiet.mp4",
-    "swirlverse_ep46_snow_quiet_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "dJceZ_DAVdE",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "dJceZ_DAVdE"
+  },
+  {
+   "op": "comment",
+   "video_id": "dJceZ_DAVdE",
+   "text": "❄️ Fresh snow soaks up more than half the sound that hits it, like the foam on a studio wall! But once it melts and freezes into ice, sound bounces right back. Which snow day do you like? 🅰️ FLUFFY SNOW 🅱️ ICY SNOW 👇"
   }
  ]
 }
