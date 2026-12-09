@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-09T01:52:18Z",
+ "updated": "2026-12-09T12:09:12Z",
  "channel": {
-  "viewCount": 40531,
-  "subscriberCount": 44,
-  "videoCount": 56
+  "viewCount": 41535,
+  "subscriberCount": 43,
+  "videoCount": 57
  },
  "recent": [
+  {
+   "id": "8QpAddUoKcI",
+   "title": "How Do Snowflakes Form? Why Do They Have 6 Sides? 🌀",
+   "published": "2026-12-09T12:08:44Z",
+   "duration": "PT6M11S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "dJceZ_DAVdE",
    "title": "Why Is It So QUIET After It Snows? 🌀 #Swirlverse",
    "published": "2026-12-09T01:52:12Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 1009,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "jwHY1PRoMl4",
@@ -24,8 +36,8 @@
    "published": "2026-12-08T20:55:23Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 978,
-   "likeCount": 12,
+   "viewCount": 996,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -36,8 +48,8 @@
    "published": "2026-12-08T17:16:57Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 907,
-   "likeCount": 18,
+   "viewCount": 923,
+   "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -48,7 +60,7 @@
    "published": "2026-12-08T01:51:28Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1003,
+   "viewCount": 1009,
    "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-07T20:58:31Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 1038,
+   "viewCount": 1047,
    "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,8 +84,8 @@
    "published": "2026-12-07T16:52:50Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 894,
-   "likeCount": 11,
+   "viewCount": 1026,
+   "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -96,7 +108,7 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1008,
+   "viewCount": 1010,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -168,7 +180,7 @@
    "published": "2026-12-03T17:18:44Z",
    "duration": "PT44S",
    "privacy": "public",
-   "viewCount": 1093,
+   "viewCount": 1094,
    "likeCount": 23,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-03T01:47:35Z",
    "duration": "PT45S",
    "privacy": "public",
-   "viewCount": 1033,
+   "viewCount": 1034,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -288,19 +300,7 @@
    "published": "2026-12-01T01:51:14Z",
    "duration": "PT41S",
    "privacy": "public",
-   "viewCount": 1017,
-   "likeCount": 19,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 3
-  },
-  {
-   "id": "rhoFREtAaUg",
-   "title": "Do Bulls REALLY Hate the Color Red? 🌀 #Swirlverse",
-   "published": "2026-11-30T17:14:35Z",
-   "duration": "PT45S",
-   "privacy": "public",
-   "viewCount": 1043,
+   "viewCount": 1019,
    "likeCount": 19,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -602,7 +602,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1254,
+   "views": 1255,
    "estimatedMinutesWatched": 316
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 35800,
-   "estimatedMinutesWatched": 9870
+   "views": 35792,
+   "estimatedMinutesWatched": 9868
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

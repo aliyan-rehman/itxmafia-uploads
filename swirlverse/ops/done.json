@@ -2124,6 +2124,52 @@
      "buffer_post": "6b18b3acee4647a4ea470150"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "dJceZ_DAVdE",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "6485124f6994a4936e758071153c34e05fdbc4af",
+   "ran": "2026-12-09T12:09:03Z",
+   "result": "UExMUWVnOXlBemFTOC5GNDg1Njc1QzZERjlFRjE5"
+  },
+  {
+   "op": "set_status",
+   "video_id": "dJceZ_DAVdE",
+   "key": "980dfd1cf239c2259af14c7ea549808110af8a4e",
+   "ran": "2026-12-09T12:09:05Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "dJceZ_DAVdE",
+   "text": "❄️ Fresh snow soaks up more than half the sound that hits it, like the foam on a studio wall! But once it melts and freezes into ice, sound bounces right back. Which snow day do you like? 🅰️ FLUFFY SNOW 🅱️ ICY SNOW 👇",
+   "key": "5649529abdbe7f2361f00d1e7f808bb6c93bafae",
+   "ran": "2026-12-09T12:09:06Z",
+   "result": "UgzcdoHCSlvhAKHC4UR4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "8QpAddUoKcI",
+   "playlist_id": "PLD1ZRgAZqkno",
+   "key": "b2c2e2d384da8810e3942c06ab8d1097f0019b6e",
+   "ran": "2026-12-09T12:09:08Z",
+   "result": "UExEMVpSZ0FacWtuby40NzZCMERDMjVEN0RFRThB"
+  },
+  {
+   "op": "set_status",
+   "video_id": "8QpAddUoKcI",
+   "key": "07a05ab72cefb1ce5e3186f8c60c9355bd801633",
+   "ran": "2026-12-09T12:09:09Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "8QpAddUoKcI",
+   "text": "❄️ A snowflake's shape is a thermometer: around -2°C you get flat plates, at -5°C needles, and the classic star grows near -15°C (5°F)! Some flakes even have 12 sides. Which would you rather catch? 🅰️ PERFECT STAR 🅱️ 12-SIDED 👇",
+   "key": "c72e2188d27371c16edb62bb52a044a5fd8a198e",
+   "ran": "2026-12-09T12:09:10Z",
+   "result": "Ugytqs53opAOwCcUz314AaABAg"
   }
  ]
 }
