@@ -648,6 +648,17 @@
    "style": "toon v2 WHY, K.punch frame 0, loop, 26.8 s, via Buffer (SHORT-B)",
    "thumb": "'EARDRUM PUFFS UP?!' + puffed snack bag at a plane window + shocked Kiko + 'POP!' sticker",
    "experiment": "TWIN VISUAL: an everyday object (snack bag) puffs up on screen in sync with the hidden body part (eardrum bulging out); body / air pressure + holiday travel family"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "short",
+   "video_id": "odc-cu6l7ao",
+   "title": "How FAST Is a Shooting Star? 🌀 #Swirlverse",
+   "topic": "how fast is a shooting star / meteor speed ladder + Geminids 2026 (car 60 mph, jet ~550, ISS ~17,000, Geminid meteor 35 km/s ~78,000 mph - NASA Science + NASA blog + Space.com; meteoroids grain of sand to pea - NASA, NPS; burn up 45-55 mi up; Geminids peak night Dec 13-14 2026, parent asteroid 3200 Phaethon)",
+   "category": "space / meteors",
+   "style": "toon v2, K.punch frame 0 ('78,000 MPH!' / 'A GRAIN OF SAND?!' + blazing meteor), §4d LADDER (speed), loop=True, no portal",
+   "thumb": "SHOOTING STAR 78,000 MPH?! + meteor + SAND GRAIN! sticker",
+   "experiment": "LIVE-EVENT TIE-IN: real date on screen + last line (Geminids DEC 13-14: LOOK UP!) as share trigger; §4d speed LADDER; space family after ears-pop body Short; 28.8 s; SHORT-A 02:30 PKT slot (live ~01:56 PKT) via Zapier"
   }
  ],
  "ready": [],
@@ -661,7 +672,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 14,
+  "calls": 15,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
