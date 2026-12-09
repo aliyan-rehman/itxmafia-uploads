@@ -130,8 +130,8 @@ CHAPTERS = {1: 'How do snowflakes form?', 2: 'It starts on a speck of dust', 3: 
             4: 'Where the arms come from', 5: 'Temperature picks the shape: plates + needles', 6: 'The PERFECT snowflake (-15°C / 5°F)',
             7: 'The first snowflake photo + lab snowflake', 8: 'Why snow is white (and mostly air)',
             9: '12-sided snowflakes + giant numbers', 10: 'Recap + your pick'}
-META = dict(id='long11_snowflakes', title='How Do Snowflakes Form? Why Every One Has 6 Sides \U0001F300',
-    description=("How do snowflakes form, and why does every snowflake have 6 sides? Nova and Kiko ride a snowflake down through a "
+META = dict(id='long11_snowflakes', title='How Do Snowflakes Form? Why Do They Have 6 Sides? \U0001F300',
+    description=("How do snowflakes form, and why do snowflakes have 6 sides? Nova and Kiko ride a snowflake down through a "
                  "cloud and find the temperature that makes the PERFECT one.\n"
                  "A snowflake starts on a speck of dust or pollen high in a cloud, where water vapour turns straight into ice. Water "
                  "molecules lock together in rings of six (a hexagonal ice lattice), so every crystal starts as a tiny hexagon. The "

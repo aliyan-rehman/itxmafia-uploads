@@ -318,3 +318,12 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-09 | ep46 Snow QUIET (dJceZ_DAVdE) | music drop (near-silence) during the payoff; sound / everyday physics + winter; WHY; 34.9 s | (fill at 48 h) |
+
+## Data check 2026-12-09 (LONG run, stats.json 01:52Z)
+- Channel: 40,531 views, 44 subscribers, 56 videos. Earth RINGS 978 + 12 likes; Penguin feet 907 + 18; Mint 1,003; Snow QUIET 0 (just out). Longs: Earth backwards 7 views at ~2 days (funnel/Related-video test not visible yet), Weather 10. Search terms: 'tickle' 43, 'koala' 22, 'planets' 13, 'venus' 13, 'snowflake' 7 + 'snowflakes' 6. No unanswered comments (0 replies queued).
+- Made long11 "How Do Snowflakes Form? Why Do They Have 6 Sides?" (5th 16:9 DEEP DIVE, 6:11, 10 chapters, category 28). Funnel from the Snowflakes Short (wTO8s5SK_K4, one of the flattest curves) + our own 'snowflake(s)' search terms + December. Competition: Veritasium, Cleo Abram, SciShow and Reactions cover the basic question, so the angle is the long-tail 'temperature picks the shape' ladder ride (-2 plates, -5 needles, -15 perfect star, -30 mix) with Kiko riding a flake. Re-hook at ~48% ('perfect one still coming + 12 sides'), biggest wow at 74-88% (quintillion molecules, septillion a year, 12-sided + triangle crystals, 1887 'giant flakes' = clumps). Gate 21/25. Sources: Caltech/Libbrecht, NOAA SciJinks, Met Office, Scientific American, Smithsonian, Hokkaido Univ., Guinness, LoC, Britannica, NSIDC, NPR.
+- Render took ~6 min (8,899 frames). Uploaded via Zapier (14/48 this month) → 8QpAddUoKcI, public, custom thumbnail set. Owner: link it as Related video on the Snowflakes Short (wTO8s5SK_K4) and today's Shorts.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-09 | long11 Snowflakes (8QpAddUoKcI) | long-tail angle in a crowded search topic; temperature-LADDER ride as the core; funnel from Snowflakes Short + own search terms | (fill at 48 h) |
