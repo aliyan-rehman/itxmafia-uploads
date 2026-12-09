@@ -2216,6 +2216,72 @@
      "buffer_post": "6b198def1875c1663d7c5eae"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "eskORYoerdE",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "90285ef5c0804d865a7f3b863e5744fc63ef0a89",
+   "ran": "2026-12-09T20:56:59Z",
+   "result": "UExMUWVnOXlBemFTOC4zQzFBN0RGNzNFREFCMjBE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "eskORYoerdE",
+   "key": "3ae14c36f9a710eaf9ba4e5561d80d19dae78366",
+   "ran": "2026-12-09T20:57:00Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "eskORYoerdE",
+   "text": "✈️ The tube that pops your ears is about as thin as a pencil lead, and a swallow or a yawn opens it! Your snack bag puffs up for the same reason. Your trick? 🅰️ CHEW GUM 🅱️ YAWN 👇",
+   "key": "9ce4f21f305bb42e18fb96878c87484d5a87e4f4",
+   "ran": "2026-12-09T20:57:02Z",
+   "result": "UgwTJ__Y0IfxsbwnCsd4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "odc-cu6l7ao",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "63941c678a614e515b86a99b92e9e7b0ee7ac933",
+   "ran": "2026-12-09T20:57:03Z",
+   "result": "UExMUWVnOXlBemFTOC45NkVENTkxRDdCQUFBMDY4"
+  },
+  {
+   "op": "set_status",
+   "video_id": "odc-cu6l7ao",
+   "key": "a901dc32cad5ce5a57554e72eea0e2d1fb55db93",
+   "ran": "2026-12-09T20:57:05Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "odc-cu6l7ao",
+   "text": "🌠 A shooting star is usually just a speck the size of a grain of sand, hitting the air at about 78,000 mph! The Geminids peak the night of Dec 13-14. Will you look up? 🅰️ I'LL LOOK UP 🅱️ TOO COLD 👇",
+   "key": "07970beb652cd005408a81b2da3a7fcca6c0f964",
+   "ran": "2026-12-09T20:57:07Z",
+   "result": "UgxST80QisCEtitTmTp4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep48_shooting_star_speed.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep48_shooting_star_speed_thumb.png",
+   "caption": "How fast is a shooting star? 🌠\nIt's only the size of a grain of sand, but it hits the air at about 78,000 mph and burns up in a flash!\nThis Sunday night (Dec 13-14) the Geminids peak. Will you look up? 🅰️ I'LL LOOK UP 🅱️ TOO COLD 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #geminids #space",
+   "files": [
+    "swirlverse_ep48_shooting_star_speed.mp4",
+    "swirlverse_ep48_shooting_star_speed_thumb.png"
+   ],
+   "key": "3539a5a2de29596fc80178c4a5c42a3b23217d31",
+   "ran": "2026-12-09T20:57:08Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b19c0a60bc8ffd6c695542a"
+    },
+    "instagram": {
+     "buffer_post": "6b19c0a6a7edc30928c480c8"
+    }
+   }
   }
  ]
 }
