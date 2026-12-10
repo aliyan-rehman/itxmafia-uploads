@@ -1,3 +1,36 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep49_frozen_frog.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep49_frozen_frog_thumb.png",
+   "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
+   "description": "This frog freezes SOLID every winter... and comes back to life! 🐸❄️\nThe wood frog lives in the forests of North America, all the way up to Alaska. In winter it freezes for months: its heart stops beating and it stops breathing.\nThe secret is sugar. Its liver floods every cell with glucose, which works like antifreeze, so the ice only grows around the outside of the cells and never inside them.\nIn spring it thaws from the inside out: first the heart starts beating, then the brain wakes up, and finally the legs move. Hop!\nTeam FROZEN FROG or team SLEEPY BEAR? Comment below 👇\n\nSources: U.S. National Park Service (Gates of the Arctic), National Geographic, Audubon.\n\n#shorts #science #frogs #animalfacts #funfacts #swirlverse",
+   "tags": [
+    "wood frog",
+    "frozen frog",
+    "frog freezes solid",
+    "how do frogs survive winter",
+    "wood frog freeze",
+    "frog comes back to life",
+    "animal facts",
+    "winter science",
+    "frog facts",
+    "why facts",
+    "science facts",
+    "science shorts",
+    "alaska wood frog",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🐸 A wood frog's heart can stop for MONTHS in winter, and in spring it starts beating again before the brain even wakes up! Which would you rather be: 🅰️ FROZEN FROG or 🅱️ SLEEPY BEAR? 👇",
+   "ig_caption": "Can a frog freeze SOLID and live? 🐸\nIn winter the wood frog's heart stops for months... and in spring it starts beating again first!\n🅰️ Frozen frog or 🅱️ sleepy bear? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #frogs #animalfacts",
+   "files": [
+    "swirlverse_ep49_frozen_frog.mp4",
+    "swirlverse_ep49_frozen_frog_thumb.png"
+   ]
+  }
+ ]
 }
