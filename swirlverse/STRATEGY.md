@@ -347,3 +347,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-10 | ep48 Shooting star SPEED (odc-cu6l7ao) | live-event tie-in (Geminids Dec 13-14 date on screen + last line); §4d speed LADDER; space / meteors; 28.8 s | (fill at 48 h) |
+
+## Data check 2026-12-10 (SHORT-C run, stats.json 00:09Z)
+- Channel: 43,705 views (+2.2k since 12-09 17:23Z), 46 subscribers (up from 43), 59 videos. Shooting star 887 + 15 likes in ~3 h (fast start); Snow QUIET 1,019 + 11; Earth RINGS 992 + 11; Penguin feet 908 + 17; Mint 1,011 + 18; Ears POP 428 + 13 at ~7 h. Still the ~1k wall. Retention curves (6 videos 3-21 days old) still drop most between 11% and 31%. No unanswered comments (0 replies queued).
+- Made ep49 "How Does This Frog Survive Being FROZEN?" (12th WHY, animals / survival; a different family from yesterday's space Rings, sound Snow quiet and body Ears pop Shorts and today's space Shooting star; 30.2 s, category 27). US angle: wood frogs live across North America up to Alaska. Gate 21/25 (curiosity 5, relatable 3, visual 5, certainty 5, freshness 3). Sources: NPS Gates of the Arctic 'Biological Miracle', National Geographic, Audubon.
+- Experiment: HEARTBEAT SOUND STORY. A soft synth heartbeat is heard under line 1, stops dead (music drop ~1 s) as the heart freezes, and starts again on 'HEART FIRST!' in spring. Compare likes/views and the 11-31% retention dip with Snow quiet (music drop) / Penguin / Ears pop. Sound balance measured (−13.7 LUFS, TP −1.0 dB), not heard.
+- Uploaded through the free Buffer route (SHORT-C) → rXpsQ7EyV1c in ~3 min: public, thumbnail ok, IG + FB posts created. Zapier not used (15/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-10 | ep49 Frozen frog (rXpsQ7EyV1c) | heartbeat sound story (beat stops when frozen, restarts on HEART FIRST!); animals / survival; WHY; 30.2 s | (fill at 48 h) |
