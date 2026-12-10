@@ -2397,6 +2397,72 @@
      "buffer_post": "6b1adee314adb74f92bd8741"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "wQwaQ2ZiKrU",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "74d45cd0d340b235172853b952ff4bac4584be28",
+   "ran": "2026-12-10T21:00:01Z",
+   "result": "UExMUWVnOXlBemFTOC5DRUQwODMxQzUyRTlGRkY3"
+  },
+  {
+   "op": "set_status",
+   "video_id": "wQwaQ2ZiKrU",
+   "key": "dca2e00272880ad96c61afe3a9e905ac42c79a57",
+   "ran": "2026-12-10T21:00:02Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "wQwaQ2ZiKrU",
+   "text": "🍿 Slow-motion cameras showed popcorn jumps on a tiny 'leg' of starch, and the POP sound is steam rushing out, not the shell cracking! Team 🅰️ SALTY or 🅱️ SWEET? 👇",
+   "key": "ef9392aef11d8887407f5b4767cb03dac5d4eb6c",
+   "ran": "2026-12-10T21:00:04Z",
+   "result": "UgxfgV2MDXyNrC0ngPx4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "IpnGM93OSW8",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "cfc49e5e412272cd61a70ac37a323c4acd9bd78f",
+   "ran": "2026-12-10T21:00:05Z",
+   "result": "UExMUWVnOXlBemFTOC41MzY4MzcwOUFFRUU3QzEx"
+  },
+  {
+   "op": "set_status",
+   "video_id": "IpnGM93OSW8",
+   "key": "eb45acaea2fd3dc29d7a0e07907d83228725f326",
+   "ran": "2026-12-10T21:00:07Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "IpnGM93OSW8",
+   "text": "🐋 A Cuvier's beaked whale dove to 2,992 m (9,816 ft), nearly 2 miles down, and one stayed under for 3 hours 42 minutes on ONE breath! Which would you be? 🅰️ PENGUIN 🅱️ WHALE 👇",
+   "key": "fa84e75e17eb2dbd9cf265a6ebb48805ea4216fb",
+   "ran": "2026-12-10T21:00:08Z",
+   "result": "UgyixZwjvyJwJrWhlrR4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep51_deepest_divers.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep51_deepest_divers_thumb.png",
+   "caption": "Which animal dives the deepest? 🌊\nA beaked whale dove nearly 2 miles down (2,992 m), and one held its breath for 3 hours 42 minutes!\nPenguin or whale, which would you be? 🅰️ PENGUIN 🅱️ WHALE 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #ocean #animals",
+   "files": [
+    "swirlverse_ep51_deepest_divers.mp4",
+    "swirlverse_ep51_deepest_divers_thumb.png"
+   ],
+   "key": "f0998ddec7ffd8123e7e4b3812e14075ffdc9eb2",
+   "ran": "2026-12-10T21:00:09Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b1b12e1299f10b829ee813e"
+    },
+    "instagram": {
+     "buffer_post": "6b1b12e4a4c9558fa2eb31b9"
+    }
+   }
   }
  ]
 }
