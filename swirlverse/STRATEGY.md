@@ -357,3 +357,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-10 | ep49 Frozen frog (rXpsQ7EyV1c) | heartbeat sound story (beat stops when frozen, restarts on HEART FIRST!); animals / survival; WHY; 30.2 s | (fill at 48 h) |
+
+## Data check 2026-12-10 (SHORT-B run, stats.json 05:56Z)
+- Channel: 43,705 views, 46 subscribers, 60 videos (same snapshot as SHORT-C). Shooting star 1,114 + 12 likes (~9 h); Frozen frog 961 + 7 (~4 h); Snow QUIET 1,021 + 11; Earth RINGS 993 + 11; Penguin feet 909 + 17; Ears POP 541 + 14 (2.6% likes, best like rate this week). Still the ~1k wall. No unanswered comments (0 replies queued).
+- Made ep50 "Why Does POPCORN Pop?" (13th WHY, food / kitchen physics; a different family from today's space Shooting star and animals Frozen frog Shorts; 30.0 s, category 27). Gate 22/25 (curiosity 4, relatable 5, visual 5, certainty 5, freshness 3). Sources: Virot & Ponomarenko 2015 (J. R. Soc. Interface), Purdue University, Scientific American, Smithsonian Magazine, Popcorn Board.
+- Experiment: SLOW-MO STOPWATCH. A big on-screen stopwatch shows the real high-speed-camera timings during the payoff (crack 0.007 s, leg 0.014 s, jump 0.021 s, POP = steam at ~0.1 s). Compare the last-30% retention and likes/views with Ears pop / Snow quiet / Frozen frog. Sound balance measured (-14.5 LUFS, TP -3.7 dB), not heard.
+- Uploaded through the free Buffer route (SHORT-B) -> wQwaQ2ZiKrU in ~3 min: public, thumbnail ok, IG + FB posts created. Zapier not used (15/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-10 | ep50 Popcorn POP (wQwaQ2ZiKrU) | slow-mo stopwatch with real ms timings during the payoff; food / kitchen physics; WHY; 30.0 s | (fill at 48 h) |
