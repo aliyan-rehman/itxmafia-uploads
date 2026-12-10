@@ -1,3 +1,36 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep50_popcorn_pop.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep50_popcorn_pop_thumb.png",
+   "title": "Why Does POPCORN Pop? 🌀 #Swirlverse",
+   "description": "Why does popcorn pop? 🍿 Every kernel hides a tiny drop of water (about 14% of its weight). Heat it and the water turns to steam, building pressure to about 10 times normal air pressure.\nAt about 180°C (356°F) the shell bursts and the soft starch puffs out like foam. High-speed cameras (2,900 frames a second) showed that a starch 'leg' presses on the pan and kicks the popcorn into the air like a gymnast, about 0.02 seconds after the crack. And the POP sound? It isn't the shell breaking: it's the steam rushing out, about a tenth of a second later.\nTeam SALTY or team SWEET? Comment below 👇\n\nSources: Virot & Ponomarenko 2015, Journal of the Royal Society Interface; Purdue University; Scientific American; Smithsonian Magazine; Popcorn Board.\n\n#shorts #science #popcorn #funfacts #swirlverse",
+   "tags": [
+    "why does popcorn pop",
+    "popcorn",
+    "how does popcorn pop",
+    "popcorn science",
+    "popcorn slow motion",
+    "food science",
+    "kitchen science",
+    "steam pressure",
+    "why facts",
+    "science facts",
+    "science shorts",
+    "fun facts",
+    "movie night",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🍿 Slow-motion cameras showed popcorn jumps on a tiny 'leg' of starch, and the POP sound is steam rushing out, not the shell cracking! Team 🅰️ SALTY or 🅱️ SWEET? 👇",
+   "ig_caption": "Why does popcorn POP? 🍿\nA starch 'leg' kicks it into the air... and the pop is steam rushing out, not the shell cracking!\n🅰️ Salty or 🅱️ sweet? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #popcorn #foodscience",
+   "files": [
+    "swirlverse_ep50_popcorn_pop.mp4",
+    "swirlverse_ep50_popcorn_pop_thumb.png"
+   ]
+  }
+ ]
 }
