@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:52:19Z",
+ "updated": "2026-12-10T00:09:41Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -173,7 +173,7 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 18.7
+   "viewerPercentage": 19.4
   },
   {
    "ageGroup": "age18-24",
@@ -188,17 +188,17 @@
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 9.9
+   "viewerPercentage": 9.8
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 14.8
+   "viewerPercentage": 14.7
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 15
+   "viewerPercentage": 15.1
   },
   {
    "ageGroup": "age35-44",
@@ -208,7 +208,7 @@
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.5
+   "viewerPercentage": 5.3
   },
   {
    "ageGroup": "age45-54",
@@ -223,12 +223,12 @@
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.7
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age65-",
    "gender": "female",
-   "viewerPercentage": 0.6
+   "viewerPercentage": 0.5
   },
   {
    "ageGroup": "age65-",
@@ -239,13 +239,13 @@
  "countries28": [
   {
    "country": "US",
-   "views": 22749,
-   "averageViewPercentage": 68.4
+   "views": 25311,
+   "averageViewPercentage": 68.36
   },
   {
    "country": "PH",
-   "views": 2014,
-   "averageViewPercentage": 46.8
+   "views": 2147,
+   "averageViewPercentage": 47.19
   },
   {
    "country": "GB",
@@ -253,14 +253,14 @@
    "averageViewPercentage": 50.42
   },
   {
+   "country": "IN",
+   "views": 757,
+   "averageViewPercentage": 48.16
+  },
+  {
    "country": "ID",
    "views": 748,
    "averageViewPercentage": 55.38000000000001
-  },
-  {
-   "country": "IN",
-   "views": 736,
-   "averageViewPercentage": 48.38
   },
   {
    "country": "PK",
@@ -269,8 +269,8 @@
   },
   {
    "country": "ZA",
-   "views": 437,
-   "averageViewPercentage": 52.52
+   "views": 454,
+   "averageViewPercentage": 51.94
   },
   {
    "country": "RO",
@@ -291,34 +291,79 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 878
+   "views": 950
   },
   {
    "deviceType": "TV",
-   "views": 6070
+   "views": 6534
   },
   {
    "deviceType": "MOBILE",
-   "views": 23256
+   "views": 25045
   },
   {
    "deviceType": "TABLET",
-   "views": 7250
+   "views": 7901
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 37349,
-   "averageViewPercentage": 63.2
+   "views": 40326,
+   "averageViewPercentage": 63.35000000000001
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 172,
-   "averageViewPercentage": 54.16
+   "views": 176,
+   "averageViewPercentage": 53.90999999999999
   }
  ],
  "retention": {
+  "E_sINTyxx3E": {
+   "title": "Which Animal Sleeps the MOST? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.21
+    ],
+    [
+     0.11,
+     1.14
+    ],
+    [
+     0.21,
+     1.03
+    ],
+    [
+     0.31,
+     0.88
+    ],
+    [
+     0.41,
+     0.83
+    ],
+    [
+     0.51,
+     0.79
+    ],
+    [
+     0.61,
+     0.78
+    ],
+    [
+     0.71,
+     0.75
+    ],
+    [
+     0.81,
+     0.59
+    ],
+    [
+     0.91,
+     0.42
+    ]
+   ]
+  },
   "6CVZY49vTu4": {
    "title": "What Happens If YOU Fall Through the EARTH? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -336,15 +381,15 @@
     ],
     [
      0.31,
-     0.8
+     0.79
     ],
     [
      0.41,
-     0.71
+     0.7
     ],
     [
      0.51,
-     0.68
+     0.67
     ],
     [
      0.61,
@@ -377,11 +422,11 @@
     ],
     [
      0.21,
-     0.89
+     0.9
     ],
     [
      0.31,
-     0.74
+     0.75
     ],
     [
      0.41,
@@ -393,7 +438,7 @@
     ],
     [
      0.61,
-     0.59
+     0.6
     ],
     [
      0.71,
@@ -401,7 +446,7 @@
     ],
     [
      0.81,
-     0.52
+     0.53
     ],
     [
      0.91,
@@ -450,7 +495,7 @@
     ],
     [
      0.91,
-     0.21
+     0.2
     ]
    ]
   },
@@ -487,7 +532,7 @@
     ],
     [
      0.71,
-     0.5
+     0.49
     ],
     [
      0.81,
@@ -541,51 +586,6 @@
     [
      0.91,
      0.25
-    ]
-   ]
-  },
-  "IBpTrDm7T_U": {
-   "title": "How Much Would You WEIGH on Every Planet? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.12
-    ],
-    [
-     0.11,
-     0.99
-    ],
-    [
-     0.21,
-     0.77
-    ],
-    [
-     0.31,
-     0.59
-    ],
-    [
-     0.41,
-     0.5
-    ],
-    [
-     0.51,
-     0.48
-    ],
-    [
-     0.61,
-     0.45
-    ],
-    [
-     0.71,
-     0.41
-    ],
-    [
-     0.81,
-     0.37
-    ],
-    [
-     0.91,
-     0.34
     ]
    ]
   }
