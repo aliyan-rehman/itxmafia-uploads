@@ -13,6 +13,30 @@
    "op": "comment",
    "video_id": "wQwaQ2ZiKrU",
    "text": "🍿 Slow-motion cameras showed popcorn jumps on a tiny 'leg' of starch, and the POP sound is steam rushing out, not the shell cracking! Team 🅰️ SALTY or 🅱️ SWEET? 👇"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "IpnGM93OSW8",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "IpnGM93OSW8"
+  },
+  {
+   "op": "comment",
+   "video_id": "IpnGM93OSW8",
+   "text": "🐋 A Cuvier's beaked whale dove to 2,992 m (9,816 ft), nearly 2 miles down, and one stayed under for 3 hours 42 minutes on ONE breath! Which would you be? 🅰️ PENGUIN 🅱️ WHALE 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep51_deepest_divers.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep51_deepest_divers_thumb.png",
+   "caption": "Which animal dives the deepest? 🌊\nA beaked whale dove nearly 2 miles down (2,992 m), and one held its breath for 3 hours 42 minutes!\nPenguin or whale, which would you be? 🅰️ PENGUIN 🅱️ WHALE 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #ocean #animals",
+   "files": [
+    "swirlverse_ep51_deepest_divers.mp4",
+    "swirlverse_ep51_deepest_divers_thumb.png"
+   ]
   }
  ]
 }

@@ -681,6 +681,17 @@
    "style": "toon v2 WHY, K.punch frame 0 ('POPCORN LEG?!' / 'IT KICKS TO JUMP!' + flake on its starch leg over a hot pan), loop=True, no portal, 30.0 s",
    "thumb": "POPCORN HAS A LEG?! + flake on its starch leg over a hot pan + shocked Kiko + KICK! sticker",
    "experiment": "SLOW-MO STOPWATCH: big on-screen stopwatch with the real high-speed-camera timings (crack 0.007 s, leg 0.014 s, jump 0.021 s, pop ~0.1 s) during the payoff; food family after space (SHORT-A) and animals (SHORT-C); SHORT-B 22:30 PKT via Buffer (no Zapier)"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "short",
+   "video_id": "IpnGM93OSW8",
+   "title": "Which Animal Dives the DEEPEST? 🌀 #Swirlverse",
+   "topic": "which animal dives the deepest / deep-dive depth ladder (you scuba 40 m / 130 ft - PADI; emperor penguin 564 m - Guinness, AAD; leatherback turtle 1,280 m - Guinness, Live Science; southern elephant seal 2,388 m - CSIRO, Discover Wildlife; Cuvier's beaked whale 2,992 m / 9,816 ft - NatGeo, CSIRO, Science News; 222 min = 3 h 42 min breath hold, Quick 2020 - Science News, NHM)",
+   "category": "animals / ocean",
+   "style": "toon v2, K.punch frame 0 ('2,992 M DOWN!' / 'ON ONE BREATH?!' + diving whale + depth gauge), §4d LADDER (depth, descending), loop=True, no portal, 27.0 s",
+   "thumb": "DEEPEST DIVER? / 2,992 M DOWN! + diving whale + shocked Kiko + 3 HOURS! sticker",
+   "experiment": "DESCENT LADDER: the ladder runs down, water darkens blue->black per rung, side depth gauge drops; first rung at ~3.5 s"
   }
  ],
  "ready": [],
@@ -694,7 +705,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 15,
+  "calls": 16,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

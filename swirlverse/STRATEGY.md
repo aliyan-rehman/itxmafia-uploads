@@ -367,3 +367,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-10 | ep50 Popcorn POP (wQwaQ2ZiKrU) | slow-mo stopwatch with real ms timings during the payoff; food / kitchen physics; WHY; 30.0 s | (fill at 48 h) |
+
+## Data check 2026-12-11 (SHORT-A run, stats.json 12-10 17:20Z)
+- Channel: 44,109 views, 46 subscribers, 60 videos. Shooting star 1,126 + 12 likes (~44 h, the live-event tie-in did not break the wall yet; peak night is Dec 13-14); Frozen frog 990 + 7 (~19 h); Ears POP 725 + 16 (2.2% likes); Snow QUIET 1,021 + 11; Earth RINGS 1,034 + 12; Penguin feet 999 + 18. Popcorn (Buffer, 17:20Z) not counted yet. Still the ~1k wall. No unanswered viewer comments (0 replies queued).
+- Made ep51 "Which Animal Dives the DEEPEST?" (§4d LADDER, ocean / animals; a different family from yesterday's last Short, popcorn food physics; 27.0 s, category 27). Rungs: you (scuba) 40 m -> emperor penguin 564 m -> leatherback turtle 1,280 m -> elephant seal 2,388 m -> Cuvier's beaked whale 2,992 m, + 3 h 42 min breath hold. Gate 21/25 (curiosity 5, relatable 3, visual 5, certainty 5, freshness 3). Sources: Guinness World Records, Australian Antarctic Division, CSIRO, National Geographic, Science News, NHM London, BBC Discover Wildlife, Live Science, PADI.
+- Experiment: DESCENT LADDER. The ladder runs DOWN: each rung is the animal plunging head-first while the water darkens blue -> black and a side depth gauge drops to its record. Compare % viewed and likes/views with the up-ladders (Sleep, Shooting star, Jupiter). First rung revealed at ~3.5 s. Sound balance measured (-14.4 LUFS, TP -3.8 dB), not heard.
+- Uploaded via Zapier (16/48 this month) -> IpnGM93OSW8, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-11 | ep51 Deepest DIVERS (IpnGM93OSW8) | descent ladder (water darkens per rung + dropping depth gauge); §4d LADDER; ocean / animals; 27.0 s | (fill at 48 h) |
