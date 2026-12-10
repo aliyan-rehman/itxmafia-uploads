@@ -2328,6 +2328,29 @@
      "buffer_post": "6b1a059f1f3063f9dd4312bc"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "rXpsQ7EyV1c",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "c113c78cad2da19678c546adcae3ca537d7b4ddd",
+   "ran": "2026-12-10T05:56:10Z",
+   "result": "UExMUWVnOXlBemFTOC5DNkMwRUI2MkI4QkI4NDFG"
+  },
+  {
+   "op": "set_status",
+   "video_id": "rXpsQ7EyV1c",
+   "key": "341a3d5636ec1a130a0f9922d2ca2955585f9458",
+   "ran": "2026-12-10T05:56:12Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "rXpsQ7EyV1c",
+   "text": "🐸 A wood frog's heart can stop for MONTHS in winter, and in spring it starts beating again before the brain even wakes up! Which would you rather be: 🅰️ FROZEN FROG or 🅱️ SLEEPY BEAR? 👇",
+   "key": "fb128394dbb6e5fff90a0691608f3bc9323488ef",
+   "ran": "2026-12-10T05:56:13Z",
+   "result": "UgxAtqCOUE86K5ndfIR4AaABAg"
   }
  ]
 }

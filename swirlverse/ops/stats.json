@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-10T01:53:53Z",
+ "updated": "2026-12-10T05:56:15Z",
  "channel": {
   "viewCount": 43705,
   "subscriberCount": 46,
-  "videoCount": 59
+  "videoCount": 60
  },
  "recent": [
   {
    "id": "rXpsQ7EyV1c",
    "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
-   "published": "2026-12-10T01:53:30Z",
+   "published": "2026-12-10T01:54:00Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 961,
+   "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "odc-cu6l7ao",
@@ -24,7 +24,7 @@
    "published": "2026-12-09T20:56:47Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1097,
+   "viewCount": 1114,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,8 +36,8 @@
    "published": "2026-12-09T17:23:31Z",
    "duration": "PT27S",
    "privacy": "public",
-   "viewCount": 487,
-   "likeCount": 13,
+   "viewCount": 541,
+   "likeCount": 14,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -60,7 +60,7 @@
    "published": "2026-12-09T01:52:12Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 1020,
+   "viewCount": 1021,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +84,7 @@
    "published": "2026-12-08T17:16:57Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 908,
+   "viewCount": 909,
    "likeCount": 17,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +120,7 @@
    "published": "2026-12-07T16:52:50Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 1024,
+   "viewCount": 1026,
    "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +144,7 @@
    "published": "2026-12-06T20:49:54Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1012,
+   "viewCount": 1013,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -401,7 +401,7 @@
    "views": 1117,
    "estimatedMinutesWatched": 257,
    "averageViewDuration": 22,
-   "averageViewPercentage": 67.07,
+   "averageViewPercentage": 67.08,
    "likes": 14,
    "comments": 1,
    "shares": 1,
@@ -544,7 +544,7 @@
    "views": 1033,
    "estimatedMinutesWatched": 234,
    "averageViewDuration": 21,
-   "averageViewPercentage": 72.63,
+   "averageViewPercentage": 72.55,
    "likes": 6,
    "comments": 1,
    "shares": 0,
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1346,
-   "estimatedMinutesWatched": 332
+   "views": 1351,
+   "estimatedMinutesWatched": 335
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 38663,
-   "estimatedMinutesWatched": 10555
+   "views": 38654,
+   "estimatedMinutesWatched": 10552
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
