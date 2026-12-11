@@ -307,7 +307,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-08 | ep44 Penguin feet (xoK0T6rOT6U) | answer on screen by ~1.7 s (first payoff ≤ 3.5 s), 27.8 s, animals / winter biology | ~48 h (stats 12-09 17:23Z): 926 views, 17 likes (1.8%); good like rate, still the ~1k wall |
-| 2026-12-09 | ep45 Earth RINGS (jwHY1PRoMl4) | frame-0 sub-tease promising a twist ('IT MAY BE REAL!') paid off at ~20 s; WHAT IF + real-hypothesis twist; space / Earth history; 31 s | (fill at 48 h) |
+| 2026-12-09 | ep45 Earth RINGS (jwHY1PRoMl4) | frame-0 sub-tease promising a twist ('IT MAY BE REAL!') paid off at ~20 s; WHAT IF + real-hypothesis twist; space / Earth history; 31 s | ~48 h (stats 12-10 21:00Z): 1,034 views, 12 likes (1.2%); fastest start of its week but still the ~1k wall |
 
 ## Data check 2026-12-09 (SHORT-C run, stats.json 01:27Z)
 - Channel: 40,531 views (+3k since 12-08), 44 subscribers (up from 41), 55 videos. Earth RINGS 977 + 12 likes in ~4.5 h (fastest start of the week); Penguin feet 907 + 18 (2.0% likes); Mint 1,003 + 18; Jupiter 1,038 + 8. Still the ~1k wall, but the newest Shorts get there sooner. Search terms: 'tickle' 43, 'koala' 22, 'planets' 13, 'venus' 13. No unanswered comments (0 replies queued).
@@ -377,3 +377,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-11 | ep51 Deepest DIVERS (IpnGM93OSW8) | descent ladder (water darkens per rung + dropping depth gauge); §4d LADDER; ocean / animals; 27.0 s | (fill at 48 h) |
+
+## Data check 2026-12-11 (SHORT-C run, stats.json 12-10 21:00Z)
+- Channel: 46,504 views (+2.4k since 12-10 17:20Z), 46 subscribers, 62 videos. Shooting star 1,123 + 12 likes; Frozen frog 987 + 7 (~19 h); Ears POP 750 + 17 (2.3% likes); Snow QUIET 1,021 + 11; Earth RINGS 1,034 + 12 (~48 h); Popcorn 145 + 2 (~4 h); Deepest divers not counted yet. Still the ~1k wall. No unanswered viewer comments (0 replies queued). No job errors in done.json.
+- Made ep52 "Why Do You Get SHOCKED More in Winter?" (14th WHY, electricity / everyday winter physics; a different family from yesterday's animals Frozen frog + food Popcorn and today's ocean-animals Deepest divers; 28.0 s, category 27). US angle: heated indoor air in December. Gate 21/25 (curiosity 4, relatable 5, visual 5, certainty 4, freshness 3). Sources: Live Science (Hubing: 20,000-25,000 V), Desco Industries ESD table (carpet 1,500-35,000 V), McGill OSS (humidity is the number one factor), UAF Geophysical Institute / Alaska Science Forum (damp air conducts; tiny current, harmless), CBS Minnesota.
+- Experiment: SPLIT-SCREEN A/B. The same body shown side by side in HUMID SUMMER (electrons drift off into the damp air) vs DRY WINTER (electrons pile up and glow, frizz sparks), so the 'why winter' answer is one picture. Also a live volt counter 0 -> 20,000 V. Compare % viewed and likes/views with Ears pop (twin visual) / Popcorn (stopwatch) / Frozen frog. Sound balance measured (-14.2 LUFS, TP -3.7 dB), not heard.
+- Uploaded through the free Buffer route (SHORT-C) -> GOjb67PyGGA in ~1 min (job ran 01:48Z): public, thumbnail ok, IG + FB posts created. Zapier not used (16/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-11 | ep52 Static SHOCK (GOjb67PyGGA) | split-screen A/B (humid summer leaks electrons vs dry winter traps them) + live volt counter; electricity / winter physics; WHY; 28.0 s | (fill at 48 h) |
