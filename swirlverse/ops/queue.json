@@ -1,36 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep53_later_sunsets.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep53_later_sunsets_thumb.png",
-   "title": "Why Do Sunsets Get LATER Before the Shortest Day? 🌀 #Swirlverse",
-   "description": "Why do sunsets start getting later BEFORE the shortest day of the year? 🌅 In New York, the earliest sunset of 2026 was on December 7 at 4:28 PM. By the winter solstice on December 21 (the shortest day, about 9 hours 15 minutes of daylight), sunset is already at 4:32 PM.\nThe reason: in December, one solar day (noon to noon) lasts about 30 seconds longer than 24 hours, because of Earth's tilt and because Earth moves faster in its orbit as it nears the Sun in early January. So the sun's noon slides later on our clocks, the whole daylight window slides later, and the latest sunrises (about 7:20 AM in New York) come in early January.\nDark mornings or dark evenings: which is worse? Comment below 👇\n\nSources: US Naval Observatory; EarthSky; Scientific American; timeanddate.com; sunrise-sunset.org.\n\n#shorts #science #wintersolstice #sunset #swirlverse",
-   "tags": [
-    "why do sunsets get later before the shortest day",
-    "earliest sunset",
-    "winter solstice",
-    "shortest day of the year",
-    "sunset times",
-    "latest sunrise",
-    "equation of time",
-    "solar noon",
-    "december sunset",
-    "astronomy facts",
-    "science facts",
-    "science shorts",
-    "why facts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🌇 In New York, the earliest sunset of the year was Dec 7 at 4:28 PM, not on the shortest day (Dec 21, 4:32 PM)! Which is worse? 🅰️ Dark mornings 🅱️ Dark evenings 👇",
-   "ig_caption": "Why do sunsets get LATER before the shortest day? 🌇\nIn New York the earliest sunset was Dec 7 (4:28 PM), but on the shortest day, Dec 21, sunset is 4:32 PM!\nWhich is worse? 🅰️ Dark mornings 🅱️ Dark evenings 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #wintersolstice #sunset",
-   "files": [
-    "swirlverse_ep53_later_sunsets.mp4",
-    "swirlverse_ep53_later_sunsets_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "cyUqwJ0k6ms",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "cyUqwJ0k6ms"
+  },
+  {
+   "op": "comment",
+   "video_id": "cyUqwJ0k6ms",
+   "text": "🌇 In New York, the earliest sunset of the year was Dec 7 at 4:28 PM, not on the shortest day (Dec 21, 4:32 PM)! Which is worse? 🅰️ Dark mornings 🅱️ Dark evenings 👇"
   }
  ]
 }
