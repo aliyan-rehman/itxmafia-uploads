@@ -1,36 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep52_static_shock.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep52_static_shock_thumb.png",
-   "title": "Why Do You Get SHOCKED More in Winter? 🌀 #Swirlverse",
-   "description": "Why do you get shocked more in winter? ⚡ Every time you shuffle across a carpet, tiny electrons rub onto you. In humid air, a thin film of water on surfaces lets that charge leak away. But heated winter air indoors is very dry, so the electrons stay trapped on you.\nKeep shuffling and your body can reach about 20,000 volts! It's harmless, because the actual charge is tiny. When your finger gets close to a metal doorknob, the charge leaps across the gap as a spark that heats the air for an instant: ZAP!\nEver zapped a friend? Comment below 👇\n\nSources: Live Science; McGill Office for Science and Society; University of Alaska Fairbanks Geophysical Institute; Desco Industries (ESD voltages); CBS Minnesota.\n\n#shorts #science #staticelectricity #funfacts #swirlverse",
-   "tags": [
-    "why do you get shocked more in winter",
-    "static shock",
-    "static electricity",
-    "why do i get shocked",
-    "doorknob shock",
-    "winter static",
-    "electrons",
-    "dry air",
-    "science facts",
-    "why facts",
-    "science shorts",
-    "fun facts",
-    "physics",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "⚡ Shuffling across a carpet can charge you up to about 20,000 volts, and it's harmless because the charge is tiny! Have you ever zapped a friend? 🅰️ Yes, guilty 🅱️ Never! 👇",
-   "ig_caption": "Why do you get SHOCKED more in winter? ⚡\nShuffling on a carpet can charge you up to about 20,000 volts, and dry winter air keeps it trapped on you!\nEver zapped a friend? 🅰️ Yes 🅱️ Never 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #staticelectricity #winter",
-   "files": [
-    "swirlverse_ep52_static_shock.mp4",
-    "swirlverse_ep52_static_shock_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "GOjb67PyGGA",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "GOjb67PyGGA"
+  },
+  {
+   "op": "comment",
+   "video_id": "GOjb67PyGGA",
+   "text": "⚡ Shuffling across a carpet can charge you up to about 20,000 volts, and it's harmless because the charge is tiny! Have you ever zapped a friend? 🅰️ Yes, guilty 🅱️ Never! 👇"
   }
  ]
 }
