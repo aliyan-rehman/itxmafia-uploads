@@ -336,7 +336,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-09 | ep47 Ears POP (eskORYoerdE) | twin visual (snack bag puffs in sync with the eardrum); body / air pressure + holiday travel; WHY; 26.8 s | (fill at 48 h) |
+| 2026-12-09 | ep47 Ears POP (eskORYoerdE) | twin visual (snack bag puffs in sync with the eardrum); body / air pressure + holiday travel; WHY; 26.8 s | ~48 h (stats 12-11 17:21Z): 973 views, 20 likes (2.1%); top like rate of the week, still the ~1k wall |
 
 ## Data check 2026-12-10 (SHORT-A run, stats.json 12-09 17:23Z)
 - Channel: 41,535 views, 43 subscribers, 58 videos. Snow QUIET 1,023 + 11 likes (~15 h); Earth RINGS 997 + 11 (~44 h); Penguin feet 926 + 17 (~48 h); Mint 1,011 + 18; Jupiter 1,048 + 8. Ears POP (Buffer, 17:23Z) not counted yet. Long Snowflakes 1 view. Still the ~1k wall. No unanswered comments (0 replies queued).
@@ -346,7 +346,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-10 | ep48 Shooting star SPEED (odc-cu6l7ao) | live-event tie-in (Geminids Dec 13-14 date on screen + last line); §4d speed LADDER; space / meteors; 28.8 s | (fill at 48 h) |
+| 2026-12-10 | ep48 Shooting star SPEED (odc-cu6l7ao) | live-event tie-in (Geminids Dec 13-14 date on screen + last line); §4d speed LADDER; space / meteors; 28.8 s | ~44 h (stats 12-11 17:21Z): 1,126 views, 12 likes (1.1%); no growth toward the Dec 13-14 peak yet |
 
 ## Data check 2026-12-10 (SHORT-C run, stats.json 00:09Z)
 - Channel: 43,705 views (+2.2k since 12-09 17:23Z), 46 subscribers (up from 43), 59 videos. Shooting star 887 + 15 likes in ~3 h (fast start); Snow QUIET 1,019 + 11; Earth RINGS 992 + 11; Penguin feet 908 + 17; Mint 1,011 + 18; Ears POP 428 + 13 at ~7 h. Still the ~1k wall. Retention curves (6 videos 3-21 days old) still drop most between 11% and 31%. No unanswered comments (0 replies queued).
@@ -407,3 +407,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-11 | ep53 Later SUNSETS (cyUqwJ0k6ms) | live-data hero (NOAA-driven daylight bar + zoomed sunrise/sunset gauges, calendar flip); sky / calendar astronomy; WHY; 35.0 s | (fill at 48 h) |
+
+## Data check 2026-12-12 (SHORT-A run, stats.json 12-11 17:21Z)
+- Channel: 49,385 views, 48 subscribers (up from 47), 65 videos. Frozen frog 1,222 + 8 likes; Shooting star 1,126 + 12; Deepest divers 1,025 + 10 (~20 h); Ears POP 973 + 20 (2.1%); Static shock 895 + 8 (~16 h); Popcorn 423 + 5 (~24 h, slowest start of the week); Later sunsets (Buffer, 17:21Z) not counted yet. Longs: Animal sleep 2 views, Snowflakes 2. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json.
+- Made ep54 "Where Is the COLDEST Place in the Universe?" (§4d LADDER, temperature / cold physics; a different family from yesterday's last Short, sky / calendar astronomy; format after two WHYs in a row; 26.5 s, category 28). Rungs: freezer -18°C -> Antarctica -89 -> Moon crater -248 -> empty space -270 -> Boomerang Nebula -272 -> twist: LAB ON EARTH -273.15 (38 trillionths of a degree above absolute zero). Kiko sits in an ice block that grows each rung. Gate 21/25 (curiosity 5, relatable 3, visual 5, certainty 5, freshness 3). Sources: WMO, Guinness, NASA SVS + JPL, ESA, Space.com (LRO Diviner), Live Science, phys.org, FDA.
+- Experiment: ZOOM GAUGE + EARTH TWIST. A magnifier on the thermometer bulb zooms the last ~4 degrees so space (-270), the nebula (-272) and absolute zero visibly differ (lesson from ep53: tiny differences need a zoomed gauge), and the last rung flips from space back to Earth ('SPACE WINS!' -> 'NOPE! ON EARTH!'). Compare the 51-91% part of its retention curve and likes/views with Sleep / Shooting star / Deepest divers. Sound balance measured (-14.0 LUFS, TP -2.8 dB), not heard.
+- Uploaded via Zapier (18/48 this month) -> eHUqdz2Wx5s, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-12 | ep54 COLDEST place (eHUqdz2Wx5s) | zoom gauge on the last 4 degrees + plot-twist winner back on Earth; §4d LADDER; temperature / cold physics; 26.5 s | (fill at 48 h) |

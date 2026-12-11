@@ -727,6 +727,17 @@
    "style": "toon v2 WHY, K.punch frame 0 ('LATER SUNSETS?!' / 'BEFORE THE SHORTEST DAY!' + skyline, setting sun, 4:28 > 4:32 clock), loop=True, no portal, 35.0 s",
    "thumb": "EARLIEST SUNSET / NOT DEC 21?! + skyline with setting sun + '4:28 PM' burst + shocked Kiko",
    "experiment": "LIVE-DATA HERO: one daylight-window bar on a 6 AM-6 PM strip driven by a NOAA sunrise/sunset formula for New York while the calendar flips Dec 1 -> Dec 21 -> Jan 4, with zoomed sunrise/sunset gauges so the few-minute drift is visible; sky / calendar astronomy family after today's ocean animals + winter electricity Shorts; SHORT-B 22:30 PKT via Buffer (no Zapier)"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "short",
+   "video_id": "eHUqdz2Wx5s",
+   "title": "Where Is the COLDEST Place in the Universe? 🌀 #Swirlverse",
+   "topic": "where is the coldest place in the universe / cold ladder (freezer -18 C / 0 F - FDA; Vostok Antarctica -89.2 C / -128.6 F 1983 - WMO, Guinness; permanently shadowed Moon craters ~-248 C / -414 F - NASA SVS, LRO Diviner via Space.com; cosmic background -270 C / 2.7 K - ESA; Boomerang Nebula ~1 K / -272 C / -458 F, 5,000 ly - NASA JPL, ESA; lab record 38 picokelvin above absolute zero -273.15 C, Bremen drop tower 2021 - Live Science, phys.org)",
+   "category": "temperature / cold physics",
+   "style": "toon v2 §4d LADDER, K.punch frame 0 ('-273°C?!' / 'COLDER THAN SPACE!' + frozen thermometer + bow-tie nebula), 6 hidden rungs, Kiko in a growing ice block, plot-twist last rung back on Earth, loop=True, 26.5 s, category 28",
+   "thumb": "COLDEST PLACE? / -273°C! + frozen thermometer + nebula + shocked Kiko + 'ON EARTH?!' burst",
+   "experiment": "ZOOM GAUGE: a magnifier on the thermometer bulb zooms the last ~4 degrees (space -270, nebula -272, zero -273.15) so near-identical numbers are visibly different; plus a plot-twist winner back on Earth; temperature / cold physics family after yesterday's sky / calendar astronomy; SHORT-A 02:30 PKT via Zapier"
   }
  ],
  "ready": [],
@@ -740,7 +751,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 17,
+  "calls": 18,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
