@@ -1,18 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "playlist_add",
-   "video_id": "GOjb67PyGGA",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "GOjb67PyGGA"
-  },
-  {
-   "op": "comment",
-   "video_id": "GOjb67PyGGA",
-   "text": "⚡ Shuffling across a carpet can charge you up to about 20,000 volts, and it's harmless because the charge is tiny! Have you ever zapped a friend? 🅰️ Yes, guilty 🅱️ Never! 👇"
-  }
- ]
+ "jobs": []
 }
