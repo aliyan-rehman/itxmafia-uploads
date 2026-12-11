@@ -317,7 +317,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-09 | ep46 Snow QUIET (dJceZ_DAVdE) | music drop (near-silence) during the payoff; sound / everyday physics + winter; WHY; 34.9 s | (fill at 48 h) |
+| 2026-12-09 | ep46 Snow QUIET (dJceZ_DAVdE) | music drop (near-silence) during the payoff; sound / everyday physics + winter; WHY; 34.9 s | ~54 h (stats 12-11 07:48Z): 1,021 views + 11 likes (1.1%). Same ~1k wall as Mint / Penguin; the music drop did not move views. |
 
 ## Data check 2026-12-09 (LONG run, stats.json 01:52Z)
 - Channel: 40,531 views, 44 subscribers, 56 videos. Earth RINGS 978 + 12 likes; Penguin feet 907 + 18; Mint 1,003; Snow QUIET 0 (just out). Longs: Earth backwards 7 views at ~2 days (funnel/Related-video test not visible yet), Weather 10. Search terms: 'tickle' 43, 'koala' 22, 'planets' 13, 'venus' 13, 'snowflake' 7 + 'snowflakes' 6. No unanswered comments (0 replies queued).
@@ -326,7 +326,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-09 | long11 Snowflakes (8QpAddUoKcI) | long-tail angle in a crowded search topic; temperature-LADDER ride as the core; funnel from Snowflakes Short + own search terms | (fill at 48 h) |
+| 2026-12-09 | long11 Snowflakes (8QpAddUoKcI) | long-tail angle in a crowded search topic; temperature-LADDER ride as the core; funnel from Snowflakes Short + own search terms | ~44 h: 2 views. Longs still get 2-10 views (Earth backwards 7 at 4 days, Weather 10 at 6 days): the deep dives are not being picked up by search or browse yet; the Related-video link on Shorts is the main lever. |
 
 ## Data check 2026-12-09 (SHORT-B run, stats.json 12:09Z)
 - Channel: 41,535 views, 43 subscribers, 57 videos. Snow QUIET 1,009 + 11 likes (~15 h); Earth RINGS 996 + 11; Penguin feet 923 + 17; Mint 1,009 + 18. Long Snowflakes 0 (just out). Still the ~1k wall. No unanswered comments (0 replies queued).
