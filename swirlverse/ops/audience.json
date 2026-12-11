@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:41:42Z",
+ "updated": "2026-12-11T07:48:04Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -35,6 +35,10 @@
   },
   {
    "insightTrafficSourceDetail": "choicer voice",
+   "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "larry life",
    "views": 6
   },
   {
@@ -95,10 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "bananas",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "chained soldier edit",
    "views": 3
   }
  ],
@@ -291,7 +291,7 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1024
+   "views": 1023
   },
   {
    "deviceType": "TV",
@@ -299,17 +299,17 @@
   },
   {
    "deviceType": "MOBILE",
-   "views": 26856
+   "views": 26848
   },
   {
    "deviceType": "TABLET",
-   "views": 8620
+   "views": 8614
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 43395,
+   "views": 43380,
    "averageViewPercentage": 63.06
   },
   {
