@@ -387,3 +387,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-11 | ep52 Static SHOCK (GOjb67PyGGA) | split-screen A/B (humid summer leaks electrons vs dry winter traps them) + live volt counter; electricity / winter physics; WHY; 28.0 s | (fill at 48 h) |
+
+## Data check 2026-12-11 (LONG run, stats.json 07:48Z)
+- Channel: 46,948 views, 47 subscribers, 63 videos. Shorts still at the ~1k wall (Deepest divers 1,006, Static shock 880 at ~6 h, Frozen frog 1,216). Longs: Snowflakes 2 views at ~44 h, Earth backwards 7, Weather 10. Search (YT_SEARCH 1,429 views in 28 days) is the biggest named source; 'tickle' 43, 'koala' 22, 'planets' 13, 'venus' 13. Flattest retention curve: 'Which Animal Sleeps the MOST?' (0.79 at 51%, 0.75 at 71%). No unanswered viewer comments (0 replies queued); no job errors.
+- Made long12 "How Do Animals Sleep? The WEIRDEST Sleepers Ranked" (6th 16:9 DEEP DIVE, 5:47, 10 chapters). Funnel from the sleep-ladder Short (E_sINTyxx3E) + 'koala' search term; first ANIMALS long after four space / Earth / snow longs. Structure: cold open = sleeping frigatebird mid-flight + 'no brain, still sleeps' tease (0-27 s), then a ranking from weird to weirdest: koala/bat/sloth -> elephant 2 h -> dolphin half-brain -> sperm whale forest -> re-hook at ~48% -> elephant-seal sleep spiral -> penguin 10,000 naps -> frigatebird in flight -> brainless jellyfish ('sleep may be older than brains') at 77-88%. Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: Gravett 2017 PLOS ONE + Science News; Rattenborg 2008/2016 + Max Planck + Audubon; Miller 2008 + St Andrews + Nat Geo; Kendall-Bar 2023 + UCSC + Nat Geo + NPR; Libourel 2023 + Smithsonian + NPR; Nath 2017 + Caltech/ScienceDaily + PBS NOVA; UTMSI + SciAm; San Diego Zoo; Guinness.
+- First voice pass ran 4:50, under the 5:30 minimum, so 13 sourced lines were added (lesson: a ~770-word script is ~4:50 with Kokoro; aim for 900+ words for a 5:45 long). Render ~9 min (8,328 frames). QA: -13.9 LUFS, TP -2.3 dB (measured, not heard), 63 MB.
+- Uploaded via Zapier (17/48 this month) -> GCAf4AKNseg, public, custom thumbnail set. NOTE: category_id was sent as 15 (Pets & Animals) by mistake instead of 27/28; it fits the topic and the free worker has no category op, so it was left (owner can change it in Studio). Playlist, status and first comment queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-11 | long12 Animal sleep (GCAf4AKNseg) | first animals deep dive; weird-to-weirdest RANKING; funnel from the flattest-retention Short + 'koala' search; category 15 (accidental) | (fill at 48 h) |

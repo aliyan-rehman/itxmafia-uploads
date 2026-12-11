@@ -703,6 +703,19 @@
    "style": "toon v2 WHY, K.punch frame 0 ('20,000 VOLTS!' / 'FROM YOUR FINGER?!' + spark fingertip->doorknob), loop=True, no portal, 28.0 s",
    "thumb": "WINTER SHOCKS?! + finger-to-knob spark + '20,000 V' burst + shocked Kiko",
    "experiment": "SPLIT-SCREEN A/B: same body in HUMID SUMMER (electrons leak away) vs DRY WINTER (electrons pile up) side by side; electricity / winter physics family after yesterday's animals + food Shorts and today's ocean animals SHORT-A; SHORT-C 07:30 PKT via Buffer (no Zapier)"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "long",
+   "video_id": "GCAf4AKNseg",
+   "title": "How Do Animals Sleep? The WEIRDEST Sleepers Ranked 🌀",
+   "topic": "how do animals sleep / weirdest sleepers ranked deep dive (koala up to 22 h, little brown bat ~20 h, wild sloth ~10 h vs 16 zoo; wild elephants ~2 h mostly standing, lie down every 3-4 nights, up to 46 h awake (Gravett 2017); dolphins half-brain sleep one eye open ~8 h; sperm whales vertical naps 10-15 min ~7% (Miller 2008); northern elephant seals ~2 h/day at sea, sleep spiral, ~10 h on beach (Kendall-Bar 2023); chinstrap penguins 10,000+ 4-s microsleeps ~11 h (Libourel 2023); great frigatebirds sleep in flight <1 h/day, >12 h on land (Rattenborg 2016); Cassiopea jellyfish sleeps with no brain (Nath 2017))",
+   "category": "15 (Pets & Animals, sent by mistake instead of 27/28)",
+   "style": "16:9 deep dive, 5:47, 10 chapters, toon v2, funnel from Short E_sINTyxx3E (sleep ladder)",
+   "thumb": "sleeping frigatebird mid-flight with zzz + 'ASLEEP WHILE FLYING?!' + 'HALF BRAIN!' sticker + shocked Kiko",
+   "experiment": "first ANIMALS deep dive (after 4 space/earth/snow longs): weird-to-weirdest RANKING with #6..#1? board, funnel from the flattest-retention Short (Which Animal Sleeps the MOST?) + 'koala' search term; re-hook at ~48% (seal falling + no-brain teaser), biggest wow (frigatebird + brainless jellyfish, sleep older than brains) at 68-88%",
+   "slot": "LONG",
+   "format": "WHY / ranking"
   }
  ],
  "ready": [],
@@ -716,7 +729,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 16,
+  "calls": 17,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
