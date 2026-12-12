@@ -207,6 +207,7 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 3. Commit and push. The push starts the worker, which uploads through Pipedream, posts the Reel to Instagram, deletes the media and queues the playlist, status and comment jobs.
 4. Poll `git pull` every 60 s for **up to 30 min** until `ops/done.json` has this upload job. Since 2026-12-06 the worker uses **Buffer** (free plan, verified YouTube app) when the BUFFER_API_KEY secret exists, otherwise Pipedream. The result's `via` says which; Buffer takes about 10–15 min.
    - On a `result` (video id): record it.
+   - **On `result: "pending"`: this is a SUCCESS** (2026-12-12 fix). Buffer accepted the post and the Reels went out; YouTube is just slow to show it. Record the video as uploaded (video_id "pending", buffer_post id) and DO NOT move it to `ready/` or re-upload it, which would double-post (this happened on 2026-12-12). A `find_video` job fills in the id, thumbnail, playlist and comment within the next worker runs. Note "YouTube still processing" in the notification.
    - If `privacy` is not "public", notify "⚠️ uploaded but YouTube locked it private".
    - On an `error`, or no answer after 15 min: move the media into `swirlverse/ready/` (so a later run can use it), remove the media from the root, and notify "⚠️ … skipped: <error>". Never fall back to Zapier for SHORT-B.
 

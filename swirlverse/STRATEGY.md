@@ -432,3 +432,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-12 | ep55 Orange CUP (0VGZ2QueWoQ) | try-it-at-home ending as share trigger; one-pot-into-4-cups pour + CHOCOLATEY meters; IS IT TRUE? (TRUE!); food psychology; 29.5 s; evening PKT slot instead of US prime time | (fill at 48 h) |
+
+## 2026-12-12: duplicate Reel incident
+- The 02:30 Hot Chocolate upload went through Buffer and the Reels posted, but YouTube didn't show the video within 13 min. The worker reported failure, the video went back to ready/, and the 22:30 run uploaded it again, so the Instagram and Facebook Reels were doubled. YouTube has one copy: 0VGZ2QueWoQ. The first Buffer YouTube post (6b1ca7f7bc9ba00e323ea849) never appeared.
+- Fix: once Buffer accepts, the job never fails. It returns "pending", and a find_video job completes it later (up to 24 h). Runs treat "pending" as success.

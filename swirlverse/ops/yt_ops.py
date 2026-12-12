@@ -293,7 +293,7 @@ def buffer_upload(job, yt):
     # find the published video on our channel (needs the free YT_* secrets)
     if yt is None:
         return {"video_id": None, "buffer_post": r["post"]["id"], "privacy": "unknown (YT secrets missing)", "social": social}
-    for _ in range(40):                       # up to ~13 min
+    for _ in range(60):                       # up to ~20 min
         time.sleep(20)
         pl = yt.get("playlistItems", {"part": "snippet", "playlistId": UPLOADS, "maxResults": 5})
         hit = next((i for i in pl.get("items", []) if i["snippet"]["title"].strip() == title.strip()), None)
@@ -307,7 +307,8 @@ def buffer_upload(job, yt):
                 except Exception as e:
                     thumb = f"error: {str(e)[:120]}"
             return {"video_id": vid, "privacy": st.get("privacyStatus"), "thumbnail": thumb, "buffer_post": r["post"]["id"], "social": social}
-    raise RuntimeError(f"buffer post {r['post']['id']} created, but the video didn't appear on the channel within 13 min")
+    # Buffer accepted it: NEVER report failure now (a retry would double-post). Finish later via find_video.
+    return {"video_id": None, "pending": True, "buffer_post": r["post"]["id"], "social": social}
 
 
 def remove_media(files):
@@ -349,6 +350,14 @@ def run_queue(yt):
                     out = buffer_upload(job, yt); res["via"] = "buffer"
                 else:
                     out = pipedream_upload(job); res["via"] = "pipedream"
+                if out.get("pending"):
+                    res["result"] = "pending"; res["buffer_post"] = out.get("buffer_post"); res["social"] = out.get("social")
+                    keep.append({"op": "find_video", "title": job["title"], "thumb_url": job.get("thumb_url"),
+                                 "playlist_id": job.get("playlist_id"), "first_comment": job.get("first_comment"),
+                                 "files": job.get("files"), "since": res["ran"]})
+                    remove_media([f for f in (job.get("files") or []) if f.endswith(".mp4")])
+                    print("upload -> pending (Buffer accepted; waiting for YouTube)")
+                    done["jobs"].append(res); continue
                 if not out.get("video_id"):
                     raise RuntimeError("upload: " + json.dumps(out)[:300])
                 vid = out["video_id"]
@@ -366,6 +375,27 @@ def run_queue(yt):
                              [{"op": "set_status", "video_id": vid}] + \
                              ([{"op": "comment", "video_id": vid, "text": job["first_comment"]}]
                               if job.get("first_comment") else []):
+                    keep.append(extra)
+            elif op == "find_video":
+                pl = yt.get("playlistItems", {"part": "snippet", "playlistId": UPLOADS, "maxResults": 15})
+                hit = next((i for i in pl.get("items", []) if i["snippet"]["title"].strip() == job["title"][:100].strip()), None)
+                if not hit:
+                    age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(job["since"].replace("Z", "+00:00"))).total_seconds()
+                    if age < 24*3600:
+                        keep.append(job); n -= 1; continue      # try again next run, not recorded as done
+                    remove_media(job.get("files"))
+                    raise RuntimeError("video never appeared on YouTube within 24 h - check the Buffer post")
+                vid = hit["snippet"]["resourceId"]["videoId"]
+                res["result"] = vid
+                if job.get("thumb_url"):
+                    try:
+                        res["thumbnail"] = yt_thumb(yt, vid, job["thumb_url"])
+                    except Exception as e:
+                        res["thumbnail"] = f"error: {str(e)[:120]}"
+                remove_media(job.get("files"))
+                for extra in ([{"op": "playlist_add", "video_id": vid, "playlist_id": job["playlist_id"]}] if job.get("playlist_id") else []) + \
+                             [{"op": "set_status", "video_id": vid}] + \
+                             ([{"op": "comment", "video_id": vid, "text": job["first_comment"]}] if job.get("first_comment") else []):
                     keep.append(extra)
             elif op == "ig_reel":
                 try:
