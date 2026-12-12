@@ -356,7 +356,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-10 | ep49 Frozen frog (rXpsQ7EyV1c) | heartbeat sound story (beat stops when frozen, restarts on HEART FIRST!); animals / survival; WHY; 30.2 s | (fill at 48 h) |
+| 2026-12-10 | ep49 Frozen frog (rXpsQ7EyV1c) | heartbeat sound story (beat stops when frozen, restarts on HEART FIRST!); animals / survival; WHY; 30.2 s | ~48 h (stats 12-12 02:05Z): 1,230 views, 8 likes (0.7%); most views of the week but lowest like rate; heartbeat story did not lift likes |
 
 ## Data check 2026-12-10 (SHORT-B run, stats.json 05:56Z)
 - Channel: 43,705 views, 46 subscribers, 60 videos (same snapshot as SHORT-C). Shooting star 1,114 + 12 likes (~9 h); Frozen frog 961 + 7 (~4 h); Snow QUIET 1,021 + 11; Earth RINGS 993 + 11; Penguin feet 909 + 17; Ears POP 541 + 14 (2.6% likes, best like rate this week). Still the ~1k wall. No unanswered comments (0 replies queued).
@@ -417,3 +417,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-12 | ep54 COLDEST place (eHUqdz2Wx5s) | zoom gauge on the last 4 degrees + plot-twist winner back on Earth; §4d LADDER; temperature / cold physics; 26.5 s | (fill at 48 h) |
+
+## Data check 2026-12-12 (SHORT-C run, stats.json 02:05Z)
+- Channel: 49,385 views, 51 subscribers (up from 48), 66 videos. Frozen frog 1,230 + 8 likes (~48 h); Deepest divers 1,024 + 10; Static shock 893 + 8; Later sunsets 840 + 7 (~9 h); Popcorn 471 + 5 (slow); Coldest place not counted yet. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json before this run.
+- Made ep55 "Does Hot Chocolate Taste BETTER in an Orange Cup?" (14th IS IT TRUE?, TRUE! verdict 'in a real 2012 taste test'; new family food psychology / vision changes taste, after yesterday's ocean animals, winter electricity and sky astronomy and today's cold-physics ladder; December hot-cocoa season for the US slot; 29.5 s, category 27). Gate 22/25 (curiosity 5, relatable 5, visual 4, certainty 4, freshness 4). Sources: Piqueras-Fiszman & Spence 2012 (J Sensory Studies; Oxford abstract), ScienceDaily / EurekAlert 2013, Scientific American 2013. One study, so the script says 'scientists think' for the why.
+- Experiment: TRY-IT-AT-HOME ending ('Try it tonight: same cocoa, two mugs!') as the share trigger, plus a one-pot-into-4-cups pour and per-cup CHOCOLATEY meters. Sound balance measured (-14.1 LUFS, TP -2.2 dB), not heard.
+- UPLOAD FAILED: the Buffer post (6b1ca7f7bc9ba00e323ea849) was created at 01:48Z but the video was not on the channel after 13 min (worker) nor at 02:05Z (stats refresh). ep55 is in swirlverse/ready/ with a WARNING in history.json: the next run must check stats.json for this exact title before reusing it, because Buffer may still publish it late (no duplicates). Zapier not used (18/48 this month).
