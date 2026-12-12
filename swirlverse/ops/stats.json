@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-12T17:09:43Z",
+ "updated": "2026-12-12T17:14:36Z",
  "channel": {
   "viewCount": 52058,
   "subscriberCount": 51,
-  "videoCount": 66
+  "videoCount": 67
  },
  "recent": [
+  {
+   "id": "0VGZ2QueWoQ",
+   "title": "Does Hot Chocolate Taste BETTER in an Orange Cup? 🌀 #Swirlverse",
+   "published": "2026-12-12T17:14:29Z",
+   "duration": "PT30S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "eHUqdz2Wx5s",
    "title": "Where Is the COLDEST Place in the Universe? 🌀 #Swirlverse",
@@ -24,7 +36,7 @@
    "published": "2026-12-11T17:21:25Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 970,
+   "viewCount": 971,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-09T01:52:12Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 1029,
+   "viewCount": 1028,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1099,
    "likeCount": 23,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "nnSxJZAx2AA",
-   "title": "The WEIRDEST Planets in the Universe (Explained) 🌀",
-   "published": "2026-12-03T12:03:59Z",
-   "duration": "PT6M25S",
-   "privacy": "public",
-   "viewCount": 13,
-   "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
