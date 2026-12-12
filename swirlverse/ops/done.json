@@ -2780,6 +2780,49 @@
    "key": "655c84f3230c97acc1725be69f6b46f9ae2ac3c3",
    "ran": "2026-12-12T17:16:13Z",
    "result": "Ugz1MCFOueP7S_lxU-d4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "nYQJeAAT044",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "c91ffc7bac733e29a3df77f467493dd9cc870702",
+   "ran": "2026-12-12T21:01:43Z",
+   "result": "UExMUWVnOXlBemFTOC5ENjI1QUI0MDI5NEQzODFE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "nYQJeAAT044",
+   "key": "0f954f13729381ba85b636fcb41b20ae89409d3e",
+   "ran": "2026-12-12T21:01:45Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "nYQJeAAT044",
+   "text": "👂 A tiny wax moth hears up to 300,000 Hz: 15x higher than you (20,000 Hz) and higher than any bat can squeak! Whose ears would you take? 🅰️ DOG 🅱️ MOTH 👇",
+   "key": "50eeee39bfa3010b4a45611c9084b93e4ac3f2d4",
+   "ran": "2026-12-12T21:01:46Z",
+   "result": "Ugwhpz3jIJLQaN7bmm94AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep56_highest_hearing.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep56_highest_hearing_thumb.png",
+   "caption": "Which animal hears the HIGHEST sounds? 👂\nA tiny moth hears 300,000 Hz, higher than any bat can squeak!\nDog ears or moth ears? 🅰️ DOG 🅱️ MOTH 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #hearing",
+   "files": [
+    "swirlverse_ep56_highest_hearing.mp4",
+    "swirlverse_ep56_highest_hearing_thumb.png"
+   ],
+   "key": "dc5d549cedc7fb8dfc098f6849231327b91015e7",
+   "ran": "2026-12-12T21:01:48Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b1db63ef30f22d706eac3e4"
+    },
+    "instagram": {
+     "buffer_post": "6b1db63e6424bceeb23a9a10"
+    }
+   }
   }
  ]
 }
