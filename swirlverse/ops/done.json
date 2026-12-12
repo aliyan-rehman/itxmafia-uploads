@@ -2757,6 +2757,29 @@
      "buffer_post": "6b1d80566424bceeb22bd532"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "0VGZ2QueWoQ",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "3bb46a3c80c41046225825def8893f607f7fe4b3",
+   "ran": "2026-12-12T17:16:10Z",
+   "result": "UExMUWVnOXlBemFTOC41RTNBREYwMkI5QzU3RkY2"
+  },
+  {
+   "op": "set_status",
+   "video_id": "0VGZ2QueWoQ",
+   "key": "4ecda4addde8ef6c2d2c9856784d8b4660c33b07",
+   "ran": "2026-12-12T17:16:11Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "0VGZ2QueWoQ",
+   "text": "☕ 57 people tasted the SAME hot chocolate from 4 cup colours, and the orange and cream cups made it taste more chocolatey! Try it tonight with 2 mugs. Which wins at your house? 🅰️ Team ORANGE 🅱️ Team WHITE 👇",
+   "key": "655c84f3230c97acc1725be69f6b46f9ae2ac3c3",
+   "ran": "2026-12-12T17:16:13Z",
+   "result": "Ugz1MCFOueP7S_lxU-d4AaABAg"
   }
  ]
 }
