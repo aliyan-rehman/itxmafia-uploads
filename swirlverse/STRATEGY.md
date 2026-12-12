@@ -436,3 +436,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 ## 2026-12-12: duplicate Reel incident
 - The 02:30 Hot Chocolate upload went through Buffer and the Reels posted, but YouTube didn't show the video within 13 min. The worker reported failure, the video went back to ready/, and the 22:30 run uploaded it again, so the Instagram and Facebook Reels were doubled. YouTube has one copy: 0VGZ2QueWoQ. The first Buffer YouTube post (6b1ca7f7bc9ba00e323ea849) never appeared.
 - Fix: once Buffer accepts, the job never fails. It returns "pending", and a find_video job completes it later (up to 24 h). Runs treat "pending" as success.
+
+## Data check 2026-12-13 (SHORT-A run, stats.json 12-12 17:21Z)
+- Channel: 52,058 views, 51 subscribers, 67 videos (worker not refreshed since 17:21Z). Coldest place 1,010 + 8 likes (~20 h); Later sunsets 971 + 6; Static shock 1,107 + 11; Deepest divers 1,041 + 10; Popcorn 754 + 9; Orange cup just out. Still the ~1k wall. Retention: most curves fall hardest between 11% and 21% (e.g. snow 1.10 -> 0.73), so this Short reveals its first rung at ~3.4 s and changes scene every ~2 s. No unanswered viewer comments (0 replies queued); no new job errors in done.json.
+- Made ep56 "Which Animal Hears the HIGHEST Sounds?" (§4d LADDER, animal senses / sound; a different family from yesterday's last Short, food psychology; 27.8 s, category 27). Rungs: you 20,000 Hz -> dog 45,000 -> cat 64,000 -> mouse 91,000 -> porpoise 150,000 -> twist: a tiny wax moth 300,000 (higher than the top bat call, 212,000), plus a bat-vs-moth night scene. Gate 22/25 (curiosity 5, relatable 4, visual 4, certainty 5, freshness 4). Sources: LSU School of Veterinary Medicine hearing-range table, Moir, Jackson & Windmill 2013 (Biology Letters), Scientific American / Nature 2013, EarthSky 2013. Dropped topic: sneeze speed (studies disagree: 4.5 m/s vs 10-30 m/s).
+- Experiment: AUDIBLE-THEN-SILENT BEEP. A real beep plays on the YOU rung; every higher rung pulses on screen in silence with a crossed-out speaker + 'TOO HIGH FOR YOU'. Compare % viewed and likes/views with the other ladders (Sleep, Divers, Coldest). Sound balance measured (-14.2 LUFS, TP -3.3 dB), not heard.
+- Uploaded via Zapier (19/48 this month) -> nYQJeAAT044, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-13 | ep56 HIGHEST hearing (nYQJeAAT044) | audible-then-silent beep (real beep on YOU rung, silent higher rungs + muted speaker); §4d LADDER with a moth twist + bat-vs-moth scene; animal senses / sound; 27.8 s | (fill at 48 h) |

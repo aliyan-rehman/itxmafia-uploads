@@ -752,6 +752,17 @@
    "experiment": "TRY-IT-AT-HOME ending as share trigger + one pot poured into 4 cups with CHOCOLATEY meters; made for SHORT-C 12-12 (Buffer failed), uploaded from ready/ in SHORT-B",
    "via": "buffer (free)",
    "episode": "swirlverse/episodes/ep55_orange_cup.py"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "short",
+   "video_id": "nYQJeAAT044",
+   "title": "Which Animal Hears the HIGHEST Sounds? 🌀 #Swirlverse",
+   "topic": "which animal hears the highest sounds / hearing-frequency ladder (human ~20 kHz - EarthSky, LSU 23 kHz; dog ~45 kHz, cat ~64 kHz, mouse ~91 kHz, porpoise ~150 kHz - LSU (Heffner data), dolphins ~160 kHz EarthSky; greater wax moth ~300 kHz, highest of any animal - Moir, Jackson & Windmill 2013 Biology Letters, SciAm/Nature, EarthSky; top bat calls 212 kHz - Moir 2013, SciAm)",
+   "category": "animals / senses / sound",
+   "style": "toon v2 + K.punch + loop",
+   "thumb": "swirlverse_ep56_highest_hearing_thumb.png",
+   "experiment": "AUDIBLE-THEN-SILENT BEEP: a real beep on the YOU rung, then the higher rungs pulse on screen in silence with a crossed-out speaker + 'TOO HIGH FOR YOU'; §4d LADDER with a twist winner (tiny moth) + bat-vs-moth night scene; animal senses / sound family after yesterday's food-psychology Short; 27.8 s; SHORT-A 02:30 PKT slot (live ~02:01 PKT) via Zapier"
   }
  ],
  "ready": [],
@@ -765,7 +776,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 18,
+  "calls": 19,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
