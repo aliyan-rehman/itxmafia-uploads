@@ -738,24 +738,23 @@
    "style": "toon v2 §4d LADDER, K.punch frame 0 ('-273°C?!' / 'COLDER THAN SPACE!' + frozen thermometer + bow-tie nebula), 6 hidden rungs, Kiko in a growing ice block, plot-twist last rung back on Earth, loop=True, 26.5 s, category 28",
    "thumb": "COLDEST PLACE? / -273°C! + frozen thermometer + nebula + shocked Kiko + 'ON EARTH?!' burst",
    "experiment": "ZOOM GAUGE: a magnifier on the thermometer bulb zooms the last ~4 degrees (space -270, nebula -272, zero -273.15) so near-identical numbers are visibly different; plus a plot-twist winner back on Earth; temperature / cold physics family after yesterday's sky / calendar astronomy; SHORT-A 02:30 PKT via Zapier"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep55_orange_cup",
+   "date": "2026-12-12",
    "kind": "short",
-   "made": "2026-12-12",
-   "for_slot": "SHORT-C",
+   "slot": "SHORT-B",
+   "video_id": "0VGZ2QueWoQ",
    "title": "Does Hot Chocolate Taste BETTER in an Orange Cup? 🌀 #Swirlverse",
-   "files": [
-    "swirlverse/ready/swirlverse_ep55_orange_cup.mp4",
-    "swirlverse/ready/swirlverse_ep55_orange_cup_thumb.png"
-   ],
-   "episode": "swirlverse/episodes/ep55_orange_cup.py",
-   "qa": "passed 2026-12-12 (29.5 s, -14.1 LUFS, TP -2.2 dB, loop=True)",
-   "WARNING": "Buffer post 6b1ca7f7bc9ba00e323ea849 WAS created at 01:48Z but the video had not appeared on the channel after 13 min. BEFORE reusing this file, check ops/stats.json 'recent' for this exact title: if it is live, record it in videos with that id, queue playlist_add/set_status/comment, and delete these files instead of uploading again (no duplicates)."
+   "topic": "does hot chocolate taste better in an orange cup / cup colour changes taste (2012 taste test, 57 tasters, white/red/cream/orange cups; orange + cream rated more chocolatey, cream a bit sweeter - Piqueras-Fiszman & Spence 2012 J Sensory Studies, ScienceDaily/EurekAlert 2013, Scientific American 2013)",
+   "category": "food psychology / vision changes taste",
+   "style": "toon v2 IS IT TRUE? (TRUE! verdict), K.punch frame 0 ('TASTES BETTER?!' / 'IN AN ORANGE CUP!' + orange vs white mug + Kiko), loop=True, 29.5 s, category 27",
+   "thumb": "thumbkit: giant orange mug beside white mug + Kiko shock, TASTES BETTER?!",
+   "experiment": "TRY-IT-AT-HOME ending as share trigger + one pot poured into 4 cups with CHOCOLATEY meters; made for SHORT-C 12-12 (Buffer failed), uploaded from ready/ in SHORT-B",
+   "via": "buffer (free)",
+   "episode": "swirlverse/episodes/ep55_orange_cup.py"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
