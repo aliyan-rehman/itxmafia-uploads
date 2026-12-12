@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:48:04Z",
+ "updated": "2026-12-12T02:02:07Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -173,32 +173,32 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 19.3
+   "viewerPercentage": 19.8
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.3
+   "viewerPercentage": 2.1
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 6.4
+   "viewerPercentage": 6.3
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 10
+   "viewerPercentage": 9.9
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 14.4
+   "viewerPercentage": 14.3
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 15.2
+   "viewerPercentage": 15.3
   },
   {
    "ageGroup": "age35-44",
@@ -239,13 +239,13 @@
  "countries28": [
   {
    "country": "US",
-   "views": 28153,
-   "averageViewPercentage": 67.6
+   "views": 30810,
+   "averageViewPercentage": 67.69
   },
   {
    "country": "PH",
-   "views": 2214,
-   "averageViewPercentage": 47.17
+   "views": 2302,
+   "averageViewPercentage": 47.58
   },
   {
    "country": "GB",
@@ -253,14 +253,14 @@
    "averageViewPercentage": 50.42
   },
   {
-   "country": "IN",
-   "views": 757,
-   "averageViewPercentage": 48.16
+   "country": "ID",
+   "views": 792,
+   "averageViewPercentage": 56.26
   },
   {
-   "country": "ID",
-   "views": 748,
-   "averageViewPercentage": 55.38000000000001
+   "country": "IN",
+   "views": 784,
+   "averageViewPercentage": 48.24
   },
   {
    "country": "PK",
@@ -291,34 +291,169 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1023
+   "views": 1083
   },
   {
    "deviceType": "TV",
-   "views": 7010
+   "views": 7593
   },
   {
    "deviceType": "MOBILE",
-   "views": 26848
+   "views": 28558
   },
   {
    "deviceType": "TABLET",
-   "views": 8614
+   "views": 9209
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 43380,
-   "averageViewPercentage": 63.06
+   "views": 46331,
+   "averageViewPercentage": 63.29
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 189,
-   "averageViewPercentage": 52.99
+   "views": 192,
+   "averageViewPercentage": 52.34000000000001
   }
  ],
  "retention": {
+  "dJceZ_DAVdE": {
+   "title": "Why Is It So QUIET After It Snows? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.12
+    ],
+    [
+     0.11,
+     1.1
+    ],
+    [
+     0.21,
+     0.73
+    ],
+    [
+     0.31,
+     0.52
+    ],
+    [
+     0.41,
+     0.4
+    ],
+    [
+     0.51,
+     0.35
+    ],
+    [
+     0.61,
+     0.3
+    ],
+    [
+     0.71,
+     0.28
+    ],
+    [
+     0.81,
+     0.25
+    ],
+    [
+     0.91,
+     0.21
+    ]
+   ]
+  },
+  "jwHY1PRoMl4": {
+   "title": "What If Earth Had RINGS? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.22
+    ],
+    [
+     0.11,
+     1.17
+    ],
+    [
+     0.21,
+     0.91
+    ],
+    [
+     0.31,
+     0.79
+    ],
+    [
+     0.41,
+     0.69
+    ],
+    [
+     0.51,
+     0.64
+    ],
+    [
+     0.61,
+     0.6
+    ],
+    [
+     0.71,
+     0.55
+    ],
+    [
+     0.81,
+     0.49
+    ],
+    [
+     0.91,
+     0.39
+    ]
+   ]
+  },
+  "xoK0T6rOT6U": {
+   "title": "Why Don't PENGUIN Feet Freeze? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.26
+    ],
+    [
+     0.11,
+     1.21
+    ],
+    [
+     0.21,
+     0.95
+    ],
+    [
+     0.31,
+     0.75
+    ],
+    [
+     0.41,
+     0.6
+    ],
+    [
+     0.51,
+     0.51
+    ],
+    [
+     0.61,
+     0.44
+    ],
+    [
+     0.71,
+     0.41
+    ],
+    [
+     0.81,
+     0.36
+    ],
+    [
+     0.91,
+     0.31
+    ]
+   ]
+  },
   "3MxLSYrIWyA": {
    "title": "Why Does MINT Feel Cold? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -340,7 +475,7 @@
     ],
     [
      0.41,
-     0.72
+     0.71
     ],
     [
      0.51,
@@ -385,7 +520,7 @@
     ],
     [
      0.41,
-     0.6
+     0.59
     ],
     [
      0.51,
@@ -414,43 +549,43 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.22
+     1.2
     ],
     [
      0.11,
-     1.18
+     1.16
     ],
     [
      0.21,
-     0.92
+     0.9
     ],
     [
      0.31,
-     0.78
+     0.76
     ],
     [
      0.41,
-     0.72
+     0.69
     ],
     [
      0.51,
-     0.61
+     0.59
     ],
     [
      0.61,
-     0.58
+     0.57
     ],
     [
      0.71,
-     0.56
+     0.55
     ],
     [
      0.81,
-     0.54
+     0.53
     ],
     [
      0.91,
-     0.35
+     0.33
     ]
    ]
   },
@@ -467,11 +602,11 @@
     ],
     [
      0.21,
-     1.03
+     1.02
     ],
     [
      0.31,
-     0.88
+     0.87
     ],
     [
      0.41,
@@ -496,96 +631,6 @@
     [
      0.91,
      0.42
-    ]
-   ]
-  },
-  "6CVZY49vTu4": {
-   "title": "What Happens If YOU Fall Through the EARTH? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.22
-    ],
-    [
-     0.11,
-     1.12
-    ],
-    [
-     0.21,
-     0.98
-    ],
-    [
-     0.31,
-     0.79
-    ],
-    [
-     0.41,
-     0.7
-    ],
-    [
-     0.51,
-     0.67
-    ],
-    [
-     0.61,
-     0.66
-    ],
-    [
-     0.71,
-     0.64
-    ],
-    [
-     0.81,
-     0.63
-    ],
-    [
-     0.91,
-     0.42
-    ]
-   ]
-  },
-  "TVzGYYTa-K0": {
-   "title": "Are Bananas REALLY Radioactive? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.17
-    ],
-    [
-     0.11,
-     1.1
-    ],
-    [
-     0.21,
-     0.9
-    ],
-    [
-     0.31,
-     0.75
-    ],
-    [
-     0.41,
-     0.68
-    ],
-    [
-     0.51,
-     0.64
-    ],
-    [
-     0.61,
-     0.6
-    ],
-    [
-     0.71,
-     0.55
-    ],
-    [
-     0.81,
-     0.53
-    ],
-    [
-     0.91,
-     0.39
     ]
    ]
   }
