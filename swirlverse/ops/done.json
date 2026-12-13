@@ -2963,6 +2963,72 @@
      "buffer_post": "6b1ed318a50980c69c62f2f2"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "l8xKgpyWutM",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "1af009503e6550dea2161d9adbf78ed43f89aba9",
+   "ran": "2026-12-13T20:58:32Z",
+   "result": "UExMUWVnOXlBemFTOC4xMzgwMzBERjQ4NjEzNUE5"
+  },
+  {
+   "op": "set_status",
+   "video_id": "l8xKgpyWutM",
+   "key": "793727b8246288637f79229ddb4ed4a73764621f",
+   "ran": "2026-12-13T20:58:34Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "l8xKgpyWutM",
+   "text": "🧂🧊 Salt doesn't heat ice: it slips into the thin film of water on top and stops it refreezing! But below about 15°F (−9°C), rock salt barely works. On your steps? 🅰️ Team SALT 🅱️ Team SAND 👇",
+   "key": "fabbe1aad97a3c28ab2c6a27a58b5d4577b3c593",
+   "ran": "2026-12-13T20:58:36Z",
+   "result": "UgxvBXobQM3LmMn4cAd4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "cmMVejB_if4",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "0b6cc6d8a9c5ab0ab34d93e300ba5587c4d3f297",
+   "ran": "2026-12-13T20:58:37Z",
+   "result": "UExMUWVnOXlBemFTOC4zMEQ1MEIyRTFGNzhDQzFB"
+  },
+  {
+   "op": "set_status",
+   "video_id": "cmMVejB_if4",
+   "key": "76d6a8b805452353ecec0bfd7a66ee5fd09c7a55",
+   "ran": "2026-12-13T20:58:39Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "cmMVejB_if4",
+   "text": "🌌 That faint smudge called Andromeda is the farthest thing most people can see with bare eyes: its light left 2.5 million years ago! Tonight you're spotting: 🅰️ the MOON 🅱️ ANDROMEDA 👇",
+   "key": "a6fe8325082f13dda763a8b399a4422f4b8e3b64",
+   "ran": "2026-12-13T20:58:40Z",
+   "result": "UgyTs_rjgCaUYWRqkAR4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep59_light_age.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep59_light_age_thumb.png",
+   "caption": "How OLD is the light you see at night? ✨\nThe Andromeda Galaxy's light left 2.5 million years ago, long before modern humans existed!\nTonight you're looking for: 🅰️ the MOON or 🅱️ ANDROMEDA? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #stargazing",
+   "files": [
+    "swirlverse_ep59_light_age.mp4",
+    "swirlverse_ep59_light_age_thumb.png"
+   ],
+   "key": "e12e31c75b1a5361a8e6a2f37d8a086f2204d1c9",
+   "ran": "2026-12-13T20:58:42Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b1f07035f81751efe2c76a3"
+    },
+    "instagram": {
+     "buffer_post": "6b1f07035f81751efe2c76ab"
+    }
+   }
   }
  ]
 }
