@@ -456,3 +456,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-13 | ep57 SUN sneeze (JoB6ngqIr7w) | repeated physical gag (4 on-screen sneezes + flash + 'ah-tchoo' SFX); WHY; body / reflexes; 30.5 s; US prime-time slot | (fill at 48 h) |
+
+## Data check 2026-12-13 (LONG run, stats.json 06:04Z)
+- Channel: 69 videos in the snapshot; Shorts still at the ~1k wall (Sun sneeze 954 in ~4 h, Highest hearing 1,053, Orange cup 1,039, Coldest place 1,017). Animal sleep long: 2 views at ~2 days. Longs still get almost no reach. Note: a 4:55 video 'From $4,000 to $900 Billion: How Elon Musk Got Rich' (tsGLdl83-sw, 12-12 19:44Z) is on the channel but is not a Swirlverse run upload (not in history.json); the cadence rule was applied to our own deep dives (last one 12-11 12:13Z, ~48 h ago). No unanswered viewer comments (0 replies queued); no new job errors in done.json.
+- Made LONG13 "What Is a Shooting Star, Really? (Geminids Explained)" (16:9 deep dive, 6:34, 10 chapters, category 28). Funnel from the Short 'How FAST Is a Shooting Star?' (odc-cu6l7ao, 0.82 still watching at 51%), published on the Geminid peak day. Gate 23/25 (curiosity 5, relatable 5, visual 5, certainty 5, freshness 3). Sources: NASA, AMS, The Conversation, EarthSky, RMG, Guinness, AMNH, Genge et al. 2017 (Geology) / Imperial College.
+- Experiment: TIMELY deep dive (event-day upload + a practical how-to-watch chapter) and a 'space dust on YOUR roof' last-25% wow. Sound balance measured (-13.8 LUFS, TP -2.2 dB), not heard. Render took ~9 min this time (more CPUs than usual).
+- Uploaded via Zapier (20/48 this month) -> JEVe7e7Oy8E, public, custom thumbnail set. Playlist, status and first comment queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-13 | LONG13 Shooting stars (JEVe7e7Oy8E) | timely event-day deep dive (Geminid peak) + how-to-watch chapter; search-first 'what is a shooting star'; rooftop space-dust wow at ~80%; 6:34, 10 chapters | (fill at 48 h) |

@@ -774,6 +774,19 @@
    "style": "toon v2 + K.punch + loop",
    "thumb": "swirlverse_ep57_sun_sneeze_thumb.png",
    "experiment": "REPEATED PHYSICAL GAG: the sneeze really happens on screen 4 times (doorway ~2.5 s, 1-in-3 crowd ~4.5 s, nerve diagram ~19.5 s, family ~22.5 s), each with a light flash + synthesized 'ah-tchoo' SFX, to test holding the 3-6 s drop; WHY format, body/reflex family; 30.5 s; SHORT-C 07:30 PKT via free Buffer route"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "long",
+   "video_id": "JEVe7e7Oy8E",
+   "title": "What Is a Shooting Star, Really? (Geminids Explained) 🌀",
+   "topic": "what is a shooting star / Geminids deep dive (grain of sand to pebble, <1-2 g - AMS, NASA; 11-72 km/s = 25,000-160,000 mph - AMS, The Conversation; Earth ~30 km/s; glow 80-120 km up, ablation, glowing air column <1 m wide - AMS, Conversation; magnesium blue-green, calcium violet - NASA APOD, AccuWeather; fireball brighter than Venus - NASA, Conversation; showers = comet dust trails, radiant only a direction - NASA, EarthSky, RMG; Geminids peak night Dec 13-14 2026, crescent Moon sets ~9 pm, up to 120/h ideal, ~50/h realistic, best 2-3 a.m. - NASA, EarthSky, RMG; 3200 Phaethon >3 mi wide, closer to Sun than Mercury, 'rock comet' - NASA, EarthSky, RMG; ~48.5 t/day space material - NASA, PBS NOVA ~60 t; Hoba ~60 t, 2.7 m, 1920, Namibia - Guinness, AMNH; 500 urban micrometeorites ~0.3 mm from 300 kg of roof-gutter sediment, Oslo/Paris/Berlin - Genge et al. 2017 Geology, Imperial, ScienceDaily, Eos)",
+   "category": "28",
+   "style": "16:9 deep dive, 6:34, 10 chapters, toon v2, funnel from Short odc-cu6l7ao (shooting star speed)",
+   "thumb": "glowing meteor + magnified sand grain + 'SAND!' sticker + 'NOT A STAR?!' + shocked Kiko",
+   "experiment": "first TIMELY deep dive: published on the Geminid peak day with a how-to-watch chapter; search-first 'what is a shooting star' title; biggest wow (space dust in city roof gutters) at 78-90%; re-hook at ~41%",
+   "slot": "LONG",
+   "format": "WHY / explainer"
   }
  ],
  "ready": [],
@@ -787,7 +800,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 19,
+  "calls": 20,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

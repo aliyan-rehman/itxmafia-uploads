@@ -1,3 +1,18 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "JEVe7e7Oy8E",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "JEVe7e7Oy8E"
+  },
+  {
+   "op": "comment",
+   "video_id": "JEVe7e7Oy8E",
+   "text": "🌠 That shooting star you wished on? Most are a speck the size of a grain of sand, glowing as it hits our air at up to 72 km a second! The Geminids peak tonight (Dec 13-14). Your pick: 🅰️ count Geminids 🅱️ hunt space dust on your roof 👇"
+  }
+ ]
 }
