@@ -1,37 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep58_salt_ice.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep58_salt_ice_thumb.png",
-   "title": "Why Does SALT Melt Ice? 🌀 #Swirlverse",
-   "description": "Why does salt melt ice on roads and steps? Ice always has a super thin film of liquid water on top. Salt dissolves into it, and the salt bits get between the water molecules, so they can't lock back into ice. The ice keeps melting, but nothing refreezes. 🧂🧊\nPure water freezes at 0°C (32°F), but salty water can stay liquid down to about −21°C (−6°F). The catch: below about 15°F (−9°C), rock salt works very slowly and barely melts anything.\nSalt or sand on your steps? Comment below 👇\n\nSources: US FHWA deicing report (FHWA-RD-95-202), University of Minnesota LTAP SmartWinterSalt, Scientific American / The Conversation, PBS NewsHour, HowStuffWorks.\n\n#shorts #science #winter #chemistry #funfacts #swirlverse",
-   "tags": [
-    "why does salt melt ice",
-    "salt melts ice",
-    "road salt",
-    "freezing point depression",
-    "how does salt melt ice",
-    "winter science",
-    "ice science",
-    "chemistry for kids",
-    "salt and ice",
-    "science facts",
-    "science shorts",
-    "why",
-    "winter",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🧂🧊 Salt doesn't heat ice: it slips into the thin film of water on top and stops it refreezing! But below about 15°F (−9°C), rock salt barely works. On your steps? 🅰️ Team SALT 🅱️ Team SAND 👇",
-   "ig_caption": "Why does SALT melt ice? 🧂\nSalt slips into the thin film of water on ice and stops it from freezing back, but below about 15°F (−9°C) it barely works!\nSalt or sand on your steps? 🅰️ Team SALT 🅱️ Team SAND 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #winter #chemistry",
-   "files": [
-    "swirlverse_ep58_salt_ice.mp4",
-    "swirlverse_ep58_salt_ice_thumb.png"
-   ],
-   "slot": "SHORT-B 2026-12-13"
+   "op": "playlist_add",
+   "video_id": "l8xKgpyWutM",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "l8xKgpyWutM"
+  },
+  {
+   "op": "comment",
+   "video_id": "l8xKgpyWutM",
+   "text": "🧂🧊 Salt doesn't heat ice: it slips into the thin film of water on top and stops it refreezing! But below about 15°F (−9°C), rock salt barely works. On your steps? 🅰️ Team SALT 🅱️ Team SAND 👇"
   }
  ]
 }
