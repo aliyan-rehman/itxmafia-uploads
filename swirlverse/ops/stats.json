@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-13T01:53:08Z",
+ "updated": "2026-12-13T06:04:52Z",
  "channel": {
-  "viewCount": 52058,
+  "viewCount": 53243,
   "subscriberCount": 51,
-  "videoCount": 69
+  "videoCount": 70
  },
  "recent": [
   {
    "id": "JoB6ngqIr7w",
    "title": "Why Does the SUN Make You Sneeze? 🌀 #Swirlverse",
-   "published": "2026-12-13T01:52:45Z",
+   "published": "2026-12-13T01:53:12Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 954,
+   "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "nYQJeAAT044",
@@ -24,7 +24,7 @@
    "published": "2026-12-12T21:01:20Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1039,
+   "viewCount": 1053,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +36,7 @@
    "published": "2026-12-12T19:44:59Z",
    "duration": "PT4M55S",
    "privacy": "public",
-   "viewCount": 2,
+   "viewCount": 16,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,7 +48,7 @@
    "published": "2026-12-12T17:14:29Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1038,
+   "viewCount": 1039,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +60,7 @@
    "published": "2026-12-11T20:59:53Z",
    "duration": "PT27S",
    "privacy": "public",
-   "viewCount": 1016,
+   "viewCount": 1017,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,8 +120,8 @@
    "published": "2026-12-10T17:20:57Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 791,
-   "likeCount": 10,
+   "viewCount": 792,
+   "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -132,7 +132,7 @@
    "published": "2026-12-10T01:54:00Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1237,
+   "viewCount": 1238,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -156,7 +156,7 @@
    "published": "2026-12-09T17:23:31Z",
    "duration": "PT27S",
    "privacy": "public",
-   "viewCount": 983,
+   "viewCount": 984,
    "likeCount": 21,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -597,12 +597,12 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 250,
+   "views": 252,
    "estimatedMinutesWatched": 70
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1577,
+   "views": 1572,
    "estimatedMinutesWatched": 372
   },
   {
@@ -612,7 +612,7 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 161,
+   "views": 162,
    "estimatedMinutesWatched": 32
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 46763,
-   "estimatedMinutesWatched": 12290
+   "views": 46750,
+   "estimatedMinutesWatched": 12289
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

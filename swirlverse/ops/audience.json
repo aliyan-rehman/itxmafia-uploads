@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:53:09Z",
+ "updated": "2026-12-13T06:04:53Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -136,6 +136,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "-Y5YHfOkhRA",
+   "views": 1
+  },
+  {
    "insightTrafficSourceDetail": "-qiK5j8-B74",
    "views": 1
   },
@@ -156,11 +160,7 @@
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "7xRohzQqwnE",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "9X7aFJWhCxQ",
+   "insightTrafficSourceDetail": "3zv9owtNbG4",
    "views": 1
   }
  ],
@@ -295,21 +295,21 @@
   },
   {
    "deviceType": "TV",
-   "views": 8053
+   "views": 8049
   },
   {
    "deviceType": "MOBILE",
-   "views": 29906
+   "views": 29897
   },
   {
    "deviceType": "TABLET",
-   "views": 9597
+   "views": 9595
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 48679,
+   "views": 48664,
    "averageViewPercentage": 63.61
   },
   {
@@ -319,6 +319,51 @@
   }
  ],
  "retention": {
+  "rXpsQ7EyV1c": {
+   "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.32
+    ],
+    [
+     0.11,
+     1.29
+    ],
+    [
+     0.21,
+     1.03
+    ],
+    [
+     0.31,
+     0.91
+    ],
+    [
+     0.41,
+     0.77
+    ],
+    [
+     0.51,
+     0.66
+    ],
+    [
+     0.61,
+     0.6
+    ],
+    [
+     0.71,
+     0.59
+    ],
+    [
+     0.81,
+     0.55
+    ],
+    [
+     0.91,
+     0.37
+    ]
+   ]
+  },
   "odc-cu6l7ao": {
    "title": "How FAST Is a Shooting Star? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -348,7 +393,7 @@
     ],
     [
      0.61,
-     0.76
+     0.77
     ],
     [
      0.71,
@@ -360,7 +405,7 @@
     ],
     [
      0.91,
-     0.5
+     0.51
     ]
    ]
   },
@@ -381,7 +426,7 @@
     ],
     [
      0.31,
-     0.71
+     0.72
     ],
     [
      0.41,
@@ -582,51 +627,6 @@
     [
      0.81,
      0.47
-    ],
-    [
-     0.91,
-     0.34
-    ]
-   ]
-  },
-  "MF1spkRjfKM": {
-   "title": "What Happens If YOU Fall Into JUPITER? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.16
-    ],
-    [
-     0.11,
-     1.11
-    ],
-    [
-     0.21,
-     0.83
-    ],
-    [
-     0.31,
-     0.69
-    ],
-    [
-     0.41,
-     0.59
-    ],
-    [
-     0.51,
-     0.55
-    ],
-    [
-     0.61,
-     0.54
-    ],
-    [
-     0.71,
-     0.51
-    ],
-    [
-     0.81,
-     0.45
     ],
     [
      0.91,
