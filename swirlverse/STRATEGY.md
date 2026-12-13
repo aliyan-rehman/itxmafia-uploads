@@ -446,3 +446,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-13 | ep56 HIGHEST hearing (nYQJeAAT044) | audible-then-silent beep (real beep on YOU rung, silent higher rungs + muted speaker); §4d LADDER with a moth twist + bat-vs-moth scene; animal senses / sound; 27.8 s | (fill at 48 h) |
+
+## Data check 2026-12-13 (SHORT-C run, stats.json 01:13Z)
+- Channel: 52,058 views, 51 subscribers, 69 videos. Highest hearing (02:30) 1,039 + 7 likes in ~4 h; Orange cup 1,030 + 15 (~8 h); Coldest place 1,015 + 9; Later sunsets 976 + 7; Static shock 1,110 + 12. Still the ~1k wall. US = 32.9K of 28-day views (68% avg viewed). No unanswered viewer comments (0 replies queued); no new job errors in done.json.
+- Made ep57 "Why Does the SUN Make You Sneeze?" (WHY, human body / reflexes; a different family from yesterday's cold-space ladder and food psychology, and from today's animal-senses ladder; 30.5 s, category 27). Gate 22/25 (curiosity 5, relatable 5, visual 4, certainty 4, freshness 4). Sources: Scientific American, Cleveland Clinic, PBS NewsHour, Live Science. Mechanism told as 'scientists think' (crossed optic/trigeminal signals is unproven).
+- Experiment: REPEATED PHYSICAL GAG. The sneeze happens on screen 4 times (doorway, crowd, nerve diagram, family), each with a light flash and a synthesized 'ah-tchoo' SFX. Compare % viewed (esp. the 10-20% drop) and likes/views with Ears POP, Static shock, Mint. Sound balance measured (-13.9 LUFS, TP -1.3 dB), not heard.
+- Uploaded via the free Buffer route (SHORT-C) -> JoB6ngqIr7w in ~15 s (job ran 01:50Z): public, thumbnail ok, IG + FB posts created. Zapier not used (19/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-13 | ep57 SUN sneeze (JoB6ngqIr7w) | repeated physical gag (4 on-screen sneezes + flash + 'ah-tchoo' SFX); WHY; body / reflexes; 30.5 s; US prime-time slot | (fill at 48 h) |
