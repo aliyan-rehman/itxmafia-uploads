@@ -13,6 +13,30 @@
    "op": "comment",
    "video_id": "l8xKgpyWutM",
    "text": "🧂🧊 Salt doesn't heat ice: it slips into the thin film of water on top and stops it refreezing! But below about 15°F (−9°C), rock salt barely works. On your steps? 🅰️ Team SALT 🅱️ Team SAND 👇"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "cmMVejB_if4",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "cmMVejB_if4"
+  },
+  {
+   "op": "comment",
+   "video_id": "cmMVejB_if4",
+   "text": "🌌 That faint smudge called Andromeda is the farthest thing most people can see with bare eyes: its light left 2.5 million years ago! Tonight you're spotting: 🅰️ the MOON 🅱️ ANDROMEDA 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep59_light_age.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep59_light_age_thumb.png",
+   "caption": "How OLD is the light you see at night? ✨\nThe Andromeda Galaxy's light left 2.5 million years ago, long before modern humans existed!\nTonight you're looking for: 🅰️ the MOON or 🅱️ ANDROMEDA? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #stargazing",
+   "files": [
+    "swirlverse_ep59_light_age.mp4",
+    "swirlverse_ep59_light_age_thumb.png"
+   ]
   }
  ]
 }

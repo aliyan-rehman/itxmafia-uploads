@@ -798,6 +798,17 @@
    "style": "toon v2 WHY, K.punch frame 0 ('SALT VS ICE?!' / 'IT STOPS AT 15°F?!' + ice block with salt holes), loop=True, no portal, 32.5 s",
    "thumb": "swirlverse_ep58_salt_ice_thumb.png",
    "experiment": "NUMBER TEASE IN FRAME 0, PAID LATE: punch sub-tease names a specific number ('IT STOPS AT 15°F?!') paid off at ~72% (too-cold night step, salt just sits); winter chemistry family after today's animal-senses ladder and body-reflex Shorts; SHORT-B 22:30 PKT slot via Buffer (free)"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "short",
+   "video_id": "cmMVejB_if4",
+   "title": "How OLD Is the Light You See at Night? 🌀 #Swirlverse",
+   "topic": "how old is the light you see at night / light-age ladder (Moon 1.3 s - AMNH, PBS, ESA; Sun 8 min 20 s - Smithsonian, PBS, ESA; Sirius 8.6 ly, light left ~2018 - ESA, PBS; Pleiades ~444 ly, left ~1580 before the telescope - Science News 2014, ESA; Andromeda 2.5 million ly, farthest naked-eye object, older than Homo sapiens ~300k yr - NASA, StarDate, PBS)",
+   "category": "space / light",
+   "style": "toon v2, K.punch frame 0 ('2.5 MILLION' / 'YEAR-OLD LIGHT?!' + Andromeda + beam into Kiko), §4d LADDER (light age), loop=True, 27.2 s, SHORT-A 02:30 PKT via Zapier",
+   "thumb": "YOU SEE THE PAST? / 2.5 MILLION YEARS! + Andromeda + beam + shocked Kiko + REALLY?! sticker",
+   "experiment": "REWINDING CALENDAR: in each rung a light beam travels from the object into Kiko's eye while a 'LIGHT LEFT' calendar card rewinds (1.3 s ago, 8 min ago, 2018, ~1580, 2,500,000 yrs ago); §4d LADDER; space / light family after winter-chemistry salt Short"
   }
  ],
  "ready": [],
@@ -811,7 +822,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 20,
+  "calls": 21,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

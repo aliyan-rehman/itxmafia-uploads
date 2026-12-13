@@ -366,7 +366,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-10 | ep50 Popcorn POP (wQwaQ2ZiKrU) | slow-mo stopwatch with real ms timings during the payoff; food / kitchen physics; WHY; 30.0 s | (fill at 48 h) |
+| 2026-12-10 | ep50 Popcorn POP (wQwaQ2ZiKrU) | slow-mo stopwatch with real ms timings during the payoff; food / kitchen physics; WHY; 30.0 s | ~72 h (stats 12-13 17:19Z): 795 views, 9 likes (1.1%); lowest views of the week, slow-mo stopwatch did not lift reach |
 
 ## Data check 2026-12-11 (SHORT-A run, stats.json 12-10 17:20Z)
 - Channel: 44,109 views, 46 subscribers, 60 videos. Shooting star 1,126 + 12 likes (~44 h, the live-event tie-in did not break the wall yet; peak night is Dec 13-14); Frozen frog 990 + 7 (~19 h); Ears POP 725 + 16 (2.2% likes); Snow QUIET 1,021 + 11; Earth RINGS 1,034 + 12; Penguin feet 999 + 18. Popcorn (Buffer, 17:20Z) not counted yet. Still the ~1k wall. No unanswered viewer comments (0 replies queued).
@@ -376,7 +376,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-11 | ep51 Deepest DIVERS (IpnGM93OSW8) | descent ladder (water darkens per rung + dropping depth gauge); §4d LADDER; ocean / animals; 27.0 s | (fill at 48 h) |
+| 2026-12-11 | ep51 Deepest DIVERS (IpnGM93OSW8) | descent ladder (water darkens per rung + dropping depth gauge); §4d LADDER; ocean / animals; 27.0 s | ~68 h (stats 12-13 17:19Z): 1,043 views, 11 likes (1.1%); usual ~1k wall |
 
 ## Data check 2026-12-11 (SHORT-C run, stats.json 12-10 21:00Z)
 - Channel: 46,504 views (+2.4k since 12-10 17:20Z), 46 subscribers, 62 videos. Shooting star 1,123 + 12 likes; Frozen frog 987 + 7 (~19 h); Ears POP 750 + 17 (2.3% likes); Snow QUIET 1,021 + 11; Earth RINGS 1,034 + 12 (~48 h); Popcorn 145 + 2 (~4 h); Deepest divers not counted yet. Still the ~1k wall. No unanswered viewer comments (0 replies queued). No job errors in done.json.
@@ -386,7 +386,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-11 | ep52 Static SHOCK (GOjb67PyGGA) | split-screen A/B (humid summer leaks electrons vs dry winter traps them) + live volt counter; electricity / winter physics; WHY; 28.0 s | (fill at 48 h) |
+| 2026-12-11 | ep52 Static SHOCK (GOjb67PyGGA) | split-screen A/B (humid summer leaks electrons vs dry winter traps them) + live volt counter; electricity / winter physics; WHY; 28.0 s | ~63 h (stats 12-13 17:19Z): 1,110 views, 12 likes (1.1%); best of 12-11 |
 
 ## Data check 2026-12-11 (LONG run, stats.json 07:48Z)
 - Channel: 46,948 views, 47 subscribers, 63 videos. Shorts still at the ~1k wall (Deepest divers 1,006, Static shock 880 at ~6 h, Frozen frog 1,216). Longs: Snowflakes 2 views at ~44 h, Earth backwards 7, Weather 10. Search (YT_SEARCH 1,429 views in 28 days) is the biggest named source; 'tickle' 43, 'koala' 22, 'planets' 13, 'venus' 13. Flattest retention curve: 'Which Animal Sleeps the MOST?' (0.79 at 51%, 0.75 at 71%). No unanswered viewer comments (0 replies queued); no job errors.
@@ -396,7 +396,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-11 | long12 Animal sleep (GCAf4AKNseg) | first animals deep dive; weird-to-weirdest RANKING; funnel from the flattest-retention Short + 'koala' search; category 15 (accidental) | (fill at 48 h) |
+| 2026-12-11 | long12 Animal sleep (GCAf4AKNseg) | first animals deep dive; weird-to-weirdest RANKING; funnel from the flattest-retention Short + 'koala' search; category 15 (accidental) | ~53 h (stats 12-13 17:19Z): 2 views; deep dives still get no reach |
 
 ## Data check 2026-12-11 (SHORT-B run, stats.json 12:14Z)
 - Channel: 46,948 views, 47 subscribers, 64 videos. Frozen frog 1,220 + 8 likes; Shooting star 1,125 + 12; Deepest divers 1,020 + 10 (~15 h); Static shock 883 + 8 (~10 h); Ears POP 891 + 20 (2.2% likes); Popcorn 294 + 2 (~19 h, slow start); Animal sleep long 0 (just out). Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json.
@@ -406,7 +406,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-11 | ep53 Later SUNSETS (cyUqwJ0k6ms) | live-data hero (NOAA-driven daylight bar + zoomed sunrise/sunset gauges, calendar flip); sky / calendar astronomy; WHY; 35.0 s | (fill at 48 h) |
+| 2026-12-11 | ep53 Later SUNSETS (cyUqwJ0k6ms) | live-data hero (NOAA-driven daylight bar + zoomed sunrise/sunset gauges, calendar flip); sky / calendar astronomy; WHY; 35.0 s | ~48 h (stats 12-13 17:19Z): 1,022 views, 7 likes (0.7%); ~1k wall, low like rate |
 
 ## Data check 2026-12-12 (SHORT-A run, stats.json 12-11 17:21Z)
 - Channel: 49,385 views, 48 subscribers (up from 47), 65 videos. Frozen frog 1,222 + 8 likes; Shooting star 1,126 + 12; Deepest divers 1,025 + 10 (~20 h); Ears POP 973 + 20 (2.1%); Static shock 895 + 8 (~16 h); Popcorn 423 + 5 (~24 h, slowest start of the week); Later sunsets (Buffer, 17:21Z) not counted yet. Longs: Animal sleep 2 views, Snowflakes 2. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json.
@@ -476,3 +476,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-13 | ep58 SALT ice (l8xKgpyWutM) | specific-number tease in frame 0 ('IT STOPS AT 15°F?!') paid late (~72%); WHY; winter chemistry; 32.5 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-14 (SHORT-A run, stats.json 12-13 17:19Z)
+- Channel: 55,391 views, 51 subscribers, 72 videos. Salt ice 0 in the snapshot (just out); Sun sneeze 978 + 7 likes (~15 h); Highest hearing 1,072 + 7; Orange cup 1,043 + 15; Coldest place 1,018 + 9; Static shock 1,110 + 12; Popcorn 795 + 9 (weakest). Shooting-stars long 12 views at ~5 h (best long start so far, still tiny). Still the ~1k wall. Retention: Shooting star SPEED ladder has the flattest curve (0.82 at 51%, 0.51 at 91%); Snow QUIET the steepest (0.35 at 51%). Ladders keep holding viewers best. Filled 48 h results for ep50-ep53 and long12. No unanswered viewer comments (0 replies queued); no new job errors in done.json.
+- Made ep59 "How OLD Is the Light You See at Night?" (§4d LADDER, space / light; different family from yesterday's winter-chemistry salt Short; 27.2 s, category 27). Gate 21/25 (curiosity 5, relatable 4, visual 4, certainty 5, freshness 3). Sources: NASA (M31), ESA stellar distances, PBS Seeing in the Dark, AMNH OLogy, Smithsonian How Things Fly, StarDate, Science News 2014 (Pleiades 444 ly).
+- Experiment: REWINDING CALENDAR. Each rung shows a light beam travelling from the object into Kiko's eye while a 'LIGHT LEFT' card rewinds (1.3 s ago -> 8 min ago -> 2018 -> ~1580 -> 2,500,000 yrs ago). Compare % viewed and likes/views with the other ladders (Shooting star, Divers, Coldest, Hearing). Sound balance measured (-14.5 LUFS, TP -3.4 dB), not heard.
+- Uploaded via Zapier (21/48 this month) -> cmMVejB_if4, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-14 | ep59 Light AGE (cmMVejB_if4) | rewinding 'LIGHT LEFT' calendar + beam into Kiko's eye per rung; §4d LADDER; space / light; 27.2 s; SHORT-A 02:30 PKT | (fill at 48 h) |
