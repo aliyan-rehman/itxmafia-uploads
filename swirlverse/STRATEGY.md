@@ -466,3 +466,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-13 | LONG13 Shooting stars (JEVe7e7Oy8E) | timely event-day deep dive (Geminid peak) + how-to-watch chapter; search-first 'what is a shooting star'; rooftop space-dust wow at ~80%; 6:34, 10 chapters | (fill at 48 h) |
+
+## Data check 2026-12-13 (SHORT-B run, stats.json 12:21Z)
+- Channel: 53,243 views, 51 subscribers, 71 videos. Sun sneeze 963 + 7 likes (~10 h); Highest hearing 1,068 + 7; Orange cup 1,043 + 15; Coldest place 1,018 + 9; Later sunsets 1,021 + 7. Shooting-stars long 0 views at ~5 h. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json today.
+- Made ep58 "Why Does SALT Melt Ice?" (WHY, winter chemistry / freezing-point depression; a different family from today's animal-senses ladder and body-reflex Shorts; December salting season for the US audience; 32.5 s, category 27). Gate 21/25 (curiosity 4, relatable 5, visual 4, certainty 5, freshness 3). Sources: US FHWA-RD-95-202 (eutectic -21°C / -6°F), University of Minnesota LTAP SmartWinterSalt (rock salt to ~15°F), Scientific American / The Conversation, PBS NewsHour, HowStuffWorks.
+- Experiment: NUMBER TEASE IN FRAME 0, PAID LATE ('IT STOPS AT 15°F?!' at 0 s, paid at ~72% by the too-cold step). Compare the 50-80% retention and % viewed with Earth RINGS (vague tease) and the other WHY Shorts. Shots change every 1.3-3.4 s (film and thermometer shots split in two). Sound balance measured (-13.7 LUFS, TP -1.5 dB), not heard.
+- Uploaded through the free Buffer route (SHORT-B) -> l8xKgpyWutM in ~1 min (job ran 17:17Z): public, thumbnail ok, IG + FB posts created. Zapier not used (20/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-13 | ep58 SALT ice (l8xKgpyWutM) | specific-number tease in frame 0 ('IT STOPS AT 15°F?!') paid late (~72%); WHY; winter chemistry; 32.5 s; SHORT-B 22:30 PKT | (fill at 48 h) |

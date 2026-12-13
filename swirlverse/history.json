@@ -787,6 +787,17 @@
    "experiment": "first TIMELY deep dive: published on the Geminid peak day with a how-to-watch chapter; search-first 'what is a shooting star' title; biggest wow (space dust in city roof gutters) at 78-90%; re-hook at ~41%",
    "slot": "LONG",
    "format": "WHY / explainer"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "short",
+   "video_id": "l8xKgpyWutM",
+   "title": "Why Does SALT Melt Ice? 🌀 #Swirlverse",
+   "topic": "why does salt melt ice / freezing-point depression (thin liquid film on ice, salt dissolves into it - SciAm/The Conversation, HowStuffWorks; ions push water molecules apart so they can't refreeze - PBS NewsHour, SciAm; pure water 0 C / 32 F; NaCl brine liquid to -21 C / -6 F eutectic - FHWA-RD-95-202, U of Minnesota LTAP; rock salt effective to ~15 F / -9 C, barely works below - U of Minnesota LTAP, HowStuffWorks, SciAm)",
+   "category": "winter chemistry (freezing-point depression)",
+   "style": "toon v2 WHY, K.punch frame 0 ('SALT VS ICE?!' / 'IT STOPS AT 15°F?!' + ice block with salt holes), loop=True, no portal, 32.5 s",
+   "thumb": "swirlverse_ep58_salt_ice_thumb.png",
+   "experiment": "NUMBER TEASE IN FRAME 0, PAID LATE: punch sub-tease names a specific number ('IT STOPS AT 15°F?!') paid off at ~72% (too-cold night step, salt just sits); winter chemistry family after today's animal-senses ladder and body-reflex Shorts; SHORT-B 22:30 PKT slot via Buffer (free)"
   }
  ],
  "ready": [],
