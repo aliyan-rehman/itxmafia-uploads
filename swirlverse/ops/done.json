@@ -3146,6 +3146,72 @@
      "buffer_post": "6b2025d625025c7c625b7fb6"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "v8ucyYqEfZY",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "ec27fb4bdb5eac4b18a97638ebce5ea95dd558f2",
+   "ran": "2026-12-14T21:02:10Z",
+   "result": "UExMUWVnOXlBemFTOC41NTZEOThBNThFOUVGQkVB"
+  },
+  {
+   "op": "set_status",
+   "video_id": "v8ucyYqEfZY",
+   "key": "488667f7ffa1fec9d0620dc009c2649d159cdc2a",
+   "ran": "2026-12-14T21:02:12Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "v8ucyYqEfZY",
+   "text": "☁️ Your breath is a real mini CLOUD: warm water vapour (invisible) cools into millions of tiny droplets. On a damp day you can see it even at 45°F (7°C)! Which team are you? 🅰️ Cloud maker 🅱️ Dragon 🐉 👇",
+   "key": "201b57bfdb53f80e9a58d76ecd18b9124eb8f0ea",
+   "ran": "2026-12-14T21:02:13Z",
+   "result": "UgyrUJfMyTbD5EOP_eF4AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "0o-hJCPgeu0",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "9a88f657477bda1fe3f7b862aecd4c8bf6d1e0e1",
+   "ran": "2026-12-14T21:02:15Z",
+   "result": "UExMUWVnOXlBemFTOC43NERCMDIzQzFBMERCMEE3"
+  },
+  {
+   "op": "set_status",
+   "video_id": "0o-hJCPgeu0",
+   "key": "18cee0a4f8b09152cb7dbd532bda40179dd2c810",
+   "ran": "2026-12-14T21:02:17Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "0o-hJCPgeu0",
+   "text": "❤️ A tiny Etruscan shrew, smaller than your thumb, has a heart that can beat up to ~1,500 times a minute: 25 beats every SECOND! A blue whale's can drop to 2. Which heart would you pick? 🅰️ Whale 🐋 🅱️ Shrew 🐭 👇",
+   "key": "0a960aa709545f7ea36d098e6db76c02fe22cb89",
+   "ran": "2026-12-14T21:02:18Z",
+   "result": "UgwHc2K54IqIj_rGL3N4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep62_fastest_heart.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep62_fastest_heart_thumb.png",
+   "caption": "Which animal's heart beats the FASTEST? ❤️\nA shrew smaller than your thumb: up to 1,500 beats a minute, 25 every SECOND!\nWhale heart 🅰️ or shrew heart 🅱️? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #heart",
+   "files": [
+    "swirlverse_ep62_fastest_heart.mp4",
+    "swirlverse_ep62_fastest_heart_thumb.png"
+   ],
+   "key": "c3b9dd5c1864d7fdb313e74d11deafa4c4637b9e",
+   "ran": "2026-12-14T21:02:20Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b20595e8e94aac05a3b408f"
+    },
+    "instagram": {
+     "buffer_post": "6b20595ef889dc38eb81f7eb"
+    }
+   }
   }
  ]
 }
