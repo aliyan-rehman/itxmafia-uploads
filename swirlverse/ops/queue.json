@@ -1,37 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep61_see_breath.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep61_see_breath_thumb.png",
-   "title": "Why Can You SEE Your Breath in Winter? 🌀 #Swirlverse",
-   "description": "Why can you see your breath when it's cold? Your breath comes out warm, about 37°C (98.6°F), and full of invisible water vapour. Cold air chills it fast, so the vapour condenses into millions of tiny water droplets. That puff is a real mini cloud: clouds and fog form the same way. ☁️\nIt's not only about freezing: humidity (the dew point) decides it. On a damp day you can see your breath at 45°F (7°C); on a very dry day you may not see it at all.\nCloud maker or dragon? Comment below 👇\n\nSources: NSTA Science and Children, Library of Congress, Spectrum News weather, KSL, Farmers' Almanac, Mental Floss.\n\n#shorts #science #winter #weather #funfacts #swirlverse",
-   "tags": [
-    "why can you see your breath",
-    "see your breath",
-    "breath in cold air",
-    "condensation",
-    "dew point",
-    "winter science",
-    "why do you see your breath when its cold",
-    "clouds",
-    "weather science",
-    "science facts",
-    "science shorts",
-    "why",
-    "winter",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "☁️ Your breath is a real mini CLOUD: warm water vapour (invisible) cools into millions of tiny droplets. On a damp day you can see it even at 45°F (7°C)! Which team are you? 🅰️ Cloud maker 🅱️ Dragon 🐉 👇",
-   "ig_caption": "Why can you SEE your breath in winter? ☁️\nYour breath is a real mini cloud: invisible vapour cools into millions of tiny water droplets.\n🅰️ Team Cloud Maker or 🅱️ Team Dragon? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #winter #weather",
-   "files": [
-    "swirlverse_ep61_see_breath.mp4",
-    "swirlverse_ep61_see_breath_thumb.png"
-   ],
-   "slot": "SHORT-B 2026-12-14"
+   "op": "playlist_add",
+   "video_id": "v8ucyYqEfZY",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "v8ucyYqEfZY"
+  },
+  {
+   "op": "comment",
+   "video_id": "v8ucyYqEfZY",
+   "text": "☁️ Your breath is a real mini CLOUD: warm water vapour (invisible) cools into millions of tiny droplets. On a damp day you can see it even at 45°F (7°C)! Which team are you? 🅰️ Cloud maker 🅱️ Dragon 🐉 👇"
   }
  ]
 }
