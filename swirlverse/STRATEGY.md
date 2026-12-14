@@ -416,7 +416,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-12 | ep54 COLDEST place (eHUqdz2Wx5s) | zoom gauge on the last 4 degrees + plot-twist winner back on Earth; §4d LADDER; temperature / cold physics; 26.5 s | (fill at 48 h) |
+| 2026-12-12 | ep54 COLDEST place (eHUqdz2Wx5s) | zoom gauge on the last 4 degrees + plot-twist winner back on Earth; §4d LADDER; temperature / cold physics; 26.5 s | 1,020 views, 9 likes, 3 comments at ~68 h (stats 12-14 17:24Z): same ~1k wall; most comments of the week, plot-twist rung sparks replies |
 
 ## Data check 2026-12-12 (SHORT-C run, stats.json 02:05Z)
 - Channel: 49,385 views, 51 subscribers (up from 48), 66 videos. Frozen frog 1,230 + 8 likes (~48 h); Deepest divers 1,024 + 10; Static shock 893 + 8; Later sunsets 840 + 7 (~9 h); Popcorn 471 + 5 (slow); Coldest place not counted yet. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json before this run.
@@ -431,7 +431,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-12 | ep55 Orange CUP (0VGZ2QueWoQ) | try-it-at-home ending as share trigger; one-pot-into-4-cups pour + CHOCOLATEY meters; IS IT TRUE? (TRUE!); food psychology; 29.5 s; evening PKT slot instead of US prime time | (fill at 48 h) |
+| 2026-12-12 | ep55 Orange CUP (0VGZ2QueWoQ) | try-it-at-home ending as share trigger; one-pot-into-4-cups pour + CHOCOLATEY meters; IS IT TRUE? (TRUE!); food psychology; 29.5 s; evening PKT slot instead of US prime time | 1,042 views, 15 likes at ~48 h (stats 12-14 17:24Z): best like rate of the week (1.4%); try-it-at-home ending earns likes, not extra views |
 
 ## 2026-12-12: duplicate Reel incident
 - The 02:30 Hot Chocolate upload went through Buffer and the Reels posted, but YouTube didn't show the video within 13 min. The worker reported failure, the video went back to ready/, and the 22:30 run uploaded it again, so the Instagram and Facebook Reels were doubled. YouTube has one copy: 0VGZ2QueWoQ. The first Buffer YouTube post (6b1ca7f7bc9ba00e323ea849) never appeared.
@@ -445,7 +445,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-13 | ep56 HIGHEST hearing (nYQJeAAT044) | audible-then-silent beep (real beep on YOU rung, silent higher rungs + muted speaker); §4d LADDER with a moth twist + bat-vs-moth scene; animal senses / sound; 27.8 s | (fill at 48 h) |
+| 2026-12-13 | ep56 HIGHEST hearing (nYQJeAAT044) | audible-then-silent beep (real beep on YOU rung, silent higher rungs + muted speaker); §4d LADDER with a moth twist + bat-vs-moth scene; animal senses / sound; 27.8 s | 1,067 views, 7 likes at ~44 h (stats 12-14 17:24Z): ~1k wall; audible beep did not lift views; like rate 0.7% |
 
 ## Data check 2026-12-13 (SHORT-C run, stats.json 01:13Z)
 - Channel: 52,058 views, 51 subscribers, 69 videos. Highest hearing (02:30) 1,039 + 7 likes in ~4 h; Orange cup 1,030 + 15 (~8 h); Coldest place 1,015 + 9; Later sunsets 976 + 7; Static shock 1,110 + 12. Still the ~1k wall. US = 32.9K of 28-day views (68% avg viewed). No unanswered viewer comments (0 replies queued); no new job errors in done.json.
@@ -506,3 +506,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-14 | ep61 See BREATH (v8ucyYqEfZY) | micro-zoom droplets + same-45°F damp/dry split; first WEATHER/condensation family; WHY; 31.3 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-15 (SHORT-A run, stats.json 12-14 17:24Z)
+- Channel: 56,499 views, 52 subscribers, 74 videos. See breath 0 in the snapshot (just out); Christmas trees 898 + 2 likes (~15 h, lowest like rate: plants start slow); Light AGE 1,048 + 7; Salt ice 1,079 + 15; Sun sneeze 1,185 + 8 (best of the last 3 days); Hearing 1,067 + 7; Orange cup 1,042 + 15. Shooting-stars long 26 views. Still the ~1k wall. Retention: Shooting-star SPEED ladder still the flattest (0.82 at 51%), Snow QUIET the steepest (0.35). Filled 48 h results for ep54-ep56. No unanswered viewer comments (0 replies, 0 hearts). No new job errors in done.json (only the old 12-06/07 Pipedream 503s and the 12-12 Buffer 'pending' case). Note: stats.json lists an upload not made by these runs ('From $4,000 to $900 Billion…', 12-12, 33 views); left untouched.
+- Made ep62 "Which Animal's Heart Beats the FASTEST?" (§4d LADDER, animal bodies / heart: different family from yesterday's last Short, see-your-breath weather; 27.8 s, category 27). Gate 20/25 (curiosity 4, relatable 4, visual 4, certainty 4, freshness 4). Sources: Stanford News 2019 (Goldbogen et al., PNAS), Live Science, MSD Veterinary Manual, UCL Grant Museum, Audubon/BirdNote, Aarhus University 2026, Earth.com, Wikipedia (Jurgens et al. 1996). Hummingbird told as 'flying' (~1,200, active rate); shrew 'up to ~1,500' (max), resting ~1,020.
+- Experiment: REAL-TEMPO HEARTBEAT SOUND. Every rung plays its heartbeat at the real speed (one whale thud + 'NEXT BEAT IN 30 SECONDS', elephant, you + 'feel yours!', mouse 10/s, hummingbird 20/s, shrew 25/s = a buzz) with a scrolling '1 SECOND OF HEARTBEATS' strip. Also a plot-twist winner (Kiko bets on the hummingbird) and a share line '1 shrew minute = 20+ of yours'. Compare % viewed and likes/views with the other ladders (Hearing beep, Light age, Divers, Coldest). Sound balance measured (-14.1 LUFS, TP -2.7 dB), not heard.
+- Uploaded via Zapier (22/48 this month) -> 0o-hJCPgeu0, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-15 | ep62 FASTEST heart (0o-hJCPgeu0) | real-tempo heartbeat sound + 1-second spike strip per rung; §4d LADDER with hummingbird-vs-shrew twist; animal bodies / heart; 27.8 s; SHORT-A 02:30 PKT | (fill at 48 h) |

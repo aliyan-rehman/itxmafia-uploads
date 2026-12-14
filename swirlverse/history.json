@@ -835,6 +835,17 @@
    "experiment": "MICRO ZOOM + SAME-TEMPERATURE SPLIT: magnifier shows invisible vapour dots clumping into droplets as a bar cools; later one split screen at the SAME 45°F (7°C): DAMP day big puff vs DRY day nothing. First WEATHER/ATMOSPHERE (condensation) Short; WHY; 31.3 s",
    "slot": "SHORT-B",
    "format": "WHY"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "short",
+   "video_id": "0o-hJCPgeu0",
+   "title": "Which Animal's Heart Beats the FASTEST? 🌀 #Swirlverse",
+   "topic": "which animal's heart beats the fastest / heart-rate ladder (blue whale as low as 2 bpm on a dive - Stanford 2019 Goldbogen PNAS, Live Science; elephant ~30 - UCL, MSD Vet Manual 25-35; human 60-100 - Aarhus Univ, UCL; mouse 450-750 - MSD, UCL up to 700; flying hummingbird ~1,200 - Audubon/BirdNote, A-Z Animals; Etruscan shrew up to 1,511 bpm = 25/s - Wikipedia (Jurgens 1996), shrew resting up to 17/s ~1,020 - Aarhus Univ, Earth.com)",
+   "category": "animals / bodies / heart",
+   "style": "toon v2, K.punch frame 0 ('1,500 BEATS' / 'EVERY MINUTE?!' + racing heart + dense 1-second strip + shrew), §4d LADDER (heart rate) with plot-twist winner (shrew beats Kiko's hummingbird bet), loop=True, 27.8 s, SHORT-A 02:30 PKT via Zapier, category 27",
+   "thumb": "'FASTEST HEART?' + '25 BEATS/SEC!' + racing heart over the shrew + shocked Kiko + 'NOT A BIRD?!' sticker",
+   "experiment": "REAL-TEMPO HEARTBEAT SOUND: each rung plays its heartbeat at the real speed (whale one thud + 'next beat in 30 s', elephant, you 'feel yours', mouse 10/s, hummingbird 20/s, shrew 25/s buzz) with a scrolling '1 SECOND OF HEARTBEATS' strip filling with the real spike count; plus '1 shrew minute = 20+ of yours' share line"
   }
  ],
  "ready": [],
@@ -848,7 +859,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 21,
+  "calls": 22,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
