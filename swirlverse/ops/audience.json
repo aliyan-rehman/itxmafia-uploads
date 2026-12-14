@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:04:53Z",
+ "updated": "2026-12-14T01:01:51Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -108,6 +108,10 @@
    "views": 4
   },
   {
+   "insightTrafficSourceDetail": "1ebHJgrdSIQ",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "6Z_tghrO7dM",
    "views": 2
   },
@@ -140,14 +144,6 @@
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "-qiK5j8-B74",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "0mwS-7EYWK0",
-   "views": 1
-  },
-  {
    "insightTrafficSourceDetail": "11KXX_bdUr0",
    "views": 1
   },
@@ -156,11 +152,15 @@
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "1ebHJgrdSIQ",
+   "insightTrafficSourceDetail": "3zv9owtNbG4",
    "views": 1
   },
   {
-   "insightTrafficSourceDetail": "3zv9owtNbG4",
+   "insightTrafficSourceDetail": "49KW8IeCMZ8",
+   "views": 1
+  },
+  {
+   "insightTrafficSourceDetail": "5rUtolp1q_U",
    "views": 1
   }
  ],
@@ -173,7 +173,7 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 20.2
+   "viewerPercentage": 20.4
   },
   {
    "ageGroup": "age18-24",
@@ -183,22 +183,22 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 6.5
+   "viewerPercentage": 6.7
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 9.8
+   "viewerPercentage": 9.6
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 14.2
+   "viewerPercentage": 14.3
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.9
+   "viewerPercentage": 14.7
   },
   {
    "ageGroup": "age35-44",
@@ -239,28 +239,28 @@
  "countries28": [
   {
    "country": "US",
-   "views": 32906,
-   "averageViewPercentage": 68.01
+   "views": 34542,
+   "averageViewPercentage": 67.88
   },
   {
    "country": "PH",
-   "views": 2476,
-   "averageViewPercentage": 48.53
+   "views": 2612,
+   "averageViewPercentage": 49.6
   },
   {
    "country": "GB",
-   "views": 1692,
-   "averageViewPercentage": 50.42
-  },
-  {
-   "country": "ID",
-   "views": 851,
-   "averageViewPercentage": 56.11000000000001
+   "views": 1740,
+   "averageViewPercentage": 50.49
   },
   {
    "country": "IN",
-   "views": 831,
-   "averageViewPercentage": 48.26
+   "views": 916,
+   "averageViewPercentage": 48.06
+  },
+  {
+   "country": "ID",
+   "views": 877,
+   "averageViewPercentage": 56.25
   },
   {
    "country": "PK",
@@ -274,77 +274,77 @@
   },
   {
    "country": "MY",
-   "views": 292,
-   "averageViewPercentage": 50.72
+   "views": 323,
+   "averageViewPercentage": 52.28
   },
   {
    "country": "DE",
-   "views": 266,
-   "averageViewPercentage": 52.78
+   "views": 297,
+   "averageViewPercentage": 51.6
   },
   {
    "country": "AU",
-   "views": 264,
-   "averageViewPercentage": 45.43
+   "views": 287,
+   "averageViewPercentage": 46.37
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1240
+   "views": 1369
   },
   {
    "deviceType": "TV",
-   "views": 8049
+   "views": 8421
   },
   {
    "deviceType": "MOBILE",
-   "views": 29897
+   "views": 31652
   },
   {
    "deviceType": "TABLET",
-   "views": 9595
+   "views": 10000
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 48664,
-   "averageViewPercentage": 63.61
+   "views": 51322,
+   "averageViewPercentage": 63.66
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 200,
-   "averageViewPercentage": 52.89
+   "views": 207,
+   "averageViewPercentage": 52.07999999999999
   }
  ],
  "retention": {
-  "rXpsQ7EyV1c": {
-   "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
+  "IpnGM93OSW8": {
+   "title": "Which Animal Dives the DEEPEST? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.32
+     1.16
     ],
     [
      0.11,
-     1.29
+     1.09
     ],
     [
      0.21,
-     1.03
+     0.94
     ],
     [
      0.31,
-     0.91
+     0.76
     ],
     [
      0.41,
-     0.77
+     0.68
     ],
     [
      0.51,
-     0.66
+     0.61
     ],
     [
      0.61,
@@ -352,15 +352,105 @@
     ],
     [
      0.71,
-     0.59
+     0.54
     ],
     [
      0.81,
-     0.55
+     0.49
     ],
     [
      0.91,
-     0.37
+     0.42
+    ]
+   ]
+  },
+  "wQwaQ2ZiKrU": {
+   "title": "Why Does POPCORN Pop? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.12
+    ],
+    [
+     0.11,
+     1.1
+    ],
+    [
+     0.21,
+     0.79
+    ],
+    [
+     0.31,
+     0.66
+    ],
+    [
+     0.41,
+     0.56
+    ],
+    [
+     0.51,
+     0.49
+    ],
+    [
+     0.61,
+     0.42
+    ],
+    [
+     0.71,
+     0.39
+    ],
+    [
+     0.81,
+     0.33
+    ],
+    [
+     0.91,
+     0.2
+    ]
+   ]
+  },
+  "rXpsQ7EyV1c": {
+   "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.33
+    ],
+    [
+     0.11,
+     1.31
+    ],
+    [
+     0.21,
+     1.05
+    ],
+    [
+     0.31,
+     0.92
+    ],
+    [
+     0.41,
+     0.79
+    ],
+    [
+     0.51,
+     0.68
+    ],
+    [
+     0.61,
+     0.62
+    ],
+    [
+     0.71,
+     0.61
+    ],
+    [
+     0.81,
+     0.57
+    ],
+    [
+     0.91,
+     0.39
     ]
    ]
   },
@@ -426,27 +516,27 @@
     ],
     [
      0.31,
-     0.72
+     0.7
     ],
     [
      0.41,
-     0.61
+     0.59
     ],
     [
      0.51,
-     0.55
+     0.54
     ],
     [
      0.61,
-     0.5
+     0.49
     ],
     [
      0.71,
-     0.47
+     0.46
     ],
     [
      0.81,
-     0.45
+     0.44
     ],
     [
      0.91,
@@ -471,7 +561,7 @@
     ],
     [
      0.31,
-     0.53
+     0.52
     ],
     [
      0.41,
@@ -541,96 +631,6 @@
     [
      0.91,
      0.39
-    ]
-   ]
-  },
-  "xoK0T6rOT6U": {
-   "title": "Why Don't PENGUIN Feet Freeze? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.24
-    ],
-    [
-     0.11,
-     1.19
-    ],
-    [
-     0.21,
-     0.93
-    ],
-    [
-     0.31,
-     0.73
-    ],
-    [
-     0.41,
-     0.57
-    ],
-    [
-     0.51,
-     0.49
-    ],
-    [
-     0.61,
-     0.42
-    ],
-    [
-     0.71,
-     0.39
-    ],
-    [
-     0.81,
-     0.34
-    ],
-    [
-     0.91,
-     0.29
-    ]
-   ]
-  },
-  "3MxLSYrIWyA": {
-   "title": "Why Does MINT Feel Cold? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.23
-    ],
-    [
-     0.11,
-     1.18
-    ],
-    [
-     0.21,
-     1.05
-    ],
-    [
-     0.31,
-     0.82
-    ],
-    [
-     0.41,
-     0.71
-    ],
-    [
-     0.51,
-     0.65
-    ],
-    [
-     0.61,
-     0.57
-    ],
-    [
-     0.71,
-     0.53
-    ],
-    [
-     0.81,
-     0.47
-    ],
-    [
-     0.91,
-     0.34
     ]
    ]
   }
