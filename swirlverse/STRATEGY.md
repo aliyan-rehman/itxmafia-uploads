@@ -486,3 +486,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-14 | ep59 Light AGE (cmMVejB_if4) | rewinding 'LIGHT LEFT' calendar + beam into Kiko's eye per rung; §4d LADDER; space / light; 27.2 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-14 (SHORT-C run, stats.json 01:01Z)
+- Channel: 55,391 views, 52 subscribers, 73 videos. Light AGE 1,027 + 8 likes (~5 h); Salt ice 1,073 + 15 (~8.5 h); Sun sneeze 969 + 7; Highest hearing 1,065 + 7; Shooting-stars long 25 views. Still the ~1k wall. US = 34.5K of 28-day views (67.9% avg viewed). No unanswered viewer comments (0 replies queued). Only error in done.json is the old 12-12 Buffer 'pending' case.
+- Made ep60 "How Do Christmas Trees Survive −60°C?" (WHY, PLANTS: the first plant/tree Short; different family from yesterday's body-reflex and winter-chemistry Shorts and today's space ladder; seasonal for the US; 36.4 s, category 27). Gate 21/25 (curiosity 4, relatable 5, visual 4, certainty 4, freshness 4). Sources: Strimbeck et al. 2015 Frontiers in Plant Science (USDA FS Treesearch), Sakai 1960 Nature, Let's Talk Science, Penn State Extension, Virginia DOF, HowStuffWorks, MPR News.
+- Experiment: FIRST PLANT TOPIC FAMILY (with 'Christmas trees' in the title). Shows the mechanism happening: water drops bounce off a wax shield, starch chains snap into sugar, ice crystals grow between shrinking cells, a twig is dipped in liquid nitrogen. Compare 48 h views, % viewed and likes/views with the animal and body WHY Shorts. Sound balance measured (-13.5 LUFS, TP -1.5 dB), not heard.
+- Uploaded via the free Buffer route (SHORT-C) -> XH81rtyZBNU (job ran 01:52Z): public, thumbnail ok, IG + FB posts created. Zapier not used (21/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-14 | ep60 Christmas trees −60°C (XH81rtyZBNU) | first PLANT family + seasonal 'Christmas trees' title; WHY; mechanism shown on screen (wax, sugar, ice between cells, LN2 twig); 36.4 s; SHORT-C 07:30 PKT | (fill at 48 h) |
