@@ -3029,6 +3029,53 @@
      "buffer_post": "6b1f07035f81751efe2c76ab"
     }
    }
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep60_tree_freeze.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep60_tree_freeze_thumb.png",
+   "title": "How Do Christmas Trees Survive −60°C? 🌀 #Swirlverse",
+   "description": "How do Christmas trees survive the freezing winter? Wild firs and spruces in the far north live through about −60°C (−76°F)! 🌲❄️\nTheir thin needles are coated in wax, so they hardly lose water. Inside, the tree turns starch into sugar, and sugary water is harder to freeze. Then water moves out of the living cells, so ice grows BETWEEN the cells, not inside them. In lab tests, some winter twigs even survived liquid nitrogen at −196°C!\nPine tree or leafy tree? Comment below 👇\n\nSources: Strimbeck et al. 2015, Frontiers in Plant Science (USDA Forest Service), Sakai 1960 (Nature), Let's Talk Science, Penn State Extension, Virginia Department of Forestry, HowStuffWorks.\n\n#shorts #science #christmastree #nature #funfacts #swirlverse",
+   "tags": [
+    "how do trees survive winter",
+    "christmas tree",
+    "evergreen trees",
+    "why do pine trees stay green",
+    "trees in winter",
+    "how trees survive cold",
+    "plant science",
+    "winter science",
+    "nature facts",
+    "science facts",
+    "science shorts",
+    "christmas science",
+    "why",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🌲 Wild firs and spruces survive about −60°C (−76°F) because ice grows BETWEEN their cells, not inside them! Which team are you? 🅰️ Pine tree (green all year) 🅱️ Leafy tree (drops its leaves) 👇",
+   "ig_caption": "How do Christmas trees survive −60°C? 🌲\nTheir cells push water out, so ice grows between the cells, not inside them.\n🅰️ Team Pine or 🅱️ Team Leafy? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #christmastree #nature",
+   "files": [
+    "swirlverse_ep60_tree_freeze.mp4",
+    "swirlverse_ep60_tree_freeze_thumb.png"
+   ],
+   "slot": "SHORT-C 2026-12-14",
+   "key": "42ccf06e2d5af9ef1acbaa15cdb80dc2a009c730",
+   "ran": "2026-12-14T01:52:23Z",
+   "via": "buffer",
+   "result": "XH81rtyZBNU",
+   "privacy": "public",
+   "thumbnail": "ok",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b1f4bda5f81751efe405ea7"
+    },
+    "instagram": {
+     "buffer_post": "6b1f4bdacc218f1d97dde7f2"
+    }
+   }
   }
  ]
 }
