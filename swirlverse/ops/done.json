@@ -3076,6 +3076,29 @@
      "buffer_post": "6b1f4bdacc218f1d97dde7f2"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "XH81rtyZBNU",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "c0d1c188d3497a5490d63d8405247af2598c74d3",
+   "ran": "2026-12-14T05:53:56Z",
+   "result": "UExMUWVnOXlBemFTOC42Qzk5MkEzQjVFQjYwRDA4"
+  },
+  {
+   "op": "set_status",
+   "video_id": "XH81rtyZBNU",
+   "key": "03fe4510dbc7a11b14693f4dd9da184e3bec7097",
+   "ran": "2026-12-14T05:53:58Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "XH81rtyZBNU",
+   "text": "🌲 Wild firs and spruces survive about −60°C (−76°F) because ice grows BETWEEN their cells, not inside them! Which team are you? 🅰️ Pine tree (green all year) 🅱️ Leafy tree (drops its leaves) 👇",
+   "key": "c67ea309c93a30ebf3969277376c194e06c9704f",
+   "ran": "2026-12-14T05:54:00Z",
+   "result": "Ugx0fnfmrJ0w0Dm0If14AaABAg"
   }
  ]
 }

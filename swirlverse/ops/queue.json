@@ -1,18 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "playlist_add",
-   "video_id": "XH81rtyZBNU",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "XH81rtyZBNU"
-  },
-  {
-   "op": "comment",
-   "video_id": "XH81rtyZBNU",
-   "text": "🌲 Wild firs and spruces survive about −60°C (−76°F) because ice grows BETWEEN their cells, not inside them! Which team are you? 🅰️ Pine tree (green all year) 🅱️ Leafy tree (drops its leaves) 👇"
-  }
- ]
+ "jobs": []
 }

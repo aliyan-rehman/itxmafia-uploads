@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:54:55Z",
+ "updated": "2026-12-14T05:54:03Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -295,21 +295,21 @@
   },
   {
    "deviceType": "TV",
-   "views": 8421
+   "views": 8420
   },
   {
    "deviceType": "MOBILE",
-   "views": 31652
+   "views": 31641
   },
   {
    "deviceType": "TABLET",
-   "views": 10000
+   "views": 9996
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 51322,
+   "views": 51306,
    "averageViewPercentage": 63.66
   },
   {
@@ -414,7 +414,7 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.12
+     1.13
     ],
     [
      0.11,
@@ -426,7 +426,7 @@
     ],
     [
      0.31,
-     0.66
+     0.67
     ],
     [
      0.41,
@@ -459,7 +459,7 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.33
+     1.34
     ],
     [
      0.11,
@@ -487,7 +487,7 @@
     ],
     [
      0.71,
-     0.61
+     0.6
     ],
     [
      0.81,

@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-14T01:54:54Z",
+ "updated": "2026-12-14T05:54:02Z",
  "channel": {
-  "viewCount": 55391,
+  "viewCount": 56499,
   "subscriberCount": 52,
-  "videoCount": 73
+  "videoCount": 74
  },
  "recent": [
   {
    "id": "XH81rtyZBNU",
    "title": "How Do Christmas Trees Survive −60°C? 🌀 #Swirlverse",
-   "published": "2026-12-14T01:54:30Z",
+   "published": "2026-12-14T01:54:55Z",
    "duration": "PT37S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 873,
+   "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "cmMVejB_if4",
@@ -24,7 +24,7 @@
    "published": "2026-12-13T20:58:10Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1027,
+   "viewCount": 1046,
    "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +36,7 @@
    "published": "2026-12-13T17:19:31Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1073,
+   "viewCount": 1075,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +60,7 @@
    "published": "2026-12-13T01:53:12Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 969,
+   "viewCount": 971,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +84,7 @@
    "published": "2026-12-12T19:44:59Z",
    "duration": "PT4M55S",
    "privacy": "public",
-   "viewCount": 28,
+   "viewCount": 32,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +120,7 @@
    "published": "2026-12-11T17:21:25Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1024,
+   "viewCount": 1025,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +180,7 @@
    "published": "2026-12-10T01:54:00Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1242,
+   "viewCount": 1241,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -216,7 +216,7 @@
    "published": "2026-12-09T12:08:44Z",
    "duration": "PT6M11S",
    "privacy": "public",
-   "viewCount": 3,
+   "viewCount": 4,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -597,13 +597,13 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 252,
-   "estimatedMinutesWatched": 70
+   "views": 254,
+   "estimatedMinutesWatched": 71
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1642,
-   "estimatedMinutesWatched": 383
+   "views": 1647,
+   "estimatedMinutesWatched": 384
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 181,
-   "estimatedMinutesWatched": 35
+   "views": 177,
+   "estimatedMinutesWatched": 33
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 49330,
-   "estimatedMinutesWatched": 12791
+   "views": 49311,
+   "estimatedMinutesWatched": 12789
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
