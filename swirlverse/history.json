@@ -822,6 +822,19 @@
    "experiment": "FIRST PLANT TOPIC FAMILY (+ seasonal 'Christmas trees' in title): wax-shield needle, starch->sugar cell, ice growing between cells, liquid-nitrogen lab twig; WHY; after yesterday's body-reflex and winter-chemistry Shorts and today's space ladder; SHORT-C 07:30 PKT via free Buffer route",
    "slot": "SHORT-C",
    "format": "WHY"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "short",
+   "video_id": "v8ucyYqEfZY",
+   "title": "Why Can You SEE Your Breath in Winter? 🌀 #Swirlverse",
+   "topic": "why can you see your breath in winter / condensation (breath ~37 C / 98.6 F and full of water vapour - Spectrum News, Farmers' Almanac, Illinois Physics Van; vapour is invisible, cold air condenses it into tiny droplets you see - NSTA 2020, Library of Congress 2021, Science Notes; same process as clouds and fog - NSTA, Farmers' Almanac, Mental Floss; no single temperature, humidity/dew point decides: visible at 45 F on damp days, maybe not at all on dry days - KSL, Farmers' Almanac/LOC, Spectrum News, Mental Floss)",
+   "category": "weather / atmosphere (condensation)",
+   "style": "toon v2 WHY, K.punch frame 0 ('YOU MAKE CLOUDS?!' / 'EVEN AT 45°F?!' + droplet-filled breath cloud + shocked Kiko), loop=True, no portal, 31.3 s",
+   "thumb": "swirlverse_ep61_see_breath_thumb.png",
+   "experiment": "MICRO ZOOM + SAME-TEMPERATURE SPLIT: magnifier shows invisible vapour dots clumping into droplets as a bar cools; later one split screen at the SAME 45°F (7°C): DAMP day big puff vs DRY day nothing. First WEATHER/ATMOSPHERE (condensation) Short; WHY; 31.3 s",
+   "slot": "SHORT-B",
+   "format": "WHY"
   }
  ],
  "ready": [],

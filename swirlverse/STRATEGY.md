@@ -496,3 +496,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-14 | ep60 Christmas trees −60°C (XH81rtyZBNU) | first PLANT family + seasonal 'Christmas trees' title; WHY; mechanism shown on screen (wax, sugar, ice between cells, LN2 twig); 36.4 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-14 (SHORT-B run, stats.json 05:54Z)
+- Channel: 56,499 views, 52 subscribers, 74 videos. Christmas trees 873 + 2 likes (~4 h, low like rate); Light AGE 1,046 + 8; Salt ice 1,075 + 15; Sun sneeze 971 + 7; Highest hearing 1,065 + 7. Shooting-stars long 25 views. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no new job errors in done.json.
+- Made ep61 "Why Can You SEE Your Breath in Winter?" (WHY, WEATHER / ATMOSPHERE: condensation; different family from today's space-light ladder and plant Shorts; December, US audience sees its breath every morning; 31.3 s, category 27). Gate 21/25 (curiosity 4, relatable 5, visual 5, certainty 4, freshness 3). Sources: NSTA Science and Children 2020, Library of Congress blog 2021, Spectrum News weather 2023, KSL, Farmers' Almanac, Mental Floss, Science Notes. 45°F told as an example (depends on humidity / dew point), not a hard line.
+- Experiment: MICRO ZOOM + SAME-TEMPERATURE SPLIT. A magnifier shows vapour dots clumping into droplets as a bar cools; a split at the same 45°F shows a damp day (big puff) vs a dry day (nothing). Compare % viewed and likes/views with the other WHY Shorts (salt ice, static shock, sun sneeze). Sound balance measured (-13.5 LUFS, TP -1.7 dB), not heard.
+- Uploaded through the free Buffer route (SHORT-B) -> v8ucyYqEfZY (job ran 17:22Z): public, thumbnail ok, IG + FB posts created. Zapier not used (21/48 this month). 3rd Short of the day (max reached).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-14 | ep61 See BREATH (v8ucyYqEfZY) | micro-zoom droplets + same-45°F damp/dry split; first WEATHER/condensation family; WHY; 31.3 s; SHORT-B 22:30 PKT | (fill at 48 h) |
