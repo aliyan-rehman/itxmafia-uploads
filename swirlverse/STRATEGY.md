@@ -485,7 +485,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-14 | ep59 Light AGE (cmMVejB_if4) | rewinding 'LIGHT LEFT' calendar + beam into Kiko's eye per rung; §4d LADDER; space / light; 27.2 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+| 2026-12-14 | ep59 Light AGE (cmMVejB_if4) | rewinding 'LIGHT LEFT' calendar + beam into Kiko's eye per rung; §4d LADDER; space / light; 27.2 s; SHORT-A 02:30 PKT | 1,041 views, 8 likes at ~44 h (stats 12-15 17:26Z): ~1k wall, like rate 0.8% |
 
 ## Data check 2026-12-14 (SHORT-C run, stats.json 01:01Z)
 - Channel: 55,391 views, 52 subscribers, 73 videos. Light AGE 1,027 + 8 likes (~5 h); Salt ice 1,073 + 15 (~8.5 h); Sun sneeze 969 + 7; Highest hearing 1,065 + 7; Shooting-stars long 25 views. Still the ~1k wall. US = 34.5K of 28-day views (67.9% avg viewed). No unanswered viewer comments (0 replies queued). Only error in done.json is the old 12-12 Buffer 'pending' case.
@@ -549,3 +549,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-15 | ep64 SANTA speed (HCaQ2sxvycA) | same-lap collapsing clock + watch-time payoff ('lapped Earth twice'); first Christmas-figure topic; §4d LADDER; speed physics; 32 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-16 (SHORT-A run, stats.json 12-15 17:26Z)
+- Channel: 60,817 views, 52 subscribers, 78 videos. Fastest heart 1,058 + 6 likes (~20 h); See breath 917 + 12; Christmas trees 1,030 + 3; Light AGE 1,041 + 8; Salt ice 1,085 + 16; Sun sneeze 1,186 + 9; Santa speed 0 (just out). Still the ~1k wall. Filled the 48 h result for ep59. No unanswered viewer comments (0 replies, 0 hearts). No new job errors in done.json; the ep63 (Songs STUCK) find_video job is still open.
+- Made ep65 "How SMALL Is the World's Smallest Snowman?" (§4d LADDER, SIZE SCALE / NANOTECH: first one; different family from yesterday's last Short, Santa speed physics; 29.5 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: Guinness World Records (3 um, Western University 2016; 37.21 m, Bethel 2008), Scientific American / Chemistry World, Global News, Bangor Daily News 2024, nano.gov, NIST/DOE Scale of Things, UW-Madison MRSEC.
+- Experiment: ONE CONTINUOUS TRUE-SCALE ZOOM. Pinhead, hair, blood cell and snowman sit in one nested scene drawn in micrometres, and Kiko's magnifier dives x600 with no cuts; a dark silhouette teases the snowman before the reveal at ~50%. Compare the 30-60% part of the retention curve with Coldest place (zoom gauge), Light AGE and Fastest heart. Debate poll ('not snow: is he REAL?'): compare comments. Sound balance measured (-14.1 LUFS, TP -3.0 dB), not heard.
+- Uploaded via Zapier (24/48 this month) -> RVyEpjQZu4w, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-16 | ep65 SMALLEST snowman (RVyEpjQZu4w) | one continuous true-scale zoom + silhouette tease; debate poll; §4d LADDER; size scale / nanotech; 29.5 s; SHORT-A 02:30 PKT | (fill at 48 h) |

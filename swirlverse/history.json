@@ -886,6 +886,19 @@
    "experiment": "SAME LAP, COLLAPSING CLOCK (one lap of Earth per rung) + payoff tied to the viewer's own watch time ('since this video started he lapped Earth twice', true at 28.9 s); first Christmas-figure topic",
    "slot": "SHORT-B",
    "format": "LADDER"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "short",
+   "video_id": "RVyEpjQZu4w",
+   "title": "How SMALL Is the World's Smallest Snowman? 🌀 #Swirlverse",
+   "topic": "how small is the world's smallest snowman / true-scale zoom ladder (3 um, Western University, 16 Dec 2016 - Guinness, Scientific American, Chemistry World, Global News; three 0.9 um silica spheres, ion-beam face, platinum arms; tallest 37.21 m Bethel Maine 2008 - Guinness, Bangor Daily News; pinhead 1-2 mm, red blood cell 7-8 um - NIST/DOE, MRSEC; hair 80-100 um - nano.gov)",
+   "category": "size scale / nanotechnology (winter)",
+   "style": "toon v2 §4d LADDER, K.punch frame 0 ('SMALLER THAN' / 'A BLOOD CELL?!' + snowman on a red blood cell), loop=True, no portal, 29.5 s",
+   "thumb": "'SMALLEST SNOWMAN' + 'SMALLER THAN A CELL?!' + silica snowman on a blood cell + shocked Kiko + '3 MICRONS!' sticker",
+   "experiment": "ONE CONTINUOUS TRUE-SCALE ZOOM (pinhead -> hair -> blood cell -> snowman in one nested scene, no cuts) with a dark silhouette lit up at the end; debate poll (not snow: is he real?)",
+   "slot": "SHORT-A",
+   "format": "LADDER"
   }
  ],
  "ready": [],
@@ -899,7 +912,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 23,
+  "calls": 24,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

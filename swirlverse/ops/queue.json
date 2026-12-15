@@ -12,6 +12,30 @@
    ],
    "since": "2026-12-15T01:50:38Z",
    "note": "rechecked by the SHORT-B run 2026-12-15"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "RVyEpjQZu4w",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "RVyEpjQZu4w"
+  },
+  {
+   "op": "comment",
+   "video_id": "RVyEpjQZu4w",
+   "text": "⛄ The world's smallest snowman is 3 microns tall: two of him, one on top of the other, would still be shorter than ONE of your red blood cells is wide! But he's silica, not snow. Is he a REAL snowman? 🅰️ YES! 🅱️ NO WAY! 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep65_smallest_snowman.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep65_smallest_snowman_thumb.png",
+   "caption": "How small is the world's smallest snowman? ⛄\nJust 3 microns: smaller than ONE of your blood cells, and about 12 million times shorter than the tallest!\nHe's silica, not snow. Real snowman? 🅰️ YES 🅱️ NO WAY 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #funfacts #sciencefacts #snowman #winter",
+   "files": [
+    "swirlverse_ep65_smallest_snowman.mp4",
+    "swirlverse_ep65_smallest_snowman_thumb.png"
+   ]
   }
  ]
 }
