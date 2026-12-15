@@ -3256,6 +3256,29 @@
      "buffer_post": "6b209cf0cc9637228441c215"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "Z9wy2fdK_LM",
+   "playlist_id": "PLD1ZRgAZqkno",
+   "key": "b032c380622bb1d47bb25a281441ab624bb0c2a5",
+   "ran": "2026-12-15T12:19:35Z",
+   "result": "UExEMVpSZ0FacWtuby4zMDg5MkQ5MEVDMEM1NTg2"
+  },
+  {
+   "op": "set_status",
+   "video_id": "Z9wy2fdK_LM",
+   "key": "5342f8d8a21331cc0fbf6f3acbcf4e3e062a4b62",
+   "ran": "2026-12-15T12:19:37Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "Z9wy2fdK_LM",
+   "text": "🥶 The coldest snow on Earth drops to -98°C, but under almost 4 km of Antarctic ice there's a giant lake that is still LIQUID, at about -3°C! Where would you spend one winter? 🅰️ The VILLAGE with 500 neighbours 🅱️ The STATION with a dozen 👇",
+   "key": "ce2f4348409be39a0faf27e9481ef460841cc2dc",
+   "ran": "2026-12-15T12:19:39Z",
+   "result": "UgwOUl9LKMssQV8oZHR4AaABAg"
   }
  ]
 }
