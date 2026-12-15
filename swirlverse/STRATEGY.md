@@ -475,7 +475,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-13 | ep58 SALT ice (l8xKgpyWutM) | specific-number tease in frame 0 ('IT STOPS AT 15°F?!') paid late (~72%); WHY; winter chemistry; 32.5 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+| 2026-12-13 | ep58 SALT ice (l8xKgpyWutM) | specific-number tease in frame 0 ('IT STOPS AT 15°F?!') paid late (~72%); WHY; winter chemistry; 32.5 s; SHORT-B 22:30 PKT | 1,085 views, 16 likes at ~48 h (stats 12-15 17:25Z): ~1k wall, but one of the best like rates of the week (1.5%) |
 
 ## Data check 2026-12-14 (SHORT-A run, stats.json 12-13 17:19Z)
 - Channel: 55,391 views, 51 subscribers, 72 videos. Salt ice 0 in the snapshot (just out); Sun sneeze 978 + 7 likes (~15 h); Highest hearing 1,072 + 7; Orange cup 1,043 + 15; Coldest place 1,018 + 9; Static shock 1,110 + 12; Popcorn 795 + 9 (weakest). Shooting-stars long 12 views at ~5 h (best long start so far, still tiny). Still the ~1k wall. Retention: Shooting star SPEED ladder has the flattest curve (0.82 at 51%, 0.51 at 91%); Snow QUIET the steepest (0.35 at 51%). Ladders keep holding viewers best. Filled 48 h results for ep50-ep53 and long12. No unanswered viewer comments (0 replies queued); no new job errors in done.json.
@@ -537,3 +537,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | What it tests | Result |
 |---|---|---|---|
 | 2026-12-15 | LONG14 Coldest place on Earth (Z9wy2fdK_LM) | title built from our own #3 search term; running gauge ladder across the whole video; twist ending (hidden liquid lake) at 79-91%; 6:57, 10 chapters | (fill at 48 h) |
+
+## Data check 2026-12-15 (SHORT-B run, stats.json 12:19Z / 17:25Z)
+- Channel: 59,593 views, 52 subscribers, 77 videos. Fastest heart 1,056 + 6 likes (~20 h); See breath 917 + 12 (~24 h); Christmas trees 1,030 + 3; Light AGE 1,041 + 8; Salt ice 1,085 + 16; Sun sneeze 1,186 + 9. Coldest-place long 4 views at ~5 h. Still the ~1k wall. Filled the 48 h result for ep58. No unanswered viewer comments (0 replies queued).
+- ep63 (Songs STUCK, SHORT-C) is STILL not on YouTube ~15.5 h after Buffer accepted it: second time a 'pending' post did not appear (12-12 was the first). Not re-uploaded (double-post rule); the owner should look at that post in Buffer. Its find_video job stays open.
+- Made ep64 "How FAST Does Santa Have to Fly?" (§4d LADDER, SPEED / motion physics + Christmas: different family from today's animal-heart ladder and earworm Short; 32 s, category 27). Gate 22/25 (curiosity 5, relatable 5, visual 5, certainty 4, freshness 3). Sources: University of Exeter 2016 / EurekAlert, TIME, Popular Science 2012, ABC News 2005, Guinness, SciTechDaily/NASA, NASA SVS, Cool Cosmos, FLYING Magazine, Space.com. Santa's speed is told as 'a scientist did the sums' (an estimate); lap times are our own division.
+- Experiment: SAME LAP, COLLAPSING CLOCK + WATCH-TIME PAYOFF. Every rung does one lap of the same globe while a 4-slot board fills (2 days -> 90 min -> 3.5 min -> 14 s), then 'since this video started he's lapped Earth TWICE' with the real video clock (lands at 28.9 s). Compare the 80-95% retention with Shooting star SPEED and Fastest heart. Sound balance measured (-13.7 LUFS, TP -2.0 dB), not heard.
+- Build note: the default follow badge (y=610) covered Santa's face, so META follow=False and follow_badge(..., y=1050) is drawn in the loop shot. Reuse this whenever the hero sits at y 550-680.
+- Uploaded through the free Buffer route (SHORT-B) -> HCaQ2sxvycA in ~2 min (job ran 17:22Z): public, thumbnail ok, IG + FB posts created. Zapier not used (23/48 this month). 3rd Short of the day (max reached).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-15 | ep64 SANTA speed (HCaQ2sxvycA) | same-lap collapsing clock + watch-time payoff ('lapped Earth twice'); first Christmas-figure topic; §4d LADDER; speed physics; 32 s; SHORT-B 22:30 PKT | (fill at 48 h) |

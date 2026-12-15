@@ -873,6 +873,19 @@
    "experiment": "own-search-data title: 'coldest place on earth' is our #3 search term; running cold gauge carries the ladder through the whole video; twist ending (liquid lake under the coldest station) at 79-91%; re-hook at ~42%",
    "slot": "LONG",
    "format": "LADDER / explainer"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "short",
+   "video_id": "HCaQ2sxvycA",
+   "title": "How FAST Does Santa Have to Fly? 🌀 #Swirlverse",
+   "topic": "how fast does santa have to fly / one-lap-of-Earth speed ladder (Santa ~10 million km/h, 6 million mph, 700M children in 31 h - Univ. of Exeter 2016, EurekAlert, TIME; PopSci 5.08M mph; ABC News ~5.6M mph; jet 550-600 mph = ~2 days - FLYING; ISS 90 min - NASA; Parker Solar Probe 692,000 km/h = 3.5 min - Guinness, SciTechDaily; equator 40,075 km - Space.com; ~8,000x sound)",
+   "category": "speed / motion physics (Christmas)",
+   "style": "toon v2 §4d LADDER, K.punch frame 0 ('6 MILLION' / 'MPH SANTA?!' + sleigh over the globe + shocked Kiko), loop=True, no portal, 32 s",
+   "thumb": "'SANTA SPEED?!' + '6 MILLION MPH' + sleigh over Earth + shocked Kiko + '14 SEC LAP!' sticker",
+   "experiment": "SAME LAP, COLLAPSING CLOCK (one lap of Earth per rung) + payoff tied to the viewer's own watch time ('since this video started he lapped Earth twice', true at 28.9 s); first Christmas-figure topic",
+   "slot": "SHORT-B",
+   "format": "LADDER"
   }
  ],
  "ready": [],
