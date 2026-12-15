@@ -455,7 +455,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-13 | ep57 SUN sneeze (JoB6ngqIr7w) | repeated physical gag (4 on-screen sneezes + flash + 'ah-tchoo' SFX); WHY; body / reflexes; 30.5 s; US prime-time slot | (fill at 48 h) |
+| 2026-12-13 | ep57 SUN sneeze (JoB6ngqIr7w) | repeated physical gag (4 on-screen sneezes + flash + 'ah-tchoo' SFX); WHY; body / reflexes; 30.5 s; US prime-time slot | 1,186 views, 8 likes at ~48 h (stats 12-15 02:10Z): best of the last week but still the ~1k wall; like rate 0.7% |
 
 ## Data check 2026-12-13 (LONG run, stats.json 06:04Z)
 - Channel: 69 videos in the snapshot; Shorts still at the ~1k wall (Sun sneeze 954 in ~4 h, Highest hearing 1,053, Orange cup 1,039, Coldest place 1,017). Animal sleep long: 2 views at ~2 days. Longs still get almost no reach. Note: a 4:55 video 'From $4,000 to $900 Billion: How Elon Musk Got Rich' (tsGLdl83-sw, 12-12 19:44Z) is on the channel but is not a Swirlverse run upload (not in history.json); the cadence rule was applied to our own deep dives (last one 12-11 12:13Z, ~48 h ago). No unanswered viewer comments (0 replies queued); no new job errors in done.json.
@@ -516,3 +516,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-15 | ep62 FASTEST heart (0o-hJCPgeu0) | real-tempo heartbeat sound + 1-second spike strip per rung; §4d LADDER with hummingbird-vs-shrew twist; animal bodies / heart; 27.8 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-15 (SHORT-C run, stats.json 02:10Z)
+- Channel: 58,662 views, 52 subscribers, 76 videos. Fastest heart 1,035 + 5 likes (~5 h); See breath 909 + 11 (~9 h); Christmas trees 899 + 2 (~24 h, weakest like rate); Light AGE 1,041 + 7; Salt ice 1,080 + 15; Sun sneeze 1,186 + 8. Shooting-stars long 27 views. Still the ~1k wall. US = 34.5K of 28-day views (67.9% avg viewed). Filled the 48 h result for ep57. No unanswered viewer comments (0 replies queued).
+- Made ep63 "Why Do Songs Get STUCK in Your Head?" (MIND HACK, PSYCHOLOGY / MUSIC MEMORY: first music topic; different family from yesterday's light, plant and weather Shorts and today's heart ladder; holiday-song season for the US; 36.5 s, category 27). Gate 21/25 (curiosity 4, relatable 5, visual 4, certainty 5, freshness 3). Sources: University of Reading 2015 (Beaman et al.), Cleveland Clinic, Kraemer et al. 2005 (Nature), APA 2016 (Jakubowski et al.), Durham University 2024, Live Science.
+- Experiment: MISSING NOTE. An original 9-note tune plays in full, then stops one note early with a pulsing '?'. At the end it plays again without the last note, and that note is the first sound of the video, so the loop resolves it. Compare % viewed (last 20%, rewatches) with the other sound-led Shorts (Hearing beep, Fastest heart). Sound balance measured (-13.4 LUFS, TP -1.5 dB), not heard.
+- Uploaded via the free Buffer route (SHORT-C): result "pending" after 20 min (Buffer post 6b209cf0f00666398b9dd53b; IG + FB posts accepted). YouTube did NOT show the video by 02:11Z, so it is not confirmed live. A find_video job fills in the id, thumbnail, playlist and first comment. Do not re-upload while it is open (12-12 incident). Note: on 12-12 a pending post never appeared on YouTube, so check this one. The video can be rebuilt from episodes/ep63_earworm.py. Zapier not used (22/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-15 | ep63 Songs STUCK (pending, Buffer 6b209cf0f00666398b9dd53b) | missing last note + audio loop that resolves it; first MUSIC / earworm topic; MIND HACK; 36.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |

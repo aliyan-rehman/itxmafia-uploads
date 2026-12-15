@@ -846,6 +846,20 @@
    "style": "toon v2, K.punch frame 0 ('1,500 BEATS' / 'EVERY MINUTE?!' + racing heart + dense 1-second strip + shrew), §4d LADDER (heart rate) with plot-twist winner (shrew beats Kiko's hummingbird bet), loop=True, 27.8 s, SHORT-A 02:30 PKT via Zapier, category 27",
    "thumb": "'FASTEST HEART?' + '25 BEATS/SEC!' + racing heart over the shrew + shocked Kiko + 'NOT A BIRD?!' sticker",
    "experiment": "REAL-TEMPO HEARTBEAT SOUND: each rung plays its heartbeat at the real speed (whale one thud + 'next beat in 30 s', elephant, you 'feel yours', mouse 10/s, hummingbird 20/s, shrew 25/s buzz) with a scrolling '1 SECOND OF HEARTBEATS' strip filling with the real spike count; plus '1 shrew minute = 20+ of yours' share line"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "short",
+   "video_id": "pending",
+   "buffer_post": "6b209cf0f00666398b9dd53b",
+   "title": "Why Do Songs Get STUCK in Your Head? 🌀 #Swirlverse",
+   "topic": "why songs get stuck in your head / earworms (about 9 in 10 people weekly - Univ. of Reading 2015, Cleveland Clinic, PMC7704448; auditory cortex stays active in muted gaps of familiar songs - Kraemer et al. 2005 Nature, Live Science; sticky songs faster + simple common contour + unusual leaps - APA 2016 Jakubowski et al., Durham 2024; chewing gum cut hearing the song by one third, 98 volunteers - Univ. of Reading 2015, Medical Xpress)",
+   "category": "psychology / music memory",
+   "style": "toon v2 MIND HACK, K.punch frame 0 ('SONG STUCK?!' / '9 IN 10 GET IT!' + brain with a singing earworm + shocked Kiko), loop=True, no portal, 36.5 s",
+   "thumb": "swirlverse_ep63_earworm_thumb.png",
+   "experiment": "MISSING NOTE: original 9-note tune plays in full, then without its last note (pulsing '?' slot); at the end it plays again minus the last note, which is the first sound of the video, so the loop resolves it. First MUSIC / earworm Short",
+   "slot": "SHORT-C",
+   "format": "MIND HACK"
   }
  ],
  "ready": [],
