@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-15T17:26:15Z",
+ "updated": "2026-12-15T20:59:19Z",
  "channel": {
   "viewCount": 60817,
   "subscriberCount": 52,
-  "videoCount": 78
+  "videoCount": 79
  },
  "recent": [
+  {
+   "id": "RVyEpjQZu4w",
+   "title": "How SMALL Is the World's Smallest Snowman? 🌀 #Swirlverse",
+   "published": "2026-12-15T20:58:56Z",
+   "duration": "PT30S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "HCaQ2sxvycA",
    "title": "How FAST Does Santa Have to Fly? 🌀 #Swirlverse",
    "published": "2026-12-15T17:25:10Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 867,
+   "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -24,7 +36,7 @@
    "published": "2026-12-15T12:19:28Z",
    "duration": "PT6M58S",
    "privacy": "public",
-   "viewCount": 4,
+   "viewCount": 6,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-14T21:01:41Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1058,
+   "viewCount": 1062,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-13T20:58:10Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1041,
+   "viewCount": 1044,
    "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +96,7 @@
    "published": "2026-12-13T17:19:31Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1085,
+   "viewCount": 1089,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-13T01:53:12Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1186,
+   "viewCount": 1188,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +156,7 @@
    "published": "2026-12-12T17:14:29Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1043,
+   "viewCount": 1044,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -156,7 +168,7 @@
    "published": "2026-12-11T20:59:53Z",
    "duration": "PT27S",
    "privacy": "public",
-   "viewCount": 1020,
+   "viewCount": 1021,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -168,7 +180,7 @@
    "published": "2026-12-11T17:21:25Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1028,
+   "viewCount": 1029,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -192,7 +204,7 @@
    "published": "2026-12-11T01:51:19Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1110,
+   "viewCount": 1111,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-10T20:59:48Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1041,
+   "viewCount": 1042,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -240,7 +252,7 @@
    "published": "2026-12-09T20:56:47Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1135,
+   "viewCount": 1138,
    "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -264,7 +276,7 @@
    "published": "2026-12-09T12:08:44Z",
    "duration": "PT6M11S",
    "privacy": "public",
-   "viewCount": 7,
+   "viewCount": 8,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "xoK0T6rOT6U",
-   "title": "Why Don't PENGUIN Feet Freeze? 🌀 #Swirlverse",
-   "published": "2026-12-08T17:16:57Z",
-   "duration": "PT28S",
-   "privacy": "public",
-   "viewCount": 1004,
-   "likeCount": 18,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -321,7 +321,7 @@
   },
   {
    "video": "XT-0LoOVxo8",
-   "views": 1369,
+   "views": 1370,
    "estimatedMinutesWatched": 347,
    "averageViewDuration": 23,
    "averageViewPercentage": 57.10000000000001,
@@ -365,10 +365,10 @@
   },
   {
    "video": "rXpsQ7EyV1c",
-   "views": 1239,
+   "views": 1241,
    "estimatedMinutesWatched": 377,
    "averageViewDuration": 23,
-   "averageViewPercentage": 76.3,
+   "averageViewPercentage": 76.21,
    "likes": 9,
    "comments": 1,
    "shares": 2,
@@ -397,11 +397,22 @@
    "subscribersGained": 2
   },
   {
+   "video": "JoB6ngqIr7w",
+   "views": 1159,
+   "estimatedMinutesWatched": 237,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 60.07,
+   "likes": 8,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "odc-cu6l7ao",
-   "views": 1131,
-   "estimatedMinutesWatched": 278,
+   "views": 1135,
+   "estimatedMinutesWatched": 279,
    "averageViewDuration": 23,
-   "averageViewPercentage": 80.79,
+   "averageViewPercentage": 80.59,
    "likes": 13,
    "comments": 1,
    "shares": 0,
@@ -464,11 +475,11 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1100,
+   "views": 1101,
    "estimatedMinutesWatched": 311,
    "averageViewDuration": 24,
    "averageViewPercentage": 56.00999999999999,
-   "likes": 23,
+   "likes": 22,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 3
@@ -496,6 +507,28 @@
    "subscribersGained": 1
   },
   {
+   "video": "l8xKgpyWutM",
+   "views": 1078,
+   "estimatedMinutesWatched": 179,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 48.65,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
+   "video": "nYQJeAAT044",
+   "views": 1078,
+   "estimatedMinutesWatched": 202,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 71.2,
+   "likes": 7,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "MF1spkRjfKM",
    "views": 1071,
    "estimatedMinutesWatched": 256,
@@ -505,17 +538,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
-  },
-  {
-   "video": "nYQJeAAT044",
-   "views": 1066,
-   "estimatedMinutesWatched": 200,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 71.28,
-   "likes": 7,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
   },
   {
    "video": "IBpTrDm7T_U",
@@ -541,45 +563,23 @@
   },
   {
    "video": "QkPOzIthKN4",
-   "views": 1050,
+   "views": 1051,
    "estimatedMinutesWatched": 497,
    "averageViewDuration": 43,
-   "averageViewPercentage": 91.77,
+   "averageViewPercentage": 91.66,
    "likes": 19,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 5
   },
   {
-   "video": "IhRqpe_f6gU",
-   "views": 1047,
-   "estimatedMinutesWatched": 364,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 65.07,
-   "likes": 17,
+   "video": "cmMVejB_if4",
+   "views": 1048,
+   "estimatedMinutesWatched": 293,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 96.48,
+   "likes": 8,
    "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
-   "video": "lDkFzonuqcQ",
-   "views": 1043,
-   "estimatedMinutesWatched": 450,
-   "averageViewDuration": 43,
-   "averageViewPercentage": 94.14,
-   "likes": 19,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
-   "video": "rhoFREtAaUg",
-   "views": 1043,
-   "estimatedMinutesWatched": 283,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 58.31000000000001,
-   "likes": 19,
-   "comments": 2,
    "shares": 0,
    "subscribersGained": 1
   }
@@ -587,37 +587,37 @@
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 18,
-   "estimatedMinutesWatched": 23
+   "views": 21,
+   "estimatedMinutesWatched": 24
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 28,
-   "estimatedMinutesWatched": 6
+   "views": 36,
+   "estimatedMinutesWatched": 7
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 264,
+   "views": 266,
    "estimatedMinutesWatched": 71
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1755,
-   "estimatedMinutesWatched": 407
+   "views": 1816,
+   "estimatedMinutesWatched": 421
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 80,
-   "estimatedMinutesWatched": 118
+   "views": 102,
+   "estimatedMinutesWatched": 142
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 206,
-   "estimatedMinutesWatched": 59
+   "views": 246,
+   "estimatedMinutesWatched": 67
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 18,
+   "views": 20,
    "estimatedMinutesWatched": 6
   },
   {
@@ -632,12 +632,12 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 51802,
-   "estimatedMinutesWatched": 13299
+   "views": 54945,
+   "estimatedMinutesWatched": 13934
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
-   "views": 0,
+   "views": 1,
    "estimatedMinutesWatched": 0
   },
   {
