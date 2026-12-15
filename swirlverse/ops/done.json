@@ -3325,6 +3325,29 @@
      "buffer_post": "6b21775ec6aa5bdbe89c1ea2"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "HCaQ2sxvycA",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "8286063b8d9d972ee67ffd1ef21203ffa33f63b1",
+   "ran": "2026-12-15T17:26:10Z",
+   "result": "UExMUWVnOXlBemFTOC5GNjAwN0Y0QTFGOTVDMEMy"
+  },
+  {
+   "op": "set_status",
+   "video_id": "HCaQ2sxvycA",
+   "key": "ae34c78b5914dec2d82ede9ece40b758a4c0a82a",
+   "ran": "2026-12-15T17:26:11Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "HCaQ2sxvycA",
+   "text": "🎅 At about 6 million mph, Santa would lap the whole Earth in 14 seconds. That's roughly 14x faster than the fastest spacecraft ever built! How does he do it? 🅰️ MAGIC 🅱️ MATH 👇",
+   "key": "47eef4fa6a11bf6b0427ece3fdfcc157b0331203",
+   "ran": "2026-12-15T17:26:13Z",
+   "result": "UgxlorIK5HugWcN33Fp4AaABAg"
   }
  ]
 }

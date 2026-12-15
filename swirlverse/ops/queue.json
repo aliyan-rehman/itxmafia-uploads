@@ -12,20 +12,6 @@
    ],
    "since": "2026-12-15T01:50:38Z",
    "note": "rechecked by the SHORT-B run 2026-12-15"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "HCaQ2sxvycA",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "HCaQ2sxvycA"
-  },
-  {
-   "op": "comment",
-   "video_id": "HCaQ2sxvycA",
-   "text": "🎅 At about 6 million mph, Santa would lap the whole Earth in 14 seconds. That's roughly 14x faster than the fastest spacecraft ever built! How does he do it? 🅰️ MAGIC 🅱️ MATH 👇"
   }
  ]
 }
