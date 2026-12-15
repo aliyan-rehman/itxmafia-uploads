@@ -12,6 +12,20 @@
    ],
    "since": "2026-12-15T01:50:38Z",
    "note": "recheck requested by the SHORT-C run"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "Z9wy2fdK_LM",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "Z9wy2fdK_LM"
+  },
+  {
+   "op": "comment",
+   "video_id": "Z9wy2fdK_LM",
+   "text": "🥶 The coldest snow on Earth drops to -98°C, but under almost 4 km of Antarctic ice there's a giant lake that is still LIQUID, at about -3°C! Where would you spend one winter? 🅰️ The VILLAGE with 500 neighbours 🅱️ The STATION with a dozen 👇"
   }
  ]
 }

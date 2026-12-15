@@ -860,6 +860,19 @@
    "experiment": "MISSING NOTE: original 9-note tune plays in full, then without its last note (pulsing '?' slot); at the end it plays again minus the last note, which is the first sound of the video, so the loop resolves it. First MUSIC / earworm Short",
    "slot": "SHORT-C",
    "format": "MIND HACK"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "long",
+   "video_id": "Z9wy2fdK_LM",
+   "title": "What Is the COLDEST Place on Earth? (And Who Lives There) 🌀",
+   "topic": "what is the coldest place on earth, deep dive (freezer -18 C - FDA; Alaska record -80 F / -62 C 1971 - Weather Channel, FOX Weather; Yakutsk 300,000+ people, January ~-40, stilts on permafrost - Smithsonian, NatGeo, Live Science, Science Focus; Oymyakon ~500 people, -67.7 C 1933 - Guinness, school to -52 C; Klinck Greenland -69.6 C 1991 found 2020 - WMO, Guinness; North Pole -40 vs South Pole -60 winter - NASA, Live Science; emperor penguin huddle 37.5 C - Physics World, Science News; Vostok -89.2 C 21 July 1983 - WMO, Guinness; satellite snow surface -98 C in 2-3 m hollows - AGU 2018, NSIDC; Lake Vostok liquid at -3 C under ~4 km of ice, ~240 km long, reached 2012 - Live Science, WorldAtlas, Discover Wildlife)",
+   "category": "28",
+   "style": "16:9 deep dive, 6:57, 10 chapters, toon v2, funnel from Short eHUqdz2Wx5s (coldest place in the universe)",
+   "thumb": "'-98°C?!' + 'COLDEST PLACE' + ice cross-section with hidden lake 'LIQUID WATER?!' + frozen Kiko",
+   "experiment": "own-search-data title: 'coldest place on earth' is our #3 search term; running cold gauge carries the ladder through the whole video; twist ending (liquid lake under the coldest station) at 79-91%; re-hook at ~42%",
+   "slot": "LONG",
+   "format": "LADDER / explainer"
   }
  ],
  "ready": [],
@@ -873,7 +886,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 22,
+  "calls": 23,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

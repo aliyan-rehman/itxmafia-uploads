@@ -465,7 +465,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-13 | LONG13 Shooting stars (JEVe7e7Oy8E) | timely event-day deep dive (Geminid peak) + how-to-watch chapter; search-first 'what is a shooting star'; rooftop space-dust wow at ~80%; 6:34, 10 chapters | (fill at 48 h) |
+| 2026-12-13 | LONG13 Shooting stars (JEVe7e7Oy8E) | timely event-day deep dive (Geminid peak) + how-to-watch chapter; search-first 'what is a shooting star'; rooftop space-dust wow at ~80%; 6:34, 10 chapters | 27 views, 0 likes at ~42 h: the best long since Flat Earth, so timely + search-first helps a little; the other longs sit at 0-10 |
 
 ## Data check 2026-12-13 (SHORT-B run, stats.json 12:21Z)
 - Channel: 53,243 views, 51 subscribers, 71 videos. Sun sneeze 963 + 7 likes (~10 h); Highest hearing 1,068 + 7; Orange cup 1,043 + 15; Coldest place 1,018 + 9; Later sunsets 1,021 + 7. Shooting-stars long 0 views at ~5 h. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no job errors in done.json today.
@@ -526,3 +526,14 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-15 | ep63 Songs STUCK (pending, Buffer 6b209cf0f00666398b9dd53b) | missing last note + audio loop that resolves it; first MUSIC / earworm topic; MIND HACK; 36.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-15 (LONG run, stats.json 06:44Z)
+- Channel: 59,593 views, 52 subscribers, 76 videos. Shorts still land at ~0.9-1.2K. Shooting stars long 27 views at ~42 h (best long in weeks); Animal sleep long 2; Snowflakes long 6. YouTube search 1,755 views in 28 days. 'coldest place on earth' is the #3 search term (16 views). No unanswered comments (0 replies queued).
+- Retention: 'COLDEST Place in the Universe' is the flattest Short curve (0.81 at 51%, 0.57 at 91%); 'Sunsets Get LATER' is the steepest (0.40 at 51%): ladders with numbers hold, calendar explanations leak.
+- Made LONG14 "What Is the COLDEST Place on Earth? (And Who Lives There)" (16:9 deep dive, 6:57, 10 chapters, category 28). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: WMO, Guinness, AGU 2018, NSIDC, NASA, WHOI, Live Science, Smithsonian, NatGeo.
+- Teaser Short ideas: 'There's a LAKE under the coldest place on Earth', 'Why do houses in Siberia stand on STILTS?', 'The world record that was lost for 28 years'.
+- Build notes: voices took ~9 s per line on this machine (83 lines = ~12 min), so run the voice step in the background; the full render took ~7 min. Kiko's far pupil disappears when er is above ~54 with look x below -0.5 (keep er at 52 or less).
+
+| Date | Video | What it tests | Result |
+|---|---|---|---|
+| 2026-12-15 | LONG14 Coldest place on Earth (Z9wy2fdK_LM) | title built from our own #3 search term; running gauge ladder across the whole video; twist ending (hidden liquid lake) at 79-91%; 6:57, 10 chapters | (fill at 48 h) |
