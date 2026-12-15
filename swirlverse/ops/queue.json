@@ -1,3 +1,35 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep63_earworm.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep63_earworm_thumb.png",
+   "title": "Why Do Songs Get STUCK in Your Head? 🌀 #Swirlverse",
+   "description": "Why do songs get stuck in your head? They're called earworms, and about 9 in 10 people get one every week. When scientists muted bits of familiar songs, the brain's hearing area (the auditory cortex) stayed active. 🎵\nSticky songs are usually fast and simple, with a few surprise jumps in the melody. In one University of Reading study with 98 volunteers, chewing gum cut how often people \"heard\" the stuck song by one third.\nThe tune in this video is our own original. Did your brain add the missing note?\nIs a holiday song stuck in your head right now? Comment below 👇\n\nSources: University of Reading (2015), Cleveland Clinic, Kraemer et al. 2005 (Nature), American Psychological Association (2016), Durham University, Live Science.\n\n#shorts #science #psychology #music #brain #funfacts #swirlverse",
+   "tags": [
+    "why do songs get stuck in your head",
+    "earworm",
+    "earworms",
+    "song stuck in my head",
+    "how to get a song out of your head",
+    "psychology facts",
+    "brain facts",
+    "music psychology",
+    "holiday songs",
+    "christmas songs",
+    "science shorts",
+    "science facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🎵 About 9 in 10 people get a song stuck in their head every week, and in one study chewing gum cut it by a third! Did your brain sing the missing note? What's stuck in yours right now? 🅰️ HOLIDAY song 🅱️ ANOTHER song 👇",
+   "ig_caption": "Why do songs get STUCK in your head? 🎵\nWhen scientists muted bits of familiar songs, the brain's hearing area stayed active!\nWhat's stuck in yours: 🅰️ a HOLIDAY song or 🅱️ ANOTHER song? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #funfacts #sciencefacts #psychology #earworm #music",
+   "files": [
+    "swirlverse_ep63_earworm.mp4",
+    "swirlverse_ep63_earworm_thumb.png"
+   ]
+  }
+ ]
 }
