@@ -3391,6 +3391,66 @@
      "buffer_post": "6b21aa2686bbc70fbb3d7ed4"
     }
    }
+  },
+  {
+   "op": "find_video",
+   "title": "Why Do Songs Get STUCK in Your Head? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep63_earworm_thumb.png",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🎵 About 9 in 10 people get a song stuck in their head every week, and in one study chewing gum cut it by a third! Did your brain sing the missing note? What's stuck in yours right now? 🅰️ HOLIDAY song 🅱️ ANOTHER song 👇",
+   "files": [
+    "swirlverse_ep63_earworm.mp4",
+    "swirlverse_ep63_earworm_thumb.png"
+   ],
+   "since": "2026-12-15T01:50:38Z",
+   "note": "rechecked by the SHORT-B run 2026-12-15",
+   "key": "1f9e244977e365e5d88d2e41669b1759b92e76c8",
+   "ran": "2026-12-16T02:01:42Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep66_jump_into_space.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep66_jump_into_space_thumb.png",
+   "title": "Where Could You Jump and NEVER Come Down? 🌀 #Swirlverse",
+   "description": "Where could you jump and never come down? Same jump, different worlds! ☄️\n• Earth: back down in under a second\n• The Moon: about 10 feet (3 m) up, about 4 seconds\n• Pluto: about 25 feet (7.6 m) up, about 10 seconds\n• Comet 67P: you never come down! Its escape speed is only about 2 mph (1 m/s). A normal jump leaves the ground at about 7 mph (3 m/s).\nIn November 2014 the European lander Philae touched down on that comet and bounced for 1 hour 50 minutes before touching it again.\nThe clocks in the race run in real time. Numbers are for a 20 inch (50 cm) jump and ignore a heavy spacesuit.\nWould YOU jump? Comment below 👇\n\nSources: ESA, ScienceAlert, Space.com, BBC Sky at Night Magazine, Universe Today.\n\n#shorts #science #space #gravity #sciencefacts #swirlverse",
+   "tags": [
+    "how high can you jump on the moon",
+    "jump on pluto",
+    "jump off a comet",
+    "gravity on other planets",
+    "escape velocity",
+    "comet 67p",
+    "philae lander",
+    "low gravity",
+    "space facts",
+    "planets",
+    "science shorts",
+    "science facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "☄️ A normal jump leaves the ground at about 7 mph, but comet 67P lets go at about 2 mph. One hop and you'd drift away forever! In 2014 a real lander bounced there for 1 hour 50 minutes. Would you jump? 🅰️ I'D JUMP! 🅱️ NO WAY! 👇",
+   "ig_caption": "Where could you jump and never come down? ☄️\nOn Pluto one jump lasts about 10 seconds. On comet 67P you'd float away forever!\nWould you try it? 🅰️ I'D JUMP 🅱️ NO WAY 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #gravity",
+   "files": [
+    "swirlverse_ep66_jump_into_space.mp4",
+    "swirlverse_ep66_jump_into_space_thumb.png"
+   ],
+   "key": "b29336a92d9c773c6ea2be8c29c3c065cf1c9b82",
+   "ran": "2026-12-16T02:01:44Z",
+   "via": "buffer",
+   "result": "pending",
+   "buffer_post": "6b21f10a5737ad86445c8ed4",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b21f10b11a78920f85bf89c"
+    },
+    "instagram": {
+     "buffer_post": "6b21f10b11a78920f85bf89d"
+    }
+   }
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:44:39Z",
+ "updated": "2026-12-16T02:21:56Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -132,11 +132,23 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "_iDeuHf9QWw",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "aj53XzJQ1fg",
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "eZ8EYoNiXx0",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "emc_6as3Koo",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "gVmcz5zpLCw",
    "views": 2
   },
   {
@@ -148,32 +160,20 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "-Y5YHfOkhRA",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "11KXX_bdUr0",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "1VfoLTqDFXg",
-   "views": 1
-  },
-  {
-   "insightTrafficSourceDetail": "2gvTAaBNaeo",
-   "views": 1
+   "insightTrafficSourceDetail": "wLcfR2JfQAc",
+   "views": 2
   }
  ],
  "age_gender28": [
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 7.4
+   "viewerPercentage": 7.6
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 20.6
+   "viewerPercentage": 21
   },
   {
    "ageGroup": "age18-24",
@@ -183,32 +183,32 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 6.4
+   "viewerPercentage": 6.6
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 9.6
+   "viewerPercentage": 9.4
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13.9
+   "viewerPercentage": 14
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.8
+   "viewerPercentage": 14.4
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12
+   "viewerPercentage": 11.8
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.4
+   "viewerPercentage": 5.2
   },
   {
    "ageGroup": "age45-54",
@@ -218,12 +218,12 @@
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.6
+   "viewerPercentage": 0.7
   },
   {
    "ageGroup": "age65-",
@@ -239,28 +239,28 @@
  "countries28": [
   {
    "country": "US",
-   "views": 37095,
-   "averageViewPercentage": 67.69
+   "views": 39871,
+   "averageViewPercentage": 67
   },
   {
    "country": "PH",
-   "views": 2697,
-   "averageViewPercentage": 50.44
+   "views": 2755,
+   "averageViewPercentage": 50.970000000000006
   },
   {
    "country": "GB",
-   "views": 1771,
-   "averageViewPercentage": 50.66
+   "views": 1826,
+   "averageViewPercentage": 50.470000000000006
   },
   {
    "country": "IN",
-   "views": 989,
-   "averageViewPercentage": 54.78000000000001
+   "views": 1028,
+   "averageViewPercentage": 54.08
   },
   {
    "country": "ID",
-   "views": 905,
-   "averageViewPercentage": 56.61000000000001
+   "views": 927,
+   "averageViewPercentage": 56.2
   },
   {
    "country": "ZA",
@@ -269,13 +269,13 @@
   },
   {
    "country": "PK",
-   "views": 434,
-   "averageViewPercentage": 58.21000000000001
+   "views": 404,
+   "averageViewPercentage": 58.17
   },
   {
    "country": "DE",
-   "views": 324,
-   "averageViewPercentage": 52.7
+   "views": 348,
+   "averageViewPercentage": 52.38
   },
   {
    "country": "MY",
@@ -291,40 +291,220 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1538
+   "views": 1731
   },
   {
    "deviceType": "TV",
-   "views": 8989
+   "views": 9486
   },
   {
    "deviceType": "MOBILE",
-   "views": 33077
+   "views": 35029
   },
   {
    "deviceType": "TABLET",
-   "views": 10487
+   "views": 11039
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 53946,
-   "averageViewPercentage": 63.71
+   "views": 57141,
+   "averageViewPercentage": 63.16
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 238,
-   "averageViewPercentage": 51.29
+   "views": 241,
+   "averageViewPercentage": 50.96000000000001
   }
  ],
  "retention": {
+  "JoB6ngqIr7w": {
+   "title": "Why Does the SUN Make You Sneeze? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.18
+    ],
+    [
+     0.11,
+     1.13
+    ],
+    [
+     0.21,
+     0.9
+    ],
+    [
+     0.31,
+     0.74
+    ],
+    [
+     0.41,
+     0.63
+    ],
+    [
+     0.51,
+     0.53
+    ],
+    [
+     0.61,
+     0.44
+    ],
+    [
+     0.71,
+     0.38
+    ],
+    [
+     0.81,
+     0.34
+    ],
+    [
+     0.91,
+     0.28
+    ]
+   ]
+  },
+  "nYQJeAAT044": {
+   "title": "Which Animal Hears the HIGHEST Sounds? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.22
+    ],
+    [
+     0.11,
+     1.16
+    ],
+    [
+     0.21,
+     0.95
+    ],
+    [
+     0.31,
+     0.84
+    ],
+    [
+     0.41,
+     0.74
+    ],
+    [
+     0.51,
+     0.67
+    ],
+    [
+     0.61,
+     0.63
+    ],
+    [
+     0.71,
+     0.58
+    ],
+    [
+     0.81,
+     0.5
+    ],
+    [
+     0.91,
+     0.41
+    ]
+   ]
+  },
+  "tsGLdl83-sw": {
+   "title": "From $4,000 to $900 Billion: How Elon Musk Got Rich",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1
+    ],
+    [
+     0.11,
+     0.56
+    ],
+    [
+     0.21,
+     0.52
+    ],
+    [
+     0.31,
+     0.44
+    ],
+    [
+     0.41,
+     0.4
+    ],
+    [
+     0.51,
+     0.4
+    ],
+    [
+     0.61,
+     0.32
+    ],
+    [
+     0.71,
+     0.32
+    ],
+    [
+     0.81,
+     0.32
+    ],
+    [
+     0.91,
+     0.32
+    ]
+   ]
+  },
+  "0VGZ2QueWoQ": {
+   "title": "Does Hot Chocolate Taste BETTER in an Orange Cup? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.16
+    ],
+    [
+     0.11,
+     1.08
+    ],
+    [
+     0.21,
+     0.93
+    ],
+    [
+     0.31,
+     0.8
+    ],
+    [
+     0.41,
+     0.75
+    ],
+    [
+     0.51,
+     0.66
+    ],
+    [
+     0.61,
+     0.61
+    ],
+    [
+     0.71,
+     0.53
+    ],
+    [
+     0.81,
+     0.47
+    ],
+    [
+     0.91,
+     0.32
+    ]
+   ]
+  },
   "eHUqdz2Wx5s": {
    "title": "Where Is the COLDEST Place in the Universe? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.22
+     1.21
     ],
     [
      0.11,
@@ -348,7 +528,7 @@
     ],
     [
      0.61,
-     0.74
+     0.75
     ],
     [
      0.71,
@@ -360,7 +540,7 @@
     ],
     [
      0.91,
-     0.57
+     0.56
     ]
    ]
   },
@@ -451,186 +631,6 @@
     [
      0.91,
      0.49
-    ]
-   ]
-  },
-  "IpnGM93OSW8": {
-   "title": "Which Animal Dives the DEEPEST? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.16
-    ],
-    [
-     0.11,
-     1.09
-    ],
-    [
-     0.21,
-     0.94
-    ],
-    [
-     0.31,
-     0.76
-    ],
-    [
-     0.41,
-     0.68
-    ],
-    [
-     0.51,
-     0.61
-    ],
-    [
-     0.61,
-     0.59
-    ],
-    [
-     0.71,
-     0.53
-    ],
-    [
-     0.81,
-     0.49
-    ],
-    [
-     0.91,
-     0.42
-    ]
-   ]
-  },
-  "wQwaQ2ZiKrU": {
-   "title": "Why Does POPCORN Pop? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.24
-    ],
-    [
-     0.11,
-     1.21
-    ],
-    [
-     0.21,
-     0.9
-    ],
-    [
-     0.31,
-     0.8
-    ],
-    [
-     0.41,
-     0.69
-    ],
-    [
-     0.51,
-     0.61
-    ],
-    [
-     0.61,
-     0.55
-    ],
-    [
-     0.71,
-     0.52
-    ],
-    [
-     0.81,
-     0.46
-    ],
-    [
-     0.91,
-     0.32
-    ]
-   ]
-  },
-  "rXpsQ7EyV1c": {
-   "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.34
-    ],
-    [
-     0.11,
-     1.31
-    ],
-    [
-     0.21,
-     1.05
-    ],
-    [
-     0.31,
-     0.92
-    ],
-    [
-     0.41,
-     0.79
-    ],
-    [
-     0.51,
-     0.68
-    ],
-    [
-     0.61,
-     0.62
-    ],
-    [
-     0.71,
-     0.6
-    ],
-    [
-     0.81,
-     0.57
-    ],
-    [
-     0.91,
-     0.39
-    ]
-   ]
-  },
-  "odc-cu6l7ao": {
-   "title": "How FAST Is a Shooting Star? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.25
-    ],
-    [
-     0.11,
-     1.17
-    ],
-    [
-     0.21,
-     0.98
-    ],
-    [
-     0.31,
-     0.89
-    ],
-    [
-     0.41,
-     0.84
-    ],
-    [
-     0.51,
-     0.82
-    ],
-    [
-     0.61,
-     0.77
-    ],
-    [
-     0.71,
-     0.72
-    ],
-    [
-     0.81,
-     0.63
-    ],
-    [
-     0.91,
-     0.51
     ]
    ]
   }
