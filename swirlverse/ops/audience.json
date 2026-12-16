@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:22:27Z",
+ "updated": "2026-12-16T07:27:48Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -11,7 +11,7 @@
   },
   {
    "insightTrafficSourceDetail": "coldest place on earth",
-   "views": 16
+   "views": 19
   },
   {
    "insightTrafficSourceDetail": "planets",
@@ -39,6 +39,10 @@
   },
   {
    "insightTrafficSourceDetail": "choicer voice",
+   "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "eurovision mascot",
    "views": 6
   },
   {
@@ -95,10 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "a fire without end",
-   "views": 3
-  },
-  {
-   "insightTrafficSourceDetail": "animal diving",
    "views": 3
   }
  ],
@@ -291,26 +291,26 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1731
+   "views": 1730
   },
   {
    "deviceType": "TV",
-   "views": 9486
+   "views": 9478
   },
   {
    "deviceType": "MOBILE",
-   "views": 35029
+   "views": 35013
   },
   {
    "deviceType": "TABLET",
-   "views": 11039
+   "views": 11031
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 57141,
-   "averageViewPercentage": 63.16
+   "views": 57108,
+   "averageViewPercentage": 63.17
   },
   {
    "subscribedStatus": "SUBSCRIBED",
