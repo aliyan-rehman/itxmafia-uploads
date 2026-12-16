@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-16T19:29:08Z",
+ "updated": "2026-12-16T21:05:29Z",
  "channel": {
   "viewCount": 62831,
   "subscriberCount": 53,
-  "videoCount": 79
+  "videoCount": 80
  },
  "recent": [
+  {
+   "id": "FBQcX4C9_GM",
+   "title": "How Long to Count to a BILLION? 🌀 #Swirlverse",
+   "published": "2026-12-16T21:05:09Z",
+   "duration": "PT29S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "RVyEpjQZu4w",
    "title": "How SMALL Is the World's Smallest Snowman? 🌀 #Swirlverse",
@@ -276,7 +288,7 @@
    "published": "2026-12-09T12:08:44Z",
    "duration": "PT6M11S",
    "privacy": "public",
-   "viewCount": 8,
+   "viewCount": 9,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -289,18 +301,6 @@
    "duration": "PT35S",
    "privacy": "public",
    "viewCount": 1034,
-   "likeCount": 12,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "jwHY1PRoMl4",
-   "title": "What If Earth Had RINGS? 🌀 #Swirlverse",
-   "published": "2026-12-08T20:55:23Z",
-   "duration": "PT32S",
-   "privacy": "public",
-   "viewCount": 1041,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -354,7 +354,7 @@
   },
   {
    "video": "W8CoCZydROs",
-   "views": 1245,
+   "views": 1246,
    "estimatedMinutesWatched": 455,
    "averageViewDuration": 42,
    "averageViewPercentage": 98.28,
@@ -386,6 +386,17 @@
    "subscribersGained": 0
   },
   {
+   "video": "JoB6ngqIr7w",
+   "views": 1185,
+   "estimatedMinutesWatched": 243,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 59.699999999999996,
+   "likes": 8,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "EBpZrBB77LA",
    "views": 1163,
    "estimatedMinutesWatched": 292,
@@ -395,17 +406,6 @@
    "comments": 1,
    "shares": 1,
    "subscribersGained": 2
-  },
-  {
-   "video": "JoB6ngqIr7w",
-   "views": 1146,
-   "estimatedMinutesWatched": 235,
-   "averageViewDuration": 18,
-   "averageViewPercentage": 60.07,
-   "likes": 8,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
   },
   {
    "video": "odc-cu6l7ao",
@@ -508,10 +508,10 @@
   },
   {
    "video": "l8xKgpyWutM",
-   "views": 1078,
-   "estimatedMinutesWatched": 179,
+   "views": 1084,
+   "estimatedMinutesWatched": 180,
    "averageViewDuration": 16,
-   "averageViewPercentage": 48.65,
+   "averageViewPercentage": 48.68,
    "likes": 15,
    "comments": 1,
    "shares": 0,
@@ -530,11 +530,22 @@
   },
   {
    "video": "nYQJeAAT044",
-   "views": 1066,
-   "estimatedMinutesWatched": 200,
+   "views": 1070,
+   "estimatedMinutesWatched": 202,
    "averageViewDuration": 19,
-   "averageViewPercentage": 71.2,
+   "averageViewPercentage": 71.23,
    "likes": 7,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "0o-hJCPgeu0",
+   "views": 1055,
+   "estimatedMinutesWatched": 254,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 81.16,
+   "likes": 5,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
@@ -571,28 +582,17 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 5
-  },
-  {
-   "video": "cmMVejB_if4",
-   "views": 1048,
-   "estimatedMinutesWatched": 293,
-   "averageViewDuration": 27,
-   "averageViewPercentage": 96.48,
-   "likes": 8,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
   }
  ],
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 18,
-   "estimatedMinutesWatched": 24
+   "views": 20,
+   "estimatedMinutesWatched": 25
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 36,
+   "views": 38,
    "estimatedMinutesWatched": 7
   },
   {
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1812,
-   "estimatedMinutesWatched": 421
+   "views": 1874,
+   "estimatedMinutesWatched": 435
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 246,
-   "estimatedMinutesWatched": 67
+   "views": 255,
+   "estimatedMinutesWatched": 68
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 54833,
-   "estimatedMinutesWatched": 13918
+   "views": 56823,
+   "estimatedMinutesWatched": 14333
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
