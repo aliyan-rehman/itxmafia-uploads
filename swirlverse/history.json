@@ -899,6 +899,20 @@
    "experiment": "ONE CONTINUOUS TRUE-SCALE ZOOM (pinhead -> hair -> blood cell -> snowman in one nested scene, no cuts) with a dark silhouette lit up at the end; debate poll (not snow: is he real?)",
    "slot": "SHORT-A",
    "format": "LADDER"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "short",
+   "video_id": "pending",
+   "buffer_post": "6b21f10a5737ad86445c8ed4",
+   "title": "Where Could You Jump and NEVER Come Down? 🌀 #Swirlverse",
+   "topic": "where could you jump and never come down / same-jump hang-time race (Earth 0.6 s, Moon ~10 ft ~4 s, Pluto ~25 ft ~10 s - ScienceAlert, Sky at Night, Space.com; comet 67P escape speed ~1 m/s 2 mph - Universe Today; Philae bounced 1 h 50 min Nov 2014 - ESA)",
+   "category": "space / gravity + escape speed",
+   "style": "toon v2 §4d YOU EXTREME + ladder, custom frame-0 punch ('1 JUMP = SPACE' / 'NEVER COMES DOWN!' + Kiko flying off a comet), loop=True, no portal, 31.2 s",
+   "thumb": "'1 JUMP = SPACE?!' + 'YOU NEVER LAND!' + Kiko in a glass helmet flying off a comet + 'COMET!' sticker",
+   "experiment": "REAL-TIME RACE: three Kikos jump together and the clocks run in true seconds, so the viewer really waits ~10 s for Pluto",
+   "slot": "SHORT-C",
+   "format": "YOU EXTREME + LADDER"
   }
  ],
  "ready": [],

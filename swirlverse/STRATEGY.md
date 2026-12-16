@@ -495,7 +495,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-14 | ep60 Christmas trees −60°C (XH81rtyZBNU) | first PLANT family + seasonal 'Christmas trees' title; WHY; mechanism shown on screen (wax, sugar, ice between cells, LN2 twig); 36.4 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+| 2026-12-14 | ep60 Christmas trees −60°C (XH81rtyZBNU) | first PLANT family + seasonal 'Christmas trees' title; WHY; mechanism shown on screen (wax, sugar, ice between cells, LN2 twig); 36.4 s; SHORT-C 07:30 PKT | 1,030 views, 3 likes at ~43 h (stats 12-15 20:59Z): ~1k wall, like rate 0.3% (weakest lately) |
 
 ## Data check 2026-12-14 (SHORT-B run, stats.json 05:54Z)
 - Channel: 56,499 views, 52 subscribers, 74 videos. Christmas trees 873 + 2 likes (~4 h, low like rate); Light AGE 1,046 + 8; Salt ice 1,075 + 15; Sun sneeze 971 + 7; Highest hearing 1,065 + 7. Shooting-stars long 25 views. Still the ~1k wall. No unanswered viewer comments (0 replies queued); no new job errors in done.json.
@@ -559,3 +559,14 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-16 | ep65 SMALLEST snowman (RVyEpjQZu4w) | one continuous true-scale zoom + silhouette tease; debate poll; §4d LADDER; size scale / nanotech; 29.5 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-16 (SHORT-C run, stats.json 12-15 20:59Z)
+- Channel: 60,817 views, 52 subscribers, 79 videos. Santa speed 867 + 8 likes (~3.5 h, fast start); Fastest heart 1,062 + 6 (~24 h); See breath 917 + 12; Christmas trees 1,030 + 3; Light AGE 1,044 + 8; Salt ice 1,089 + 16; Sun sneeze 1,188 + 9. Coldest-place long 6 views. Still the ~1k wall. US = 37.1K of 28-day views (67.7% avg viewed). Filled the 48 h result for ep60. No unanswered viewer comments (0 replies, 0 hearts). ep63 (Songs STUCK) find_video job is still open.
+- Made ep66 "Where Could You Jump and NEVER Come Down?" (§4d YOU EXTREME + ladder, SPACE / gravity + escape speed: different family from yesterday's heart, earworm and Santa Shorts; not the planet-weight ladder of ep34; 31.2 s, category 27). Gate 21/25 (curiosity 5, relatable 4, visual 5, certainty 4, freshness 3). Sources: ESA (Philae 1 h 50 min bounce), ScienceAlert, Sky at Night Magazine, Space.com, Universe Today (67P escape speed ~1 m/s).
+- Experiment: REAL-TIME RACE. Three Kikos jump at the same moment and the clocks run in true seconds (Earth 0.6 s, Moon 3.9 s, Pluto 10.1 s), so the viewer really waits for Pluto. Compare the 15-50% part of the retention curve with Coldest place, Light AGE and the Santa lap clock. Sound balance measured (-13.9 LUFS, TP -2.8 dB), not heard.
+- Build note: reusable helpers in ep66: dome() (glass helmet that follows Kiko), comet(), lander(). Keep flying heads below y 350 when a timer sits at the top.
+- Uploaded via the free Buffer route (SHORT-C): result "pending" after 20 min (Buffer post 6b21f10a5737ad86445c8ed4; IG + FB posts accepted). Not confirmed on YouTube yet; a find_video job fills in the id, thumbnail, playlist and first comment. Do not re-upload while it is open (12-12 incident). Zapier not used (24/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-16 | ep66 JUMP into space (pending, Buffer 6b21f10a5737ad86445c8ed4) | real-time three-way jump race (Earth / Moon / Pluto clocks in true seconds) + comet escape; §4d YOU EXTREME; space / gravity; 31.2 s; SHORT-C 07:30 PKT | (fill at 48 h) |
