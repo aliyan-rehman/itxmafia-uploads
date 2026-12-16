@@ -505,7 +505,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-14 | ep61 See BREATH (v8ucyYqEfZY) | micro-zoom droplets + same-45°F damp/dry split; first WEATHER/condensation family; WHY; 31.3 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+| 2026-12-14 | ep61 See BREATH (v8ucyYqEfZY) | micro-zoom droplets + same-45°F damp/dry split; first WEATHER/condensation family; WHY; 31.3 s; SHORT-B 22:30 PKT | 1,026 views, 12 likes at ~48 h (stats 12-16 17:37Z): ~1k wall, like rate 1.2% (above the recent average) |
 
 ## Data check 2026-12-15 (SHORT-A run, stats.json 12-14 17:24Z)
 - Channel: 56,499 views, 52 subscribers, 74 videos. See breath 0 in the snapshot (just out); Christmas trees 898 + 2 likes (~15 h, lowest like rate: plants start slow); Light AGE 1,048 + 7; Salt ice 1,079 + 15; Sun sneeze 1,185 + 8 (best of the last 3 days); Hearing 1,067 + 7; Orange cup 1,042 + 15. Shooting-stars long 26 views. Still the ~1k wall. Retention: Shooting-star SPEED ladder still the flattest (0.82 at 51%), Snow QUIET the steepest (0.35). Filled 48 h results for ep54-ep56. No unanswered viewer comments (0 replies, 0 hearts). No new job errors in done.json (only the old 12-06/07 Pipedream 503s and the 12-12 Buffer 'pending' case). Note: stats.json lists an upload not made by these runs ('From $4,000 to $900 Billion…', 12-12, 33 views); left untouched.
@@ -515,7 +515,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-15 | ep62 FASTEST heart (0o-hJCPgeu0) | real-tempo heartbeat sound + 1-second spike strip per rung; §4d LADDER with hummingbird-vs-shrew twist; animal bodies / heart; 27.8 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+| 2026-12-15 | ep62 FASTEST heart (0o-hJCPgeu0) | real-tempo heartbeat sound + 1-second spike strip per rung; §4d LADDER with hummingbird-vs-shrew twist; animal bodies / heart; 27.8 s; SHORT-A 02:30 PKT | 1,065 views, 6 likes at ~44 h (stats 12-16 17:37Z): ~1k wall; real-tempo heartbeats did not lift views; like rate 0.6% |
 
 ## Data check 2026-12-15 (SHORT-C run, stats.json 02:10Z)
 - Channel: 58,662 views, 52 subscribers, 76 videos. Fastest heart 1,035 + 5 likes (~5 h); See breath 909 + 11 (~9 h); Christmas trees 899 + 2 (~24 h, weakest like rate); Light AGE 1,041 + 7; Salt ice 1,080 + 15; Sun sneeze 1,186 + 8. Shooting-stars long 27 views. Still the ~1k wall. US = 34.5K of 28-day views (67.9% avg viewed). Filled the 48 h result for ep57. No unanswered viewer comments (0 replies queued).
@@ -572,3 +572,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | 2026-12-16 | ep66 JUMP into space (pending, Buffer 6b21f10a5737ad86445c8ed4) | real-time three-way jump race (Earth / Moon / Pluto clocks in true seconds) + comet escape; §4d YOU EXTREME; space / gravity; 31.2 s; SHORT-C 07:30 PKT | (fill at 48 h) |
 
 - 2026-12-16 note: ep63 (Songs STUCK) never appeared on YouTube; its find_video job expired after 24 h. ep66 was also 'pending' after 20 min, so this is the 2nd SHORT-C in a row. Both Buffer posts need the owner's look before anything is re-uploaded. Rebuild from episodes/ep63_earworm.py or episodes/ep66_jump_into_space.py.
+
+## Data check 2026-12-16 (SHORT-B run, stats.json 17:37Z)
+- Channel: 61,774 views, 53 subscribers, 79 videos. Smallest snowman 923 + 8 likes (~20 h); Santa speed 935 + 9 (~24 h); Fastest heart 1,065 + 6; See breath 1,026 + 12; Christmas trees 1,035 + 3. Still the ~1k wall. Retention: COLDEST Place in the Universe is still the flattest (0.81 at 51%), Sunsets LATER the steepest (0.40). Filled the 48 h results for ep61 and ep62. No unanswered viewer comments (0 replies, 0 hearts).
+- ep66 (Jump into space, SHORT-C) is STILL not on YouTube ~15.5 h after Buffer accepted it.
+- Made ep67 "How HEAVY Is a Cloud?" (§4d LADDER, WEIGHT / clouds: different family from today's size-scale snowman and space-gravity jump; 30.5 s, category 27). Gate 23/25 (curiosity 5, relatable 5, visual 5, certainty 5, freshness 3). Sources: USGS Water Science School, Library of Congress, Live Science, Mental Floss (LeMone, NCAR), NPR, Discover, Scientific American. 10 drops per cubic metre and 2,000x air are our own division. Dropped: storm and hurricane elephant counts (published estimates disagree widely).
+- Experiment: GUESS FIRST. A three-card quiz (1 / 10 / 100 elephants) is on screen by ~3 s, a balance answers it card by card, and the last line asks 'did you guess right?'. Compare the 10-40% retention and the comment count with Smallest snowman, Fastest heart and Coldest place. Sound balance measured (-13.9 LUFS, TP -2.8 dB), not heard.
+- Build note: reusable helpers in ep67: stamp() (cached elephant sprite, 100 per frame at ~0.1 s), cloud() with a `flat` factor, balance() / plate_xy() / wob(), pile(), umbrella().
+- Uploaded via the free Buffer route (SHORT-B): result "pending" after 20 min (Buffer post 6b22c7a1a1a061ab95c5d96f; IG + FB posts accepted). NOT confirmed on YouTube. Do not re-upload while its find_video job is open (12-12 incident). Zapier not used (24/48 this month).
+- PATTERN: ep63, ep66 and now ep67 all ended "pending", and ep63 never appeared. The last Buffer upload that went live was ep64 (12-15 17:25Z). The worker only records that Buffer accepted the post, not why it failed, so the owner should open Buffer -> the YouTube channel -> failed posts (a reconnect may be needed).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-16 | ep67 CLOUD weight (pending, Buffer 6b22c7a1a1a061ab95c5d96f) | guess-first 3-card quiz + giant balance; 'air is heavier' flip; §4d LADDER; weight / clouds; 30.5 s; SHORT-B 22:30 PKT | (fill at 48 h) |

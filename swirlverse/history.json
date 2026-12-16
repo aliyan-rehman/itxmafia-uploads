@@ -914,6 +914,20 @@
    "experiment": "REAL-TIME RACE: three Kikos jump together and the clocks run in true seconds, so the viewer really waits ~10 s for Pluto",
    "slot": "SHORT-C",
    "format": "YOU EXTREME + LADDER"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "short",
+   "video_id": "pending",
+   "buffer_post": "6b22c7a1a1a061ab95c5d96f",
+   "title": "How HEAVY Is a Cloud? 🌀 #Swirlverse",
+   "topic": "how heavy is a cloud / cloud weight in elephants (fluffy ~1 km cumulus ~500,000 kg, 1.1 million lb, 0.5 g per m3 - USGS, Library of Congress, Live Science, Mental Floss; ~100 elephants - LeMone/NCAR, NPR, Discover; droplets held by rising air - Scientific American; air in the same km3 ~1 billion kg = ~2,000x - Scientific American, our division)",
+   "category": "weight / clouds (atmosphere)",
+   "style": "toon v2 §4d LADDER, K.punch frame 0 ('100 ELEPHANTS' / 'OVER YOUR HEAD?!' + elephants on a cloud above Kiko), loop=True, no portal, 30.5 s",
+   "thumb": "'HOW HEAVY?!' + '100 ELEPHANTS!' + seven elephants on a smiling cloud over shocked Kiko + '1.1M LB!' sticker",
+   "experiment": "GUESS FIRST: a 1 / 10 / 100 quiz by ~3 s, answered card by card on a giant balance; ending asks 'did you guess right?'",
+   "slot": "SHORT-B",
+   "format": "LADDER"
   }
  ],
  "ready": [],
