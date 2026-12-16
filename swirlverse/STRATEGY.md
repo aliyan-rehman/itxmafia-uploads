@@ -570,3 +570,5 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-16 | ep66 JUMP into space (pending, Buffer 6b21f10a5737ad86445c8ed4) | real-time three-way jump race (Earth / Moon / Pluto clocks in true seconds) + comet escape; §4d YOU EXTREME; space / gravity; 31.2 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+- 2026-12-16 note: ep63 (Songs STUCK) never appeared on YouTube; its find_video job expired after 24 h. ep66 was also 'pending' after 20 min, so this is the 2nd SHORT-C in a row. Both Buffer posts need the owner's look before anything is re-uploaded. Rebuild from episodes/ep63_earworm.py or episodes/ep66_jump_into_space.py.
