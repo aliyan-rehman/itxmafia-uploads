@@ -928,6 +928,19 @@
    "experiment": "GUESS FIRST: a 1 / 10 / 100 quiz by ~3 s, answered card by card on a giant balance; ending asks 'did you guess right?'",
    "slot": "SHORT-B",
    "format": "LADDER"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "short",
+   "video_id": "FBQcX4C9_GM",
+   "title": "How Long to Count to a BILLION? 🌀 #Swirlverse",
+   "topic": "how long would it take to count to a billion / big-number time ladder at 1 number per second (1,000 = 16.7 min; 1 million = 11.57 days; 1 billion = ~31.7 years - UBC; 1 trillion = ~31,700 years, ice age + mammoths - NatGeo Kids, World History Encyclopedia; Guinness record 1,070,000 in 70 days, 2025)",
+   "category": "math / big numbers",
+   "style": "toon v2 §4d LADDER + YOU EXTREME, K.punch frame 0 ('1 BILLION' / 'STILL COUNTING?!' + old Kiko, giant beard, 900,000,001 counter), loop=True, no portal, 28 s",
+   "thumb": "'COUNT TO' + '1 BILLION?!' + mechanical counter + old Kiko with a curling beard and a bird + 'HOW LONG?' sticker",
+   "experiment": "AGEING CHARACTER AS THE GAUGE (beard = time) + fail-gag ending (he loses count) that restarts the loop",
+   "slot": "SHORT-A",
+   "format": "LADDER"
   }
  ],
  "ready": [],
@@ -941,7 +954,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 24,
+  "calls": 25,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

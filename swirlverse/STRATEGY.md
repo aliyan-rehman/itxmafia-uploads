@@ -525,7 +525,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-15 | ep63 Songs STUCK (pending, Buffer 6b209cf0f00666398b9dd53b) | missing last note + audio loop that resolves it; first MUSIC / earworm topic; MIND HACK; 36.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+| 2026-12-15 | ep63 Songs STUCK (pending, Buffer 6b209cf0f00666398b9dd53b) | missing last note + audio loop that resolves it; first MUSIC / earworm topic; MIND HACK; 36.5 s; SHORT-C 07:30 PKT | no result: never appeared on YouTube (Buffer) |
 
 ## Data check 2026-12-15 (LONG run, stats.json 06:44Z)
 - Channel: 59,593 views, 52 subscribers, 76 videos. Shorts still land at ~0.9-1.2K. Shooting stars long 27 views at ~42 h (best long in weeks); Animal sleep long 2; Snowflakes long 6. YouTube search 1,755 views in 28 days. 'coldest place on earth' is the #3 search term (16 views). No unanswered comments (0 replies queued).
@@ -585,3 +585,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-16 | ep67 CLOUD weight (pending, Buffer 6b22c7a1a1a061ab95c5d96f) | guess-first 3-card quiz + giant balance; 'air is heavier' flip; §4d LADDER; weight / clouds; 30.5 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-17 (SHORT-A run, stats.json 12-16 19:29Z)
+- Channel: 62,831 views, 53 subscribers, 79 videos. Smallest snowman 920 + 8 likes (~22 h); Santa speed 932 + 9 (~26 h); Fastest heart 1,065 + 6; See breath 1,026 + 12; Coldest-place long 16. Still the ~1k wall. ep66 and ep67 are still not in the uploads list (Buffer 'pending', find_video jobs open). No unanswered viewer comments (0 replies, 0 hearts). ep64 is only ~26 h old, so its 48 h result stays open.
+- Made ep68 "How Long to Count to a BILLION?" (§4d LADDER + YOU EXTREME, MATH / BIG NUMBERS: first maths topic; different family from yesterday's last Short, cloud weight; 28.1 s, category 27). Gate 23/25 (curiosity 5, relatable 5, visual 5, certainty 5, freshness 3). Sources: University of British Columbia (billion seconds), Guinness World Records (1,070,000 in 70 days, 2025), CSIRO Double Helix, National Geographic Kids, World History Encyclopedia. Thousand, million and trillion times are our own arithmetic at 1 number per second.
+- Fact note: the famous 'a man counted to a million in 89 days' is NO LONGER the record (broken 16 Dec 2025). Many pages still give the old one: check record topics on guinnessworldrecords.com.
+- Experiment: AGEING CHARACTER AS THE GAUGE. The same Kiko ages on every rung (stubble, beard, beard with a bird's nest) while a mechanical counter runs, and he loses count at 900,000,001, which restarts the loop. Compare the 50-90% retention and likes/views with Coldest place, Light AGE and the Santa lap clock. Sound balance measured (-14.3 LUFS, TP -3.7 dB), not heard.
+- Build note: reusable helpers in ep68: beard() (length or a world path), ribbon(), odo() (mechanical counter), room() (day/night or season window), plant(), bird(), mammoth(). Set blink=False in the punch pose so a blink can't break the loop frame.
+- Uploaded via Zapier (25/48 this month) -> FBQcX4C9_GM, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-17 | ep68 count to a BILLION (FBQcX4C9_GM) | ageing character as the gauge (beard = time) + loses-count fail gag that restarts the loop; first MATH topic; §4d LADDER + YOU; 28 s; SHORT-A 02:30 PKT | (fill at 48 h) |

@@ -25,6 +25,30 @@
    ],
    "since": "2026-12-16T17:17:15Z",
    "note": "rechecked by the SHORT-B run 2026-12-16"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "FBQcX4C9_GM",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "FBQcX4C9_GM"
+  },
+  {
+   "op": "comment",
+   "video_id": "FBQcX4C9_GM",
+   "text": "🔢 A million seconds is about 11.5 days, but a BILLION seconds is almost 32 years! The world record for counting out loud is 1,070,000, and it took 70 days. You lose count at 900 million... 🅰️ START AGAIN 🅱️ I QUIT! 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep68_count_billion.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep68_count_billion_thumb.png",
+   "caption": "How long would it take to count to a billion? 🔢\nOne number every second, no sleep: almost 32 YEARS. A trillion? You'd have to start in the Ice Age!\nYou lose count at 900 million: 🅰️ START AGAIN or 🅱️ I QUIT? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #math #billion",
+   "files": [
+    "swirlverse_ep68_count_billion.mp4",
+    "swirlverse_ep68_count_billion_thumb.png"
+   ]
   }
  ]
 }
