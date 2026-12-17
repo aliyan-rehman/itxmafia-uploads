@@ -558,7 +558,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-16 | ep65 SMALLEST snowman (RVyEpjQZu4w) | one continuous true-scale zoom + silhouette tease; debate poll; §4d LADDER; size scale / nanotech; 29.5 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+| 2026-12-16 | ep65 SMALLEST snowman (RVyEpjQZu4w) | one continuous true-scale zoom + silhouette tease; debate poll; §4d LADDER; size scale / nanotech; 29.5 s; SHORT-A 02:30 PKT | 1,152 views, 10 likes (~47 h, 0.9% like rate): normal ~1k wall |
 
 ## Data check 2026-12-16 (SHORT-C run, stats.json 12-15 20:59Z)
 - Channel: 60,817 views, 52 subscribers, 79 videos. Santa speed 867 + 8 likes (~3.5 h, fast start); Fastest heart 1,062 + 6 (~24 h); See breath 917 + 12; Christmas trees 1,030 + 3; Light AGE 1,044 + 8; Salt ice 1,089 + 16; Sun sneeze 1,188 + 9. Coldest-place long 6 views. Still the ~1k wall. US = 37.1K of 28-day views (67.7% avg viewed). Filled the 48 h result for ep60. No unanswered viewer comments (0 replies, 0 hearts). ep63 (Songs STUCK) find_video job is still open.
@@ -631,3 +631,12 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Build note: reusable helpers in ep70: lid(), arctic(), miner(), nugget(), fish(), sh_fall() with depth(t) keyframes KN and rock(miles) colours.
 - NOT UPLOADED: Buffer refused the post at 17:23Z: "You have already scheduled the maximum number of posts YouTube allows in a day (1)". SHORT-C (ep69) had used today's post. Nothing went out on YouTube, Instagram or Facebook. The video is in swirlverse/ready/ and safe to upload in a later slot (also send its Reel). Zapier not used (26/48 this month).
 - LIKELY PATTERN: Buffer now allows 1 YouTube post per day here, so SHORT-B will probably fail on every day that SHORT-C already posted through Buffer. Before building a new SHORT-B, check done.json for a Buffer upload on the same day and expect a refusal. This may also be related to ep63, ep66 and ep67 being accepted but never published (not confirmed). ep67's find_video job has now expired too.
+
+## Data check 2026-12-18 (SHORT-A run, stats.json 12-17 19:57Z)
+- Channel: 65,288 views, 52 subscribers, 82 videos. Smallest snowman 1,152 + 10 likes (~47 h); Count to a BILLION 1,122 + 3 (~23 h); Green polar bear 1,020 + 7 (~18 h); Santa speed 1,126 + 10; Dead-stars long 15 (~8 h). Still the ~1k wall. US = 41.6K of 28-day views (67.1% avg viewed). Filled the 48 h result for ep65. No unanswered viewer comments (0 replies, 0 hearts).
+- Used the ready ep70 (deepest hole; GEOLOGY, different family from yesterday's last published Short, green polar bear) after a new QA pass, decode check, frame check and record re-check (Kola is still the deepest). Nothing was rebuilt. Sound balance measured (-14.0 LUFS, TP -2.8 dB), not heard.
+- Uploaded via Zapier (27/48 this month) -> mYzVfMfuI38, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-18 | ep70 DEEPEST hole (mYzVfMfuI38) | mystery object at frame 0 + one uncut fall with a live depth counter; first GEOLOGY topic; §4d LADDER + YOU; 34.5 s; SHORT-A 02:30 PKT | (fill at 48 h) |
