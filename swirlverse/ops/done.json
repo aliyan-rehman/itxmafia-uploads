@@ -3654,6 +3654,56 @@
    "key": "00eb3f9ced689ce47ab759e69119bbcaa22075a3",
    "ran": "2026-12-17T12:11:01Z",
    "result": "UgymV38VwdF2CuhcqMV4AaABAg.AeV_DtZkhLIAeWeJwsfwnx"
+  },
+  {
+   "op": "find_video",
+   "title": "How HEAVY Is a Cloud? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep67_cloud_weight_thumb.png",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "☁️ An ordinary fluffy cloud holds about 500,000 kg (1.1 million lb) of water: around 100 elephants! But the air in the same space is about 2,000x heavier. What did you guess? 🅰️ 1 or 10 elephants 🅱️ 100, I KNEW IT! 👇",
+   "files": [
+    "swirlverse_ep67_cloud_weight.mp4",
+    "swirlverse_ep67_cloud_weight_thumb.png"
+   ],
+   "since": "2026-12-16T17:17:15Z",
+   "note": "rechecked by the SHORT-C run 2026-12-17",
+   "key": "3ca3ab2799a8a8b9908bf0a703eeb067274663a7",
+   "ran": "2026-12-17T17:23:52Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep70_deepest_hole.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep70_deepest_hole_thumb.png",
+   "title": "How DEEP Is the Deepest Hole on Earth? 🌀 #Swirlverse",
+   "description": "How deep is the deepest hole on Earth? 🕳️ It's hiding under a small rusty lid in the Arctic, and it's only 9 inches (23 cm) wide!\n• 2.5 miles (4 km): as deep as the world's deepest gold mine\n• 5.5 miles (8.8 km): deeper than Mount Everest is tall\n• 6.8 miles (11 km): deeper than the deepest ocean\n• 7.6 miles (12,262 m): the bottom of the Kola Superdeep Borehole\nDown there the rock is 356°F (180°C), hot enough to bake cookies. It turned soft like plastic and oozed back into the hole, so drilling stopped after more than 20 years. And it's only about 0.2% of the way to Earth's center!\n(Some oil wells are longer, but they run sideways, so they aren't deeper.)\nWould you open the lid? Comment below! 👇 A new mystery every day.\n\nSources: Scientific American, Earthdate (University of Texas), ZME Science, Atlas Obscura, Guinness World Records (deepest mine).\n\n#shorts #science #geology #earth #deepesthole #swirlverse",
+   "tags": [
+    "how deep is the deepest hole on earth",
+    "deepest hole on earth",
+    "kola superdeep borehole",
+    "deepest hole",
+    "what is under the earth",
+    "deepest mine",
+    "mount everest",
+    "mariana trench",
+    "geology",
+    "earth facts",
+    "center of the earth",
+    "fun facts",
+    "science shorts",
+    "swirlverse"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🕳️ The deepest hole on Earth is only 9 inches wide, but it goes down 7.6 miles (12,262 m). That's deeper than the deepest ocean, and the rock at the bottom is hot enough to bake cookies! Would you open the lid? 🅰️ OPEN IT! 🅱️ NO WAY! 👇",
+   "ig_caption": "What's hiding under this rusty lid? 🕳️\nThe deepest hole on Earth: only 9 inches wide, but 7.6 miles deep. The rock down there is hot enough to bake cookies!\nWould you open it? 🅰️ OPEN IT! 🅱️ NO WAY! 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #geology #earth",
+   "files": [
+    "swirlverse_ep70_deepest_hole.mp4",
+    "swirlverse_ep70_deepest_hole_thumb.png"
+   ],
+   "key": "edf4e239111400a7a3e480576d88084e19b10e72",
+   "ran": "2026-12-17T17:23:53Z",
+   "error": "buffer createPost: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
   }
  ]
 }
