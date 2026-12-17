@@ -969,7 +969,25 @@
    "format": "IS IT TRUE / explainer"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep70_deepest_hole",
+   "kind": "short",
+   "made": "2026-12-17",
+   "slot": "SHORT-B",
+   "title": "How DEEP Is the Deepest Hole on Earth? \ud83c\udf00 #Swirlverse",
+   "topic": "how deep is the deepest hole on Earth / Kola Superdeep Borehole (12,262 m, 9 in wide, 180 C, plastic rock, 1970-1992, 0.19% of the way to the centre - Scientific American, Earthdate, ZME; deepest mine 4 km - Guinness)",
+   "category": "geology / drilling (inside the Earth)",
+   "format": "LADDER",
+   "video": "swirlverse/ready/swirlverse_ep70_deepest_hole.mp4",
+   "thumb": "swirlverse/ready/swirlverse_ep70_deepest_hole_thumb.png",
+   "meta": "swirlverse/ready/swirlverse_ep70_deepest_hole_meta.json",
+   "first_comment": "\ud83d\udd73\ufe0f The deepest hole on Earth is only 9 inches wide, but it goes down 7.6 miles (12,262 m). That's deeper than the deepest ocean, and the rock at the bottom is hot enough to bake cookies! Would you open the lid? \ud83c\udd70\ufe0f OPEN IT! \ud83c\udd71\ufe0f NO WAY! \ud83d\udc47",
+   "ig_caption": "What's hiding under this rusty lid? \ud83d\udd73\ufe0f\nThe deepest hole on Earth: only 9 inches wide, but 7.6 miles deep. The rock down there is hot enough to bake cookies!\nWould you open it? \ud83c\udd70\ufe0f OPEN IT! \ud83c\udd71\ufe0f NO WAY! \ud83d\udc47\nFollow @swirl.verse for a new science mystery every day \ud83c\udf00\n#science #whatif #funfacts #sciencefacts #geology #earth",
+   "experiment": "MYSTERY OBJECT at frame 0 (rusty lid) + ONE CONTINUOUS FALL with a live depth counter",
+   "note": "QA passed (34.5 s, -14.0 LUFS, TP -2.8 dB, loop=True). NOT posted anywhere: Buffer refused the YouTube post (1 per day limit) before the Reels were sent, so no duplicate risk. Safe to upload; also post the IG/FB Reel."
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],

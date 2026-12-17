@@ -548,7 +548,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-15 | ep64 SANTA speed (HCaQ2sxvycA) | same-lap collapsing clock + watch-time payoff ('lapped Earth twice'); first Christmas-figure topic; §4d LADDER; speed physics; 32 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+| 2026-12-15 | ep64 SANTA speed (HCaQ2sxvycA) | same-lap collapsing clock + watch-time payoff ('lapped Earth twice'); first Christmas-figure topic; §4d LADDER; speed physics; 32 s; SHORT-B 22:30 PKT | ~48 h (stats 12-17 17:23Z): 1,125 views, 10 likes; normal ~1k wall |
 
 ## Data check 2026-12-16 (SHORT-A run, stats.json 12-15 17:26Z)
 - Channel: 60,817 views, 52 subscribers, 78 videos. Fastest heart 1,058 + 6 likes (~20 h); See breath 917 + 12; Christmas trees 1,030 + 3; Light AGE 1,041 + 8; Salt ice 1,085 + 16; Sun sneeze 1,186 + 9; Santa speed 0 (just out). Still the ~1k wall. Filled the 48 h result for ep59. No unanswered viewer comments (0 replies, 0 hearts). No new job errors in done.json; the ep63 (Songs STUCK) find_video job is still open.
@@ -623,3 +623,11 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | 2026-12-17 | LONG15 Stars already DEAD? (7ePpjPX_STY) | funnel from the flattest Short curve (light age); one running metaphor (star mail) + myth verdict at ~30% + two flips (real ghost star, aliens see dinosaurs at ~80%); 6:59, 10 chapters | (fill at 48 h) |
 
 - 2026-12-17 note (LONG run, worker refresh 12:10Z): 1 new viewer comment (polar bear rhyme on u47BHgr27Ho), 1 reply queued. ep66 (Jump into space) never appeared on YouTube; its find_video job expired after 24 h, same as ep63. ep67 (Cloud weight) is still open. All three need the owner's look in Buffer before any re-upload.
+
+## Data check 2026-12-17 (SHORT-B run, stats.json 17:23Z)
+- Channel: 65,288 views, 52 subscribers, 82 videos. Smallest snowman 1,149 + 10 likes (~44 h); Count to a BILLION 1,122 + 3 (~20 h, low like rate); Green polar bear 1,020 + 7 (~15.5 h); Santa speed 1,125 + 10; Dead-stars long 10 (~5 h). Still the ~1k wall. Retention at 51%: Light AGE 0.99 stays the flattest, Christmas trees 0.26 the steepest. Filled the 48 h result for ep64. No unanswered viewer comments (0 replies, 0 hearts).
+- Made ep70 "How DEEP Is the Deepest Hole on Earth?" (§4d LADDER + YOU EXTREME, GEOLOGY / DRILLING: first one; different family from today's big numbers, green bear and dead stars; 34.5 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: Scientific American, Earthdate (University of Texas), ZME Science, Atlas Obscura, Guinness World Records (Mponeng mine).
+- Experiment: MYSTERY OBJECT + ONE CONTINUOUS FALL. A small rusty lid is the frame-0 hook, then one uncut ~13 s drop with a live depth counter passes a gold mine, upside-down Everest and the ocean floor. Compare the 20-60% retention with Smallest snowman (continuous zoom) and Light AGE. Sound balance measured (-14.0 LUFS, TP -2.8 dB), not heard.
+- Build note: reusable helpers in ep70: lid(), arctic(), miner(), nugget(), fish(), sh_fall() with depth(t) keyframes KN and rock(miles) colours.
+- NOT UPLOADED: Buffer refused the post at 17:23Z: "You have already scheduled the maximum number of posts YouTube allows in a day (1)". SHORT-C (ep69) had used today's post. Nothing went out on YouTube, Instagram or Facebook. The video is in swirlverse/ready/ and safe to upload in a later slot (also send its Reel). Zapier not used (26/48 this month).
+- LIKELY PATTERN: Buffer now allows 1 YouTube post per day here, so SHORT-B will probably fail on every day that SHORT-C already posted through Buffer. Before building a new SHORT-B, check done.json for a Buffer upload on the same day and expect a refusal. This may also be related to ep63, ep66 and ep67 being accepted but never published (not confirmed). ep67's find_video job has now expired too.
