@@ -3584,6 +3584,29 @@
      "buffer_post": "6b2340e1c39baa1a1183bb05"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "u47BHgr27Ho",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "38bfdd7ee20a658cadccae114b5af0cb7b3bb515",
+   "ran": "2026-12-17T01:58:11Z",
+   "result": "UExMUWVnOXlBemFTOC4wMTYxQzVBRDI1NEVDQUZE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "u47BHgr27Ho",
+   "key": "a1f22ead30e0798fee5e5beae528b84340f29367",
+   "ran": "2026-12-17T01:58:13Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "u47BHgr27Ho",
+   "text": "💚 The green was INSIDE the bears' hollow hairs, where tiny algae had moved in! And that fur isn't really white: it's clear, over black skin. Which bear wins? 🅰️ WHITE BEAR 🅱️ GREEN BEAR 👇",
+   "key": "ebdc0154889468159982e4e19db594d3c042f671",
+   "ran": "2026-12-17T01:58:15Z",
+   "result": "Ugy_ELnpB5l3J7ipuDh4AaABAg"
   }
  ]
 }

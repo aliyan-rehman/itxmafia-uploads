@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-17T01:57:06Z",
+ "updated": "2026-12-17T01:58:17Z",
  "channel": {
   "viewCount": 62831,
   "subscriberCount": 52,
-  "videoCount": 80
+  "videoCount": 81
  },
  "recent": [
   {
    "id": "u47BHgr27Ho",
    "title": "Why Is This Polar Bear GREEN? 🌀 #Swirlverse",
-   "published": "2026-12-17T01:56:45Z",
+   "published": "2026-12-17T01:57:08Z",
    "duration": "PT32S",
    "privacy": "public",
    "viewCount": 0,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "FBQcX4C9_GM",
@@ -36,7 +36,7 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 921,
+   "viewCount": 920,
    "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +84,7 @@
    "published": "2026-12-14T17:24:56Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1026,
+   "viewCount": 1027,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
