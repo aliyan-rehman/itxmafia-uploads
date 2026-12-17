@@ -977,7 +977,9 @@
    "category": "geology / drilling (inside the Earth)",
    "style": "toon v2 LADDER + YOU EXTREME, K.punch frame 0 ('DEEPEST HOLE' / 'UNDER THIS LID?!'), one uncut fall with a depth counter, loop=True, 34.5 s",
    "thumb": "WHAT'S UNDER THIS LID?! + 7.6 MILES burst + rusty lid + shocked Kiko",
-   "experiment": "MYSTERY OBJECT at frame 0 (rusty lid) + ONE CONTINUOUS FALL with a live depth counter"
+   "experiment": "MYSTERY OBJECT at frame 0 (rusty lid) + ONE CONTINUOUS FALL with a live depth counter",
+   "slot": "SHORT-A",
+   "format": "LADDER"
   }
  ],
  "ready": [],
