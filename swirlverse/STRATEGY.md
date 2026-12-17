@@ -597,3 +597,14 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-17 | ep68 count to a BILLION (FBQcX4C9_GM) | ageing character as the gauge (beard = time) + loses-count fail gag that restarts the loop; first MATH topic; §4d LADDER + YOU; 28 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-17 (SHORT-C run, stats.json 12-16 22:46Z)
+- Channel: 62,831 views, 53 subscribers, 80 videos. Count to a BILLION 835 + 3 likes (~1.7 h, low like rate so far); Smallest snowman 920 + 8 (~26 h); Santa speed 932 + 9 (~29 h); Fastest heart 1,065 + 6. Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). ep66 and ep67 are still not in the uploads list (find_video jobs open).
+- Made ep69 "Why Is This Polar Bear GREEN?" (WHY, ANIMAL COLOUR / OPTICS + ALGAE: different family from yesterday's snowman, space jump and cloud and today's big numbers; 31.8 s, category 27). Gate 21/25 (curiosity 5, relatable 3, visual 5, certainty 5, freshness 3). Sources: Lewin & Robinson 1979 Nature (abstract only), San Diego Zoo Wildlife Alliance 2015, The Star/AP 2004, NBC News, Wonderopolis, Ocean Conservancy. Salt cure: Polar Bears International via AP. Dropped: the 'fur is fibre optics' claim (debunked).
+- Experiment: TRUE-STORY MYSTERY, HERO CHANGES COLOUR. One dated real case (San Diego 1978) instead of a ladder; the bear goes white -> green -> black skin -> white on screen. Compare % viewed and likes/views with Frozen frog (1,241 views) and the §4d ladders. Sound balance measured (-14.5 LUFS, TP -3.3 dB), not heard.
+- Build note: reusable helpers in ep69: bear() (green amount g, skin mode, shorts, arm poses), tube() (cut-open hollow hair, clear mode), alga(), zoo(). Follow badge at y=1140 keeps the caption and the faces clear.
+- Uploaded through the free Buffer route (SHORT-C) -> u47BHgr27Ho in ~2 min (job ran 01:54Z): public, thumbnail ok, IG + FB posts created. Buffer works again after 2 'pending' posts in a row. Zapier not used (25/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-17 | ep69 GREEN polar bear (u47BHgr27Ho) | true-story mystery; hero changes colour on screen; WHY; animal colour / optics; 31.8 s; SHORT-C 07:30 PKT | (fill at 48 h) |

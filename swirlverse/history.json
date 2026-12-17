@@ -941,6 +941,19 @@
    "experiment": "AGEING CHARACTER AS THE GAUGE (beard = time) + fail-gag ending (he loses count) that restarts the loop",
    "slot": "SHORT-A",
    "format": "LADDER"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "short",
+   "video_id": "u47BHgr27Ho",
+   "title": "Why Is This Polar Bear GREEN? 🌀 #Swirlverse",
+   "topic": "why polar bears turn green / polar bear colour (San Diego Zoo 1978: algae inside hollow guard hairs - Lewin & Robinson 1979 Nature, SDZWA; clear hair scatters light; black skin; salt solution cure - PBI via AP/The Star)",
+   "category": "animals / colour optics + algae",
+   "style": "toon v2 WHY / true-story mystery, K.punch frame 0 ('GREEN BEAR?!' / 'TRUE STORY!'), loop=True, no portal, 31.8 s",
+   "thumb": "'WHO PAINTED THIS BEAR?!' + worried green bear + shocked Kiko + 'NOBODY!' sticker",
+   "experiment": "TRUE-STORY MYSTERY: the hero changes colour on screen (white -> green -> black skin -> white)",
+   "slot": "SHORT-C",
+   "format": "WHY"
   }
  ],
  "ready": [],
