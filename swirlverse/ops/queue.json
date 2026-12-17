@@ -25,6 +25,20 @@
    ],
    "since": "2026-12-16T17:17:15Z",
    "note": "rechecked by the SHORT-C run 2026-12-17"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "7ePpjPX_STY",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "7ePpjPX_STY"
+  },
+  {
+   "op": "comment",
+   "video_id": "7ePpjPX_STY",
+   "text": "⭐ Almost every star you can see is still alive! But the star that exploded in 1987 had already been gone for about 160,000 years before anyone knew. You get a magic telescope aimed at Earth's past. What do you watch first? 🅰️ DINOSAURS 🅱️ THE PYRAMID BEING BUILT 👇"
   }
  ]
 }

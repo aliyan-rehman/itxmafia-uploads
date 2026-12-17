@@ -536,7 +536,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | What it tests | Result |
 |---|---|---|---|
-| 2026-12-15 | LONG14 Coldest place on Earth (Z9wy2fdK_LM) | title built from our own #3 search term; running gauge ladder across the whole video; twist ending (hidden liquid lake) at 79-91%; 6:57, 10 chapters | (fill at 48 h) |
+| 2026-12-15 | LONG14 Coldest place on Earth (Z9wy2fdK_LM) | title built from our own #3 search term; running gauge ladder across the whole video; twist ending (hidden liquid lake) at 79-91%; 6:57, 10 chapters | 16 views, 0 likes at ~38 h: above most longs (0-10), below Shooting stars (29); a top search term alone did not lift reach |
 
 ## Data check 2026-12-15 (SHORT-B run, stats.json 12:19Z / 17:25Z)
 - Channel: 59,593 views, 52 subscribers, 77 videos. Fastest heart 1,056 + 6 likes (~20 h); See breath 917 + 12 (~24 h); Christmas trees 1,030 + 3; Light AGE 1,041 + 8; Salt ice 1,085 + 16; Sun sneeze 1,186 + 9. Coldest-place long 4 views at ~5 h. Still the ~1k wall. Filled the 48 h result for ep58. No unanswered viewer comments (0 replies queued).
@@ -608,3 +608,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-17 | ep69 GREEN polar bear (u47BHgr27Ho) | true-story mystery; hero changes colour on screen; WHY; animal colour / optics; 31.8 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-17 (LONG run, stats.json 01:58Z)
+- Channel: 62,831 views, 52 subscribers, 81 videos. Count to a BILLION 1,076 + 3 likes (~5 h); Smallest snowman 920 + 8; Santa speed 933 + 9. Longs: Coldest place 16 views (~38 h), Shooting stars 29, Animal sleep 2. YouTube search 1,864 views in 28 days. ep66 and ep67 are still not on YouTube (find_video jobs open). No unanswered viewer comments (0 replies, 0 hearts).
+- Retention: 'How OLD Is the Light You See at Night?' is now the flattest Short curve ever (0.99 at 51%, 0.67 at 91%). The Shooting-star long fell to 0.38 by 11% (few viewers), so this video shows the ghost star at 0 s and the exploding star by ~5 s.
+- Made LONG15 "Are the Stars You See Already DEAD? (Explained)" (16:9 deep dive, 6:59, 10 chapters, category 28). Gate 23/25 (curiosity 5, relatable 5, visual 5, certainty 5, freshness 3). Sources: NASA, BBC Sky at Night, SYFY Wire, Universe Today, EarthSky, PBS, Science News Explores, Space.com, Scientific American.
+- Dropped: Eta Carinae and 'farthest naked-eye star is 16,000 ly away' (V762 Cas: the newer Gaia distance is ~2,500 ly), and any exact odds for Betelgeuse.
+- Teaser Short ideas: 'Find your BIRTHDAY star', 'This star was dead for 160,000 years before we knew', 'Who can still see the dinosaurs?'.
+- Build notes: full render took ~9 min. Reusable helpers in long15: pstar() (star character with moods, incl. ghost), postcard(), mailbox(), trex(), longneck(), jungle(), alien(), pyramid(), temple(), rocket(), boom(), orion(), space_scope(), close(), drift() (slow push-in of the whole frame). Sound balance measured (-13.8 LUFS, TP -2.3 dB), not heard.
+- Uploaded via Zapier (26/48 this month) -> 7ePpjPX_STY, public, custom thumbnail set. Playlist, status and first comment queued in ops/queue.json.
+
+| Date | Video | What it tests | Result |
+|---|---|---|---|
+| 2026-12-17 | LONG15 Stars already DEAD? (7ePpjPX_STY) | funnel from the flattest Short curve (light age); one running metaphor (star mail) + myth verdict at ~30% + two flips (real ghost star, aliens see dinosaurs at ~80%); 6:59, 10 chapters | (fill at 48 h) |
