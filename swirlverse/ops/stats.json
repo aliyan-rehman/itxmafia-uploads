@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T01:58:17Z",
+ "updated": "2026-12-17T12:10:33Z",
  "channel": {
-  "viewCount": 62831,
+  "viewCount": 62843,
   "subscriberCount": 52,
-  "videoCount": 81
+  "videoCount": 82
  },
  "recent": [
   {
-   "id": "u47BHgr27Ho",
-   "title": "Why Is This Polar Bear GREEN? 🌀 #Swirlverse",
-   "published": "2026-12-17T01:57:08Z",
-   "duration": "PT32S",
+   "id": "7ePpjPX_STY",
+   "title": "Are the Stars You See Already DEAD? (Explained) 🌀",
+   "published": "2026-12-17T12:10:21Z",
+   "duration": "PT6M59S",
    "privacy": "public",
    "viewCount": 0,
    "likeCount": 0,
@@ -19,12 +19,24 @@
    "commentCount": 1
   },
   {
+   "id": "u47BHgr27Ho",
+   "title": "Why Is This Polar Bear GREEN? 🌀 #Swirlverse",
+   "published": "2026-12-17T01:57:08Z",
+   "duration": "PT32S",
+   "privacy": "public",
+   "viewCount": 1012,
+   "likeCount": 7,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 2
+  },
+  {
    "id": "FBQcX4C9_GM",
    "title": "How Long to Count to a BILLION? 🌀 #Swirlverse",
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1076,
+   "viewCount": 1122,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,8 +48,8 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 920,
-   "likeCount": 8,
+   "viewCount": 1146,
+   "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -48,8 +60,8 @@
    "published": "2026-12-15T17:25:10Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 933,
-   "likeCount": 9,
+   "viewCount": 1124,
+   "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -72,7 +84,7 @@
    "published": "2026-12-14T21:01:41Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1065,
+   "viewCount": 1066,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-13T12:21:35Z",
    "duration": "PT6M34S",
    "privacy": "public",
-   "viewCount": 29,
+   "viewCount": 30,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-12-12T17:14:29Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1044,
+   "viewCount": 1045,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-11T17:21:25Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1031,
+   "viewCount": 1035,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 984,
    "likeCount": 21,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "8QpAddUoKcI",
-   "title": "How Do Snowflakes Form? Why Do They Have 6 Sides? 🌀",
-   "published": "2026-12-09T12:08:44Z",
-   "duration": "PT6M11S",
-   "privacy": "public",
-   "viewCount": 9,
-   "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -597,12 +597,12 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 265,
+   "views": 266,
    "estimatedMinutesWatched": 71
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1864,
+   "views": 1866,
    "estimatedMinutesWatched": 433
   },
   {
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 254,
-   "estimatedMinutesWatched": 68
+   "views": 250,
+   "estimatedMinutesWatched": 66
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,12 +632,12 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 56742,
-   "estimatedMinutesWatched": 14320
+   "views": 56727,
+   "estimatedMinutesWatched": 14319
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
-   "views": 1,
+   "views": 0,
    "estimatedMinutesWatched": 0
   },
   {

@@ -2,19 +2,6 @@
  "jobs": [
   {
    "op": "find_video",
-   "title": "Where Could You Jump and NEVER Come Down? 🌀 #Swirlverse",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep66_jump_into_space_thumb.png",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "☄️ A normal jump leaves the ground at about 7 mph, but comet 67P lets go at about 2 mph. One hop and you'd drift away forever! In 2014 a real lander bounced there for 1 hour 50 minutes. Would you jump? 🅰️ I'D JUMP! 🅱️ NO WAY! 👇",
-   "files": [
-    "swirlverse_ep66_jump_into_space.mp4",
-    "swirlverse_ep66_jump_into_space_thumb.png"
-   ],
-   "since": "2026-12-16T02:01:44Z",
-   "note": "rechecked twice by the SHORT-C run 2026-12-16"
-  },
-  {
-   "op": "find_video",
    "title": "How HEAVY Is a Cloud? 🌀 #Swirlverse",
    "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep67_cloud_weight_thumb.png",
    "playlist_id": "PLLQeg9yAzaS8",
@@ -25,20 +12,6 @@
    ],
    "since": "2026-12-16T17:17:15Z",
    "note": "rechecked by the SHORT-C run 2026-12-17"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "7ePpjPX_STY",
-   "playlist_id": "PLD1ZRgAZqkno"
-  },
-  {
-   "op": "set_status",
-   "video_id": "7ePpjPX_STY"
-  },
-  {
-   "op": "comment",
-   "video_id": "7ePpjPX_STY",
-   "text": "⭐ Almost every star you can see is still alive! But the star that exploded in 1987 had already been gone for about 160,000 years before anyone knew. You get a magic telescope aimed at Earth's past. What do you watch first? 🅰️ DINOSAURS 🅱️ THE PYRAMID BEING BUILT 👇"
   }
  ]
 }
