@@ -621,3 +621,5 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | What it tests | Result |
 |---|---|---|---|
 | 2026-12-17 | LONG15 Stars already DEAD? (7ePpjPX_STY) | funnel from the flattest Short curve (light age); one running metaphor (star mail) + myth verdict at ~30% + two flips (real ghost star, aliens see dinosaurs at ~80%); 6:59, 10 chapters | (fill at 48 h) |
+
+- 2026-12-17 note (LONG run, worker refresh 12:10Z): 1 new viewer comment (polar bear rhyme on u47BHgr27Ho), 1 reply queued. ep66 (Jump into space) never appeared on YouTube; its find_video job expired after 24 h, same as ep63. ep67 (Cloud weight) is still open. All three need the owner's look in Buffer before any re-upload.
