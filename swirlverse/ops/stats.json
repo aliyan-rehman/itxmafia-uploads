@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-17T19:57:28Z",
+ "updated": "2026-12-17T20:53:31Z",
  "channel": {
   "viewCount": 65288,
   "subscriberCount": 52,
-  "videoCount": 82
+  "videoCount": 83
  },
  "recent": [
+  {
+   "id": "mYzVfMfuI38",
+   "title": "How DEEP Is the Deepest Hole on Earth? 🌀 #Swirlverse",
+   "published": "2026-12-17T20:53:05Z",
+   "duration": "PT35S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "7ePpjPX_STY",
    "title": "Are the Stars You See Already DEAD? (Explained) 🌀",
@@ -24,7 +36,7 @@
    "published": "2026-12-17T01:57:08Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1020,
+   "viewCount": 1022,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "eskORYoerdE",
-   "title": "Why Do Your Ears POP on a Plane? 🌀 #Swirlverse",
-   "published": "2026-12-09T17:23:31Z",
-   "duration": "PT27S",
-   "privacy": "public",
-   "viewCount": 984,
-   "likeCount": 21,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -354,10 +354,10 @@
   },
   {
    "video": "W8CoCZydROs",
-   "views": 1246,
+   "views": 1248,
    "estimatedMinutesWatched": 455,
    "averageViewDuration": 42,
-   "averageViewPercentage": 98.28,
+   "averageViewPercentage": 98.26,
    "likes": 30,
    "comments": 0,
    "shares": 0,
@@ -387,11 +387,11 @@
   },
   {
    "video": "JoB6ngqIr7w",
-   "views": 1185,
+   "views": 1187,
    "estimatedMinutesWatched": 243,
    "averageViewDuration": 18,
    "averageViewPercentage": 59.760000000000005,
-   "likes": 8,
+   "likes": 9,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
@@ -409,10 +409,10 @@
   },
   {
    "video": "odc-cu6l7ao",
-   "views": 1135,
+   "views": 1138,
    "estimatedMinutesWatched": 279,
    "averageViewDuration": 23,
-   "averageViewPercentage": 80.59,
+   "averageViewPercentage": 80.25,
    "likes": 13,
    "comments": 1,
    "shares": 0,
@@ -431,7 +431,7 @@
   },
   {
    "video": "TVzGYYTa-K0",
-   "views": 1119,
+   "views": 1120,
    "estimatedMinutesWatched": 257,
    "averageViewDuration": 22,
    "averageViewPercentage": 66.96,
@@ -439,6 +439,17 @@
    "comments": 1,
    "shares": 1,
    "subscribersGained": 2
+  },
+  {
+   "video": "GOjb67PyGGA",
+   "views": 1111,
+   "estimatedMinutesWatched": 239,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 71.48,
+   "likes": 12,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
   },
   {
    "video": "7GiVKkWLQlk",
@@ -450,17 +461,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
-  },
-  {
-   "video": "GOjb67PyGGA",
-   "views": 1110,
-   "estimatedMinutesWatched": 239,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 71.48,
-   "likes": 12,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
   },
   {
    "video": "wTO8s5SK_K4",
@@ -485,6 +485,17 @@
    "subscribersGained": 3
   },
   {
+   "video": "l8xKgpyWutM",
+   "views": 1090,
+   "estimatedMinutesWatched": 180,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 48.75,
+   "likes": 16,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "uUNisszLsGI",
    "views": 1090,
    "estimatedMinutesWatched": 264,
@@ -507,15 +518,15 @@
    "subscribersGained": 1
   },
   {
-   "video": "l8xKgpyWutM",
-   "views": 1084,
-   "estimatedMinutesWatched": 180,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 48.68,
-   "likes": 15,
+   "video": "nYQJeAAT044",
+   "views": 1074,
+   "estimatedMinutesWatched": 202,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 71.45,
+   "likes": 7,
    "comments": 1,
    "shares": 0,
-   "subscribersGained": 1
+   "subscribersGained": 0
   },
   {
    "video": "MF1spkRjfKM",
@@ -529,23 +540,12 @@
    "subscribersGained": 1
   },
   {
-   "video": "nYQJeAAT044",
-   "views": 1070,
-   "estimatedMinutesWatched": 202,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 71.51,
-   "likes": 7,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "0o-hJCPgeu0",
-   "views": 1055,
-   "estimatedMinutesWatched": 254,
+   "views": 1066,
+   "estimatedMinutesWatched": 255,
    "averageViewDuration": 22,
-   "averageViewPercentage": 81.16,
-   "likes": 5,
+   "averageViewPercentage": 80.72,
+   "likes": 6,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
@@ -573,15 +573,15 @@
    "subscribersGained": 0
   },
   {
-   "video": "QkPOzIthKN4",
-   "views": 1051,
-   "estimatedMinutesWatched": 497,
-   "averageViewDuration": 43,
-   "averageViewPercentage": 91.66,
-   "likes": 19,
+   "video": "cmMVejB_if4",
+   "views": 1053,
+   "estimatedMinutesWatched": 293,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 96.39,
+   "likes": 8,
    "comments": 1,
    "shares": 0,
-   "subscribersGained": 5
+   "subscribersGained": 1
   }
  ],
  "traffic28": [
@@ -592,28 +592,28 @@
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 38,
-   "estimatedMinutesWatched": 7
+   "views": 39,
+   "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 266,
+   "views": 278,
    "estimatedMinutesWatched": 71
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1866,
-   "estimatedMinutesWatched": 433
+   "views": 1941,
+   "estimatedMinutesWatched": 446
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 105,
-   "estimatedMinutesWatched": 142
+   "views": 118,
+   "estimatedMinutesWatched": 177
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 250,
-   "estimatedMinutesWatched": 66
+   "views": 265,
+   "estimatedMinutesWatched": 68
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 56727,
-   "estimatedMinutesWatched": 14319
+   "views": 58769,
+   "estimatedMinutesWatched": 14770
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

@@ -3704,6 +3704,49 @@
    "key": "edf4e239111400a7a3e480576d88084e19b10e72",
    "ran": "2026-12-17T17:23:53Z",
    "error": "buffer createPost: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "mYzVfMfuI38",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "8638e3e139608e6b124f344edb2a9f006a0d532d",
+   "ran": "2026-12-17T20:53:22Z",
+   "result": "UExMUWVnOXlBemFTOC4zMUEyMkQwOTk0NTg4MDgw"
+  },
+  {
+   "op": "set_status",
+   "video_id": "mYzVfMfuI38",
+   "key": "aa5d51ae8ebeb31ef368352a32cd62a550fdc94e",
+   "ran": "2026-12-17T20:53:24Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "mYzVfMfuI38",
+   "text": "🕳️ The deepest hole on Earth is only 9 inches wide, but it goes down 7.6 miles (12,262 m). That's deeper than the deepest ocean, and the rock at the bottom is hot enough to bake cookies! Would you open the lid? 🅰️ OPEN IT! 🅱️ NO WAY! 👇",
+   "key": "4d43efbfae355dc8406f4182227f12f94140e1a7",
+   "ran": "2026-12-17T20:53:25Z",
+   "result": "Ugy0UEm-b_dPUhg2p1Z4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep70_deepest_hole.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep70_deepest_hole_thumb.png",
+   "caption": "What's hiding under this rusty lid? 🕳️\nThe deepest hole on Earth: only 9 inches wide, but 7.6 miles deep. The rock down there is hot enough to bake cookies!\nWould you open it? 🅰️ OPEN IT! 🅱️ NO WAY! 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #geology #earth",
+   "files": [
+    "swirlverse_ep70_deepest_hole.mp4",
+    "swirlverse_ep70_deepest_hole_thumb.png"
+   ],
+   "key": "d07100177204f1d49bf7f11c5ee995be22b68b61",
+   "ran": "2026-12-17T20:53:27Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b244bc92b10a5b8cec245fe"
+    },
+    "instagram": {
+     "buffer_post": "6b244bc90c365b8729108eb2"
+    }
+   }
   }
  ]
 }
