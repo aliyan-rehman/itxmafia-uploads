@@ -652,3 +652,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-18 | ep71 icicle RIPPLES (em440u9ZsL0) | honest unsolved ending as the share trigger + side-by-side lab race (pure vs salt); first ICE / CRYSTAL GROWTH topic; WHY; 33.0 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-18 (SHORT-B run, stats.json 15:48Z)
+- Channel: 67,642 views, 52 subscribers, 84 videos. Icicle RIPPLES 1,110 + 7 likes (~15 h); Deepest hole 1,048 + 6 (~20 h); Green polar bear 1,031 + 7 (~40 h); Count to a BILLION 1,131 + 3 (~44 h). Still the ~1k wall. Retention at 51%: Light AGE 0.99 still the flattest, Fastest heart 0.81 the best animal ladder. No unanswered viewer comments (0 replies, 0 hearts).
+- Made ep72 "Which Animal Lives the LONGEST?" (§4d LADDER, ANIMALS / LIFESPAN: first one; different family from today's geology and ice-growth Shorts; 32.6 s, category 27). Gate 21/25 (curiosity 5, relatable 4, visual 5, certainty 4, freshness 3). Sources: Guinness World Records + Gray News/WCAX 14 Dec 2026 (Jonathan 194), UAF Alaska Science Forum + Guinness (bowhead ~211), Nielsen et al. 2016 Science via National Geographic + Oxford (Greenland shark 272-512, ~392, adult ~150), Bangor University via National Geographic + Guinness (Ming 507), AMNH + Smithsonian (Turritopsis reverts to a polyp).
+- Fact notes: the jellyfish is said to 'turn back into a baby and start again', not 'never dies' (it can be eaten or get sick). Ming's age is 507 by shell bands (the NatGeo Elizabeth I line implies ~1506, so we avoid a birth year). 'You ~80' is a rounded long human life.
+- Experiment: REWIND LOOP. After 'start again', the picture rewinds (VHS lines + rewind sound) through the earlier rungs back into the punch frame, so the replay is part of the story; birthday-cake candle gauge on every rung. Compare the 80-100% retention and rewatch share with Count to a BILLION (fail-gag loop) and Fastest heart. Sound balance measured (-14.0 LUFS, TP -3.3 dB), not heard.
+- Build note: reusable helpers in ep72: cake() (candle-count gauge up to ~500 candles), count(), tortoise() (party hat), whale() (bowhead), shark() (Greenland), clam() (growth rings), jelly() (adult -> blob, red stomach), polyp(), party(), island(), sea(deep), sh_rewind() (VHS rewind montage into the punch frame).
+- NOT UPLOADED: Buffer refused again at 17:18Z: "maximum number of posts YouTube allows in a day (1)" (ep71 used today's post at 01:56Z). Same as 12-17. Nothing went out on YouTube, Instagram or Facebook. ep72 is in swirlverse/ready/ for a later slot (SHORT-A via Zapier). Zapier not used (27/48 this month).
+- RULE PROPOSAL for the owner: while Buffer allows 1 YouTube post per day, SHORT-B cannot upload on days SHORT-C used Buffer. Each SHORT-B now just stocks ready/ for the next SHORT-A.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-18 | ep72 LONGEST life (in ready/, not uploaded) | rewind loop (VHS rewind montage into the punch frame) + birthday-cake candle gauge; first ANIMAL LIFESPAN topic; §4d LADDER; 32.6 s; made for SHORT-B 22:30 PKT | (fill after upload) |
