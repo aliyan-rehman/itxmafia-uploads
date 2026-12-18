@@ -596,7 +596,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-17 | ep68 count to a BILLION (FBQcX4C9_GM) | ageing character as the gauge (beard = time) + loses-count fail gag that restarts the loop; first MATH topic; §4d LADDER + YOU; 28 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+| 2026-12-17 | ep68 count to a BILLION (FBQcX4C9_GM) | ageing character as the gauge (beard = time) + loses-count fail gag that restarts the loop; first MATH topic; §4d LADDER + YOU; 28 s; SHORT-A 02:30 PKT | ~44 h: 1,131 views, 3 likes (0.27%, lowest like rate of the week), 1 comment. Same ~1k wall; the fail-gag loop did not lift likes |
 
 ## Data check 2026-12-17 (SHORT-C run, stats.json 12-16 22:46Z)
 - Channel: 62,831 views, 53 subscribers, 80 videos. Count to a BILLION 835 + 3 likes (~1.7 h, low like rate so far); Smallest snowman 920 + 8 (~26 h); Santa speed 932 + 9 (~29 h); Fastest heart 1,065 + 6. Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). ep66 and ep67 are still not in the uploads list (find_video jobs open).
@@ -664,4 +664,10 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-18 | ep72 LONGEST life (in ready/, not uploaded) | rewind loop (VHS rewind montage into the punch frame) + birthday-cake candle gauge; first ANIMAL LIFESPAN topic; §4d LADDER; 32.6 s; made for SHORT-B 22:30 PKT | (fill after upload) |
+| 2026-12-18 | ep72 LONGEST life (uploaded 12-19 SHORT-A as QjRSLX8rzbY) | rewind loop (VHS rewind montage into the punch frame) + birthday-cake candle gauge; first ANIMAL LIFESPAN topic; §4d LADDER; 32.6 s; made for SHORT-B, published SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-19 (SHORT-A run, stats.json 12-18 17:18Z)
+- Channel: 67,642 views, 52 subscribers, 84 videos (no worker refresh since the SHORT-B check). Icicle RIPPLES 1,111 + 7; Deepest hole 1,049 + 6; Green polar bear 1,031 + 7; Count to a BILLION 1,131 + 3 (filled its 48 h row). Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). Worker errors: only the known Buffer 1-per-day refusals and expired find_video jobs.
+- Used the ready ep72 (longest life; ANIMALS / LIFESPAN, different family from yesterday's last Short, icicle ripples) after a new QA pass (32.6 s, -14.0 LUFS, TP -3.3 dB), decode check, contact-sheet + thumbnail check (frame 0 = last frame) and a record re-check (Jonathan reached his 194th-birthday milestone per AP/Gray News 14 Dec 2026 and Cambridge). Nothing rebuilt. Sound balance measured, not heard.
+- Uploaded via Zapier (28/48 this month) -> QjRSLX8rzbY, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+

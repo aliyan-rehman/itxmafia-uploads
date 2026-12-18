@@ -991,27 +991,23 @@
    "style": "toon v2 WHY, K.punch frame 0 ('WAVY ICE?!' / 'LOOK CLOSER!' + giant rippled icicle under a magnifier), side-by-side lab race (PURE smooth vs +SALT ripples), loop=True, no portal, 33.0 s, SHORT-C 07:30 PKT via Buffer, category 27",
    "thumb": "'SALT DID THIS?!' + PURE smooth icicle vs +SALT wavy icicle + arrow + shocked Kiko",
    "experiment": "HONEST UNSOLVED ENDING: payoff 'nobody knows for sure, still a mystery' (2022 study: 'so far unexplained') as the share trigger, after a side-by-side lab race; first ICE / CRYSTAL GROWTH topic"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep72_longest_life",
+   "date": "2026-12-19",
    "kind": "short",
-   "made": "2026-12-18",
-   "slot": "SHORT-B",
+   "video_id": "QjRSLX8rzbY",
    "title": "Which Animal Lives the LONGEST? 🌀 #Swirlverse",
    "topic": "which animal lives the longest / lifespan ladder (you ~80; Jonathan tortoise ~194 in 2026 - Guinness, Gray News; bowhead whale ~211 - UAF Alaska Science Forum, Guinness; Greenland shark ~392 (272-512), mature ~150 - Nielsen 2016 Science, NatGeo; Ming clam 507 shell bands - Bangor via NatGeo, Guinness; Turritopsis dohrnii reverts to polyp - AMNH, Smithsonian)",
    "category": "animals / lifespan",
-   "format": "LADDER",
-   "video": "swirlverse/ready/swirlverse_ep72_longest_life.mp4",
-   "thumb": "swirlverse/ready/swirlverse_ep72_longest_life_thumb.png",
-   "meta": "swirlverse/ready/swirlverse_ep72_longest_life_meta.json",
-   "first_comment": "🎂 A clam named Ming lived 507 years, counted ring by ring on its shell! But a tiny 4.5 mm jellyfish can turn back into a baby and start its life again. Would you hit rewind? 🅰️ REWIND! 🅱️ NO WAY! 👇",
-   "ig_caption": "Which animal lives the LONGEST? 🎂\nA tiny jellyfish can turn back into a baby and start its life again!\nWould you hit rewind? 🅰️ REWIND! 🅱️ NO WAY! 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #jellyfish",
+   "style": "toon v2 §4d LADDER, K.punch frame 0 ('LIVES FOREVER?!' / 'THIS TINY JELLY!' + immortal jellyfish on a ~500-candle cake + shocked Kiko), birthday-cake candle gauge, loop=True (VHS rewind into the punch frame), no portal, 32.6 s, SHORT-A 02:30 PKT via Zapier (made for SHORT-B 12-18, used from ready/), category 27",
+   "thumb": "LIVES FOREVER?! + jellyfish on candle cake + 'BABY AGAIN?!' burst + shocked Kiko",
    "experiment": "REWIND LOOP: the jellyfish 'starts again' and the picture literally rewinds (VHS lines + rewind sound) through the earlier rungs back into the punch frame; birthday-cake candle gauge on every rung",
-   "note": "QA passed (32.6 s, -14.0 LUFS, TP -3.3 dB, loop=True). NOT posted anywhere: Buffer refused the YouTube post at 17:18Z (1 per day limit, ep71 used today's) before the Reels were sent, so no duplicate risk. Safe to upload; also post the IG/FB Reel. Jonathan is '194 in 2026': re-check if used after his next birthday."
+   "format": "LADDER",
+   "first_comment": "🎂 A clam named Ming lived 507 years, counted ring by ring on its shell! But a tiny 4.5 mm jellyfish can turn back into a baby and start its life again. Would you hit rewind? 🅰️ REWIND! 🅱️ NO WAY! 👇",
+   "ig_caption": "Which animal lives the LONGEST? 🎂\nA tiny jellyfish can turn back into a baby and start its life again!\nWould you hit rewind? 🅰️ REWIND! 🅱️ NO WAY! 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #jellyfish"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1022,7 +1018,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 27,
+  "calls": 28,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
