@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-18T17:18:52Z",
+ "updated": "2026-12-18T20:53:19Z",
  "channel": {
   "viewCount": 67642,
   "subscriberCount": 52,
-  "videoCount": 84
+  "videoCount": 85
  },
  "recent": [
+  {
+   "id": "QjRSLX8rzbY",
+   "title": "Which Animal Lives the LONGEST? 🌀 #Swirlverse",
+   "published": "2026-12-18T20:52:41Z",
+   "duration": "PT33S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "em440u9ZsL0",
    "title": "Why Do Icicles Have RIPPLES? 🌀 #Swirlverse",
    "published": "2026-12-18T01:58:58Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 1111,
+   "viewCount": 1115,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-17T20:53:05Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 1049,
+   "viewCount": 1051,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1131,
+   "viewCount": 1132,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1153,
+   "viewCount": 1152,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-14T01:54:55Z",
    "duration": "PT37S",
    "privacy": "public",
-   "viewCount": 1040,
+   "viewCount": 1041,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-12-13T01:53:12Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1189,
+   "viewCount": 1190,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -192,7 +204,7 @@
    "published": "2026-12-12T21:01:20Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1076,
+   "viewCount": 1077,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -289,18 +301,6 @@
    "duration": "PT31S",
    "privacy": "public",
    "viewCount": 803,
-   "likeCount": 9,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "rXpsQ7EyV1c",
-   "title": "How Does This Frog Survive Being FROZEN? 🌀 #Swirlverse",
-   "published": "2026-12-10T01:54:00Z",
-   "duration": "PT31S",
-   "privacy": "public",
-   "viewCount": 1241,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -430,6 +430,28 @@
    "subscribersGained": 3
   },
   {
+   "video": "HCaQ2sxvycA",
+   "views": 1128,
+   "estimatedMinutesWatched": 214,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 68.31,
+   "likes": 11,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "FBQcX4C9_GM",
+   "views": 1120,
+   "estimatedMinutesWatched": 289,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 95.16,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "TVzGYYTa-K0",
    "views": 1120,
    "estimatedMinutesWatched": 257,
@@ -475,14 +497,25 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1101,
-   "estimatedMinutesWatched": 311,
+   "views": 1102,
+   "estimatedMinutesWatched": 312,
    "averageViewDuration": 24,
    "averageViewPercentage": 56.00999999999999,
    "likes": 22,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 3
+  },
+  {
+   "video": "l8xKgpyWutM",
+   "views": 1091,
+   "estimatedMinutesWatched": 180,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 48.64,
+   "likes": 16,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
   },
   {
    "video": "uUNisszLsGI",
@@ -507,22 +540,11 @@
    "subscribersGained": 1
   },
   {
-   "video": "l8xKgpyWutM",
-   "views": 1087,
-   "estimatedMinutesWatched": 179,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 48.67,
-   "likes": 16,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
    "video": "nYQJeAAT044",
-   "views": 1074,
+   "views": 1075,
    "estimatedMinutesWatched": 202,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 71.45,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 71.35,
    "likes": 7,
    "comments": 1,
    "shares": 0,
@@ -541,7 +563,7 @@
   },
   {
    "video": "0o-hJCPgeu0",
-   "views": 1066,
+   "views": 1067,
    "estimatedMinutesWatched": 255,
    "averageViewDuration": 22,
    "averageViewPercentage": 80.72,
@@ -560,69 +582,47 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
-  },
-  {
-   "video": "DAYEA77L28Q",
-   "views": 1053,
-   "estimatedMinutesWatched": 217,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 42.8,
-   "likes": 10,
-   "comments": 2,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "QkPOzIthKN4",
-   "views": 1051,
-   "estimatedMinutesWatched": 497,
-   "averageViewDuration": 43,
-   "averageViewPercentage": 91.66,
-   "likes": 19,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 5
   }
  ],
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 20,
-   "estimatedMinutesWatched": 25
+   "views": 22,
+   "estimatedMinutesWatched": 26
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 39,
+   "views": 42,
    "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 279,
-   "estimatedMinutesWatched": 71
+   "views": 283,
+   "estimatedMinutesWatched": 72
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1930,
-   "estimatedMinutesWatched": 445
+   "views": 2023,
+   "estimatedMinutesWatched": 463
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 118,
-   "estimatedMinutesWatched": 177
+   "views": 120,
+   "estimatedMinutesWatched": 178
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 263,
-   "estimatedMinutesWatched": 69
+   "views": 272,
+   "estimatedMinutesWatched": 71
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 20,
-   "estimatedMinutesWatched": 6
+   "views": 23,
+   "estimatedMinutesWatched": 7
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
-   "views": 9,
+   "views": 11,
    "estimatedMinutesWatched": 4
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 58567,
-   "estimatedMinutesWatched": 14740
+   "views": 60797,
+   "estimatedMinutesWatched": 15290
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

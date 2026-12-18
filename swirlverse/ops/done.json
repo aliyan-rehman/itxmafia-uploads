@@ -3849,6 +3849,49 @@
    "key": "fe6e713341cd3747550bd7b817c4d55f551b130b",
    "ran": "2026-12-18T17:18:48Z",
    "error": "buffer createPost: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "QjRSLX8rzbY",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "7f419bf60e696e319fefece55b99bee38bb7d317",
+   "ran": "2026-12-18T20:53:11Z",
+   "result": "UExMUWVnOXlBemFTOC41OURENDc2NEM1MDI5Mjky"
+  },
+  {
+   "op": "set_status",
+   "video_id": "QjRSLX8rzbY",
+   "key": "3167461dacb05fc91bcda61d4b27d15e4033ed0b",
+   "ran": "2026-12-18T20:53:12Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "QjRSLX8rzbY",
+   "text": "🎂 A clam named Ming lived 507 years, counted ring by ring on its shell! But a tiny 4.5 mm jellyfish can turn back into a baby and start its life again. Would you hit rewind? 🅰️ REWIND! 🅱️ NO WAY! 👇",
+   "key": "717ad5914bb82ae0753887b8784185d57c1e1a07",
+   "ran": "2026-12-18T20:53:14Z",
+   "result": "UgxE1cV5gJ8bjn8CPOR4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep72_longest_life.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep72_longest_life_thumb.png",
+   "caption": "Which animal lives the LONGEST? 🎂\nA tiny jellyfish can turn back into a baby and start its life again!\nWould you hit rewind? 🅰️ REWIND! 🅱️ NO WAY! 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #jellyfish",
+   "files": [
+    "swirlverse_ep72_longest_life.mp4",
+    "swirlverse_ep72_longest_life_thumb.png"
+   ],
+   "key": "adb308863a28eb69bbedd0b42d2e4ab7f375c053",
+   "ran": "2026-12-18T20:53:15Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b259d3d1b94594abeb2c7c8"
+    },
+    "instagram": {
+     "buffer_post": "6b259d3d025ce1998cb71c53"
+    }
+   }
   }
  ]
 }
