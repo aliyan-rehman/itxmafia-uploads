@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:58:18Z",
+ "updated": "2026-12-18T01:58:52Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -30,8 +30,16 @@
    "views": 8
   },
   {
+   "insightTrafficSourceDetail": "shorts",
+   "views": 7
+  },
+  {
    "insightTrafficSourceDetail": "snowflake",
    "views": 7
+  },
+  {
+   "insightTrafficSourceDetail": "animal heartbeat",
+   "views": 6
   },
   {
    "insightTrafficSourceDetail": "choicer voice",
@@ -43,10 +51,6 @@
   },
   {
    "insightTrafficSourceDetail": "larry life",
-   "views": 6
-  },
-  {
-   "insightTrafficSourceDetail": "shorts",
    "views": 6
   },
   {
@@ -96,10 +100,6 @@
   {
    "insightTrafficSourceDetail": "war of the worlds train",
    "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "a fire without end",
-   "views": 3
   }
  ],
  "suggested_from28": [
@@ -120,6 +120,10 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "KrURNxoROo4",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "L_o9FWwOy7o",
    "views": 2
   },
@@ -132,11 +136,19 @@
    "views": 2
   },
   {
+   "insightTrafficSourceDetail": "Xz0f3Huv3dE",
+   "views": 2
+  },
+  {
    "insightTrafficSourceDetail": "_iDeuHf9QWw",
    "views": 2
   },
   {
    "insightTrafficSourceDetail": "aj53XzJQ1fg",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "e9rbMPit4JE",
    "views": 2
   },
   {
@@ -150,35 +162,23 @@
   {
    "insightTrafficSourceDetail": "gVmcz5zpLCw",
    "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "jvlSsA49T2c",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "tWdes_sIGeA",
-   "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "wLcfR2JfQAc",
-   "views": 2
   }
  ],
  "age_gender28": [
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 7.6
+   "viewerPercentage": 7.5
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 21.2
+   "viewerPercentage": 21.1
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.2
+   "viewerPercentage": 2.3
   },
   {
    "ageGroup": "age18-24",
@@ -193,17 +193,17 @@
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13.9
+   "viewerPercentage": 13.8
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.4
+   "viewerPercentage": 14.5
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 11.9
+   "viewerPercentage": 11.8
   },
   {
    "ageGroup": "age45-54",
@@ -228,7 +228,7 @@
   {
    "ageGroup": "age65-",
    "gender": "female",
-   "viewerPercentage": 0.4
+   "viewerPercentage": 0.3
   },
   {
    "ageGroup": "age65-",
@@ -239,18 +239,18 @@
  "countries28": [
   {
    "country": "US",
-   "views": 41584,
-   "averageViewPercentage": 67.1
+   "views": 42931,
+   "averageViewPercentage": 67.62
   },
   {
    "country": "PH",
-   "views": 2772,
-   "averageViewPercentage": 50.93
+   "views": 2872,
+   "averageViewPercentage": 50.72
   },
   {
    "country": "GB",
-   "views": 1881,
-   "averageViewPercentage": 50.88
+   "views": 1995,
+   "averageViewPercentage": 51.53
   },
   {
    "country": "IN",
@@ -259,23 +259,18 @@
   },
   {
    "country": "ID",
-   "views": 927,
-   "averageViewPercentage": 56.2
+   "views": 877,
+   "averageViewPercentage": 54.71
   },
   {
    "country": "ZA",
-   "views": 486,
-   "averageViewPercentage": 51.65
-  },
-  {
-   "country": "PK",
-   "views": 369,
-   "averageViewPercentage": 56.67
+   "views": 523,
+   "averageViewPercentage": 51.96999999999999
   },
   {
    "country": "DE",
-   "views": 367,
-   "averageViewPercentage": 51.89
+   "views": 397,
+   "averageViewPercentage": 52.94
   },
   {
    "country": "MY",
@@ -283,60 +278,155 @@
    "averageViewPercentage": 52.28
   },
   {
-   "country": "AU",
-   "views": 287,
-   "averageViewPercentage": 46.37
+   "country": "CA",
+   "views": 301,
+   "averageViewPercentage": 59.88
+  },
+  {
+   "country": "PK",
+   "views": 298,
+   "averageViewPercentage": 54.89000000000001
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1834
+   "views": 1927
   },
   {
    "deviceType": "TV",
-   "views": 9779
+   "views": 10142
   },
   {
    "deviceType": "MOBILE",
-   "views": 36200
+   "views": 37292
   },
   {
    "deviceType": "TABLET",
-   "views": 11411
+   "views": 11795
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 59079,
-   "averageViewPercentage": 63.24999999999999
+   "views": 60992,
+   "averageViewPercentage": 63.46000000000001
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 243,
-   "averageViewPercentage": 50.99
+   "views": 265,
+   "averageViewPercentage": 51.16
   }
  ],
  "retention": {
+  "0o-hJCPgeu0": {
+   "title": "Which Animal's Heart Beats the FASTEST? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.25
+    ],
+    [
+     0.11,
+     1.17
+    ],
+    [
+     0.21,
+     1.04
+    ],
+    [
+     0.31,
+     0.93
+    ],
+    [
+     0.41,
+     0.87
+    ],
+    [
+     0.51,
+     0.81
+    ],
+    [
+     0.61,
+     0.76
+    ],
+    [
+     0.71,
+     0.68
+    ],
+    [
+     0.81,
+     0.6
+    ],
+    [
+     0.91,
+     0.5
+    ]
+   ]
+  },
+  "v8ucyYqEfZY": {
+   "title": "Why Can You SEE Your Breath in Winter? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.14
+    ],
+    [
+     0.11,
+     1.09
+    ],
+    [
+     0.21,
+     0.81
+    ],
+    [
+     0.31,
+     0.58
+    ],
+    [
+     0.41,
+     0.49
+    ],
+    [
+     0.51,
+     0.4
+    ],
+    [
+     0.61,
+     0.37
+    ],
+    [
+     0.71,
+     0.32
+    ],
+    [
+     0.81,
+     0.3
+    ],
+    [
+     0.91,
+     0.28
+    ]
+   ]
+  },
   "XH81rtyZBNU": {
    "title": "How Do Christmas Trees Survive −60°C? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.08
+     1.09
     ],
     [
      0.11,
-     1.06
+     1.07
     ],
     [
      0.21,
-     0.61
+     0.62
     ],
     [
      0.31,
-     0.41
+     0.42
     ],
     [
      0.41,
@@ -344,7 +434,7 @@
     ],
     [
      0.51,
-     0.26
+     0.27
     ],
     [
      0.61,
@@ -352,11 +442,11 @@
     ],
     [
      0.71,
-     0.18
+     0.19
     ],
     [
      0.81,
-     0.17
+     0.18
     ],
     [
      0.91,
@@ -369,7 +459,7 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.42
+     1.43
     ],
     [
      0.11,
@@ -557,7 +647,7 @@
     ],
     [
      0.21,
-     0.96
+     0.95
     ],
     [
      0.31,
@@ -586,96 +676,6 @@
     [
      0.91,
      0.41
-    ]
-   ]
-  },
-  "tsGLdl83-sw": {
-   "title": "From $4,000 to $900 Billion: How Elon Musk Got Rich",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1
-    ],
-    [
-     0.11,
-     0.56
-    ],
-    [
-     0.21,
-     0.52
-    ],
-    [
-     0.31,
-     0.44
-    ],
-    [
-     0.41,
-     0.4
-    ],
-    [
-     0.51,
-     0.4
-    ],
-    [
-     0.61,
-     0.32
-    ],
-    [
-     0.71,
-     0.32
-    ],
-    [
-     0.81,
-     0.32
-    ],
-    [
-     0.91,
-     0.32
-    ]
-   ]
-  },
-  "0VGZ2QueWoQ": {
-   "title": "Does Hot Chocolate Taste BETTER in an Orange Cup? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.16
-    ],
-    [
-     0.11,
-     1.09
-    ],
-    [
-     0.21,
-     0.93
-    ],
-    [
-     0.31,
-     0.8
-    ],
-    [
-     0.41,
-     0.75
-    ],
-    [
-     0.51,
-     0.66
-    ],
-    [
-     0.61,
-     0.61
-    ],
-    [
-     0.71,
-     0.53
-    ],
-    [
-     0.81,
-     0.47
-    ],
-    [
-     0.91,
-     0.32
     ]
    ]
   }

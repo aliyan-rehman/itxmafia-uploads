@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:53:31Z",
+ "updated": "2026-12-18T01:58:51Z",
  "channel": {
   "viewCount": 65288,
   "subscriberCount": 52,
@@ -7,13 +7,25 @@
  },
  "recent": [
   {
+   "id": "em440u9ZsL0",
+   "title": "Why Do Icicles Have RIPPLES? 🌀 #Swirlverse",
+   "published": "2026-12-18T01:58:30Z",
+   "duration": "PT34S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
+  {
    "id": "mYzVfMfuI38",
    "title": "How DEEP Is the Deepest Hole on Earth? 🌀 #Swirlverse",
    "published": "2026-12-17T20:53:05Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 1033,
+   "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -24,7 +36,7 @@
    "published": "2026-12-17T12:10:21Z",
    "duration": "PT6M59S",
    "privacy": "public",
-   "viewCount": 15,
+   "viewCount": 28,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-17T01:57:08Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1022,
+   "viewCount": 1026,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,7 +60,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1122,
+   "viewCount": 1124,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-15T17:25:10Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1126,
+   "viewCount": 1128,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-14T17:24:56Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1027,
+   "viewCount": 1024,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1241,
    "likeCount": 9,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "odc-cu6l7ao",
-   "title": "How FAST Is a Shooting Star? 🌀 #Swirlverse",
-   "published": "2026-12-09T20:56:47Z",
-   "duration": "PT29S",
-   "privacy": "public",
-   "viewCount": 1138,
-   "likeCount": 13,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 1941,
-   "estimatedMinutesWatched": 446
+   "views": 1928,
+   "estimatedMinutesWatched": 444
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,7 +612,7 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 265,
+   "views": 264,
    "estimatedMinutesWatched": 68
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 58769,
-   "estimatedMinutesWatched": 14770
+   "views": 58577,
+   "estimatedMinutesWatched": 14743
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

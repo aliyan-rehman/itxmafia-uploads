@@ -1,35 +1,18 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep71_icicle_ripples.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep71_icicle_ripples_thumb.png",
-   "title": "Why Do Icicles Have RIPPLES? 🌀 #Swirlverse",
-   "description": "Why are icicles wavy? 🧊 Look closely at an icicle outside: it often has little ripples about 1 cm (0.4 in) apart!\n• Scientists at the University of Toronto grew icicles in a spinning, freezing lab box\n• Icicles made from pure water grew smooth\n• Add a tiny pinch of salt and ripples appear, about 1 cm apart, whatever the size\n• Water running off a roof carries tiny bits of salt and minerals, so real icicles often go wavy\n• Why salt makes the ripples is still not fully explained!\nSmooth icicle or wavy icicle? Comment below! 👇 A new mystery every day.\n\nSources: Chen & Morris 2013, New Journal of Physics ('On the origin and evolution of icicle ripples'); AIP Inside Science 2013; Ladan et al. 2022, Physical Review E; University of Toronto News 2022.\n\n#shorts #science #icicles #winter #physics #swirlverse",
-   "tags": [
-    "why do icicles have ripples",
-    "icicle ripples",
-    "why are icicles wavy",
-    "icicles",
-    "how do icicles form",
-    "icicle science",
-    "winter science",
-    "ice science",
-    "salt and ice",
-    "physics shorts",
-    "science facts",
-    "fun facts",
-    "science shorts",
-    "swirlverse"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🧊 Icicles made from pure water grow SMOOTH, but a tiny pinch of salt makes ripples about 1 cm (0.4 in) apart. And scientists still can't fully explain why! Team 🅰️ SMOOTH or team 🅱️ WAVY? 👇",
-   "ig_caption": "Why are icicles wavy? 🧊\nPure water grows smooth icicles, but a tiny pinch of salt makes ripples about 1 cm apart!\n🅰️ Smooth icicle or 🅱️ wavy icicle? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #icicles #winter",
-   "files": [
-    "swirlverse_ep71_icicle_ripples.mp4",
-    "swirlverse_ep71_icicle_ripples_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "em440u9ZsL0",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "em440u9ZsL0"
+  },
+  {
+   "op": "comment",
+   "video_id": "em440u9ZsL0",
+   "text": "🧊 Icicles made from pure water grow SMOOTH, but a tiny pinch of salt makes ripples about 1 cm (0.4 in) apart. And scientists still can't fully explain why! Team 🅰️ SMOOTH or team 🅱️ WAVY? 👇"
   }
  ]
 }
