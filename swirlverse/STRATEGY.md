@@ -640,3 +640,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-18 | ep70 DEEPEST hole (mYzVfMfuI38) | mystery object at frame 0 + one uncut fall with a live depth counter; first GEOLOGY topic; §4d LADDER + YOU; 34.5 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-18 (SHORT-C run, stats.json 12-17 20:53Z)
+- Channel: 65,288 views, 52 subscribers, 83 videos (per-video numbers unchanged since the SHORT-A check; worker refreshes later today). US = 41.6K of 28-day views (67.1% avg viewed). No unanswered viewer comments (0 replies, 0 hearts). No new worker errors except the known expired find_video jobs (ep66, ep67).
+- Made ep71 "Why Do Icicles Have RIPPLES?" (WHY, ICE / CRYSTAL GROWTH: first one; different family from yesterday's big numbers and green bear and today's geology; winter + US-friendly with cm and inches; 33.0 s, category 27). Gate 22/25 (curiosity 4, relatable 4, visual 5, certainty 4, freshness 5). Sources: Chen & Morris 2013 (New Journal of Physics / arXiv 1301.4734), AIP Inside Science 2013, University of Toronto News 2022 + phys.org (Ladan et al. 2022, Physical Review E).
+- Experiment: HONEST UNSOLVED ENDING. The payoff is 'nobody knows for sure, it's still a mystery' (true: the 2022 study says the mechanism is 'so far unexplained'), after a side-by-side lab race (PURE grows smooth, +SALT grows ripples) and a roof row turning wavy. Compare comments/likes per view and the 80-100% retention with the green bear and Light AGE. Sound balance measured (-13.5 LUFS, TP -2.4 dB), not heard.
+- Fact notes: 'pure water icicles are smooth' is AIP's wording; the paper says they 'do not exhibit growing ripples'. Not used: ripples creeping upward (mm per hour), exact salt threshold (~20 mg/L).
+- Build note: reusable helpers in ep71: icicle() (taper + fixed-wavelength ripples + ring lines + drip), roof() (dusk house eave with snow), lab() (freezer box with 2 nozzles), shaker(), magnifier(), ruler(), chevrons(), snowfall().
+- Uploaded through the free Buffer route (SHORT-C) -> em440u9ZsL0 in under a minute (job ran 01:56Z): public, thumbnail ok, IG + FB posts created. Queued it just after 01:55Z because yesterday's Buffer post ran at 01:54Z (1 YouTube post per day). Zapier not used (27/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-18 | ep71 icicle RIPPLES (em440u9ZsL0) | honest unsolved ending as the share trigger + side-by-side lab race (pure vs salt); first ICE / CRYSTAL GROWTH topic; WHY; 33.0 s; SHORT-C 07:30 PKT | (fill at 48 h) |
