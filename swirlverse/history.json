@@ -1032,26 +1032,20 @@
    "experiment": "search-first from our #1 search term 'tickle' (funnel from the Nov 25 Short); biggest wow = force escalation (why fights get worse) in the last 25%",
    "slot": "LONG",
    "format": "WHY"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep74_solstice_lag",
+   "date": "2026-12-20",
    "kind": "short",
-   "made": "2026-12-19",
-   "for": "SHORT-B (Buffer refused: 1 YouTube post/day); use in the next SHORT-A",
-   "files": [
-    "swirlverse/ready/swirlverse_ep74_solstice_lag.mp4",
-    "swirlverse/ready/swirlverse_ep74_solstice_lag_thumb.png",
-    "swirlverse/ready/swirlverse_ep74_solstice_lag_meta.json"
-   ],
+   "video_id": "AylMJS6n_cs",
    "title": "Why Isn't the SHORTEST Day the Coldest? 🌀 #Swirlverse",
    "topic": "why the shortest day isn't the coldest / seasonal lag (solstice Dec 21 2026 3:50 pm EST - FOX 5 NY; coldest ~1 month later, ~mid-January - Live Science, AIP Inside Science/NOAA; most of the eastern US coldest in January - NOAA climate.gov; land and oceans release stored heat slowly - NOAA via AIP, Live Science; hottest July/August - AIP, Live Science)",
-   "style": "toon v2 WHY, K.punch frame 0 ('DARKEST DAY...' / 'NOT THE COLDEST?!' + DEC 21 calendar + thermometer falling + shocked Kiko), Earth piggy bank, LIVE CHART (sun heat vs temperature with date cursor + push-in), June vs July split, loop=True, no portal, 37.6 s, category 27",
-   "first_comment": "(in ops/done.json failed job; reuse)",
-   "timely": "publish before or soon after the 21 Dec solstice; after ~mid-Jan the hook ages"
+   "category": "27",
+   "style": "toon v2 WHY, K.punch frame 0 ('DARKEST DAY...' / 'NOT THE COLDEST?!' + DEC 21 calendar + thermometer falling + shocked Kiko), Earth piggy bank, LIVE CHART (sun heat vs temperature with date cursor + push-in), June vs July split, loop=True, no portal, 37.6 s, SHORT-A 02:30 PKT via Zapier (made for SHORT-B 12-19, used from ready/), category 27",
+   "thumb": "swirlverse_ep74_solstice_lag_thumb.png",
+   "experiment": "LIVE CHART: the hero shot is a sun-heat vs temperature chart drawn in real time with a date cursor and push-in, so the ~1-month lag is watched happening; first SEASONS / CLIMATE topic; timely (solstice Mon 21 Dec 2026)"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1062,7 +1056,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 29,
+  "calls": 30,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

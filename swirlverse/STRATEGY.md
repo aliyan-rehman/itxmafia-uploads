@@ -620,7 +620,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | What it tests | Result |
 |---|---|---|---|
-| 2026-12-17 | LONG15 Stars already DEAD? (7ePpjPX_STY) | funnel from the flattest Short curve (light age); one running metaphor (star mail) + myth verdict at ~30% + two flips (real ghost star, aliens see dinosaurs at ~80%); 6:59, 10 chapters | (fill at 48 h) |
+| 2026-12-17 | LONG15 Stars already DEAD? (7ePpjPX_STY) | funnel from the flattest Short curve (light age); one running metaphor (star mail) + myth verdict at ~30% + two flips (real ghost star, aliens see dinosaurs at ~80%); 6:59, 10 chapters | ~55 h: 33 views, 0 likes: longs still get almost no browse traffic |
 
 - 2026-12-17 note (LONG run, worker refresh 12:10Z): 1 new viewer comment (polar bear rhyme on u47BHgr27Ho), 1 reply queued. ep66 (Jump into space) never appeared on YouTube; its find_video job expired after 24 h, same as ep63. ep67 (Cloud weight) is still open. All three need the owner's look in Buffer before any re-upload.
 
@@ -639,7 +639,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-18 | ep70 DEEPEST hole (mYzVfMfuI38) | mystery object at frame 0 + one uncut fall with a live depth counter; first GEOLOGY topic; §4d LADDER + YOU; 34.5 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+| 2026-12-18 | ep70 DEEPEST hole (mYzVfMfuI38) | mystery object at frame 0 + one uncut fall with a live depth counter; first GEOLOGY topic; §4d LADDER + YOU; 34.5 s; SHORT-A 02:30 PKT | ~46 h: 1,052 views, 6 likes (0.57%), 1 comment: same ~1k wall; the mystery lid + uncut fall did not break it |
 
 ## Data check 2026-12-18 (SHORT-C run, stats.json 12-17 20:53Z)
 - Channel: 65,288 views, 52 subscribers, 83 videos (per-video numbers unchanged since the SHORT-A check; worker refreshes later today). US = 41.6K of 28-day views (67.1% avg viewed). No unanswered viewer comments (0 replies, 0 hearts). No new worker errors except the known expired find_video jobs (ep66, ep67).
@@ -706,4 +706,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-19 | ep74 SHORTEST day not coldest (in ready/) | live chart drawn in real time as the show-it-happening shot + Earth piggy bank; first SEASONS / CLIMATE topic; WHY; 37.6 s; made for SHORT-B | (fill at 48 h after it publishes) |
+| 2026-12-19 | ep74 SHORTEST day not coldest (published 12-20 SHORT-A as AylMJS6n_cs) | live chart drawn in real time as the show-it-happening shot + Earth piggy bank; first SEASONS / CLIMATE topic; WHY; 37.6 s; made for SHORT-B | (fill at 48 h) |
+
+## Data check 2026-12-20 (SHORT-A run, stats.json 12-19 19:17Z)
+- Channel: 69,806 views, 53 subscribers, 87 videos. Christmas lights TANGLE 999 + 11 likes (~19 h); Longest life 1,116 + 11 (~24 h); Icicle RIPPLES 1,122 + 7 (~43 h); Deepest hole 1,052 + 6 (~46 h, filled its row); Tickle long 12 views at ~7 h; Dead stars long 33 (~55 h, filled). Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). Worker errors: only the known Buffer 1-per-day refusal for ep74.
+- Used the ready ep74 (seasonal lag; SEASONS / CLIMATE, different family from yesterday's last Short, Christmas lights knots) after a new QA pass (37.6 s, -13.4 LUFS, TP -1.5 dB), decode check, contact-sheet check and frame 0 vs last frame check (match; follow pill over the last 2 s as designed). Facts re-checked: FOX 5 NY (solstice Mon 21 Dec 2026, 3:50 p.m. EST), Live Science and AIP Inside Science/NOAA (coldest ~1 month later). Nothing rebuilt. Sound balance measured, not heard.
+- Uploaded via Zapier (30/48 this month) -> AylMJS6n_cs, public, custom thumbnail set, published 20:52Z (a day before the solstice: timely). Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
