@@ -1019,6 +1019,19 @@
    "format": "WHY",
    "first_comment": "🎄 In a lab test, longer strings tumbled in a box for just 10 seconds tied THEMSELVES in knots about half the time, but strings under 46 cm (1.5 ft) never did! Team 🅰️ CARDBOARD or team 🅱️ CHAOS? 👇",
    "ig_caption": "Why do Christmas lights ALWAYS tangle? 🎄\nIn a lab test, a string tumbled for just 10 seconds tied itself in a knot about half the time!\nTeam 🅰️ CARDBOARD or team 🅱️ CHAOS? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #christmas #physics"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "long",
+   "video_id": "LllnfXUolYk",
+   "title": "Why Can't You TICKLE Yourself? (The Science of Tickling) 🌀",
+   "topic": "why can't you tickle yourself, deep dive (knismesis vs gargalesis, Hall & Allin 1897; cerebellum predicts self-touch - SciAm/Blakemore 2003, UCL, EU Horizon; tickle robot 0.1/0.2/0.3 s delays + 90 deg rotation, 0.2 s = external - Blakemore, Frith & Wolpert J Cogn Neurosci 1999; Harris blindfold 'machine' tickle - Psychology Today 1996, American Scientist 1999; rats 50 kHz giggles, belly, joy jumps, anxiety suppresses, cortex stimulation - Ishiyama & Brecht Science 2016 via Science News, NPR, NatGeo, EurekAlert; ape laughter 21 young apes + 3 babies, in/out breath, 10-16 My - Davila Ross 2009 via NPR, NatGeo; crickets turn down own chirps - EU Horizon, Poulet & Hedwig 2002; force escalation 38%/turn over 8 turns, own force ~half - Shergill et al. Science 2003, UCL)",
+   "category": "brain / psychology (senses)",
+   "style": "16:9 deep dive, 6:09, 10 chapters, one shot per line + punch-ins, toon v2 sets (room, lab, cage, jungle, night, boards)",
+   "thumb": "WHY CAN'T YOU TICKLE YOURSELF?! + Kiko with feather under his chin + 0% burst",
+   "experiment": "search-first from our #1 search term 'tickle' (funnel from the Nov 25 Short); biggest wow = force escalation (why fights get worse) in the last 25%",
+   "slot": "LONG",
+   "format": "WHY"
   }
  ],
  "ready": [],
@@ -1032,7 +1045,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 28,
+  "calls": 29,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }

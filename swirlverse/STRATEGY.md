@@ -683,3 +683,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-19 | ep73 Christmas lights TANGLE (4fxPCcCYyPY) | live stopwatch demo (coil knots itself in a spinning box) + over/under weave board; first EVERYDAY KNOTS topic; WHY; 35.3 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-19 (LONG run, stats.json 02:03Z)
+- Channel: 67,642 views, 52 subscribers, 85 videos. Longs still tiny: Dead stars 31 views (~2 days), Coldest place 16, Shooting stars 30. Shorts still at the ~1k wall. Top YouTube search term (28 d): 'tickle' 43 views (+ 'tickling' 6, 'tickle animation' 5), then 'koala' 22, 'coldest place on earth' 19. No unanswered viewer comments (0 replies, 0 hearts).
+- Made LONG16 "Why Can't You TICKLE Yourself? (The Science of Tickling)" (16:9 deep dive, 6:09, 10 chapters, category 27). Search-first from our #1 search term; funnel from the Short XT-0LoOVxo8 (2026-11-25). First body/psychology long since 2026-11-29. Gate 22/25 (curiosity 5, relatable 5, visual 4, certainty 5, freshness 3). Sources: Blakemore, Frith & Wolpert 1999 (J Cogn Neurosci + NeuroImage), Scientific American, UCL, EU Horizon, Hall & Allin 1897, Psychology Today/American Scientist (Harris), Ishiyama & Brecht 2016 (Science News, NPR, NatGeo, EurekAlert), Davila Ross 2009 (NPR, NatGeo), Shergill et al. 2003 (paper + UCL).
+- Fact notes: '40%' said as 'almost 40%' (paper: 38% per turn); Harris result framed as 'she thought ... like a reflex' (the robot idea itself may be funny); 'about as quick as a blink' instead of a blink duration; Panksepp's 1990s date not used (sources say 2000).
+- Build notes: render took ~8 min on 2 CPUs (voice ~10 min). Reusable helpers in long16: feather(), foot(), palm(), foam(), robot_arm(), handle_box(), dial() (delay stopwatch), tickle_meter(), rat() (belly / laugh / joy-jump), waves() (ultrasound), ape() (generic young ape face), baby(), cricket(), lever() + forcebar() (finger-press test), brainview() (cerebellum + touch area glows), speaker() (volume card), hahas(). Sound balance measured (-13.8 LUFS, TP -1.5 dB), not heard.
+- Teaser Short ideas: 'Rats LAUGH when tickled?!' (ultrasound giggles), 'Why fights always get WORSE' (38% per turn), 'The tickle ROBOT that beats your brain'.
+- Uploaded via Zapier (29/48 this month) -> LllnfXUolYk, public, custom thumbnail set. Playlist, status and first comment queued in ops/queue.json.
+
+| Date | Video | What it tests | Result |
+|---|---|---|---|
+| 2026-12-19 | LONG16 TICKLE yourself (LllnfXUolYk) | first long built on our #1 search term ('tickle'); body/psychology long vs the space/winter longs; biggest wow = force escalation at ~80%; 6:09, 10 chapters | (fill at 48 h) |
