@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T17:19:52Z",
+ "updated": "2026-12-19T19:17:01Z",
  "channel": {
   "viewCount": 69806,
-  "subscriberCount": 52,
+  "subscriberCount": 53,
   "videoCount": 87
  },
  "recent": [
@@ -12,8 +12,8 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 6,
-   "likeCount": 0,
+   "viewCount": 12,
+   "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -24,7 +24,7 @@
    "published": "2026-12-19T02:03:36Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 991,
+   "viewCount": 999,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +36,7 @@
    "published": "2026-12-18T20:52:41Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1115,
+   "viewCount": 1116,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +120,7 @@
    "published": "2026-12-15T17:25:10Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1132,
+   "viewCount": 1133,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
