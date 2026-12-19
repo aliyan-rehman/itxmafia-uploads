@@ -607,7 +607,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-17 | ep69 GREEN polar bear (u47BHgr27Ho) | true-story mystery; hero changes colour on screen; WHY; animal colour / optics; 31.8 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+| 2026-12-17 | ep69 GREEN polar bear (u47BHgr27Ho) | true-story mystery; hero changes colour on screen; WHY; animal colour / optics; 31.8 s; SHORT-C 07:30 PKT | ~43 h (stats 12-18 20:53Z): 1,031 views, 7 likes (0.7%), 3 comments (most of the week). Same ~1k wall; true-story mystery drew comments, not views |
 
 ## Data check 2026-12-17 (LONG run, stats.json 01:58Z)
 - Channel: 62,831 views, 52 subscribers, 81 videos. Count to a BILLION 1,076 + 3 likes (~5 h); Smallest snowman 920 + 8; Santa speed 933 + 9. Longs: Coldest place 16 views (~38 h), Shooting stars 29, Animal sleep 2. YouTube search 1,864 views in 28 days. ep66 and ep67 are still not on YouTube (find_video jobs open). No unanswered viewer comments (0 replies, 0 hearts).
@@ -671,3 +671,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Used the ready ep72 (longest life; ANIMALS / LIFESPAN, different family from yesterday's last Short, icicle ripples) after a new QA pass (32.6 s, -14.0 LUFS, TP -3.3 dB), decode check, contact-sheet + thumbnail check (frame 0 = last frame) and a record re-check (Jonathan reached his 194th-birthday milestone per AP/Gray News 14 Dec 2026 and Cambridge). Nothing rebuilt. Sound balance measured, not heard.
 - Uploaded via Zapier (28/48 this month) -> QjRSLX8rzbY, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
 
+
+## Data check 2026-12-19 (SHORT-C run, stats.json 12-18 20:53Z)
+- Channel: 67,642 views, 52 subscribers, 85 videos. Icicle RIPPLES 1,115 + 7 (~19 h); Deepest hole 1,051 + 6 (~29 h); Green polar bear 1,031 + 7, 3 comments (filled its 48 h row); Longest life just published. Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). No new worker errors.
+- Made ep73 "Why Do Christmas Lights ALWAYS Tangle?" (WHY, EVERYDAY PHYSICS / KNOTS: first one; different family from yesterday's geology and ice growth and today's animal lifespan; December + US-friendly with cm and ft; 35.3 s, category 27). Gate 23/25 (curiosity 5, relatable 5, visual 5, certainty 5, freshness 3). Sources: Raymer & Smith 2007 PNAS (PMC2034230), Physics Today 2007, Live Science.
+- Fact notes: the ~50% is for longer strings (plateau above ~1.5 m); none knotted under 46 cm; 120 knot types in 3,415 trials. Not used: Live Science's '100% guaranteed' line (conflicts with PNAS).
+- Experiment: LIVE STOPWATCH DEMO. The study's 10-second tumble happens on screen in a spinning box with a stopwatch while a neat coil turns into a knot (show-it-happening), then an over/under weave board. Compare the 20-40% retention and likes/views with Icicle ripples (lab race) and the ladders. Sound balance measured (-14.0 LUFS, TP -2.2 dB), not heard.
+- Build note: reusable helpers in ep73: lights() (cord + alternating glowing bulbs along any path, plug end), walk() (arc-length samples with tangents), morph() (neat coil -> seeded tangle, rotatable), plug(), cbox() (open storage box), stopwatch(), card().
+- Uploaded through the free Buffer route (SHORT-C) -> 4fxPCcCYyPY (job ran 01:58Z, after yesterday's 01:56Z Buffer post): public, thumbnail ok, IG + FB posts created. Zapier not used (28/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-19 | ep73 Christmas lights TANGLE (4fxPCcCYyPY) | live stopwatch demo (coil knots itself in a spinning box) + over/under weave board; first EVERYDAY KNOTS topic; WHY; 35.3 s; SHORT-C 07:30 PKT | (fill at 48 h) |
