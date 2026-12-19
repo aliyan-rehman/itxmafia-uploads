@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-19T19:17:01Z",
+ "updated": "2026-12-19T20:53:35Z",
  "channel": {
   "viewCount": 69806,
   "subscriberCount": 53,
-  "videoCount": 87
+  "videoCount": 88
  },
  "recent": [
+  {
+   "id": "AylMJS6n_cs",
+   "title": "Why Isn't the SHORTEST Day the Coldest? 🌀 #Swirlverse",
+   "published": "2026-12-19T20:53:06Z",
+   "duration": "PT38S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "LllnfXUolYk",
    "title": "Why Can't You TICKLE Yourself? (The Science of Tickling) 🌀",
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 12,
+   "viewCount": 16,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-18T20:52:41Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1116,
+   "viewCount": 1113,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +132,7 @@
    "published": "2026-12-15T17:25:10Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1133,
+   "viewCount": 1132,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "GOjb67PyGGA",
-   "title": "Why Do You Get SHOCKED More in Winter? 🌀 #Swirlverse",
-   "published": "2026-12-11T01:51:19Z",
-   "duration": "PT29S",
-   "privacy": "public",
-   "viewCount": 1111,
-   "likeCount": 12,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -336,7 +336,7 @@
    "estimatedMinutesWatched": 377,
    "averageViewDuration": 24,
    "averageViewPercentage": 57.82000000000001,
-   "likes": 19,
+   "likes": 18,
    "comments": 1,
    "shares": 1,
    "subscribersGained": 1
@@ -397,6 +397,17 @@
    "subscribersGained": 2
   },
   {
+   "video": "RVyEpjQZu4w",
+   "views": 1158,
+   "estimatedMinutesWatched": 299,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 91.91,
+   "likes": 10,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 2
+  },
+  {
    "video": "odc-cu6l7ao",
    "views": 1138,
    "estimatedMinutesWatched": 279,
@@ -406,6 +417,17 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
+  },
+  {
+   "video": "HCaQ2sxvycA",
+   "views": 1134,
+   "estimatedMinutesWatched": 215,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 68.5,
+   "likes": 10,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
   },
   {
    "video": "8baOPxw0Qf0",
@@ -419,22 +441,11 @@
    "subscribersGained": 3
   },
   {
-   "video": "HCaQ2sxvycA",
-   "views": 1128,
-   "estimatedMinutesWatched": 214,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 68.31,
-   "likes": 11,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
    "video": "FBQcX4C9_GM",
-   "views": 1120,
-   "estimatedMinutesWatched": 289,
+   "views": 1129,
+   "estimatedMinutesWatched": 292,
    "averageViewDuration": 27,
-   "averageViewPercentage": 95.16,
+   "averageViewPercentage": 94.56,
    "likes": 3,
    "comments": 1,
    "shares": 0,
@@ -486,14 +497,25 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1102,
-   "estimatedMinutesWatched": 312,
+   "views": 1104,
+   "estimatedMinutesWatched": 313,
    "averageViewDuration": 24,
-   "averageViewPercentage": 56.00999999999999,
-   "likes": 22,
+   "averageViewPercentage": 56.00000000000001,
+   "likes": 23,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 3
+  },
+  {
+   "video": "em440u9ZsL0",
+   "views": 1100,
+   "estimatedMinutesWatched": 281,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 58.59000000000001,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0
   },
   {
    "video": "l8xKgpyWutM",
@@ -530,10 +552,10 @@
   },
   {
    "video": "nYQJeAAT044",
-   "views": 1075,
-   "estimatedMinutesWatched": 202,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 71.35,
+   "views": 1076,
+   "estimatedMinutesWatched": 203,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 71.43,
    "likes": 7,
    "comments": 1,
    "shares": 0,
@@ -560,28 +582,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
-  },
-  {
-   "video": "IBpTrDm7T_U",
-   "views": 1054,
-   "estimatedMinutesWatched": 277,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 53.92,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
-   "video": "DAYEA77L28Q",
-   "views": 1053,
-   "estimatedMinutesWatched": 217,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 42.8,
-   "likes": 10,
-   "comments": 2,
-   "shares": 0,
-   "subscribersGained": 0
   }
  ],
  "traffic28": [
@@ -597,28 +597,28 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 270,
+   "views": 271,
    "estimatedMinutesWatched": 71
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2010,
-   "estimatedMinutesWatched": 461
+   "views": 2089,
+   "estimatedMinutesWatched": 473
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 120,
-   "estimatedMinutesWatched": 178
+   "views": 146,
+   "estimatedMinutesWatched": 233
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 267,
-   "estimatedMinutesWatched": 70
+   "views": 290,
+   "estimatedMinutesWatched": 87
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 23,
-   "estimatedMinutesWatched": 7
+   "views": 24,
+   "estimatedMinutesWatched": 9
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 59754,
-   "estimatedMinutesWatched": 15081
+   "views": 62095,
+   "estimatedMinutesWatched": 15682
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

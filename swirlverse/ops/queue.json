@@ -1,28 +1,3 @@
 {
- "jobs": [
-  {
-   "op": "playlist_add",
-   "video_id": "AylMJS6n_cs",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "AylMJS6n_cs"
-  },
-  {
-   "op": "comment",
-   "video_id": "AylMJS6n_cs",
-   "text": "🥶 Fun fact: after Dec 21 the days get LONGER, but Earth still loses more heat than it gets, so in lots of places the coldest days hit around mid-January! When does winter REALLY start? 🅰️ Shortest day (Dec 21) 🅱️ The coldest days (January) 👇"
-  },
-  {
-   "op": "ig_reel",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep74_solstice_lag.mp4",
-   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep74_solstice_lag_thumb.png",
-   "caption": "Why isn't the shortest day the coldest? 🥶\nEarth's land and oceans keep spending heat they saved all summer, so it keeps cooling for about a month after Dec 21!\nWhen does winter REALLY start? 🅰️ Shortest day or 🅱️ coldest days? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #wintersolstice #winter",
-   "files": [
-    "swirlverse_ep74_solstice_lag.mp4",
-    "swirlverse_ep74_solstice_lag_thumb.png"
-   ]
-  }
- ]
+ "jobs": []
 }

@@ -4016,6 +4016,49 @@
    "key": "73ebd121ca40776d363d1fb37800c5d0ceab2c4e",
    "ran": "2026-12-19T17:19:48Z",
    "error": "buffer createPost: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "AylMJS6n_cs",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "2f80340181bda76d876b899cb726f51814237720",
+   "ran": "2026-12-19T20:53:27Z",
+   "result": "UExMUWVnOXlBemFTOC5CNTZFOTNGQzZEODg1RUQx"
+  },
+  {
+   "op": "set_status",
+   "video_id": "AylMJS6n_cs",
+   "key": "7bb6216220d6c81bfdd1676d7977928ae717c380",
+   "ran": "2026-12-19T20:53:29Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "AylMJS6n_cs",
+   "text": "🥶 Fun fact: after Dec 21 the days get LONGER, but Earth still loses more heat than it gets, so in lots of places the coldest days hit around mid-January! When does winter REALLY start? 🅰️ Shortest day (Dec 21) 🅱️ The coldest days (January) 👇",
+   "key": "bab0615284657a24b425cfea0419622632064e6f",
+   "ran": "2026-12-19T20:53:30Z",
+   "result": "Ugy5NK4tzT6ARMtm0w14AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep74_solstice_lag.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep74_solstice_lag_thumb.png",
+   "caption": "Why isn't the shortest day the coldest? 🥶\nEarth's land and oceans keep spending heat they saved all summer, so it keeps cooling for about a month after Dec 21!\nWhen does winter REALLY start? 🅰️ Shortest day or 🅱️ coldest days? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #wintersolstice #winter",
+   "files": [
+    "swirlverse_ep74_solstice_lag.mp4",
+    "swirlverse_ep74_solstice_lag_thumb.png"
+   ],
+   "key": "0fbc30d069d660d2b149eae6008bee29aee7c2c5",
+   "ran": "2026-12-19T20:53:32Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b26eecec7a6e541bdebb8ff"
+    },
+    "instagram": {
+     "buffer_post": "6b26eecec7a6e541bdebb900"
+    }
+   }
   }
  ]
 }
