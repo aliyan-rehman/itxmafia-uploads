@@ -1034,7 +1034,24 @@
    "format": "WHY"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep74_solstice_lag",
+   "kind": "short",
+   "made": "2026-12-19",
+   "for": "SHORT-B (Buffer refused: 1 YouTube post/day); use in the next SHORT-A",
+   "files": [
+    "swirlverse/ready/swirlverse_ep74_solstice_lag.mp4",
+    "swirlverse/ready/swirlverse_ep74_solstice_lag_thumb.png",
+    "swirlverse/ready/swirlverse_ep74_solstice_lag_meta.json"
+   ],
+   "title": "Why Isn't the SHORTEST Day the Coldest? 🌀 #Swirlverse",
+   "topic": "why the shortest day isn't the coldest / seasonal lag (solstice Dec 21 2026 3:50 pm EST - FOX 5 NY; coldest ~1 month later, ~mid-January - Live Science, AIP Inside Science/NOAA; most of the eastern US coldest in January - NOAA climate.gov; land and oceans release stored heat slowly - NOAA via AIP, Live Science; hottest July/August - AIP, Live Science)",
+   "style": "toon v2 WHY, K.punch frame 0 ('DARKEST DAY...' / 'NOT THE COLDEST?!' + DEC 21 calendar + thermometer falling + shocked Kiko), Earth piggy bank, LIVE CHART (sun heat vs temperature with date cursor + push-in), June vs July split, loop=True, no portal, 37.6 s, category 27",
+   "first_comment": "(in ops/done.json failed job; reuse)",
+   "timely": "publish before or soon after the 21 Dec solstice; after ~mid-Jan the hook ages"
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
