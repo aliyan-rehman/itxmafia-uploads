@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:58:52Z",
+ "updated": "2026-12-19T02:03:43Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -70,6 +70,14 @@
    "views": 5
   },
   {
+   "insightTrafficSourceDetail": "tickle animation",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "1 billion",
+   "views": 4
+  },
+  {
    "insightTrafficSourceDetail": "beckbroplays plants vs zombies",
    "views": 4
   },
@@ -91,14 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "sus",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "tickle animation",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "war of the worlds train",
    "views": 4
   }
  ],
@@ -168,27 +168,27 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 7.5
+   "viewerPercentage": 7.6
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 21.1
+   "viewerPercentage": 21.5
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.3
+   "viewerPercentage": 2.2
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 6.6
+   "viewerPercentage": 6.4
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 9.4
+   "viewerPercentage": 9.3
   },
   {
    "ageGroup": "age25-34",
@@ -198,7 +198,7 @@
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.5
+   "viewerPercentage": 14.4
   },
   {
    "ageGroup": "age35-44",
@@ -213,7 +213,7 @@
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 5.7
   },
   {
    "ageGroup": "age55-64",
@@ -239,18 +239,18 @@
  "countries28": [
   {
    "country": "US",
-   "views": 42931,
-   "averageViewPercentage": 67.62
+   "views": 44568,
+   "averageViewPercentage": 68.31
   },
   {
    "country": "PH",
-   "views": 2872,
-   "averageViewPercentage": 50.72
+   "views": 2922,
+   "averageViewPercentage": 51.47999999999999
   },
   {
    "country": "GB",
-   "views": 1995,
-   "averageViewPercentage": 51.53
+   "views": 1952,
+   "averageViewPercentage": 51.62
   },
   {
    "country": "IN",
@@ -259,18 +259,18 @@
   },
   {
    "country": "ID",
-   "views": 877,
-   "averageViewPercentage": 54.71
+   "views": 861,
+   "averageViewPercentage": 54.86
   },
   {
    "country": "ZA",
-   "views": 523,
-   "averageViewPercentage": 51.96999999999999
+   "views": 497,
+   "averageViewPercentage": 44.59
   },
   {
    "country": "DE",
-   "views": 397,
-   "averageViewPercentage": 52.94
+   "views": 366,
+   "averageViewPercentage": 53.339999999999996
   },
   {
    "country": "MY",
@@ -283,42 +283,177 @@
    "averageViewPercentage": 59.88
   },
   {
-   "country": "PK",
-   "views": 298,
-   "averageViewPercentage": 54.89000000000001
+   "country": "AU",
+   "views": 262,
+   "averageViewPercentage": 47
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 1927
+   "views": 1978
   },
   {
    "deviceType": "TV",
-   "views": 10142
+   "views": 10535
   },
   {
    "deviceType": "MOBILE",
-   "views": 37292
+   "views": 37904
   },
   {
    "deviceType": "TABLET",
-   "views": 11795
+   "views": 12010
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 60992,
-   "averageViewPercentage": 63.46000000000001
+   "views": 62266,
+   "averageViewPercentage": 63.97999999999999
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 265,
-   "averageViewPercentage": 51.16
+   "views": 266,
+   "averageViewPercentage": 51.46999999999999
   }
  ],
  "retention": {
+  "RVyEpjQZu4w": {
+   "title": "How SMALL Is the World's Smallest Snowman? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.5
+    ],
+    [
+     0.11,
+     1.4
+    ],
+    [
+     0.21,
+     1.21
+    ],
+    [
+     0.31,
+     1.06
+    ],
+    [
+     0.41,
+     0.99
+    ],
+    [
+     0.51,
+     0.95
+    ],
+    [
+     0.61,
+     0.89
+    ],
+    [
+     0.71,
+     0.84
+    ],
+    [
+     0.81,
+     0.83
+    ],
+    [
+     0.91,
+     0.77
+    ]
+   ]
+  },
+  "HCaQ2sxvycA": {
+   "title": "How FAST Does Santa Have to Fly? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.2
+    ],
+    [
+     0.11,
+     1.1
+    ],
+    [
+     0.21,
+     0.82
+    ],
+    [
+     0.31,
+     0.74
+    ],
+    [
+     0.41,
+     0.7
+    ],
+    [
+     0.51,
+     0.67
+    ],
+    [
+     0.61,
+     0.62
+    ],
+    [
+     0.71,
+     0.6
+    ],
+    [
+     0.81,
+     0.51
+    ],
+    [
+     0.91,
+     0.45
+    ]
+   ]
+  },
+  "Z9wy2fdK_LM": {
+   "title": "What Is the COLDEST Place on Earth? (And Who Lives There) 🌀",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1
+    ],
+    [
+     0.11,
+     0.27
+    ],
+    [
+     0.21,
+     0.27
+    ],
+    [
+     0.31,
+     0.27
+    ],
+    [
+     0.41,
+     0.27
+    ],
+    [
+     0.51,
+     0.27
+    ],
+    [
+     0.61,
+     0.27
+    ],
+    [
+     0.71,
+     0.27
+    ],
+    [
+     0.81,
+     0.27
+    ],
+    [
+     0.91,
+     0.27
+    ]
+   ]
+  },
   "0o-hJCPgeu0": {
    "title": "Which Animal's Heart Beats the FASTEST? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -524,7 +659,7 @@
     ],
     [
      0.51,
-     0.36
+     0.37
     ],
     [
      0.61,
@@ -541,141 +676,6 @@
     [
      0.91,
      0.24
-    ]
-   ]
-  },
-  "JEVe7e7Oy8E": {
-   "title": "What Is a Shooting Star, Really? (Geminids Explained) 🌀",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1
-    ],
-    [
-     0.11,
-     0.38
-    ],
-    [
-     0.21,
-     0.29
-    ],
-    [
-     0.31,
-     0.19
-    ],
-    [
-     0.41,
-     0.1
-    ],
-    [
-     0.51,
-     0.1
-    ],
-    [
-     0.61,
-     0.1
-    ],
-    [
-     0.71,
-     0.1
-    ],
-    [
-     0.81,
-     0.05
-    ],
-    [
-     0.91,
-     0.1
-    ]
-   ]
-  },
-  "JoB6ngqIr7w": {
-   "title": "Why Does the SUN Make You Sneeze? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.17
-    ],
-    [
-     0.11,
-     1.13
-    ],
-    [
-     0.21,
-     0.9
-    ],
-    [
-     0.31,
-     0.74
-    ],
-    [
-     0.41,
-     0.62
-    ],
-    [
-     0.51,
-     0.53
-    ],
-    [
-     0.61,
-     0.44
-    ],
-    [
-     0.71,
-     0.37
-    ],
-    [
-     0.81,
-     0.33
-    ],
-    [
-     0.91,
-     0.28
-    ]
-   ]
-  },
-  "nYQJeAAT044": {
-   "title": "Which Animal Hears the HIGHEST Sounds? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.23
-    ],
-    [
-     0.11,
-     1.16
-    ],
-    [
-     0.21,
-     0.95
-    ],
-    [
-     0.31,
-     0.84
-    ],
-    [
-     0.41,
-     0.75
-    ],
-    [
-     0.51,
-     0.67
-    ],
-    [
-     0.61,
-     0.64
-    ],
-    [
-     0.71,
-     0.58
-    ],
-    [
-     0.81,
-     0.5
-    ],
-    [
-     0.91,
-     0.41
     ]
    ]
   }
