@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-19T02:03:42Z",
+ "updated": "2026-12-19T12:19:29Z",
  "channel": {
-  "viewCount": 67642,
+  "viewCount": 67681,
   "subscriberCount": 52,
-  "videoCount": 85
+  "videoCount": 87
  },
  "recent": [
+  {
+   "id": "LllnfXUolYk",
+   "title": "Why Can't You TICKLE Yourself? (The Science of Tickling) 🌀",
+   "published": "2026-12-19T12:19:12Z",
+   "duration": "PT6M9S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "4fxPCcCYyPY",
    "title": "Why Do Christmas Lights ALWAYS Tangle? 🌀 #Swirlverse",
    "published": "2026-12-19T02:03:36Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 990,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "QjRSLX8rzbY",
@@ -24,7 +36,7 @@
    "published": "2026-12-18T20:52:41Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1082,
+   "viewCount": 1112,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-18T01:58:58Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 1120,
+   "viewCount": 1122,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-17T01:57:08Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1031,
+   "viewCount": 1033,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +96,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1138,
+   "viewCount": 1139,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -96,7 +108,7 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1152,
+   "viewCount": 1154,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-14T21:01:41Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1069,
+   "viewCount": 1070,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -289,18 +301,6 @@
    "duration": "PT29S",
    "privacy": "public",
    "viewCount": 1111,
-   "likeCount": 12,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "IpnGM93OSW8",
-   "title": "Which Animal Dives the DEEPEST? 🌀 #Swirlverse",
-   "published": "2026-12-10T20:59:48Z",
-   "duration": "PT28S",
-   "privacy": "public",
-   "viewCount": 1046,
    "likeCount": 12,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -602,7 +602,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2009,
+   "views": 2010,
    "estimatedMinutesWatched": 461
   },
   {
@@ -612,7 +612,7 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 268,
+   "views": 267,
    "estimatedMinutesWatched": 70
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 59766,
-   "estimatedMinutesWatched": 15084
+   "views": 59754,
+   "estimatedMinutesWatched": 15081
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
