@@ -651,7 +651,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-18 | ep71 icicle RIPPLES (em440u9ZsL0) | honest unsolved ending as the share trigger + side-by-side lab race (pure vs salt); first ICE / CRYSTAL GROWTH topic; WHY; 33.0 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+| 2026-12-18 | ep71 icicle RIPPLES (em440u9ZsL0) | honest unsolved ending as the share trigger + side-by-side lab race (pure vs salt); first ICE / CRYSTAL GROWTH topic; WHY; 33.0 s; SHORT-C 07:30 PKT | ~1,122 views, 7 likes (0.6%) at ~43 h (stats 12-19 20:53Z): same ~1k wall |
 
 ## Data check 2026-12-18 (SHORT-B run, stats.json 15:48Z)
 - Channel: 67,642 views, 52 subscribers, 84 videos. Icicle RIPPLES 1,110 + 7 likes (~15 h); Deepest hole 1,048 + 6 (~20 h); Green polar bear 1,031 + 7 (~40 h); Count to a BILLION 1,131 + 3 (~44 h). Still the ~1k wall. Retention at 51%: Light AGE 0.99 still the flattest, Fastest heart 0.81 the best animal ladder. No unanswered viewer comments (0 replies, 0 hearts).
@@ -712,3 +712,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Channel: 69,806 views, 53 subscribers, 87 videos. Christmas lights TANGLE 999 + 11 likes (~19 h); Longest life 1,116 + 11 (~24 h); Icicle RIPPLES 1,122 + 7 (~43 h); Deepest hole 1,052 + 6 (~46 h, filled its row); Tickle long 12 views at ~7 h; Dead stars long 33 (~55 h, filled). Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). Worker errors: only the known Buffer 1-per-day refusal for ep74.
 - Used the ready ep74 (seasonal lag; SEASONS / CLIMATE, different family from yesterday's last Short, Christmas lights knots) after a new QA pass (37.6 s, -13.4 LUFS, TP -1.5 dB), decode check, contact-sheet check and frame 0 vs last frame check (match; follow pill over the last 2 s as designed). Facts re-checked: FOX 5 NY (solstice Mon 21 Dec 2026, 3:50 p.m. EST), Live Science and AIP Inside Science/NOAA (coldest ~1 month later). Nothing rebuilt. Sound balance measured, not heard.
 - Uploaded via Zapier (30/48 this month) -> AylMJS6n_cs, public, custom thumbnail set, published 20:52Z (a day before the solstice: timely). Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+
+## Data check 2026-12-20 (SHORT-C run, stats.json 12-19 20:53Z)
+- Channel: 69,806 views, 53 subscribers, 88 videos. Christmas lights TANGLE 999 + 11 likes (~19 h); Longest life 1,113 + 11; Icicle RIPPLES 1,122 + 7 (filled its row); Tickle long 16 views; Shortest-day Short just published. Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). No new worker errors.
+- Made ep75 "Why Do Your Teeth CHATTER When You're Cold?" (WHY, HUMAN BODY / SHIVERING: first one; different family from yesterday's animal lifespan + knots and today's seasons; US winter evening; 34.3 s, category 27). Gate 21/25 (curiosity 4, relatable 5, visual 5, certainty 4, freshness 3). Sources: Live Science ('Why do we shiver when we're cold?': speedy tense/relax bursts, jaw twitch, hypothalamus, energy lost as heat), Healthline (jaw/TMJ muscles knock teeth together), Eyolfson et al. 2001 Eur J Appl Physiol (peak shivering 4.9x resting; earlier report 5x).
+- Fact notes: said 'up to about five times' (4.9x measured, 15 people in 8 C water); 'lots of it turns into heat' (Live Science: 'much of it'); poll is a preference, no claim about which warms faster.
+- Experiment: ON-BODY HEAT METER. The hero shot is Kiko shivering while an x-ray glow and a 1X..5X meter climb live, then a push-in at 5X. Compare 50-80% retention and likes/views with the live chart (ep74) and stopwatch (ep73). Sound balance measured (-13.7 LUFS, TP -3.0 dB), not heard.
+- Build note: reusable helpers in ep75: teeth() (front-view mouth, gap 0..1), chat() (quantised chatter), muscle() (tense/relax belly with tendons, any angle), heatmeter() (1X..5X), brain() (hypothalamus alarm glow), bodytherm(), heatwaves(), snowbg().
+- Uploaded through the free Buffer route (SHORT-C, job ran 01:50Z): result 'pending' (Buffer post 6b273473425e7504c4733917), IG + FB posts created; find_video job queued to fill the id, thumbnail, playlist and first comment. Zapier not used (30/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-20 | ep75 Teeth CHATTER (pending, Buffer 6b273473425e7504c4733917) | on-body heat meter (shiver -> heat 1X..5X live) + jaw close-up; first HUMAN BODY / SHIVERING topic; WHY; 34.3 s; SHORT-C 07:30 PKT | (fill at 48 h) |
