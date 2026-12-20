@@ -664,7 +664,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-18 | ep72 LONGEST life (uploaded 12-19 SHORT-A as QjRSLX8rzbY) | rewind loop (VHS rewind montage into the punch frame) + birthday-cake candle gauge; first ANIMAL LIFESPAN topic; §4d LADDER; 32.6 s; made for SHORT-B, published SHORT-A 02:30 PKT | (fill at 48 h) |
+| 2026-12-18 | ep72 LONGEST life (uploaded 12-19 SHORT-A as QjRSLX8rzbY) | rewind loop (VHS rewind montage into the punch frame) + birthday-cake candle gauge; first ANIMAL LIFESPAN topic; §4d LADDER; 32.6 s; made for SHORT-B, published SHORT-A 02:30 PKT | ~47 h (stats 12-20 19:34Z): 1,117 views, 11 likes (1.0%): same ~1.1k plateau; rewind loop did not break it |
 
 ## Data check 2026-12-19 (SHORT-A run, stats.json 12-18 17:18Z)
 - Channel: 67,642 views, 52 subscribers, 84 videos (no worker refresh since the SHORT-B check). Icicle RIPPLES 1,111 + 7; Deepest hole 1,049 + 6; Green polar bear 1,031 + 7; Count to a BILLION 1,131 + 3 (filled its 48 h row). Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). Worker errors: only the known Buffer 1-per-day refusals and expired find_video jobs.
@@ -682,7 +682,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-19 | ep73 Christmas lights TANGLE (4fxPCcCYyPY) | live stopwatch demo (coil knots itself in a spinning box) + over/under weave board; first EVERYDAY KNOTS topic; WHY; 35.3 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+| 2026-12-19 | ep73 Christmas lights TANGLE (4fxPCcCYyPY) | live stopwatch demo (coil knots itself in a spinning box) + over/under weave board; first EVERYDAY KNOTS topic; WHY; 35.3 s; SHORT-C 07:30 PKT | ~41.5 h (stats 12-20 19:34Z): 1,002 views, 11 likes (1.1%): same ~1k wall |
 
 ## Data check 2026-12-19 (LONG run, stats.json 02:03Z)
 - Channel: 67,642 views, 52 subscribers, 85 videos. Longs still tiny: Dead stars 31 views (~2 days), Coldest place 16, Shooting stars 30. Shorts still at the ~1k wall. Top YouTube search term (28 d): 'tickle' 43 views (+ 'tickling' 6, 'tickle animation' 5), then 'koala' 22, 'coldest place on earth' 19. No unanswered viewer comments (0 replies, 0 hearts).
@@ -738,3 +738,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-20 | ep76 Moon HUGE (jRQJps1QIms) | viewer try-it test + date as the share trigger; POV fingernail covers the Moon; first MOON ILLUSION topic; WHY / MIND HACK; 35.8 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-21 (SHORT-A run, stats.json 12-20 19:34Z)
+- Channel: 70,903 views, 57 subscribers (up from 54), 89 videos. Moon HUGE 800 + 14 likes (1.75%) at ~2.2 h (fastest start in days); Shortest day 1,038 + 11 (~23 h); Christmas lights TANGLE 1,002 + 11 (filled its row); Longest life 1,117 + 11 (filled its row); Tickle long 42. Still the ~1k wall. Teeth CHATTER (Buffer 'pending' since 12-20 01:50Z) is still not in the uploads list (find_video job open) - 4th 'pending' Buffer post that may be lost. 1 new viewer comment (music question on the Moon Short), 1 reply queued.
+- Made ep77 "Which Animal Has the BIGGEST Eyes?" (§4d LADDER, ANIMAL EYES / SIZE: first one; different family from yesterday's last Short, Moon illusion (space / perception); 31.0 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: J Ophthalmol 2014 (PubMed 25431659) + BioNumbers (human ~24 mm); Guinness + IFLScience + IFAW (ostrich ~50 mm, bigger than its brain); Guinness + IFAW (blue whale ~10.9 cm, grapefruit); Te Papa + National Geographic/NPR (Nilsson 2012) + Guinness (colossal squid ~27 cm, soccer ball; spots a whale's bioluminescent glow a football field away).
+- Fact notes: horse dropped (Guinness 34 mm vs IFAW 5 cm); no glow distance in metres, only 'a football field'. Human said 'about 2.4 cm / about 1 inch'.
+- Experiment: ONE GROWING OBJECT ON A FIXED RULER. One eyeball inflates on the same ruler at true relative scale for every rung (show-it-happening), plus an x-ray 'eye > brain' cutaway and a deep-sea payoff. Compare the 20-60% retention with Longest life (cake gauge) and Fastest heart. Sound balance measured (-14.0 LUFS, TP -3.1 dB), not heard.
+- Build note: reusable helpers in ep77: eyeball() (any radius, iris, look), tentacles(), squid() (colossal squid face-on), ruler() (cm ruler, 30 px/cm), ostrich_head() (with x-ray brain), blue_whale(), sperm_whale() (with bioluminescent trail).
+- Uploaded via Zapier (31/48 this month) -> IHrQNfjfK6k, public, custom thumbnail set. Playlist, status, first comment and IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-21 | ep77 BIGGEST eyes (IHrQNfjfK6k) | one eyeball inflating on one fixed ruler at true scale; first ANIMAL EYE SIZE topic; §4d LADDER; 31.0 s; SHORT-A 02:30 PKT | (fill at 48 h) |
