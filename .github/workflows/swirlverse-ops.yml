@@ -23,6 +23,8 @@ jobs:
           ref: main
       - name: Use the latest queue
         run: git pull -q --rebase origin main
+      - name: Install Pillow
+        run: pip install -q pillow || pip install -q --break-system-packages pillow
       - name: Run worker
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -34,12 +36,13 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 swirlverse/ops/yt_ops.py
       - name: Save results
         run: |
           git config user.name "Swirlverse ops"
           git config user.email "swirlverse-bot@users.noreply.github.com"
-          git add swirlverse/ops/*.json
+          git add swirlverse/ops/*.json swirlverse/ops/ai_thumbs 2>/dev/null || git add swirlverse/ops/*.json
           git diff --cached --quiet && exit 0
           git commit -m "Swirlverse ops: queue, stats, comments [skip ci]"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done

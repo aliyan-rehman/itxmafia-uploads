@@ -311,6 +311,95 @@ def buffer_upload(job, yt):
     return {"video_id": None, "pending": True, "buffer_post": r["post"]["id"], "social": social}
 
 
+# ---------------------------------------------------------------- AI thumbnail restyle (Gemini "Nano Banana", free key only)
+GEM = "https://generativelanguage.googleapis.com/v1beta/models/"
+GEM_IMAGE_MODELS = ("gemini-2.5-flash-image", "gemini-3.1-flash-image-preview")
+
+
+def gem_call(model, parts, image_out=False, aspect=None):
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    body = {"contents": [{"parts": parts}]}
+    if image_out:
+        body["generationConfig"] = {"responseModalities": ["IMAGE"]}
+        if aspect:
+            body["generationConfig"]["imageConfig"] = {"aspectRatio": aspect}
+    req = urllib.request.Request(f"{GEM}{model}:generateContent?key={key}", json.dumps(body).encode(),
+                                 method="POST", headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"gemini {model} HTTP {e.code}: {e.read().decode(errors='replace')[:250]}")
+
+
+def ai_thumb(job, yt):
+    """Restyle our own thumbnail (same characters, same words) into a glossy pro look; verify the words; set it.
+    Any failure leaves the original thumbnail on the video."""
+    import base64, io, re
+    if not os.environ.get("GEMINI_API_KEY", "").strip():
+        return {"skipped": "GEMINI_API_KEY not set"}
+    base = None
+    for u in ([job["base_url"]] if job.get("base_url") else []) + [f"https://i.ytimg.com/vi/{job['video_id']}/maxresdefault.jpg",
+                                                                   f"https://i.ytimg.com/vi/{job['video_id']}/hqdefault.jpg"]:
+        try:
+            with urllib.request.urlopen(u, timeout=60) as r:
+                base = r.read(); break
+        except Exception:
+            continue
+    if not base:
+        return {"skipped": "could not fetch the current thumbnail"}
+    bmime = "image/png" if base[:4] == b"\x89PNG" else "image/jpeg"
+    vertical = job.get("vertical", False)
+    words = job["words"]                       # the exact text that must appear, e.g. "WHY CAN'T YOU TICKLE YOURSELF?!"
+    prompt = (f"Recreate this YouTube thumbnail as a polished, professional, eye-catching cartoon thumbnail. "
+              f"Keep the SAME cartoon character(s) exactly (same design, colours, cap and clothes) and the same idea. "
+              f"Use big glossy 3D comic lettering with thick dark outlines and a strong drop shadow. The text must read EXACTLY: \"{words}\" "
+              f"(spell every word exactly, no other words). Vibrant halftone background with radial speed lines, sparkles, "
+              f"the character large with an exaggerated expression, one bold badge or prop that hints at the topic. "
+              f"High contrast, readable at small size, {'9:16 vertical' if vertical else '16:9'} composition. No logos, no watermarks, no real people.")
+    img, used, errs = None, None, []
+    for m in GEM_IMAGE_MODELS:
+        try:
+            out = gem_call(m, [{"text": prompt}, {"inline_data": {"mime_type": bmime, "data": base64.b64encode(base).decode()}}],
+                           image_out=True, aspect="9:16" if vertical else "16:9")
+            for part in out["candidates"][0]["content"]["parts"]:
+                d = part.get("inlineData") or part.get("inline_data")
+                if d:
+                    img = base64.b64decode(d["data"]); used = m; break
+            if img:
+                break
+            errs.append(f"{m}: no image returned")
+        except Exception as e:
+            errs.append(str(e)[:200])
+    if not img:
+        return {"skipped": "no AI image (free tier unavailable or refused)", "errors": errs}
+    # verify the lettering with a free text model; reject misspellings
+    norm = lambda t: re.sub(r"[^A-Z0-9 ]", "", t.upper().replace("\u2019", "'").replace("'", "")).split()
+    try:
+        chk = gem_call("gemini-2.5-flash", [{"text": "Transcribe ALL the words visible in this image, exactly, nothing else."},
+                                            {"inline_data": {"mime_type": "image/png", "data": base64.b64encode(img).decode()}}])
+        seen = norm(" ".join(p.get("text", "") for p in chk["candidates"][0]["content"]["parts"]))
+        want = norm(words)
+        if not all(w in seen for w in want) or len([w for w in seen if w not in want]) > 3:
+            return {"skipped": "AI lettering did not match", "seen": " ".join(seen)[:120], "model": used}
+    except Exception as e:
+        return {"skipped": f"could not verify lettering: {str(e)[:120]}", "model": used}
+    from PIL import Image
+    im = Image.open(io.BytesIO(img)).convert("RGB").resize((1080, 1920) if vertical else (1280, 720), Image.LANCZOS)
+    for q in (92, 85, 78, 70):
+        buf = io.BytesIO(); im.save(buf, "JPEG", quality=q)
+        if buf.tell() < 1_900_000:
+            break
+    req = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={job['video_id']}&uploadType=media",
+                                 data=buf.getvalue(), method="POST", headers={"Authorization": "Bearer " + yt.tok, "Content-Type": "image/jpeg"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        r.read()
+    os.makedirs(P("ai_thumbs"), exist_ok=True)
+    with open(P(f"ai_thumbs/{job['video_id']}.jpg"), "wb") as f:
+        f.write(buf.getvalue())
+    return {"set": True, "model": used, "file": f"swirlverse/ops/ai_thumbs/{job['video_id']}.jpg"}
+
+
 def remove_media(files):
     import subprocess
     for f in files or []:
@@ -321,7 +410,7 @@ def remove_media(files):
 # ---------------------------------------------------------------- queue
 def job_key(j):
     import hashlib
-    raw = json.dumps({k: j.get(k) for k in ("op", "video_id", "parent_id", "playlist_id", "text", "comment_id", "item_id",
+    raw = json.dumps({k: j.get(k) for k in ("op", "video_id", "parent_id", "playlist_id", "text", "comment_id", "item_id", "words",
                                              "video_url", "title")}, sort_keys=True)
     return hashlib.sha1(raw.encode()).hexdigest()
 
@@ -352,7 +441,7 @@ def run_queue(yt):
                     out = pipedream_upload(job); res["via"] = "pipedream"
                 if out.get("pending"):
                     res["result"] = "pending"; res["buffer_post"] = out.get("buffer_post"); res["social"] = out.get("social")
-                    keep.append({"op": "find_video", "title": job["title"], "thumb_url": job.get("thumb_url"),
+                    keep.append({"op": "find_video", "title": job["title"], "thumb_url": job.get("thumb_url"), "thumb_words": job.get("thumb_words"),
                                  "playlist_id": job.get("playlist_id"), "first_comment": job.get("first_comment"),
                                  "files": job.get("files"), "since": res["ran"]})
                     remove_media([f for f in (job.get("files") or []) if f.endswith(".mp4")])
@@ -370,12 +459,16 @@ def run_queue(yt):
                     res["social"] = social_post(job["video_url"], job["ig_caption"], job.get("thumb_url"))
                 remove_media(job.get("files"))
                 # follow-ups (run when the YouTube secrets exist)
+                if job.get("thumb_words"):
+                    keep.append({"op": "ai_thumb", "video_id": vid, "words": job["thumb_words"], "vertical": True})
                 for extra in ([{"op": "playlist_add", "video_id": vid, "playlist_id": job["playlist_id"]}]
                               if job.get("playlist_id") else []) + \
                              [{"op": "set_status", "video_id": vid}] + \
                              ([{"op": "comment", "video_id": vid, "text": job["first_comment"]}]
                               if job.get("first_comment") else []):
                     keep.append(extra)
+            elif op == "ai_thumb":
+                res["result"] = ai_thumb(job, yt)
             elif op == "find_video":
                 pl = yt.get("playlistItems", {"part": "snippet", "playlistId": UPLOADS, "maxResults": 15})
                 hit = next((i for i in pl.get("items", []) if i["snippet"]["title"].strip() == job["title"][:100].strip()), None)
@@ -393,6 +486,8 @@ def run_queue(yt):
                     except Exception as e:
                         res["thumbnail"] = f"error: {str(e)[:120]}"
                 remove_media(job.get("files"))
+                if job.get("thumb_words"):
+                    keep.append({"op": "ai_thumb", "video_id": vid, "words": job["thumb_words"], "vertical": True})
                 for extra in ([{"op": "playlist_add", "video_id": vid, "playlist_id": job["playlist_id"]}] if job.get("playlist_id") else []) + \
                              [{"op": "set_status", "video_id": vid}] + \
                              ([{"op": "comment", "video_id": vid, "text": job["first_comment"]}] if job.get("first_comment") else []):

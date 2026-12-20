@@ -79,3 +79,8 @@ Pipedream started answering 503 on 2026-12-04. Buffer's free plan can publish Yo
 5. **Instagram and Facebook (optional, same free account; the free plan allows 3 channels):** Channels → Connect → **Instagram → Professional account via Instagram login** (@swirl.verse), and → **Facebook Page** (Swirlverse). Every Short then also goes out as a Reel on both. Meta API Part C is not needed.
 6. Tell Claude "Buffer done". Claude posts the waiting Short as a live test.
 The worker then uses Buffer automatically: it uploads the Short, finds it on the channel, sets the custom thumbnail with your own Google access, and does the playlist, first comment and Reels as before.
+
+## Part E: AI thumbnails with Gemini (Nano Banana), free key
+1. Go to https://aistudio.google.com/apikey with your Google account and click **Create API key**. **Do NOT add billing or a payment card**; without billing it can never charge you.
+2. In GitHub (Settings → Secrets → Actions), add `GEMINI_API_KEY`.
+3. Tell Claude "Gemini done". Claude restyles one existing thumbnail as a test. If Google gives no free image quota, the result says so and nothing changes.

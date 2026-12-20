@@ -191,6 +191,19 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 7. **Shorts:** do NOT `git rm` the root media yourself. Queue `{"op":"ig_reel","video_url":<raw mp4>,"cover_url":<raw png>,"caption":"<Instagram caption>","files":["swirlverse_<id>.mp4","swirlverse_<id>_thumb.png"]}`. The worker posts the Reel to Instagram (@swirl.verse) and the Facebook Page (Swirlverse), then deletes the media, even if Instagram fails or isn't set up.
    **Long:** delete the 2 media files from the repo root (`git rm`). Always remove them from `swirlverse/ready/` if they came from there. Commit and push.
 
+### AI thumbnail upgrade (owner request 2026-12-21, free Gemini key only)
+- The owner loves Nano-Banana-style thumbnails: glossy 3D comic lettering, a halftone/burst background, a big expressive Kiko or Nova.
+- Always still render OUR thumbnail with thumbkit in that spirit:
+  - 2–4 huge words split over 2 lines, one word in gold
+  - a thick dark outline + drop shadow
+  - a pink/purple or blue halftone burst
+  - the character large on one side with an exaggerated face
+  - one badge or prop
+- Then let the worker try to upgrade it:
+  - **Buffer Shorts:** add `"thumb_words":"<EXACT words on our thumbnail>"` to the upload job. The worker queues `ai_thumb` itself after YouTube shows the video.
+  - **Zapier long videos:** after the upload, queue `{"op":"ai_thumb","video_id":"<id>","words":"<EXACT words>","vertical":false}`.
+- The worker sends our thumbnail to Gemini's image model and asks for the same characters and the same words in the pro style. It checks the lettering with a free Gemini text model, then sets the new thumbnail. Misspelled text, no free quota or any error → our thumbnail stays. Mention the result in the next notification ("🎨 AI thumbnail: set / skipped (reason)").
+
 ### Instagram caption (all Shorts)
 - Line 1: the hook question with 1 emoji.
 - Line 2: one surprising true line from the video.
