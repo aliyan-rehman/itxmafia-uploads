@@ -1,34 +1,16 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep75_teeth_chatter.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep75_teeth_chatter_thumb.png",
+   "op": "find_video",
    "title": "Why Do Your Teeth CHATTER When You're Cold? 🌀 #Swirlverse",
-   "description": "Why do your teeth chatter when you're cold? 🥶\n• When you cool down, your brain's hypothalamus sounds the alarm\n• Your muscles tense and relax super fast: that's shivering\n• Your jaw muscles shiver too, so your upper and lower teeth knock together\n• Every twitch burns energy and much of it becomes heat, so shivering is your built-in heater\n• Hard shivering can make up to about 5 times your resting heat (a 2001 lab study measured 4.9x)\nTo warm up: shivering or jumping jacks? Comment below! 👇 A new mystery every day.\n\nSources: Live Science, 'Why do we shiver when we're cold?'; Healthline, 'Teeth chattering'; Eyolfson et al. 2001, 'Measurement and prediction of peak shivering intensity in humans', Eur J Appl Physiol.\n\n#shorts #science #winter #humanbody #funfacts #swirlverse",
-   "tags": [
-    "why do teeth chatter when cold",
-    "teeth chattering",
-    "why do we shiver",
-    "shivering",
-    "why do we shiver when cold",
-    "human body facts",
-    "body science",
-    "winter science",
-    "cold weather",
-    "science facts",
-    "fun facts",
-    "science shorts",
-    "swirlverse"
-   ],
-   "category_id": "27",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep75_teeth_chatter_thumb.png",
    "playlist_id": "PLLQeg9yAzaS8",
    "first_comment": "🥶 Fun fact: hard shivering can make up to about 5x the heat your body makes at rest, and your jaw muscles join in, so your teeth chatter! To warm up, which would you pick? 🅰️ Shivering 🅱️ Jumping jacks",
-   "ig_caption": "Why do your teeth chatter when you're cold? 🥶\nYour jaw muscles shiver too, and every twitch turns into heat: hard shivering can make up to about 5x your resting heat!\nTo warm up: 🅰️ shivering or 🅱️ jumping jacks? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #humanbody #winter",
    "files": [
     "swirlverse_ep75_teeth_chatter.mp4",
     "swirlverse_ep75_teeth_chatter_thumb.png"
-   ]
+   ],
+   "since": "2026-12-20T01:50:41Z"
   }
  ]
 }
