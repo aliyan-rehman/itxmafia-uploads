@@ -25,6 +25,13 @@
    "op": "comment",
    "video_id": "jRQJps1QIms",
    "text": "🌕 Try it tonight: stretch out your arm and your fingernail covers the Moon, even when it looks HUGE on the horizon! Photos prove it never grows. What do you see? 🅰️ GIANT MOON or 🅱️ TINY NAIL? 👇"
+  },
+  {
+   "op": "ai_thumb",
+   "video_id": "7ePpjPX_STY",
+   "words": "THE STARS YOU SEE ALREADY DEAD?!",
+   "vertical": false,
+   "test": "gemini-test 2026-12-21"
   }
  ]
 }
