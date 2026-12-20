@@ -1,40 +1,6 @@
 {
  "jobs": [
   {
-   "op": "set_status",
-   "video_id": "XT-0LoOVxo8",
-   "ran": "2026-11-25T10:56:19Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "XT-0LoOVxo8",
-   "text": "Real fact 🤖 In a 1999 UCL study, adding a 0.2 s delay through a robot made people's own touch feel about as tickly as someone else's!\n\nWhich world do you pick? 🅰️ Our world  🅱️ Delay world 👇",
-   "ran": "2026-11-25T10:56:21Z",
-   "result": "Ugx6dwE-eSuLeGSbXS54AaABAg"
-  },
-  {
-   "op": "reply",
-   "parent_id": "Ugzgmmwe6mYt2AlMgV94AaABAg",
-   "text": "Fair answer! 😄 And time really does depend on height: in 2010, atomic clocks at NIST measured it tick faster when raised just 33 cm.",
-   "ran": "2026-11-25T10:56:22Z",
-   "result": "Ugzgmmwe6mYt2AlMgV94AaABAg.AdRqPQVb5BwAdcsHzRplYo"
-  },
-  {
-   "op": "delete_comment",
-   "comment_id": "mmwe6mYt2AlMgV94AaABAg.AdRqPQVb5BwAdcsJhdzOP5",
-   "key": "a2e5b4d8c29db80ea3ccdd32b0d9e17dcb151014",
-   "ran": "2026-11-25T13:25:11Z",
-   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid.\",\n    \"errors\": [\n      {\n        \"message\": \"The API server failed to successfully proc"
-  },
-  {
-   "op": "delete_playlist_item",
-   "item_id": "UExMUWVnOXlBemFTOC5DQUNERDQ2NkIzRUQxNTY1",
-   "key": "acd4a69a1fce731dfbe85a8b9bdbef5cd97e9f5b",
-   "ran": "2026-11-25T13:25:12Z",
-   "result": "deleted"
-  },
-  {
    "op": "delete_comment",
    "comment_id": "Ugzgmmwe6mYt2AlMgV94AaABAg.AdRqPQVb5BwAdcsJhdzOP5",
    "key": "dd37424ea67aba2d9f10f81cee51be53faea32e9",
@@ -4159,6 +4125,57 @@
      "gemini gemini-3.1-flash-image-preview HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on thi"
     ]
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "IHrQNfjfK6k",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "631c640867efa074abb2218f041bc008d37a7b03",
+   "ran": "2026-12-20T21:01:16Z",
+   "result": "UExMUWVnOXlBemFTOC5ERkUyQTM0MzEwQjZCMTY5"
+  },
+  {
+   "op": "set_status",
+   "video_id": "IHrQNfjfK6k",
+   "key": "cf9176d1e737352be3d6bf64a69c99caecc6e2d4",
+   "ran": "2026-12-20T21:01:18Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "IHrQNfjfK6k",
+   "text": "👁️ Fun fact: an ostrich's eye is bigger than its own brain, and a colossal squid's eye is about 27 cm wide, as big as a soccer ball! Which eyes would you pick? 🅰️ OSTRICH eyes 🅱️ SQUID eyes 👇",
+   "key": "75f8b8a6f1e274c885813af6e97e5cf6f7f1c909",
+   "ran": "2026-12-20T21:01:20Z",
+   "result": "Ugwe8xu5dyCxC6c0fxt4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep77_biggest_eyes.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep77_biggest_eyes_thumb.png",
+   "caption": "Which animal has the BIGGEST eyes? 👁️\nA colossal squid's eye is about 27 cm wide, as big as a soccer ball!\nOstrich eyes 🅰️ or squid eyes 🅱️? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #squid",
+   "files": [
+    "swirlverse_ep77_biggest_eyes.mp4",
+    "swirlverse_ep77_biggest_eyes_thumb.png"
+   ],
+   "key": "70eaf3059b47966864207a799af0ed6118bee1c7",
+   "ran": "2026-12-20T21:01:21Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b2842231ade8fa540c2b01a"
+    },
+    "instagram": {
+     "buffer_post": "6b284224776224d70804484a"
+    }
+   }
+  },
+  {
+   "op": "reply",
+   "parent_id": "UgxaWMdhYt9_AHGs7sN4AaABAg",
+   "text": "Haha, we gave the Moon a dreamy night-time tune 🌙 Too much? Tell us what vibe you'd like and we'll try it!",
+   "key": "f94d1de13b469cf953f051cebb100469f8842692",
+   "ran": "2026-12-20T21:01:25Z",
+   "result": "UgxaWMdhYt9_AHGs7sN4AaABAg.Aee2kqgFFIaAeeKPL7H12o"
   }
  ]
 }
