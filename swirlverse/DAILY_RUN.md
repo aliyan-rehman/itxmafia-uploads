@@ -191,7 +191,8 @@ python3 engine/qa.py /tmp/swirl/<id>/<id>.mp4 /tmp/swirl/<id>/<id>_thumb.png /tm
 7. **Shorts:** do NOT `git rm` the root media yourself. Queue `{"op":"ig_reel","video_url":<raw mp4>,"cover_url":<raw png>,"caption":"<Instagram caption>","files":["swirlverse_<id>.mp4","swirlverse_<id>_thumb.png"]}`. The worker posts the Reel to Instagram (@swirl.verse) and the Facebook Page (Swirlverse), then deletes the media, even if Instagram fails or isn't set up.
    **Long:** delete the 2 media files from the repo root (`git rm`). Always remove them from `swirlverse/ready/` if they came from there. Commit and push.
 
-### AI thumbnail upgrade (owner request 2026-12-21, free Gemini key only)
+### AI thumbnail upgrade: PAUSED (2026-12-21 test: the free Gemini key returns 429 "exceeded your current quota" for every image model, i.e. no free image quota). Don't queue ai_thumb and don't add thumb_words. Our own thumbkit thumbnails in the pro style below are the default. For each LONG video, also add to the notification a ready-to-paste Flow prompt ("🎨 Flow prompt: …") so the owner can make a Nano Banana version by hand.
+### (kept for reference) AI thumbnail upgrade (owner request 2026-12-21, free Gemini key only)
 - The owner loves Nano-Banana-style thumbnails: glossy 3D comic lettering, a halftone/burst background, a big expressive Kiko or Nova.
 - Always still render OUR thumbnail with thumbkit in that spirit:
   - 2–4 huge words split over 2 lines, one word in gold
