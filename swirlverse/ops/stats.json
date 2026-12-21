@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-21T02:10:57Z",
+ "updated": "2026-12-21T12:22:40Z",
  "channel": {
-  "viewCount": 70903,
+  "viewCount": 72077,
   "subscriberCount": 58,
-  "videoCount": 90
+  "videoCount": 91
  },
  "recent": [
+  {
+   "id": "WCGXd4mlRcY",
+   "title": "How Do Animals Survive the Winter? (The WEIRDEST Tricks) 🌀",
+   "published": "2026-12-21T12:22:03Z",
+   "duration": "PT6M14S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "IHrQNfjfK6k",
    "title": "Which Animal Has the BIGGEST Eyes? 🌀 #Swirlverse",
    "published": "2026-12-20T21:00:47Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 963,
+   "viewCount": 998,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-20T17:20:10Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1137,
+   "viewCount": 1152,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-19T20:53:06Z",
    "duration": "PT38S",
    "privacy": "public",
-   "viewCount": 1044,
+   "viewCount": 1047,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,7 +60,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 46,
+   "viewCount": 55,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-19T02:03:36Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1002,
+   "viewCount": 1003,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-18T20:52:41Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1117,
+   "viewCount": 1122,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -96,7 +108,7 @@
    "published": "2026-12-17T20:53:05Z",
    "duration": "PT35S",
    "privacy": "public",
-   "viewCount": 1052,
+   "viewCount": 1053,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +156,7 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1157,
+   "viewCount": 1158,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +192,7 @@
    "published": "2026-12-14T21:01:41Z",
    "duration": "PT28S",
    "privacy": "public",
-   "viewCount": 1073,
+   "viewCount": 1074,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-14T01:54:55Z",
    "duration": "PT37S",
    "privacy": "public",
-   "viewCount": 1044,
+   "viewCount": 1045,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -252,7 +264,7 @@
    "published": "2026-12-13T01:53:12Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1190,
+   "viewCount": 1191,
    "likeCount": 9,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "eHUqdz2Wx5s",
-   "title": "Where Is the COLDEST Place in the Universe? 🌀 #Swirlverse",
-   "published": "2026-12-11T20:59:53Z",
-   "duration": "PT27S",
-   "privacy": "public",
-   "viewCount": 1025,
-   "likeCount": 9,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 3
   }
  ],
  "top28": [
@@ -597,13 +597,13 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 218,
+   "views": 219,
    "estimatedMinutesWatched": 63
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2114,
-   "estimatedMinutesWatched": 478
+   "views": 2120,
+   "estimatedMinutesWatched": 480
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,7 +612,7 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 289,
+   "views": 287,
    "estimatedMinutesWatched": 86
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 61353,
-   "estimatedMinutesWatched": 15651
+   "views": 61348,
+   "estimatedMinutesWatched": 15650
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
