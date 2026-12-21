@@ -787,3 +787,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-21 | ep79 Stars TWINKLE (_714ZecM5dI) | live side-by-side brightness meters (star jumps, planet steady); first SPACE / OPTICS twinkling topic; WHY; 37.7 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-22 (SHORT-A run, stats.json 12-21 19:04Z)
+- Channel: 73,116 views, 59 subscribers (up from 58), 92 videos. Stars TWINKLE 232 + 4 likes (~2 h), BIGGEST eyes 993 + 6, Moon HUGE 1,148 + 11, Shortest day 1,048, Animals winter long 8. Still the ~1k wall. Top28 % viewed: number/ladder Shorts lead (Count to a BILLION 95%, Longest life 95%, Smallest snowman 92%, Fastest heart 81%), while the WHY Shorts sit at ~49-60%. So this run picks a LADDER.
+- Worker notes: find_video for Teeth CHATTER (ep75) gave up ('never appeared on YouTube within 24 h - check the Buffer post'); Hand warmer (ep78) is still Buffer 'pending' since 12-21 01:50Z. No unanswered viewer comments (0 replies queued, 0 hearts).
+- Made ep80 "Which Animal Has the MOST Teeth?" (§4d LADDER, ANIMAL TEETH: different family from yesterday's last Short (twinkle, space/optics); 25.3 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 4, freshness 4). Sources: Live Science + NPR (human 32), Illinois Natural History Survey + Live Science (opossum 50), Smithsonian + NHM London (great white ~300, rows), BBC Science Focus + NHM Los Angeles County + NPR (snail radula: thousands of microscopic teeth, file-like, replaced).
+- Fact notes: said 'beats them all' only about the ladder animals (some fish and an umbrella slug may have more, so no 'most of any animal' claim); left out shark lifetime totals (10,000 vs 20,000), giant armadillo (74 vs up to 100), umbrella slug 750,000 and the 12,000 maximum on screen (one source each; 1,000-12,000 is in the description, credited to Science Focus).
+- Experiment: MICROSCOPE ZOOM PAYOFF. The last rung looks toothless (counter '???') until the camera dives into its tongue and the counter blows past 1,000. Also the shortest ladder so far (25.3 s). Compare the 50-90% retention with the eye ladder (growing object on a ruler). Sound balance measured (-14.0 LUFS, TP -3.0 dB), not heard.
+- Build notes: reusable helpers in ep80: tooth() (blunt or sharp, up or down), human_mouth() (32 teeth), opossum() (front view, 50 sharp teeth), shark_jaw() (rings of teeth = rows), snail() (side view, optional tongue), shell(), leaf() (rounded with veins), radula() (scrolling tooth ribbon), magnifier() (clips any drawing into a lens), counter() (top pill), roll() (rolling number). The cut check caught a near-empty first frame on the counter shot (mouth scaled up from 0); it now starts at 55% size.
+- Uploaded via Zapier (33/48 this month) -> 1Zn30G4mzcw, public, custom thumbnail set. Playlist, status, first comment and the IG/FB Reel queued in ops/queue.json.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-22 | ep80 MOST teeth (1Zn30G4mzcw) | microscope zoom payoff (toothless-looking last rung, counter blows past 1,000); §4d LADDER; 25.3 s; SHORT-A 02:30 PKT | (fill at 48 h) |

@@ -12,6 +12,30 @@
     "swirlverse_ep78_hand_warmer_thumb.png"
    ],
    "since": "2026-12-21T01:50:46Z"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "1Zn30G4mzcw",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "1Zn30G4mzcw"
+  },
+  {
+   "op": "comment",
+   "video_id": "1Zn30G4mzcw",
+   "text": "🐌 Fun fact: a snail's tongue is a ribbon covered in THOUSANDS of tiny teeth, and new ones keep growing as the old ones wear down! Which teeth would you rather have? 🅰️ SHARK teeth 🅱️ SNAIL teeth 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep80_most_teeth.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep80_most_teeth_thumb.png",
+   "caption": "Which animal has the MOST teeth? 🦷\nA snail's tongue is a ribbon covered in THOUSANDS of tiny teeth!\nShark teeth or snail teeth? 🅰️ SHARK 🅱️ SNAIL 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #snail",
+   "files": [
+    "swirlverse_ep80_most_teeth.mp4",
+    "swirlverse_ep80_most_teeth_thumb.png"
+   ]
   }
  ]
 }

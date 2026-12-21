@@ -1113,6 +1113,17 @@
    "style": "toon v2 WHY, K.punch frame 0 ('TWINKLE TEST!' / 'STAR or PLANET?' + flashing star + steady planet + shocked Kiko), one beam zig-zagging through drifting WARM/COLD air pockets to Kiko's eye (seen star jumps + flashes), STAR vs PLANET split with 1 beam vs 7 beams and live brightness meters (FLICKER! / STEADY!), astronaut Kiko above the air (NO AIR = NO TWINKLE), rooftop TRY IT TONIGHT, loop=True, no portal, 37.7 s, SHORT-B 22:30 PKT via Buffer, category 27",
    "thumb": "STAR / OR PLANET?! + big sparkle + banded planet + shocked Kiko + TWINKLE! sticker",
    "experiment": "LIVE SIDE-BY-SIDE BRIGHTNESS METERS: star and planet each get a live bar (one jumps, one stays steady); first SPACE / OPTICS (twinkling) topic"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "short",
+   "video_id": "1Zn30G4mzcw",
+   "title": "Which Animal Has the MOST Teeth? 🌀 #Swirlverse",
+   "topic": "which animal has the most teeth / teeth ladder (you 32 - Live Science, NPR; opossum 50 - Illinois Natural History Survey, Live Science; great white ~300 at once in rows - Smithsonian, NHM London; snail thousands of teeth on a radula, 1,000-12,000, file-like, replaced - BBC Science Focus, NHM LA, NPR)",
+   "category": "animals / teeth",
+   "style": "toon v2, §4d LADDER, K.punch frame 0 ('MOST TEETH?!' / 'THOUSANDS!' + snail tongue under a magnifier + shocked Kiko), hidden 4-mouth lineup, live TOOTH COUNTER (you 32 -> opossum 50 -> great white up to 300 with rows), snail looks toothless (???), microscope dive into the tongue (counter blows past 1,000 -> 1,000s!), file scraping a leaf with new rows rolling forward, loop=True, no portal, 25.3 s, SHORT-A 02:30 PKT via Zapier, category 27",
+   "thumb": "'1,000s OF / TEETH?!' + 'ON A SNAIL!' burst + magnified tongue + shocked Kiko",
+   "experiment": "MICROSCOPE ZOOM PAYOFF: the last rung looks toothless until the camera dives into its tongue; shortest ladder yet (25.3 s)"
   }
  ],
  "ready": [],
@@ -1126,7 +1137,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 32,
+  "calls": 33,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
