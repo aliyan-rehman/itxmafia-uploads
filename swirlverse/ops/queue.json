@@ -14,34 +14,18 @@
    "since": "2026-12-21T01:50:46Z"
   },
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep79_twinkle_test.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep79_twinkle_test_thumb.png",
-   "title": "Why Do Stars Twinkle But Planets DON'T? 🌀 #Swirlverse",
-   "description": "Why do stars twinkle but planets don't? ✨🪐 The stars aren't flickering: our air is! Pockets of warm and cold air bend starlight back and forth on its way to your eyes.\n• A star is so far away that it's a single point of light, so every bend makes it jump and flash\n• A planet is much closer, so it shows a tiny disk: its many points wiggle too, but they even out\n• Above the air, astronauts see stars shine steadily, with no twinkle at all\n• Try it tonight: a twinkling dot is probably a star, a steady one is probably a planet (planets low on the horizon can twinkle too)\nTeam STAR or team PLANET? 👇 Send this to someone who loves the night sky!\n\nSources: EarthSky, Hong Kong Observatory, Space.com, Ask Dr. Universe (Washington State University).\n\n#shorts #science #space #astronomy #funfacts #swirlverse",
-   "tags": [
-    "why do stars twinkle",
-    "why do planets not twinkle",
-    "stars twinkle",
-    "star or planet",
-    "twinkle twinkle",
-    "scintillation",
-    "night sky",
-    "astronomy for kids",
-    "space facts",
-    "science shorts",
-    "fun facts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "✨ Fun fact: astronauts above the air see stars shine perfectly steady, with no twinkle at all! It's our air that bends the light. Tonight, which will you spot first? 🅰️ a TWINKLING star 🅱️ a STEADY planet 👇",
-   "ig_caption": "Why do stars twinkle but planets don't? ✨\nThe stars aren't flickering: warm and cold air bends their light on the way to your eyes!\nTeam STAR 🅰️ or team PLANET 🅱️? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #astronomy",
-   "files": [
-    "swirlverse_ep79_twinkle_test.mp4",
-    "swirlverse_ep79_twinkle_test_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "_714ZecM5dI",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "_714ZecM5dI"
+  },
+  {
+   "op": "comment",
+   "video_id": "_714ZecM5dI",
+   "text": "✨ Fun fact: astronauts above the air see stars shine perfectly steady, with no twinkle at all! It's our air that bends the light. Tonight, which will you spot first? 🅰️ a TWINKLING star 🅱️ a STEADY planet 👇"
   }
  ]
 }

@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-21T12:22:40Z",
+ "updated": "2026-12-21T17:20:13Z",
  "channel": {
-  "viewCount": 72077,
+  "viewCount": 73116,
   "subscriberCount": 58,
-  "videoCount": 91
+  "videoCount": 92
  },
  "recent": [
+  {
+   "id": "_714ZecM5dI",
+   "title": "Why Do Stars Twinkle But Planets DON'T? 🌀 #Swirlverse",
+   "published": "2026-12-21T17:20:04Z",
+   "duration": "PT38S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "WCGXd4mlRcY",
    "title": "How Do Animals Survive the Winter? (The WEIRDEST Tricks) 🌀",
    "published": "2026-12-21T12:22:03Z",
    "duration": "PT6M14S",
    "privacy": "public",
-   "viewCount": 0,
+   "viewCount": 2,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-20T21:00:47Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 998,
+   "viewCount": 999,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-20T17:20:10Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1152,
+   "viewCount": 1153,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 55,
+   "viewCount": 56,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +96,7 @@
    "published": "2026-12-18T20:52:41Z",
    "duration": "PT33S",
    "privacy": "public",
-   "viewCount": 1122,
+   "viewCount": 1123,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +156,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1141,
+   "viewCount": 1142,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 0
-  },
-  {
-   "id": "0VGZ2QueWoQ",
-   "title": "Does Hot Chocolate Taste BETTER in an Orange Cup? 🌀 #Swirlverse",
-   "published": "2026-12-12T17:14:29Z",
-   "duration": "PT30S",
-   "privacy": "public",
-   "viewCount": 1045,
-   "likeCount": 15,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
