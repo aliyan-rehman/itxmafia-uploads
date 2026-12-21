@@ -1077,6 +1077,18 @@
    "style": "toon v2, §4d LADDER, K.punch + loop",
    "thumb": "BIGGEST EYE EVER?! + SOCCER BALL! burst + true-scale YOUR EYE",
    "experiment": "ONE GROWING OBJECT ON A FIXED RULER: the same eyeball inflates on one ruler at true relative scale (30 px/cm) for every rung; 31.0 s; SHORT-A 02:30 PKT"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "short",
+   "video_id": "pending",
+   "buffer_post": "6b2885f8e5e3a1422b4013dd",
+   "title": "Why Does a Hand Warmer Get HOT When It FREEZES? 🌀 #Swirlverse",
+   "topic": "why does a click hand warmer get hot / reusable sodium acetate hand warmer (supersaturated sodium acetate stays liquid below its 54 C freezing point - The Conversation/AUT, Stony Brook, Frostburg; click disc gives nucleation sites - BBC Science Focus, Frostburg, SFU; warms to ~54 C / 129 F - BBC Science Focus, Frostburg; boil to reset - BBC, Stony Brook, SFU)",
+   "category": "chemistry / phase change",
+   "style": "toon v2 WHY, K.punch frame 0 ('FREEZES = HOT?!' / 'CLICK... 54°C!' + half-crystal pack + thermometer + heat waves + shocked Kiko), crowded salt bits (TOO MUCH SALT!), SHOULD BE SOLID / STILL LIQUID at 20°C, disc close-up with arrow, CLICK: crystal wave + % SOLID + thermometer 20->54°C in one uncut shot, boiling pot melts it back, loop=True, no portal, 32.5 s, SHORT-C 07:30 PKT via Buffer, category 27",
+   "thumb": "swirlverse_ep78_hand_warmer_thumb.png",
+   "experiment": "LIVE DUAL GAUGE: crystal wave (% solid) and thermometer climb together in one uncut shot; first CHEMISTRY / PHASE-CHANGE (hand warmer) topic"
   }
  ],
  "ready": [],

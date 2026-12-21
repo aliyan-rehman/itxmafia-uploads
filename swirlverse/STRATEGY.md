@@ -750,3 +750,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-21 | ep77 BIGGEST eyes (IHrQNfjfK6k) | one eyeball inflating on one fixed ruler at true scale; first ANIMAL EYE SIZE topic; §4d LADDER; 31.0 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-21 (SHORT-C run, stats.json 02:10Z)
+- Channel: 70,903 views (total not refreshed), 58 subscribers (up from 57), 90 videos. BIGGEST eyes 963 + 6 likes at ~5 h; Moon HUGE 1,137 + 11 (~9 h); Shortest day 1,044 + 11; Tickle long 46. Still the ~1k wall. Teeth CHATTER (ep75, Buffer 'pending' 12-20 01:50Z): the find_video job expired, "video never appeared on YouTube within 24 h". That is the 4th lost 'pending' Buffer post (ep63, ep66, ep67?, ep75). No new unanswered viewer comments (0 replies, 0 hearts).
+- Made ep78 "Why Does a Hand Warmer Get HOT When It FREEZES?" (WHY, CHEMISTRY / PHASE CHANGE: first hand-warmer topic; different family from yesterday's Shorts (weather, human body, space/perception) and today's SHORT-A (animal eyes); winter + US cold angle; 32.5 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: BBC Science Focus (sodium acetate in water, nucleation sites, up to 54°C, boil to reset), The Conversation / Allan Blackman, AUT (supersaturated, 'more than there should be', stable until a shock), Frostburg State (supercooled below its 54°C freezing point, rough disc surfaces, 54°C), Stony Brook + SFU physics demos (supersaturated, nucleates on the disc, boil to reset).
+- Fact notes: said 'up to 54°C / 129°F' (2 sources; °F is our conversion). Left out how long it stays warm (one source only) and iron (rust) warmers.
+- Experiment: LIVE DUAL GAUGE. Cause and effect in one uncut shot: the white crystal wave (with a live % SOLID) and the thermometer (20 -> 54°C) climb together. Compare the 40-70% retention with Teeth CHATTER (heat meter) and Icicle RIPPLES. Sound balance measured (-14.0 LUFS, TP -2.1 dB), not heard.
+- Build note: reusable helpers in ep78: pack() (clear pouch, crowd dots, crystal front clipped to the pouch from any disc point), thermo() (any temperature 0-60°C, label), heat_waves(), rrect() (rounded-rect points), boiling pot scene in sh_boil.
+- Uploaded through the free Buffer route (SHORT-C, job ran 01:50Z): result 'pending' (Buffer post 6b2885f8e5e3a1422b4013dd), IG + FB posts created; find_video job queued. Zapier not used (31/48 this month). Given ep75 was lost, the owner should check Buffer's failed posts if it doesn't show up.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-21 | ep78 Hand warmer FREEZES (pending, Buffer 6b2885f8e5e3a1422b4013dd) | live dual gauge (crystal % + thermometer in one uncut shot); first CHEMISTRY / PHASE-CHANGE topic; WHY; 32.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |
