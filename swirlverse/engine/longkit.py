@@ -250,6 +250,7 @@ def chapter_card(c, t):
         u = t - t0
         if 0 <= u < 2.6:
             k = back(u/0.3, 1.4) if u < 2.2 else 1 - ease((u - 2.2)/0.4)
+            if k <= 0.001: continue
             txt = CHAPTERS[ch]
             c.save(); c.translate(W - 60, 70); c.scale(k, k)
             c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(40)
