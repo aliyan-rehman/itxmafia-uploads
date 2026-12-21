@@ -762,3 +762,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-21 | ep78 Hand warmer FREEZES (pending, Buffer 6b2885f8e5e3a1422b4013dd) | live dual gauge (crystal % + thermometer in one uncut shot); first CHEMISTRY / PHASE-CHANGE topic; WHY; 32.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-21 (LONG run, stats.json 02:10Z)
+- Channel: 70,903 views, 58 subscribers, 90 videos. Shorts still at the ~1k wall (BIGGEST eyes 963 at ~5 h, Moon HUGE 1,137). Longs still tiny: Tickle long 46 views (~48 h, filled below). Traffic 28 d: Shorts feed 61,353 views, YouTube search 2,114, related 139. Top search terms: 'tickle' 43, 'koala' 22, 'coldest place on earth' 19. No unanswered viewer comments (0 replies queued, 0 hearts).
+- Made LONG17 "How Do Animals Survive the Winter? (The WEIRDEST Tricks)" (16:9 deep dive, 6:13, 9 chapters, category 27). Search-first evergreen December question, published on the solstice. Funnel from the frozen-frog Short (rXpsQ7EyV1c, 76% viewed, 3rd best in top28). Gate 23/25 (curiosity 5, relatable 5, visual 5, certainty 5, freshness 3). Sources: National Geographic + Yale E360 + phys.org (Egevang 2010 tern tracking), NWF + Cornell All About Birds + CBC (chickadees), NPS Katmai + NPS + PBS NOVA + PBS NewsHour (bears), Guinness + NPS + UAF + Audubon (Arctic ground squirrel), Exploratorium + Open University + AMNH (Antarctic fish), NPS + NatGeo + Audubon (wood frog).
+- Fact notes: dropped tern weight (99 vs 113 g conflict), chickadee grams and seed counts, icefish 'only vertebrate' and heart size (one source each); chickadee night cooling said as 'several degrees' (sources 12-20 F); bear weight loss 'up to about a third'; squirrel '7 or 8 months'. A '-40°' decoration in the cold open was replaced by 'BRRR!' (unsourced number).
+- Build notes: voice ~12 min, full render ~15 min on 2 CPUs. Fixed a longkit crash: chapter_card scaled to 0 when a frame landed exactly on a chapter start (cairo 'invalid matrix'); now skipped when k <= 0.001. Reusable helpers in long17: tern() (with tracker), chickadee() (puff/shiver), brown bear() (slim, colours), squirrel() (standing / curled / frosted), fish() (clear-blooded, frozen), globe() + tern_path(), thermo() (any range, zero line), ecg() (bpm or flat), bar(), den(), burrow(), under_ice(), fall_forest(), card3() (3 reveal boxes). Sound balance measured (-13.9 LUFS, TP -2.8 dB), not heard.
+- Teaser Short ideas: 'This squirrel is COLDER than ice', 'Fish with SEE-THROUGH blood', 'A bear's heart beats 8 times a minute'.
+- Uploaded via Zapier (32/48 this month) -> WCGXd4mlRcY, public, custom thumbnail set. Playlist, status and first comment queued in ops/queue.json.
+
+| Date | Video | What it tests | Result |
+|---|---|---|---|
+| 2026-12-21 | LONG17 Animals survive WINTER (WCGXd4mlRcY) | evergreen school-search question on the solstice; 3-plan ladder (leave / tough it out / sleep) ending colder and colder; same hero (frozen frog) as cold open and final wow (bookend); 6:13, 9 chapters | (fill at 48 h) |
+| 2026-12-19 | LONG16 TICKLE yourself (LllnfXUolYk) | 48 h fill | ~48 h: 46 views; still almost no browse traffic for longs |

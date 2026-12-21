@@ -1089,6 +1089,19 @@
    "style": "toon v2 WHY, K.punch frame 0 ('FREEZES = HOT?!' / 'CLICK... 54°C!' + half-crystal pack + thermometer + heat waves + shocked Kiko), crowded salt bits (TOO MUCH SALT!), SHOULD BE SOLID / STILL LIQUID at 20°C, disc close-up with arrow, CLICK: crystal wave + % SOLID + thermometer 20->54°C in one uncut shot, boiling pot melts it back, loop=True, no portal, 32.5 s, SHORT-C 07:30 PKT via Buffer, category 27",
    "thumb": "swirlverse_ep78_hand_warmer_thumb.png",
    "experiment": "LIVE DUAL GAUGE: crystal wave (% solid) and thermometer climb together in one uncut shot; first CHEMISTRY / PHASE-CHANGE (hand warmer) topic"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "long",
+   "video_id": "WCGXd4mlRcY",
+   "title": "How Do Animals Survive the Winter? (The WEIRDEST Tricks) 🌀",
+   "topic": "how do animals survive the winter, deep dive: 3 plans ladder (Arctic tern ~71,000 km/yr Greenland-Antarctica, 1.4 g trackers, lifetime = Moon and back x3 - NatGeo, Yale E360, phys.org on Egevang 2010; chickadee fluffs, shivers all night, cools at night, burns its fat, countercurrent feet - NWF 2008/1991, All About Birds, CBC; bear months without eating/drinking/pee/poop, heart ~45 -> 8 bpm, 1 breath/min, 38 -> 31 C, urea -> protein, up to ~1/3 weight lost - NPS Katmai, NPS, PBS NOVA, PBS NewsHour; Arctic ground squirrel 7-8 months, -2.9 C supercooled, coldest mammal body, rewarms every 2-3 weeks ~half a day - Guinness, NPS, UAF, Audubon; Antarctic fish -1.9 C sea, antifreeze proteins, icefish colourless blood - Exploratorium, OpenLearn, AMNH; wood frog freezes, heart stops, liver sugar, ice outside cells, thaws heart-brain-legs - NPS, NatGeo, Audubon)",
+   "category": "animals / winter survival (migration, hibernation, freeze tolerance)",
+   "style": "16:9 deep dive, 6:13, 9 chapters, LADDER of 3 winter plans, frozen frog = cold open + final wow",
+   "thumb": "FROZEN SOLID... ALIVE?! + frog in an ice block + shocked Kiko",
+   "experiment": "first ANIMAL WINTER long; funnel from the frozen-frog Short (rXpsQ7EyV1c, 76% viewed); same hero (frozen frog) in the cold open and the final wow (bookend); solstice-day publish",
+   "slot": "LONG",
+   "format": "WHY deep dive (ladder)"
   }
  ],
  "ready": [],
@@ -1102,7 +1115,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 31,
+  "calls": 32,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
