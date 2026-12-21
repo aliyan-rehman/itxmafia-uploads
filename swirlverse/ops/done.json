@@ -2,63 +2,6 @@
  "jobs": [
   {
    "op": "set_status",
-   "video_id": "DAYEA77L28Q",
-   "key": "1184234faa44787261cdf37e7609232f27f78a52",
-   "ran": "2026-11-26T11:00:03Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "DAYEA77L28Q",
-   "text": "Real fact 🧅 The onion's tear enzyme was only discovered in 2002. Before that, scientists blamed a different enzyme!\n\nWhich world do you pick? 🅰️ Tear onions  🅱️ No-tear onions 👇",
-   "key": "0c08066137b20ecbd5112909d7181f1634a450d4",
-   "ran": "2026-11-26T11:00:05Z",
-   "result": "Ugzi3MalQAfTtnhoWJh4AaABAg"
-  },
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep17_lightning_sun.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep17_lightning_sun_thumb.png",
-   "title": "Is Lightning HOTTER Than the Sun? 🌀 #Swirlverse",
-   "description": "Is lightning really hotter than the Sun? It depends! A lightning bolt can heat the air to about 27,000°C, about 5 times hotter than the Sun's surface (about 5,500°C). But the Sun's core is about 15 million °C, over 500 times hotter than lightning. And in this parallel world, lightning is only as hot as a candle flame... ⚡\nHot lightning or calm lightning? Comment below 👇\n\nReal science: lightning superheats a narrow channel of air so fast that it expands with a bang, and that sound wave is thunder. The 27,000°C figure is a peak; parts of the channel are cooler. Sources: NOAA National Weather Service, NOAA NSSL, NASA, Britannica.\n\n#shorts #science #lightning #sun #weather #swirlverse",
-   "tags": [
-    "is lightning hotter than the sun",
-    "how hot is lightning",
-    "lightning temperature",
-    "sun temperature",
-    "sun core",
-    "thunder",
-    "weather science",
-    "space science",
-    "parallel world",
-    "what if",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "Real fact ⚡ Lightning can heat the air to about 27,000°C, around 5x the Sun's surface. But the Sun's core is about 15 million °C!\n\nWhich world do you pick? 🅰️ Hot lightning  🅱️ Calm lightning 👇",
-   "files": [
-    "swirlverse_ep17_lightning_sun.mp4",
-    "swirlverse_ep17_lightning_sun_thumb.png"
-   ],
-   "key": "32251f8403fea8532bac86c6b0f56d748b8c2f2e",
-   "ran": "2026-11-26T17:21:49Z",
-   "result": "QkPOzIthKN4",
-   "privacy": "public",
-   "thumbnail": "ok"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "QkPOzIthKN4",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "35758a5f112edb3f1f54cd1582082ade98e3cdba",
-   "ran": "2026-11-26T17:22:40Z",
-   "result": "UExMUWVnOXlBemFTOC40NzZCMERDMjVEN0RFRThB"
-  },
-  {
-   "op": "set_status",
    "video_id": "QkPOzIthKN4",
    "key": "bb67d411a4e4515820eb2066f759697e4ae3e103",
    "ran": "2026-11-26T17:22:42Z",
@@ -4231,6 +4174,49 @@
    "key": "c1ac59589c9f97f1a1a9448e350335391a7b154a",
    "ran": "2026-12-21T19:04:41Z",
    "result": "UgxNaq_bQ5KdVKKneg14AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "1Zn30G4mzcw",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "7ee14a3f3982293a614a01bcc388440a7f8b0619",
+   "ran": "2026-12-21T21:00:56Z",
+   "result": "UExMUWVnOXlBemFTOC42MjYzMTMyQjA0QURCN0JF"
+  },
+  {
+   "op": "set_status",
+   "video_id": "1Zn30G4mzcw",
+   "key": "ae0b641d33e7fcf2f267a15af50244eab97a0e9e",
+   "ran": "2026-12-21T21:00:58Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "1Zn30G4mzcw",
+   "text": "🐌 Fun fact: a snail's tongue is a ribbon covered in THOUSANDS of tiny teeth, and new ones keep growing as the old ones wear down! Which teeth would you rather have? 🅰️ SHARK teeth 🅱️ SNAIL teeth 👇",
+   "key": "c1a36f545a341b757c3a33793b33f8437a96d3c5",
+   "ran": "2026-12-21T21:00:59Z",
+   "result": "Ugx7OjZNPtWrlB9w_t94AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep80_most_teeth.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep80_most_teeth_thumb.png",
+   "caption": "Which animal has the MOST teeth? 🦷\nA snail's tongue is a ribbon covered in THOUSANDS of tiny teeth!\nShark teeth or snail teeth? 🅰️ SHARK 🅱️ SNAIL 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #snail",
+   "files": [
+    "swirlverse_ep80_most_teeth.mp4",
+    "swirlverse_ep80_most_teeth_thumb.png"
+   ],
+   "key": "f96b665952859722e478e4e7da4459ceea00321f",
+   "ran": "2026-12-21T21:01:01Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b29938fbbee64b4564a6bcf"
+    },
+    "instagram": {
+     "buffer_post": "6b299390de49ca2bc5f4ab7b"
+    }
+   }
   }
  ]
 }
