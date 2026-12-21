@@ -1,21 +1,6 @@
 {
  "jobs": [
   {
-   "op": "delete_comment",
-   "comment_id": "Ugzgmmwe6mYt2AlMgV94AaABAg.AdRqPQVb5BwAdcsJhdzOP5",
-   "key": "dd37424ea67aba2d9f10f81cee51be53faea32e9",
-   "ran": "2026-11-25T13:26:10Z",
-   "result": "deleted"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "iyS2rFfVRyU",
-   "playlist_id": "PLD1ZRgAZqkno",
-   "key": "f587ea12100b0ca88941884865d1059f5aa03145",
-   "ran": "2026-11-25T14:50:30Z",
-   "result": "UExEMVpSZ0FacWtuby41MjE1MkI0OTQ2QzJGNzNG"
-  },
-  {
    "op": "set_status",
    "video_id": "iyS2rFfVRyU",
    "key": "7daf97c9cdbc20fec08d82b70696af222a7c2bc5",
@@ -4176,6 +4161,65 @@
    "key": "f94d1de13b469cf953f051cebb100469f8842692",
    "ran": "2026-12-20T21:01:25Z",
    "result": "UgxaWMdhYt9_AHGs7sN4AaABAg.Aee2kqgFFIaAeeKPL7H12o"
+  },
+  {
+   "op": "find_video",
+   "title": "Why Do Your Teeth CHATTER When You're Cold? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep75_teeth_chatter_thumb.png",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🥶 Fun fact: hard shivering can make up to about 5x the heat your body makes at rest, and your jaw muscles join in, so your teeth chatter! To warm up, which would you pick? 🅰️ Shivering 🅱️ Jumping jacks",
+   "files": [
+    "swirlverse_ep75_teeth_chatter.mp4",
+    "swirlverse_ep75_teeth_chatter_thumb.png"
+   ],
+   "since": "2026-12-20T01:50:41Z",
+   "key": "60dfbfc7eaa6b4d71244563ac2014d7a81ec7b3e",
+   "ran": "2026-12-21T01:50:45Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep78_hand_warmer.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep78_hand_warmer_thumb.png",
+   "title": "Why Does a Hand Warmer Get HOT When It FREEZES? 🌀 #Swirlverse",
+   "description": "How do click hand warmers work? 🧤🔥 The clear liquid inside is water with a LOT of a salt called sodium acetate dissolved in it, more than should fit. It should turn solid, but it stays liquid, waiting.\n• Click the little metal disc and it gives crystals a place to start\n• A wave of white crystals sweeps through the whole pack: it freezes solid\n• Freezing gives off heat, so the pack warms up to about 54°C (129°F)\n• Boil the pack and the crystals melt back into liquid, ready to click again\nClick warmer or cozy mittens? 👇 Send this to someone with cold hands!\n\nSources: BBC Science Focus, The Conversation (Allan Blackman, Auckland University of Technology), Stony Brook University and Simon Fraser University physics demos, Frostburg State University chemistry.\n\n#shorts #science #chemistry #funfacts #winter #swirlverse",
+   "tags": [
+    "how do hand warmers work",
+    "hand warmer",
+    "click hand warmer",
+    "reusable hand warmer",
+    "sodium acetate",
+    "hot ice",
+    "supersaturated solution",
+    "why do hand warmers get hot",
+    "chemistry",
+    "winter science",
+    "fun facts",
+    "science shorts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🔥 Fun fact: the liquid in a click hand warmer is stuck below its freezing point. Click the disc and it freezes solid, warming up to about 54°C (129°F)! Which keeps you warmer? 🅰️ CLICK warmer 🅱️ Cozy MITTENS 👇",
+   "ig_caption": "Why does a hand warmer get HOT when it FREEZES? 🔥\nClick the metal disc and the liquid turns solid, warming up to about 54°C (129°F)!\nClick warmer or cozy mittens? 🅰️/🅱️ 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #chemistry #winter",
+   "files": [
+    "swirlverse_ep78_hand_warmer.mp4",
+    "swirlverse_ep78_hand_warmer_thumb.png"
+   ],
+   "key": "f04027a586403e8ebcd47134289fae8f48b85eef",
+   "ran": "2026-12-21T01:50:46Z",
+   "via": "buffer",
+   "result": "pending",
+   "buffer_post": "6b2885f8e5e3a1422b4013dd",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b2885f869ca630ae26624b2"
+    },
+    "instagram": {
+     "buffer_post": "6b2885f9544619e16051f7df"
+    }
+   }
   }
  ]
 }
