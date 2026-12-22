@@ -1,14 +1,6 @@
 {
  "jobs": [
   {
-   "op": "reply",
-   "parent_id": "Ugz49rwBoYzwiI9Q8nh4AaABAg",
-   "text": "Haha, kind of true! 😅 A stored onion is a dormant living bulb (it can still sprout), and those tears are its chemical defence kicking in when the cells break.",
-   "key": "2f3057b0e15dd5980a14595528db2313db09725f",
-   "ran": "2026-11-26T17:22:45Z",
-   "result": "Ugz49rwBoYzwiI9Q8nh4AaABAg.AdfVvPFVqCfAdg8IkNeSP6"
-  },
-  {
    "op": "playlist_add",
    "video_id": "8DntTPlOhu4",
    "playlist_id": "PLLQeg9yAzaS8",
@@ -4262,6 +4254,51 @@
    "key": "66f9b6bda25ad2333e6b9ea4be1338541c5f98d7",
    "ran": "2026-12-22T16:52:11Z",
    "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep82_spiciest_pepper.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep82_spiciest_pepper_thumb.png",
+   "title": "Which Pepper Is the SPICIEST in the World? 🌀 #Swirlverse",
+   "description": "Which pepper is the spiciest in the world? 🌶️🔥 Let's climb the Scoville scale:\n• Bell pepper: 0 heat units\n• Jalapeño: about 2,000 to 8,000\n• Habanero: about 100,000 to 350,000\n• Pepper X (Guinness World Records' hottest pepper since 2023): over 2.5 million\n• Pure capsaicin, the spicy chemical itself: about 16 million!\nPlot twist: spicy isn't a taste. Capsaicin sets off the nerve sensors that normally warn you about heat, so your mouth feels like it's burning when it isn't.\nTeam mild or team wild? 👇 Send this to your spice-loving friend!\n\nSources: NIST, NPR, Penn State Extension, University of Bristol, University of Minnesota Duluth, Scientific American, Popular Science, UC Davis Health.\n\n#shorts #science #food #funfacts #spicy #swirlverse",
+   "tags": [
+    "spiciest pepper in the world",
+    "hottest pepper in the world",
+    "pepper x",
+    "scoville scale",
+    "why is spicy food hot",
+    "is spicy a taste",
+    "capsaicin",
+    "habanero",
+    "jalapeno",
+    "food science",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🌶️ Fun fact: spicy isn't a taste! Capsaicin sets off the nerve sensors that normally warn you about heat, so your mouth feels on fire when it isn't. Pepper X scores over 2.5 MILLION heat units! Which team are you? 🅰️ Team MILD 🅱️ Team WILD 👇",
+   "ig_caption": "Which pepper is the spiciest in the world? 🌶️\nPepper X scores over 2.5 million heat units, and spicy isn't even a taste: it trips your body's heat alarm!\nTeam mild 🅰️ or team wild 🅱️? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #spicy #food",
+   "files": [
+    "swirlverse_ep82_spiciest_pepper.mp4",
+    "swirlverse_ep82_spiciest_pepper_thumb.png"
+   ],
+   "key": "4c94f4ab372fd9d5098050bfe8a29d6b4d6de2b0",
+   "ran": "2026-12-22T17:31:25Z",
+   "via": "buffer",
+   "result": "6SK1CRTs5wQ",
+   "privacy": "public",
+   "thumbnail": "ok",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b2ab3f0325413f17a64cc7a"
+    },
+    "instagram": {
+     "buffer_post": "6b2ab3f0325413f17a64cc7b"
+    }
+   }
   }
  ]
 }
