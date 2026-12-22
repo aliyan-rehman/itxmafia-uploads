@@ -706,7 +706,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-19 | ep74 SHORTEST day not coldest (published 12-20 SHORT-A as AylMJS6n_cs) | live chart drawn in real time as the show-it-happening shot + Earth piggy bank; first SEASONS / CLIMATE topic; WHY; 37.6 s; made for SHORT-B | (fill at 48 h) |
+| 2026-12-19 | ep74 SHORTEST day not coldest (published 12-20 SHORT-A as AylMJS6n_cs) | live chart drawn in real time as the show-it-happening shot + Earth piggy bank; first SEASONS / CLIMATE topic; WHY; 37.6 s; made for SHORT-B | ~53 h: 1,048 views, 11 likes (~1.0%); same ~1k wall as the other WHY Shorts |
 
 ## Data check 2026-12-20 (SHORT-A run, stats.json 12-19 19:17Z)
 - Channel: 69,806 views, 53 subscribers, 87 videos. Christmas lights TANGLE 999 + 11 likes (~19 h); Longest life 1,116 + 11 (~24 h); Icicle RIPPLES 1,122 + 7 (~43 h); Deepest hole 1,052 + 6 (~46 h, filled its row); Tickle long 12 views at ~7 h; Dead stars long 33 (~55 h, filled). Still the ~1k wall. No unanswered viewer comments (0 replies, 0 hearts). Worker errors: only the known Buffer 1-per-day refusal for ep74.
@@ -800,3 +800,17 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-22 | ep80 MOST teeth (1Zn30G4mzcw) | microscope zoom payoff (toothless-looking last rung, counter blows past 1,000); §4d LADDER; 25.3 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-22 (SHORT-C run, stats.json 12-21 22:44Z)
+- Channel: 73,116 views, 60 subscribers (up from 59), 93 videos. MOST teeth 807 + 15 likes (~2 h, best like rate this week), Stars TWINKLE 462 + 4, BIGGEST eyes 995 + 6, Moon HUGE 1,148 + 11, Shortest day 1,048 + 11 (48 h row filled). Still the ~1k wall. US = 47.8k of the 28-day views (69% viewed), so this slot keeps US-first units (mph first, km/h under).
+- Buffer warning: the 'pending' results keep vanishing. Songs STUCK, JUMP into space, CLOUD weight and Teeth CHATTER never appeared ('never appeared on YouTube within 24 h'), and Hand warmer (12-21) still hasn't. The Buffer uploads that DID go live are mostly the 17:15Z SHORT-B ones (plus Icicles and Christmas lights at ~01:55Z). The owner should check the Buffer YouTube queue/errors for these posts.
+- No unanswered viewer comments (0 replies queued, 0 hearts).
+- Made ep81 "Which Falls FASTEST: Snow, Rain or HAIL?" (§4d LADDER, WEATHER / FALL SPEED: first fall-speed topic; different family from yesterday's eyes / hand-warmer / twinkle and today's teeth; 27.0 s, category 27). Gate 22/25 (curiosity 4, relatable 5, visual 5, certainty 4, freshness 4). Sources: NOAA NSSL Severe Weather 101 + weather.com (hail 25-40 mph at 1-1.75 in, over 100 mph above 4 in, ~ MLB fastball), NASA GPM FAQ + UW-Madison Weather Guys (big raindrop ~10 m/s ~20 mph), Fox Weather + Country Life + NBC News (snowflakes 1-6 ft/s, 1-4 mph, 1.5 mph stellar; 45 min to an hour to land).
+- Fact notes: said 'about 2 mph' for snow (inside every source range); 'about 20' only for a BIG raindrop; left out the largest US hailstone (date conflicts: NSSL June 23 vs weather.com July 23, 2010) and skydiver speeds (not checked).
+- Experiment: ONE LIVE SPEEDOMETER NEEDLE. The same gauge sits on the storm cloud and every rung moves its needle (2 -> 20 -> 40 -> 100+ with a shake). Compare 40-80% retention with the tooth counter (ep80) and the eye ruler (ep77). Sound balance measured (-13.8 LUFS, TP -1.4 dB), not heard.
+- Build notes: reusable helpers in ep81: gauge() (0-100+ mph speedometer, green->red band), hail() (lumpy layered hailstone), streaks() (speed lines above a falling object), flake() (simple 6-arm flake), drop(), baseball(), cloud() (storm cloud from ep67 puffs). The first pass put Kiko and '= SAME SPEED!' under the captions, and the km/h label lagged the needle; both fixed before the render.
+- Uploaded through the free Buffer route (SHORT-C, job ran 01:49Z) -> result 'pending' (Buffer post 6b29d735b3b57be55d0d978b, IG + FB posts created). A find_video job is queued. Zapier not used (33/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-22 | ep81 Falls FASTEST (pending, Buffer 6b29d735b3b57be55d0d978b) | one live speedometer needle as the ladder gauge (mph + km/h); first WEATHER / FALL-SPEED topic; §4d LADDER; 27.0 s; SHORT-C 07:30 PKT | (fill at 48 h) |
