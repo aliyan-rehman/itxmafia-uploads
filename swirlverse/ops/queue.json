@@ -26,6 +26,30 @@
    "op": "comment",
    "video_id": "6SK1CRTs5wQ",
    "text": "🌶️ Fun fact: spicy isn't a taste! Capsaicin sets off the nerve sensors that normally warn you about heat, so your mouth feels on fire when it isn't. Pepper X scores over 2.5 MILLION heat units! Which team are you? 🅰️ Team MILD 🅱️ Team WILD 👇"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "DzoN2vS7Uf8",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "DzoN2vS7Uf8"
+  },
+  {
+   "op": "comment",
+   "video_id": "DzoN2vS7Uf8",
+   "text": "🦇 Fun fact: the greater bulldog bat's call can top 140 decibels, louder than a rock concert, but it's too high-pitched for human ears, so you never hear it! Which would you pick as your alarm clock? 🅰️ LION roar 🅱️ BELLBIRD scream 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep83_loudest_animal.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep83_loudest_animal_thumb.png",
+   "caption": "Which animal is the LOUDEST in the world? 🔊\nA bat can scream at over 140 decibels, and you can't even hear it!\nLion or bird as your alarm clock? 🅰️ LION 🅱️ BIRD 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #loudest",
+   "files": [
+    "swirlverse_ep83_loudest_animal.mp4",
+    "swirlverse_ep83_loudest_animal_thumb.png"
+   ]
   }
  ]
 }

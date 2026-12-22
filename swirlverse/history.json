@@ -1148,6 +1148,17 @@
    "thumb": "2.5 MILLION / SPICY?! + Pepper X on fire + WORLD RECORD burst + red-cheeked Kiko",
    "experiment": "the character is the gauge: Kiko's face heats up rung by rung (cheeks, steam, fire breath) next to a log meter that bursts at 16M",
    "via": "buffer (SHORT-B, free)"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "short",
+   "video_id": "DzoN2vS7Uf8",
+   "title": "Which Animal Is the LOUDEST in the World? 🌀 #Swirlverse",
+   "topic": "which animal is the loudest / in-air loudness ladder (human voice ~60 dB - NatGeo, Smithsonian Mag; lion roar 114 dB, heard 5 mi / 8 km - Smithsonian's National Zoo, IFAW; white bellbird ~125 dB, louder than a rock concert - Podos & Cohn-Haft 2019 Current Biology via NatGeo, Smithsonian Mag, IFAW; greater bulldog bat >140 dB at 10 cm, loudest animal in air, ultrasonic - Surlykke & Kalko 2008 PLoS ONE via ScienceDaily, IFAW, Live Science)",
+   "category": "animals / sound + hearing",
+   "style": "toon v2, §4d LADDER, K.punch frame 0 ('LOUDEST ANIMAL?!' / \"AND YOU CAN'T HEAR IT!\" + bat with ghost sound rings + LOUD-O-METER at 140 + shocked Kiko), one stage + one segmented LOUD-O-METER (you 60 -> lion 114 (5 MILES) -> white bellbird 125 (> ROCK CONCERT) -> bulldog bat 140+), sound rings blasting Kiko, SILENT PAYOFF (music hard-drops, dashed ghost rings, Kiko '???'), hearing-range strip (YOU CAN HEAR vs TOO HIGH), loop=True, no portal, 28.8 s, SHORT-A 02:30 PKT via Zapier, category 27",
+   "thumb": "LOUDEST / ANIMAL?! + bat with ghost rings + '140 dB!' burst + shocked Kiko",
+   "experiment": "SILENT PAYOFF: loudest rung is heard as silence (music drop + ghost rings)"
   }
  ],
  "ready": [],
@@ -1161,7 +1172,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 33,
+  "calls": 34,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
