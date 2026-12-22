@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:01:07Z",
+ "updated": "2026-12-22T02:09:54Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
@@ -173,12 +173,12 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 22.3
+   "viewerPercentage": 22.4
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 2.2
+   "viewerPercentage": 2.1
   },
   {
    "ageGroup": "age18-24",
@@ -193,12 +193,12 @@
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13.5
+   "viewerPercentage": 13.4
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.4
+   "viewerPercentage": 14.3
   },
   {
    "ageGroup": "age35-44",
@@ -223,7 +223,7 @@
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.6
+   "viewerPercentage": 0.7
   },
   {
    "ageGroup": "age65-",
@@ -239,23 +239,23 @@
  "countries28": [
   {
    "country": "US",
-   "views": 47849,
-   "averageViewPercentage": 69.19
+   "views": 47605,
+   "averageViewPercentage": 69.23
   },
   {
    "country": "PH",
-   "views": 2930,
-   "averageViewPercentage": 51.62
+   "views": 2805,
+   "averageViewPercentage": 51.25999999999999
   },
   {
    "country": "GB",
-   "views": 1899,
-   "averageViewPercentage": 51.54
+   "views": 1872,
+   "averageViewPercentage": 51.41
   },
   {
    "country": "IN",
-   "views": 1040,
-   "averageViewPercentage": 54.400000000000006
+   "views": 1016,
+   "averageViewPercentage": 54.27000000000001
   },
   {
    "country": "ID",
@@ -291,34 +291,79 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2218
+   "views": 2204
   },
   {
    "deviceType": "TV",
-   "views": 11740
+   "views": 11580
   },
   {
    "deviceType": "MOBILE",
-   "views": 38842
+   "views": 38341
   },
   {
    "deviceType": "TABLET",
-   "views": 12422
+   "views": 12288
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 65097,
-   "averageViewPercentage": 63.800000000000004
+   "views": 64290,
+   "averageViewPercentage": 63.83
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 231,
-   "averageViewPercentage": 52.04
+   "views": 224,
+   "averageViewPercentage": 51.35000000000001
   }
  ],
  "retention": {
+  "4fxPCcCYyPY": {
+   "title": "Why Do Christmas Lights ALWAYS Tangle? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.5
+    ],
+    [
+     0.11,
+     1.38
+    ],
+    [
+     0.21,
+     1.17
+    ],
+    [
+     0.31,
+     1.07
+    ],
+    [
+     0.41,
+     1.01
+    ],
+    [
+     0.51,
+     0.9
+    ],
+    [
+     0.61,
+     0.76
+    ],
+    [
+     0.71,
+     0.72
+    ],
+    [
+     0.81,
+     0.69
+    ],
+    [
+     0.91,
+     0.68
+    ]
+   ]
+  },
   "QjRSLX8rzbY": {
    "title": "Which Animal Lives the LONGEST? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -631,51 +676,6 @@
     [
      0.91,
      0.71
-    ]
-   ]
-  },
-  "HCaQ2sxvycA": {
-   "title": "How FAST Does Santa Have to Fly? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.2
-    ],
-    [
-     0.11,
-     1.1
-    ],
-    [
-     0.21,
-     0.82
-    ],
-    [
-     0.31,
-     0.74
-    ],
-    [
-     0.41,
-     0.7
-    ],
-    [
-     0.51,
-     0.67
-    ],
-    [
-     0.61,
-     0.62
-    ],
-    [
-     0.71,
-     0.59
-    ],
-    [
-     0.81,
-     0.5
-    ],
-    [
-     0.91,
-     0.44
     ]
    ]
   }

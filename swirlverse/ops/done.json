@@ -1,13 +1,6 @@
 {
  "jobs": [
   {
-   "op": "set_status",
-   "video_id": "QkPOzIthKN4",
-   "key": "bb67d411a4e4515820eb2066f759697e4ae3e103",
-   "ran": "2026-11-26T17:22:42Z",
-   "result": "ok"
-  },
-  {
    "op": "comment",
    "video_id": "QkPOzIthKN4",
    "text": "Real fact ⚡ Lightning can heat the air to about 27,000°C, around 5x the Sun's surface. But the Sun's core is about 15 million °C!\n\nWhich world do you pick? 🅰️ Hot lightning  🅱️ Calm lightning 👇",
@@ -4215,6 +4208,50 @@
     },
     "instagram": {
      "buffer_post": "6b299390de49ca2bc5f4ab7b"
+    }
+   }
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep81_falling_fastest.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep81_falling_fastest_thumb.png",
+   "title": "Which Falls FASTEST: Snow, Rain or HAIL? 🌀 #Swirlverse",
+   "description": "Which falls fastest: snow, rain or hail? ❄️🌧️ Let's race them:\n• Snowflake: about 1 to 4 mph (2-6 km/h), and it can take about an hour to reach the ground\n• Big raindrop: about 20 mph (32 km/h)\n• Golf-ball hail (1 to 1.75 inches): about 25 to 40 mph (40-64 km/h)\n• Giant hail over 4 inches wide: over 100 mph (160 km/h), as fast as a pro pitcher's fastball!\nCatch a snowflake or dodge the hail? 👇 Send this to someone who loves snow days!\n\nSources: NOAA National Severe Storms Laboratory, NASA GPM, UW-Madison Weather Guys, weather.com, Fox Weather, Country Life, NBC News.\n\n#shorts #science #weather #funfacts #snow #swirlverse",
+   "tags": [
+    "which falls faster snow rain or hail",
+    "how fast does snow fall",
+    "how fast does hail fall",
+    "how fast do raindrops fall",
+    "snowflake speed",
+    "hail speed",
+    "giant hail",
+    "terminal velocity",
+    "weather facts",
+    "science shorts",
+    "fun facts",
+    "snow",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🌨️ Fun fact: giant hail over 4 inches wide can fall at over 100 mph (160 km/h), as fast as a pro fastball, while a snowflake can take about an hour to land! Which would you rather face? 🅰️ CATCH snowflakes 🅱️ DODGE hail 👇",
+   "ig_caption": "Which falls fastest: snow, rain or hail? 🌨️\nGiant hail can fall at over 100 mph, while a snowflake drifts at about 2 mph!\nCatch snowflakes 🅰️ or dodge hail 🅱️? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #weather #snow",
+   "files": [
+    "swirlverse_ep81_falling_fastest.mp4",
+    "swirlverse_ep81_falling_fastest_thumb.png"
+   ],
+   "key": "bcc572b61f14e561cb3bc51e26372905c787610d",
+   "ran": "2026-12-22T01:49:39Z",
+   "via": "buffer",
+   "result": "pending",
+   "buffer_post": "6b29d735b3b57be55d0d978b",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b29d736b73269c56612672d"
+    },
+    "instagram": {
+     "buffer_post": "6b29d7368ce2727aa1117a09"
     }
    }
   }
