@@ -1136,6 +1136,18 @@
    "style": "toon v2, §4d LADDER, K.punch frame 0 ('100 MPH HAIL?!' / 'SNOW? ONLY 2!' + giant hailstone with streaks + tiny snowflake + shocked Kiko), storm cloud with 4 hidden fallers, ONE SPEEDOMETER on the cloud (snowflake 2 -> raindrop 20 -> golf-ball hail 40 -> giant hail 100+ mph, km/h under it), hail vs fastball lanes, snowflake drift with a racing clock (~1 HOUR), loop=True, no portal, 27.0 s, SHORT-C 07:30 PKT via Buffer, category 27",
    "thumb": "'100 MPH / HAIL?!' + 'SNOW: 2 MPH' burst + giant hailstone with streaks + shocked Kiko",
    "experiment": "ONE LIVE SPEEDOMETER NEEDLE as the ladder gauge (same needle every rung, mph + km/h) + first WEATHER / FALL-SPEED topic"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "short",
+   "video_id": "6SK1CRTs5wQ",
+   "title": "Which Pepper Is the SPICIEST in the World? 🌀 #Swirlverse",
+   "topic": "which pepper is the spiciest / Scoville ladder (bell 0 - NIST, UMN; jalapeno ~2,000-8,000 - NPR, NIST, UMN, PSU; habanero 100,000-350,000 - UMN, PSU; Pepper X Guinness 2023 2.693M avg - NPR, 3.2M - NIST; pure capsaicin 16M - U Bristol, UMN; spicy is not a taste, capsaicin trips heat/pain receptors (TRPV1) - Popular Science, Scientific American, UC Davis Health)",
+   "category": "food / spice chemistry + senses",
+   "style": "§4d LADDER, log spice meter + Kiko heat face, 30.5 s, loop",
+   "thumb": "2.5 MILLION / SPICY?! + Pepper X on fire + WORLD RECORD burst + red-cheeked Kiko",
+   "experiment": "the character is the gauge: Kiko's face heats up rung by rung (cheeks, steam, fire breath) next to a log meter that bursts at 16M",
+   "via": "buffer (SHORT-B, free)"
   }
  ],
  "ready": [],

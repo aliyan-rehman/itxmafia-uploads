@@ -737,7 +737,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-20 | ep76 Moon HUGE (jRQJps1QIms) | viewer try-it test + date as the share trigger; POV fingernail covers the Moon; first MOON ILLUSION topic; WHY / MIND HACK; 35.8 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+| 2026-12-20 | ep76 Moon HUGE (jRQJps1QIms) | viewer try-it test + date as the share trigger; POV fingernail covers the Moon; first MOON ILLUSION topic; WHY / MIND HACK; 35.8 s; SHORT-B 22:30 PKT | ~48 h: 1,158 views, 11 likes (~0.95%), 4 comments (most comments of the week); same ~1k wall |
 
 ## Data check 2026-12-21 (SHORT-A run, stats.json 12-20 19:34Z)
 - Channel: 70,903 views, 57 subscribers (up from 54), 89 videos. Moon HUGE 800 + 14 likes (1.75%) at ~2.2 h (fastest start in days); Shortest day 1,038 + 11 (~23 h); Christmas lights TANGLE 1,002 + 11 (filled its row); Longest life 1,117 + 11 (filled its row); Tickle long 42. Still the ~1k wall. Teeth CHATTER (Buffer 'pending' since 12-20 01:50Z) is still not in the uploads list (find_video job open) - 4th 'pending' Buffer post that may be lost. 1 new viewer comment (music question on the Moon Short), 1 reply queued.
@@ -814,3 +814,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-22 | ep81 Falls FASTEST (pending, Buffer 6b29d735b3b57be55d0d978b) | one live speedometer needle as the ladder gauge (mph + km/h); first WEATHER / FALL-SPEED topic; §4d LADDER; 27.0 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-22 (SHORT-B run, stats.json 16:52Z)
+- Channel: 75,025 views (up from 73,116), 60 subscribers, 93 videos. MOST teeth 1,175 + 15 likes (~20 h, 1.3%, best like rate this week); Stars TWINKLE 641 + 4 (~24 h, slow); BIGGEST eyes 1,039 + 6; Moon HUGE 1,158 + 11 (48 h row filled); Animals winter long 8. Still the ~1k wall, but the ladder Shorts keep the better like rates.
+- Buffer: Hand warmer (ep78) find_video expired ('never appeared on YouTube within 24 h') - 5th lost 'pending' post. Falls FASTEST (ep81, 01:49Z 'pending') is not in the uploads list yet; find_video still queued. The 17:15Z SHORT-B Buffer posts keep going live straight away (ep76, ep79, ep82). No unanswered viewer comments (0 replies queued, 0 hearts).
+- Made ep82 "Which Pepper Is the SPICIEST in the World?" (§4d LADDER, FOOD / SPICE CHEMISTRY + SENSES: first food/spice topic; different family from today's teeth (animals) and fall speed (weather); 30.5 s, category 27). Gate 22/25 (curiosity 5, relatable 5, visual 5, certainty 4, freshness 3). Sources: NIST (Scoville method, bell 0, jalapeno 2,000-8,000, Pepper X 3.2M), NPR 2023 (Pepper X Guinness record, 2.693M average; jalapeno 2,000-8,000), Penn State Extension + UMN Duluth (habanero 100,000-350,000), U of Bristol + UMN (pure capsaicin 15-16M), Popular Science + Scientific American + UC Davis Health (spicy is not a taste; capsaicin excites the heat/pain receptors, TRPV1).
+- Fact notes: Pepper X said as 'over 2.5 million' (NPR 2.693M avg vs NIST 3.2M); jalapeno 'about 5,000' (inside every range); Carolina Reaper, the TRPV1 temperature threshold (JHU only) and milk-vs-water remedies left out. Poll is a preference (mild / wild), no remedy claim. Kiko never eats Pepper X ('NOPE!') - no challenge bait.
+- Experiment: THE CHARACTER IS THE GAUGE. Kiko's face heats up rung by rung (red cheeks -> steam -> fire breath) beside a log-scale spice meter that bursts its cap at 16 million. Compare the 40-80% retention and likes/views with the mechanical gauges (ep81 speedometer, ep80 tooth counter). Sound balance measured (-13.6 LUFS, TP -1.6 dB), not heard.
+- Build notes: reusable helpers in ep82: pepper() (bell / jalapeno / habanero / wrinkly Pepper X, with glow), flame() (upward 2-layer flame), fire_breath() (jagged 3-layer sideways flame), steam(), heat_face() (Kiko + red cheeks + ear steam, h 0..1), spice_meter() (vertical log meter 0..10M with cap burst), vial(), tongue() (top view with sensors). Cut check caught a near-empty first frame on the ladder shot (pepper scaled from 0) - now starts at 55%; number reveals are timed to the spoken number (T_REV), and the capsaicin counter is capped at 16M.
+- Uploaded through the free Buffer route (SHORT-B, job ran 17:31Z) -> 6SK1CRTs5wQ, public, custom thumbnail ok; IG + FB posts created. Zapier not used (33/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-22 | ep82 SPICIEST pepper (6SK1CRTs5wQ) | the character is the gauge (Kiko heat face) + log spice meter that bursts; first FOOD / SPICE topic; §4d LADDER; 30.5 s; SHORT-B 22:30 PKT | (fill at 48 h) |
