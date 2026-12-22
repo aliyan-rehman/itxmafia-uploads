@@ -2,86 +2,6 @@
  "jobs": [
   {
    "op": "playlist_add",
-   "video_id": "8DntTPlOhu4",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "b41cbb7b79595c0440c2d211410af9935d6dd86c",
-   "ran": "2026-11-27T10:55:33Z",
-   "result": "UExMUWVnOXlBemFTOC5EMEEwRUY5M0RDRTU3NDJC"
-  },
-  {
-   "op": "set_status",
-   "video_id": "8DntTPlOhu4",
-   "key": "3db3d044fef7a0ac4ff9c302abea6dc1afbc3a22",
-   "ran": "2026-11-27T10:55:35Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "8DntTPlOhu4",
-   "text": "Real fact 🐶 In a 2008 study, 21 of 29 dogs yawned after a person yawned, but not when the person just opened their mouth!\n\nDid you catch the yawn? 🅰️ Yes, I yawned  🅱️ No yawn 👇",
-   "key": "2133c1486513d00dfd67189e1734e89b154b696d",
-   "ran": "2026-11-27T10:55:36Z",
-   "result": "UgwvwBV0OP2JjbnUM494AaABAg"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "nqICFsHke8U",
-   "playlist_id": "PLD1ZRgAZqkno",
-   "key": "e365e74035a40438f4b0ee95126f940edeecde96",
-   "ran": "2026-11-27T13:38:54Z",
-   "result": "UExEMVpSZ0FacWtuby4wOTA3OTZBNzVEMTUzOTMy"
-  },
-  {
-   "op": "set_status",
-   "video_id": "nqICFsHke8U",
-   "key": "9da146c32b480b6dcae54fbcb5da20e688e08e87",
-   "ran": "2026-11-27T13:38:56Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "nqICFsHke8U",
-   "text": "Real fact 🐌 A green sea slug keeps the food factories from the algae it eats, and can live for months on sunlight!\n\nWould YOU swap for solar powered skin? 🅰️ Green skin  🅱️ Keep my lunch 👇",
-   "key": "23c4e181be2677444988a36acc5769208400c08e",
-   "ran": "2026-11-27T13:38:57Z",
-   "result": "Ugyn2jTrT9FJqnOU6It4AaABAg"
-  },
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep19_dog_years.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep19_dog_years_thumb.png",
-   "title": "Is 1 Dog Year REALLY 7 Human Years? 🌀 #Swirlverse",
-   "description": "Is one dog year really seven human years? Myth! A 1-year-old dog is already about 15 in human years, about 24 by age 2, and after that each dog year adds about 4 or 5 human years. Big dogs usually age faster than small dogs. But in this parallel world, every dog year is exactly 7 human years... 🐶\nFast puppies or slow puppies? Comment below 👇\n\nReal science: vets use an age guideline (AVMA, shared by the American Kennel Club) instead of the old x7 rule, and a DNA study of Labradors at UC San Diego also found that dogs age very fast at first and then slow down. These are estimates: breed and size change them. Sources: American Kennel Club (AVMA guideline), Smithsonian Magazine, NHGRI (genome.gov).\n\n#shorts #science #dogs #dogyears #animals #swirlverse",
-   "tags": [
-    "dog years",
-    "is a dog year 7 human years",
-    "dog years to human years",
-    "dog age",
-    "how old is my dog",
-    "puppy",
-    "dogs",
-    "animal science",
-    "myth or fact",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "Real fact 🐶 Vets say a 1 year old dog is already about 15 in human years, not 7!\n\nWhich world do you pick? 🅰️ Fast puppies  🅱️ Slow puppies 👇",
-   "files": [
-    "swirlverse_ep19_dog_years.mp4",
-    "swirlverse_ep19_dog_years_thumb.png"
-   ],
-   "key": "e7824bd90f3a4061594a64f6b7739866952ff237",
-   "ran": "2026-11-27T17:14:55Z",
-   "result": "deGxNla_zFc",
-   "privacy": "public",
-   "thumbnail": "ok"
-  },
-  {
-   "op": "playlist_add",
    "video_id": "deGxNla_zFc",
    "playlist_id": "PLLQeg9yAzaS8",
    "key": "78f6c627c387bd2c4163ed0e6254ecf2f7be8ced",
@@ -4297,6 +4217,72 @@
     },
     "instagram": {
      "buffer_post": "6b2ab3f0325413f17a64cc7b"
+    }
+   }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "6SK1CRTs5wQ",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "701f31b745b49b816e5dc6d370ab60bee75ef606",
+   "ran": "2026-12-22T21:00:37Z",
+   "result": "UExMUWVnOXlBemFTOC40MDNEMzA0QTBFRThFMzBE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "6SK1CRTs5wQ",
+   "key": "db0f492ce620dc94679568af7f649fee03842de8",
+   "ran": "2026-12-22T21:00:39Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "6SK1CRTs5wQ",
+   "text": "🌶️ Fun fact: spicy isn't a taste! Capsaicin sets off the nerve sensors that normally warn you about heat, so your mouth feels on fire when it isn't. Pepper X scores over 2.5 MILLION heat units! Which team are you? 🅰️ Team MILD 🅱️ Team WILD 👇",
+   "key": "3002e815f8848f17f437b3fc015f866f1a10b568",
+   "ran": "2026-12-22T21:00:40Z",
+   "result": "UgxEr_sWZCeRuuaaNT94AaABAg"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "DzoN2vS7Uf8",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "82377c1c3159f20ea1672692f79dd7ff9e14e745",
+   "ran": "2026-12-22T21:00:42Z",
+   "result": "UExMUWVnOXlBemFTOC42RTNCOEMxREI3Q0VDMjU2"
+  },
+  {
+   "op": "set_status",
+   "video_id": "DzoN2vS7Uf8",
+   "key": "ca5ee16105009e960eaee7ad5db4bcc3fc84a221",
+   "ran": "2026-12-22T21:00:43Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "DzoN2vS7Uf8",
+   "text": "🦇 Fun fact: the greater bulldog bat's call can top 140 decibels, louder than a rock concert, but it's too high-pitched for human ears, so you never hear it! Which would you pick as your alarm clock? 🅰️ LION roar 🅱️ BELLBIRD scream 👇",
+   "key": "f88a6149d8e63a30cd4dc371eb6ddca9841f0e65",
+   "ran": "2026-12-22T21:00:44Z",
+   "result": "Ugzs-8ZbyrTdnatEY_J4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep83_loudest_animal.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep83_loudest_animal_thumb.png",
+   "caption": "Which animal is the LOUDEST in the world? 🔊\nA bat can scream at over 140 decibels, and you can't even hear it!\nLion or bird as your alarm clock? 🅰️ LION 🅱️ BIRD 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #loudest",
+   "files": [
+    "swirlverse_ep83_loudest_animal.mp4",
+    "swirlverse_ep83_loudest_animal_thumb.png"
+   ],
+   "key": "3b79ba83ee2cb5802b4b88621994b320e8480e04",
+   "ran": "2026-12-22T21:00:46Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b2ae50b0e2d6912eca69b6e"
+    },
+    "instagram": {
+     "buffer_post": "6b2ae511a30292cd831f877f"
     }
    }
   }
