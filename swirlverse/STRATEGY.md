@@ -876,3 +876,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-23 | ep85 Snow WHITE (2pVEND9Hh8M) | one object turns into many (clear crystal -> pile that turns white live) + blue-hole second twist; first WINTER OPTICS / SNOW COLOUR topic; WHY; 30.0 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-24 (SHORT-A run, stats.json 12-23 17:19Z)
+- Channel: 76,290 views, 62 subscribers, 96 videos. LOUDEST animal 1,012 + 7 likes (~24 h); SPICIEST pepper 1,221 + 6 (~28 h); MOST teeth 1,183 + 15 (~48 h); Snow WHITE just out. Still the ~1k wall. No unanswered viewer comments (0 replies queued, 0 hearts). done.json: no new errors; ep84 find_video still queued.
+- Made ep86 "How TALL Can a Christmas Tree Get?" (§4d LADDER, PLANTS / TREE HEIGHT: first tree-height topic; different family from yesterday's last Short, snow white (winter optics); Christmas Eve hook; 28.6 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: Guinness World Records record page + 2 Dec 2026 news (cut fir 64.6 m / 212 ft, Seattle 1950; living Christmas tree 44.7 m / 147 ft giant redwood, Cragside), HistoryLink.org 21359, NPR 2022 + Smithsonian 2022 (Hyperion 380 ft), Live Science (379 ft / 116 m; limit 400-426 ft / 122-130 m, Koch NAU), Nature news 2004 (122-130 m, 35-storey skyscraper).
+- Fact notes: no home-tree height number (only retailer sources); limit said as 'scientists think ... around 400 ft' (a calculated prediction); Statue of Liberty comparison left out (landmark); skyscraper '35 floors' only at 130 m (Nature).
+- Experiment: ZOOM-OUT LADDER. One continuous shot: the tree grows first, then the camera pulls back and the ruler rescales, so Kiko shrinks to a labelled dot; second twist = water drops stalling at a red 400+ FT band while the crown tip dries. Compare 40-90% retention with the gauge ladders.
+- Build notes: reusable helpers in ep86: tree() (fir or narrow redwood by kind, baubles, star, dry crown tip), house() and skyscraper() scale props, ruler() (auto 'nice' ft ticks for any zoom), board() (hidden 4-row height list), state() (log-space grow-then-zoom interpolation), snowfall(), hill(). Still check caught overlapping WATER STOPS / 35 STORIES / height tag under the board and a giant-trunk overshoot on the first rung; fixed before the render. Sound balance measured (-13.6 LUFS, TP -1.9 dB), not heard.
+- **Upload skipped:** Zapier upload_video returned '429 Too Many Requests' twice (60 s apart). Not a task limit (Zapier usage: 0 tasks used, daily calls 4/250). Nothing was uploaded; the finished Short is in swirlverse/ready/ (history.json 'ready') for the next run. Zapier ledger unchanged (35/48).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-24 | ep86 TALLEST tree (ready/, not uploaded) | zoom-out ladder (grow then pull back, Kiko shrinks to a dot) + water-limit band; first PLANTS / TREE HEIGHT topic; §4d LADDER; Christmas Eve; 28.6 s | (not uploaded yet) |
