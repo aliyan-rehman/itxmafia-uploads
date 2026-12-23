@@ -839,3 +839,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-23 | ep83 LOUDEST animal (DzoN2vS7Uf8) | silent payoff (music drop + ghost rings on the loudest rung); first ANIMAL LOUDNESS topic; §4d LADDER; 28.8 s; SHORT-A 02:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-23 (SHORT-C run, stats.json 12-22 21:01Z)
+- Channel: 75,025 views, 61 subscribers (up from 60), 95 videos. SPICIEST pepper 1,082 + 6 likes (~8 h); MOST teeth 1,178 + 15; Stars TWINKLE 685 + 4; BIGGEST eyes 1,041 + 6; LOUDEST animal just out (0 in snapshot). Still the ~1k wall. US is 47.6k of the 28-day country views (69% viewed), so US-first framing stays. No unanswered viewer comments (0 replies queued, 0 hearts). No job errors in done.json.
+- Made ep84 "How Long to DRIVE to the Moon?" (§4d LADDER, SPACE DISTANCE / TRAVEL TIME: first drive-time topic; different family from yesterday's two Shorts, spiciest pepper (food) and loudest animal (animals / sound); 25.5 s, category 27). Gate 22/25 (curiosity 5, relatable 5, visual 4, certainty 5, freshness 3). Sources: Space.com (238,855 mi, about 166 days at 60 mph), BBC Science Focus (about an hour to space, just under six months to the Moon), Caltech IPAC Cool Cosmos (Moon 238,855 mi / 384,400 km; Sun ~93 million mi), NASA Imagine the Universe (Proxima 4.25 ly, 40,208,000,000,000 km), EarthSky / NCAR HAO / PBS.
+- Fact notes: Sun (177 yr) and star (47 million yr) times are our arithmetic (distance / 60 mph, nonstop), said in the description; 'NONSTOP' on the trip clock; light 'about one second' (1.3 s in the description). Apollo 3-day trip left out.
+- Experiment: TIME ON THE CHARACTER. A rolling trip clock plus Kiko's beard that grows from the Sun rung and drapes over the car at the star rung. Search-titled close to 'how long would it take to drive to the moon' and US road-trip week ('are we there yet?' share line). Compare 50-90% retention and likes/views with the face gauge (ep82) and silent payoff (ep83). Shortest Short so far after ep80 (25.5 s). Sound balance measured (-14.1 LUFS, TP -3.0 dB), not heard.
+- Build notes: reusable helpers in ep84: road() (perspective space highway with moving dashes), car_kiko() (Kiko in a red convertible seen from behind, optional growing beard), hwy_sign() (green highway-style sign with hidden values), moon(), sun(), redstar(), earth(), starfield(), glow(). Still check caught the light-shot label under Kiko and a too-thin beard (read as an icicle); fixed before the render. First version ran 24.5 s (under the 25 s floor), so two lines were lengthened.
+- Uploaded through the free Buffer route (SHORT-C, job ran 01:56Z, finished ~02:16Z) -> result 'pending' (YouTube still processing; find_video fills in the id). IG + FB posts created. Zapier not used (34/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-23 | ep84 DRIVE to the Moon (pending) | time on the character (trip clock + growing beard); first SPACE DISTANCE / DRIVE-TIME topic; §4d LADDER; US road-trip framing; 25.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |

@@ -1159,6 +1159,18 @@
    "style": "toon v2, §4d LADDER, K.punch frame 0 ('LOUDEST ANIMAL?!' / \"AND YOU CAN'T HEAR IT!\" + bat with ghost sound rings + LOUD-O-METER at 140 + shocked Kiko), one stage + one segmented LOUD-O-METER (you 60 -> lion 114 (5 MILES) -> white bellbird 125 (> ROCK CONCERT) -> bulldog bat 140+), sound rings blasting Kiko, SILENT PAYOFF (music hard-drops, dashed ghost rings, Kiko '???'), hearing-range strip (YOU CAN HEAR vs TOO HIGH), loop=True, no portal, 28.8 s, SHORT-A 02:30 PKT via Zapier, category 27",
    "thumb": "LOUDEST / ANIMAL?! + bat with ghost rings + '140 dB!' burst + shocked Kiko",
    "experiment": "SILENT PAYOFF: loudest rung is heard as silence (music drop + ghost rings)"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "short",
+   "video_id": "pending",
+   "buffer_post": "6b2b2a5b0e2d6912ecc3ffdd",
+   "title": "How Long to DRIVE to the Moon? 🌀 #Swirlverse",
+   "topic": "how long to drive to the moon / 60 mph nonstop travel-time ladder (space ~62 mi / 100 km in about 1 h - BBC Science Focus; Moon 238,855 mi / 384,400 km, about 166 days - Space.com, Caltech Cool Cosmos, Science Focus 'just under six months'; Sun ~93 million mi, ~177 years - Caltech Cool Cosmos, NCAR HAO, EarthSky + arithmetic; Proxima Centauri 4.25 ly / 40.2 trillion km, ~47 million years - NASA Imagine the Universe, EarthSky, PBS + arithmetic; light to the Moon ~1.3 s - AMNH, PBS, ESA)",
+   "category": "space / distance + travel time",
+   "style": "toon v2, §4d LADDER, K.punch frame 0 ('DRIVE TO THE MOON?!' / '47 MILLION YEARS?!' + space highway + Moon + bearded Kiko in a red convertible), green highway sign with 4 hidden '?' trip times, ONE SPACE HIGHWAY + rolling TRIP CLOCK (space 1 HOUR -> Moon 166 DAYS -> Sun 177 YEARS -> nearest star 47 MILLION YEARS), Kiko's beard grows from the Sun rung, light beam Earth->Moon ~1 s vs CAR 166 DAYS, loop=True, no portal, 25.5 s, SHORT-C 07:30 PKT via Buffer (free route), category 27",
+   "thumb": "DRIVE TO / THE MOON?! + Moon + space highway + bearded Kiko in the car + '166 DAYS!' burst",
+   "experiment": "TIME ON THE CHARACTER: rolling trip clock + Kiko's beard growing rung by rung; first SPACE DISTANCE / DRIVE-TIME topic; US road-trip framing (60 mph, 'are we there yet?') in holiday travel week"
   }
  ],
  "ready": [],
