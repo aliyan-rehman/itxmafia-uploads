@@ -786,7 +786,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-21 | ep79 Stars TWINKLE (_714ZecM5dI) | live side-by-side brightness meters (star jumps, planet steady); first SPACE / OPTICS twinkling topic; WHY; 37.7 s; SHORT-B 22:30 PKT | (fill at 48 h) |
+| 2026-12-21 | ep79 Stars TWINKLE (_714ZecM5dI) | live side-by-side brightness meters (star jumps, planet steady); first SPACE / OPTICS twinkling topic; WHY; 37.7 s; SHORT-B 22:30 PKT | ~47 h: 820 views + 4 likes (0.49% likes/views); below the ~1k wall, weakest of the week - optics/space WHY with meters underperformed the ladders |
 
 ## Data check 2026-12-22 (SHORT-A run, stats.json 12-21 19:04Z)
 - Channel: 73,116 views, 59 subscribers (up from 58), 92 videos. Stars TWINKLE 232 + 4 likes (~2 h), BIGGEST eyes 993 + 6, Moon HUGE 1,148 + 11, Shortest day 1,048, Animals winter long 8. Still the ~1k wall. Top28 % viewed: number/ladder Shorts lead (Count to a BILLION 95%, Longest life 95%, Smallest snowman 92%, Fastest heart 81%), while the WHY Shorts sit at ~49-60%. So this run picks a LADDER.
@@ -864,3 +864,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 |---|---|---|---|
 | 2026-12-23 | LONG18 LONGEST living animal (JlTbNPIiE2g) | 'how do we know' age-detective ladder + myth-check chapter; first lifespan long; funnel from the 95% Short; cold open = the slow 400-year-old shark, final wow = rewinding jellyfish; 6:06, 10 chapters | (fill at 48 h) |
 | 2026-12-21 | LONG17 Animals survive WINTER (WCGXd4mlRcY) | 48 h fill | ~14 h in the last snapshot: 8 views; longs still get almost no browse traffic |
+
+## Data check 2026-12-23 (SHORT-B run, stats.json 16:40Z)
+- Channel: 77,476 views, 62 subscribers (up from 61), 96 videos. LOUDEST animal 1,009 + 7 likes (~20 h); SPICIEST pepper 1,226 + 6; MOST teeth 1,183 + 15; Stars TWINKLE 820 + 4 at ~47 h (row filled). Still the ~1k wall. LONG18 1 view at ~5 h. DRIVE to the Moon (ep84, Buffer 'pending' since 01:56Z) is still NOT in the uploads list after ~15 h, the same pattern as ep81 (find_video expired after 24 h): Buffer 'pending' looks unreliable, flagged to the owner. No unanswered viewer comments (0 replies queued, 0 hearts). No new job errors in done.json.
+- Made ep85 "Why Is Snow WHITE If Ice Is Clear?" (WHY, WINTER OPTICS / COLOUR OF SNOW: first snow-colour topic; different family from today's earlier Shorts, loudest animal (animals / sound) and drive to the Moon (space distance); 30.0 s, category 27). Gate 21/25 (curiosity 4, relatable 5, visual 4, certainty 5, freshness 3). Sources: Live Science + Popular Science / NSIDC Serreze (clear ice passes light straight through; many crystal faces scatter all colours in all directions = white), USGS FAQ + UAF Alaska Science Forum (ice absorbs red, longer path = bluer; holes in snow go yellowish -> green-blue -> vivid blue).
+- Fact notes: said 'a DEEP hole' (NSIDC via Live Science: at least a few feet for a tint); 'millions of crystals' kept loose; albedo 0.85 left out (one source only); no crushed-ice claim (no source said it).
+- Experiment: ONE OBJECT TURNS INTO MANY + no stat card. The clear crystal from shot 2 shrinks into a pile that builds crystal by crystal while the pile turns from glass-clear to white live, with coloured beams flying out; a second twist (blue hole + R/G/B depth bars) at ~70% to fight the late drop. Compare 60-100% retention and likes/views with the ladders. Sound balance measured (-13.7 LUFS, TP -2.4 dB), not heard.
+- Build notes: reusable helpers in ep85: crystal() (hex ice plate, clear..white), beam() (polyline light beam with halo, drawn by progress), pile() (150 crystals in a mound filling bottom-up), snowbank() (cross-section with a poked hole glowing yellow -> blue, stick pulls out), depth_bars() (R/G/B bars at 3 depths), snowfall(), sun(). Still check caught overlapping 'SNOW = WHITE / ICE = CLEAR' labels, an almost empty first pile frame, Kiko standing inside the snowbank and the stick hiding the blue glow; all fixed before the render. TOP/DEEP labels raised to 52 px.
+- Uploaded through the free Buffer route (SHORT-B, job ran 17:17Z) -> 2pVEND9Hh8M, public. Playlist, status and first comment queued by the worker. Zapier not used (35/48 this month).
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-23 | ep85 Snow WHITE (2pVEND9Hh8M) | one object turns into many (clear crystal -> pile that turns white live) + blue-hole second twist; first WINTER OPTICS / SNOW COLOUR topic; WHY; 30.0 s; SHORT-B 22:30 PKT | (fill at 48 h) |
