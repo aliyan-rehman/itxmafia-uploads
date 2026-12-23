@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-22T02:09:54Z",
+ "updated": "2026-12-23T02:16:54Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickle",
-   "views": 44
+   "views": 45
   },
   {
    "insightTrafficSourceDetail": "koala",
    "views": 22
+  },
+  {
+   "insightTrafficSourceDetail": "tickling",
+   "views": 20
   },
   {
    "insightTrafficSourceDetail": "coldest place on earth",
@@ -15,10 +19,6 @@
   },
   {
    "insightTrafficSourceDetail": "planets",
-   "views": 13
-  },
-  {
-   "insightTrafficSourceDetail": "tickling",
    "views": 13
   },
   {
@@ -54,11 +54,19 @@
    "views": 6
   },
   {
+   "insightTrafficSourceDetail": "moon",
+   "views": 6
+  },
+  {
    "insightTrafficSourceDetail": "snowflakes",
    "views": 6
   },
   {
    "insightTrafficSourceDetail": "detroit smash",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "minecraft",
    "views": 5
   },
   {
@@ -91,14 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "cracking",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "dogs",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "forsaken react to trud",
    "views": 4
   }
  ],
@@ -168,12 +168,12 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 7.8
+   "viewerPercentage": 8
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 22.4
+   "viewerPercentage": 22.5
   },
   {
    "ageGroup": "age18-24",
@@ -183,22 +183,22 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 6.4
+   "viewerPercentage": 6.2
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 9.1
+   "viewerPercentage": 9.2
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13.4
+   "viewerPercentage": 13.3
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.3
+   "viewerPercentage": 14.4
   },
   {
    "ageGroup": "age35-44",
@@ -208,12 +208,12 @@
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.1
+   "viewerPercentage": 5.2
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.7
+   "viewerPercentage": 5.6
   },
   {
    "ageGroup": "age55-64",
@@ -239,33 +239,33 @@
  "countries28": [
   {
    "country": "US",
-   "views": 47605,
-   "averageViewPercentage": 69.23
+   "views": 48980,
+   "averageViewPercentage": 69.42
   },
   {
    "country": "PH",
-   "views": 2805,
-   "averageViewPercentage": 51.25999999999999
+   "views": 2659,
+   "averageViewPercentage": 51.03
   },
   {
    "country": "GB",
-   "views": 1872,
-   "averageViewPercentage": 51.41
+   "views": 1823,
+   "averageViewPercentage": 50.970000000000006
   },
   {
    "country": "IN",
-   "views": 1016,
-   "averageViewPercentage": 54.27000000000001
+   "views": 964,
+   "averageViewPercentage": 53.72
   },
   {
    "country": "ID",
-   "views": 828,
-   "averageViewPercentage": 54.97
+   "views": 790,
+   "averageViewPercentage": 55.230000000000004
   },
   {
    "country": "ZA",
-   "views": 477,
-   "averageViewPercentage": 44.27
+   "views": 453,
+   "averageViewPercentage": 43.66
   },
   {
    "country": "DE",
@@ -274,51 +274,141 @@
   },
   {
    "country": "MY",
-   "views": 295,
-   "averageViewPercentage": 47.85
-  },
-  {
-   "country": "AU",
-   "views": 262,
-   "averageViewPercentage": 47
+   "views": 261,
+   "averageViewPercentage": 46.61
   },
   {
    "country": "CA",
    "views": 249,
    "averageViewPercentage": 60.980000000000004
+  },
+  {
+   "country": "AU",
+   "views": 218,
+   "averageViewPercentage": 45.96
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2204
+   "views": 2271
   },
   {
    "deviceType": "TV",
-   "views": 11580
+   "views": 11838
   },
   {
    "deviceType": "MOBILE",
-   "views": 38341
+   "views": 38535
   },
   {
    "deviceType": "TABLET",
-   "views": 12288
+   "views": 12547
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 64290,
-   "averageViewPercentage": 63.83
+   "views": 65088,
+   "averageViewPercentage": 64.08
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 224,
-   "averageViewPercentage": 51.35000000000001
+   "views": 204,
+   "averageViewPercentage": 54.459999999999994
   }
  ],
  "retention": {
+  "AylMJS6n_cs": {
+   "title": "Why Isn't the SHORTEST Day the Coldest? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.26
+    ],
+    [
+     0.11,
+     1.17
+    ],
+    [
+     0.21,
+     0.84
+    ],
+    [
+     0.31,
+     0.63
+    ],
+    [
+     0.41,
+     0.57
+    ],
+    [
+     0.51,
+     0.54
+    ],
+    [
+     0.61,
+     0.48
+    ],
+    [
+     0.71,
+     0.45
+    ],
+    [
+     0.81,
+     0.41
+    ],
+    [
+     0.91,
+     0.36
+    ]
+   ]
+  },
+  "LllnfXUolYk": {
+   "title": "Why Can't You TICKLE Yourself? (The Science of Tickling) 🌀",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1
+    ],
+    [
+     0.11,
+     0.56
+    ],
+    [
+     0.21,
+     0.33
+    ],
+    [
+     0.31,
+     0.22
+    ],
+    [
+     0.41,
+     0.22
+    ],
+    [
+     0.51,
+     0.22
+    ],
+    [
+     0.61,
+     0.22
+    ],
+    [
+     0.71,
+     0.17
+    ],
+    [
+     0.81,
+     0.17
+    ],
+    [
+     0.91,
+     0.11
+    ]
+   ]
+  },
   "4fxPCcCYyPY": {
    "title": "Why Do Christmas Lights ALWAYS Tangle? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -352,7 +442,7 @@
     ],
     [
      0.71,
-     0.72
+     0.73
     ],
     [
      0.81,
@@ -565,7 +655,7 @@
     ],
     [
      0.41,
-     0.82
+     0.81
     ],
     [
      0.51,
@@ -573,7 +663,7 @@
     ],
     [
      0.61,
-     0.71
+     0.7
     ],
     [
      0.71,
@@ -586,96 +676,6 @@
     [
      0.91,
      0.6
-    ]
-   ]
-  },
-  "FBQcX4C9_GM": {
-   "title": "How Long to Count to a BILLION? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.51
-    ],
-    [
-     0.11,
-     1.35
-    ],
-    [
-     0.21,
-     1.15
-    ],
-    [
-     0.31,
-     1.07
-    ],
-    [
-     0.41,
-     1.0
-    ],
-    [
-     0.51,
-     0.94
-    ],
-    [
-     0.61,
-     0.89
-    ],
-    [
-     0.71,
-     0.83
-    ],
-    [
-     0.81,
-     0.76
-    ],
-    [
-     0.91,
-     0.74
-    ]
-   ]
-  },
-  "RVyEpjQZu4w": {
-   "title": "How SMALL Is the World's Smallest Snowman? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.44
-    ],
-    [
-     0.11,
-     1.34
-    ],
-    [
-     0.21,
-     1.14
-    ],
-    [
-     0.31,
-     0.99
-    ],
-    [
-     0.41,
-     0.93
-    ],
-    [
-     0.51,
-     0.89
-    ],
-    [
-     0.61,
-     0.83
-    ],
-    [
-     0.71,
-     0.78
-    ],
-    [
-     0.81,
-     0.76
-    ],
-    [
-     0.91,
-     0.71
     ]
    ]
   }
