@@ -2,29 +2,6 @@
  "jobs": [
   {
    "op": "comment",
-   "video_id": "deGxNla_zFc",
-   "text": "Real fact 🐶 Vets say a 1 year old dog is already about 15 in human years, not 7!\n\nWhich world do you pick? 🅰️ Fast puppies  🅱️ Slow puppies 👇",
-   "key": "9beec6d7068d968c588ea723020cb1cf9c3be002",
-   "ran": "2026-11-27T19:01:57Z",
-   "result": "UgyvAaSFX_WI_UDKHiN4AaABAg"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "lDkFzonuqcQ",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "7f8e3645d204344e24c25f668c5a5ccd77d7d8eb",
-   "ran": "2026-11-28T10:56:40Z",
-   "result": "UExMUWVnOXlBemFTOC4zMDg5MkQ5MEVDMEM1NTg2"
-  },
-  {
-   "op": "set_status",
-   "video_id": "lDkFzonuqcQ",
-   "key": "8e20daa2a4daf303d511875a44a19fb908cc3bf5",
-   "ran": "2026-11-28T10:56:41Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
    "video_id": "lDkFzonuqcQ",
    "text": "Real fact 🧊 In a careful 2016 study, hot water did NOT cool faster than cold, yet people keep reporting hot wins. Scientists still argue!\n\nWhich world do you pick? 🅰️ Hot wins  🅱️ Cold wins 👇",
    "key": "3e6ad40a64808e4740977fc50285f15f7bd38114",
@@ -4329,6 +4306,29 @@
      "buffer_post": "6b2b2a5cc966e5f43cfc4a0a"
     }
    }
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "JlTbNPIiE2g",
+   "playlist_id": "PLD1ZRgAZqkno",
+   "key": "a4bdc0d5d6fc4b1887d98bad1011f892028722b6",
+   "ran": "2026-12-23T12:22:34Z",
+   "result": "UExEMVpSZ0FacWtuby4yMUQyQTQzMjRDNzMyQTMy"
+  },
+  {
+   "op": "set_status",
+   "video_id": "JlTbNPIiE2g",
+   "key": "8dc0cfcac12015dcf361c4e220ecf7b134aa27fe",
+   "ran": "2026-12-23T12:22:36Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "JlTbNPIiE2g",
+   "text": "🦈 Fun fact: only 3 of 28 Greenland sharks carried the 1950s bomb-test carbon mark, so the rest were older, and the biggest came out at about 392 years! Your pick: 🅰️ live 507 years like Ming the clam 🅱️ RESTART like the jellyfish 👇",
+   "key": "fb0f62fb92a1ea6ad2160aee547c14db624e49ec",
+   "ran": "2026-12-23T12:22:38Z",
+   "result": "UgzfFvvkDs2XO1RF4MZ4AaABAg"
   }
  ]
 }

@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-23T02:16:53Z",
+ "updated": "2026-12-23T12:22:40Z",
  "channel": {
-  "viewCount": 75025,
-  "subscriberCount": 61,
-  "videoCount": 95
+  "viewCount": 76290,
+  "subscriberCount": 62,
+  "videoCount": 96
  },
  "recent": [
+  {
+   "id": "JlTbNPIiE2g",
+   "title": "Which Animal Lives the LONGEST? (Oldest Animals Ranked) 🌀",
+   "published": "2026-12-23T12:22:13Z",
+   "duration": "PT6M7S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "DzoN2vS7Uf8",
    "title": "Which Animal Is the LOUDEST in the World? 🌀 #Swirlverse",
    "published": "2026-12-22T20:59:53Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 952,
+   "viewCount": 1000,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1138,
+   "viewCount": 1208,
    "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-21T21:00:13Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1179,
+   "viewCount": 1183,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,7 +60,7 @@
    "published": "2026-12-21T17:20:04Z",
    "duration": "PT38S",
    "privacy": "public",
-   "viewCount": 747,
+   "viewCount": 793,
    "likeCount": 4,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,8 +84,8 @@
    "published": "2026-12-20T21:00:47Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1041,
-   "likeCount": 6,
+   "viewCount": 1043,
+   "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -84,7 +96,7 @@
    "published": "2026-12-20T17:20:10Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1158,
+   "viewCount": 1160,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -96,7 +108,7 @@
    "published": "2026-12-19T20:53:06Z",
    "duration": "PT38S",
    "privacy": "public",
-   "viewCount": 1049,
+   "viewCount": 1051,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -108,7 +120,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 81,
+   "viewCount": 86,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -192,7 +204,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1150,
+   "viewCount": 1151,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1159,
+   "viewCount": 1161,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1094,
    "likeCount": 16,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "JEVe7e7Oy8E",
-   "title": "What Is a Shooting Star, Really? (Geminids Explained) 🌀",
-   "published": "2026-12-13T12:21:35Z",
-   "duration": "PT6M34S",
-   "privacy": "public",
-   "viewCount": 31,
-   "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -602,7 +602,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2232,
+   "views": 2236,
    "estimatedMinutesWatched": 499
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 62304,
-   "estimatedMinutesWatched": 16044
+   "views": 62297,
+   "estimatedMinutesWatched": 16042
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
