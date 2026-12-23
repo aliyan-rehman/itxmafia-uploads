@@ -1171,6 +1171,19 @@
    "style": "toon v2, §4d LADDER, K.punch frame 0 ('DRIVE TO THE MOON?!' / '47 MILLION YEARS?!' + space highway + Moon + bearded Kiko in a red convertible), green highway sign with 4 hidden '?' trip times, ONE SPACE HIGHWAY + rolling TRIP CLOCK (space 1 HOUR -> Moon 166 DAYS -> Sun 177 YEARS -> nearest star 47 MILLION YEARS), Kiko's beard grows from the Sun rung, light beam Earth->Moon ~1 s vs CAR 166 DAYS, loop=True, no portal, 25.5 s, SHORT-C 07:30 PKT via Buffer (free route), category 27",
    "thumb": "DRIVE TO / THE MOON?! + Moon + space highway + bearded Kiko in the car + '166 DAYS!' burst",
    "experiment": "TIME ON THE CHARACTER: rolling trip clock + Kiko's beard growing rung by rung; first SPACE DISTANCE / DRIVE-TIME topic; US road-trip framing (60 mph, 'are we there yet?') in holiday travel week"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "long",
+   "video_id": "JlTbNPIiE2g",
+   "title": "Which Animal Lives the LONGEST? (Oldest Animals Ranked) 🌀",
+   "topic": "which animal lives the longest / longest living animal deep dive with HOW WE KNOW at each rung (house mouse a few years vs naked mole-rat 30+ - Discover Wildlife, eLife 2018; oldest person 122 - Guinness; Jonathan tortoise arrived St Helena 1882, fully grown in 1882-86 photo so 50+, c.1832, ~194 in 2026 - Guinness via Live Science + PetaPixel; bowhead whale 1800s harpoon tips in living whales + eye-lens aspartic acid, ~211 - UAF Alaska Science Forum, ADN, NPR; Greenland shark ~1 cm/yr, lens nucleus from birth, 1950s bomb carbon in only 3 of 28, 392 +/-120, 272+, mature ~150 - PBS NewsHour, PBS NOVA, Nielsen 2016 Science; lobsters not immortal: molting costs more energy each time, stuck in shells - Indiana Public Media, Snopes, McGill OSS; Ming clam 2006 Iceland, yearly shell bands, 405 -> 507 - NatGeo, Bangor, Guinness; Turritopsis ~4.5 mm reverts to polyp, can still be eaten - AMNH, Smithsonian, Snopes)",
+   "category": "animals / lifespan",
+   "style": "16:9 deep dive, 6:06, 10 chapters, lifespan LADDER with birthday-cake candle counters, age-detective method per rung, myth-check chapter, jellyfish rewind as final wow; funnel from Short QjRSLX8rzbY (95% viewed)",
+   "thumb": "507 / YEARS... / NOT #1?! + clam on a 507-candle cake + immortal jellyfish + shocked Kiko",
+   "experiment": "HOW-WE-KNOW ladder: each rung shows the method (photo, harpoon tips, eye lens, bomb carbon, shell bands) + myth-check chapter mid-video; first lifespan long; search-first 'which animal lives the longest'",
+   "slot": "LONG 17:20 PKT",
+   "format": "LADDER deep dive"
   }
  ],
  "ready": [],
@@ -1184,7 +1197,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 34,
+  "calls": 35,
   "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify."
  }
 }
