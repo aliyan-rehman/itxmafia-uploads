@@ -1,13 +1,6 @@
 {
  "jobs": [
   {
-   "op": "set_status",
-   "video_id": "5l-Gyy0F5ek",
-   "key": "e9dc60018d4e1c423c85217d2693aa94c41a5178",
-   "ran": "2026-11-29T13:44:59Z",
-   "result": "ok"
-  },
-  {
    "op": "comment",
    "video_id": "5l-Gyy0F5ek",
    "text": "Real fact ⏳ For a 5-year-old, one year is 20% of their whole life. For a 50-year-old, it's just 2%!\n\nWhich world do you pick? 🅰️ Same-day world (cozy but fast)  🅱️ Brand new days 👇",
@@ -4417,6 +4410,24 @@
    "key": "a8a1a23a6af00f317b91f9293a6b2eb2b224c345",
    "ran": "2026-12-24T20:51:04Z",
    "result": "UgxRKJFTf4XdYQhGMQ14AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "only": [
+    "instagram"
+   ],
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_xmas_reel.mp4",
+   "caption": "Kiko decorated our profile for Christmas 🎄✨ Did he do a good job? 🅰️ yes 🅱️ needs more lights 👇 Merry Christmas from Swirlverse! Follow @swirl.verse for a new science mystery every day 🌀 #christmas #merrychristmas #animation #cartoon #science",
+   "files": [
+    "swirlverse_xmas_reel.mp4"
+   ],
+   "key": "fcd535376232dfc74bcd674b97d2e4f58812084a",
+   "ran": "2026-12-24T21:21:51Z",
+   "result": {
+    "instagram": {
+     "buffer_post": "6b2d8cf161e424a9f8bc1df8"
+    }
+   }
   }
  ]
 }
