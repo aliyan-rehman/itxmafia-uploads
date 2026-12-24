@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-24T17:13:35Z",
+ "updated": "2026-12-24T20:51:05Z",
  "channel": {
   "viewCount": 78642,
-  "subscriberCount": 64,
-  "videoCount": 97
+  "subscriberCount": 65,
+  "videoCount": 98
  },
  "recent": [
   {
    "id": "Ji2W-8_NWgY",
    "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
-   "published": "2026-12-24T17:13:15Z",
+   "published": "2026-12-24T17:13:44Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 1033,
+   "likeCount": 4,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "2pVEND9Hh8M",
@@ -60,7 +60,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1271,
+   "viewCount": 1272,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +72,7 @@
    "published": "2026-12-21T21:00:13Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1189,
+   "viewCount": 1192,
    "likeCount": 15,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +144,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 92,
+   "viewCount": 93,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -180,7 +180,7 @@
    "published": "2026-12-18T01:58:58Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 1129,
+   "viewCount": 1130,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -342,6 +342,17 @@
    "subscribersGained": 0
   },
   {
+   "video": "6SK1CRTs5wQ",
+   "views": 1201,
+   "estimatedMinutesWatched": 321,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 80.92,
+   "likes": 6,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "JoB6ngqIr7w",
    "views": 1191,
    "estimatedMinutesWatched": 243,
@@ -354,10 +365,10 @@
   },
   {
    "video": "1Zn30G4mzcw",
-   "views": 1169,
-   "estimatedMinutesWatched": 336,
+   "views": 1189,
+   "estimatedMinutesWatched": 340,
    "averageViewDuration": 27,
-   "averageViewPercentage": 106.17000000000002,
+   "averageViewPercentage": 105.3,
    "likes": 15,
    "comments": 1,
    "shares": 0,
@@ -365,7 +376,7 @@
   },
   {
    "video": "EBpZrBB77LA",
-   "views": 1163,
+   "views": 1164,
    "estimatedMinutesWatched": 292,
    "averageViewDuration": 21,
    "averageViewPercentage": 54.89000000000001,
@@ -376,10 +387,10 @@
   },
   {
    "video": "jRQJps1QIms",
-   "views": 1161,
-   "estimatedMinutesWatched": 387,
+   "views": 1163,
+   "estimatedMinutesWatched": 388,
    "averageViewDuration": 28,
-   "averageViewPercentage": 80.22,
+   "averageViewPercentage": 80.13,
    "likes": 11,
    "comments": 2,
    "shares": 0,
@@ -387,10 +398,10 @@
   },
   {
    "video": "RVyEpjQZu4w",
-   "views": 1158,
-   "estimatedMinutesWatched": 300,
+   "views": 1161,
+   "estimatedMinutesWatched": 301,
    "averageViewDuration": 27,
-   "averageViewPercentage": 91.79,
+   "averageViewPercentage": 91.65,
    "likes": 10,
    "comments": 1,
    "shares": 0,
@@ -398,7 +409,7 @@
   },
   {
    "video": "FBQcX4C9_GM",
-   "views": 1147,
+   "views": 1151,
    "estimatedMinutesWatched": 296,
    "averageViewDuration": 27,
    "averageViewPercentage": 94.85,
@@ -430,23 +441,23 @@
    "subscribersGained": 0
   },
   {
+   "video": "em440u9ZsL0",
+   "views": 1129,
+   "estimatedMinutesWatched": 288,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 58.64,
+   "likes": 7,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 0
+  },
+  {
    "video": "QjRSLX8rzbY",
    "views": 1127,
    "estimatedMinutesWatched": 328,
    "averageViewDuration": 31,
    "averageViewPercentage": 94.88,
    "likes": 11,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
-  },
-  {
-   "video": "em440u9ZsL0",
-   "views": 1127,
-   "estimatedMinutesWatched": 287,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 58.59000000000001,
-   "likes": 7,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
@@ -497,7 +508,7 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1107,
+   "views": 1108,
    "estimatedMinutesWatched": 313,
    "averageViewDuration": 24,
    "averageViewPercentage": 56.00000000000001,
@@ -571,17 +582,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
-  },
-  {
-   "video": "DAYEA77L28Q",
-   "views": 1053,
-   "estimatedMinutesWatched": 217,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 42.8,
-   "likes": 10,
-   "comments": 2,
-   "shares": 0,
-   "subscribersGained": 0
   }
  ],
  "traffic28": [
@@ -592,18 +592,18 @@
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 46,
+   "views": 48,
    "estimatedMinutesWatched": 8
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 182,
-   "estimatedMinutesWatched": 65
+   "views": 187,
+   "estimatedMinutesWatched": 66
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2179,
-   "estimatedMinutesWatched": 489
+   "views": 2373,
+   "estimatedMinutesWatched": 533
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 291,
-   "estimatedMinutesWatched": 88
+   "views": 298,
+   "estimatedMinutesWatched": 89
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 60992,
-   "estimatedMinutesWatched": 15804
+   "views": 63236,
+   "estimatedMinutesWatched": 16407
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
