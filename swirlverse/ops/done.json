@@ -1,14 +1,6 @@
 {
  "jobs": [
   {
-   "op": "playlist_add",
-   "video_id": "BBIG_Fizsic",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "da905d468564e95c21c2dad0e8b400f39a50009d",
-   "ran": "2026-11-29T10:57:45Z",
-   "result": "UExMUWVnOXlBemFTOC5EQUE1NTFDRjcwMDg0NEMz"
-  },
-  {
    "op": "set_status",
    "video_id": "BBIG_Fizsic",
    "key": "2302920ceed15a6c3e577d752ddc80461d656ae9",
@@ -4374,6 +4366,22 @@
      "buffer_post": "6b2c7aab19ced2050a8589ae"
     }
    }
+  },
+  {
+   "op": "find_video",
+   "title": "How Long to DRIVE to the Moon? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep84_drive_to_moon_thumb.png",
+   "thumb_words": null,
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🚗 Fun fact: driving nonstop at 60 mph, the Moon is about 166 days away, but the nearest star would take over 47 MILLION years! Light does the Moon trip in about 1 second. Would you go? 🅰️ MOON ROAD TRIP 🅱️ STAY HOME 👇",
+   "files": [
+    "swirlverse_ep84_drive_to_moon.mp4",
+    "swirlverse_ep84_drive_to_moon_thumb.png"
+   ],
+   "since": "2026-12-23T01:56:42Z",
+   "key": "1454c6214ae5a86d81dae4e62062c9a25c2cc4a4",
+   "ran": "2026-12-24T16:33:58Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
   }
  ]
 }
