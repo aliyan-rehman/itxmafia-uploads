@@ -1195,6 +1195,19 @@
    "style": "WHY; K.punch + crystal -> pile -> blue hole; loop",
    "thumb": "SNOW ISN'T WHITE?! + clear crystal + CLEAR ICE! burst",
    "experiment": "ONE OBJECT TURNS INTO MANY: clear crystal shrinks into a pile that turns white live + blue-hole second twist at ~70%; no stat card; SHORT-B 22:30 PKT via Buffer"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "short",
+   "video_id": "pending",
+   "buffer_post": "6b2c7aaab187c1e57c8f7881",
+   "title": "Does Turkey REALLY Make You Sleepy? 🌀 #Swirlverse",
+   "topic": "does turkey make you sleepy / tryptophan myth + food coma (3 oz turkey ~250 mg tryptophan, similar to chicken or beef - Harvard Health; chicken, beef, lamb, salmon comparable per gram, cheddar and parmesan more - McGill OSS; nothing unique about turkey - NPR; real cause = big meal, overeating, carb-heavy meal + insulin, rest-and-digest - Harvard, NPR, Virginia Tech 2026, McGill)",
+   "category": "food + body / after-meal sleepiness",
+   "style": "toon v2, IS IT TRUE?, K.punch frame 0 ('TURKEY COMA?!' / \"IT'S A MYTH!\" + roast turkey with a halo + SLEEPY meter + shocked Kiko), yawning Kiko behind the table + TRYPTOPHAN? molecules, 4-food tryptophan bars (turkey = chicken = beef, cheese taller), plate fills item by item with one shared SLEEPY meter (turkey = tiny bump) while Kiko's eyelids follow it to Zzz, MYTH! stamp + haloed turkey, loop=True, no portal, 24.5 s, SHORT-C 07:30 PKT via Buffer (free route), category 27",
+   "thumb": "TURKEY / SLEEPY?! + haloed roast turkey + 'MYTH?!' burst + drowsy Kiko",
+   "experiment": "PLATE-DRIVEN SLEEPY METER: one shared meter filled item by item, the character's eyelids follow it; first FOOD-COMA / myth-bust in Christmas-dinner framing",
+   "via": "buffer (SHORT-C, free)"
   }
  ],
  "ready": [
@@ -1229,7 +1242,7 @@
    "ig_caption": "How TALL can a Christmas tree get? 🎄\nThe tallest tree on Earth is about 380 ft (116 m), and trees can't pull water much higher than that!\nWould you 🅰️ DECORATE IT or 🅱️ CLIMB IT? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #christmas #trees",
    "qa": "passed 2026-12-24: 28.6 s, -13.6 LUFS, TP -1.9 dB, decode ok, stills + contact sheet + loop frame checked",
    "topic": "how tall can a christmas tree get / tree height ladder + height limit (Cragside giant redwood 147 ft / 44.7 m - Guinness 2026; Seattle 1950 cut Douglas fir 212 ft / 64.6 m - Guinness, HistoryLink; Hyperion 380 ft ~116 m - NPR, Smithsonian, Live Science; limit 122-130 m / 400-426 ft - Koch 2004 Nature, Nature news, Live Science)",
-   "note": "Christmas-themed: best used by 25-26 Dec. Upload via the SHORT-B/C free route or a later SHORT-A; after upload delete the ready/ files."
+   "note": "Christmas-themed: best used 24-25 Dec. Held back from SHORT-C 12-24 on purpose (Buffer SHORT-C posts made <9 h after a live SHORT-B keep coming back 'pending' and vanishing); use it in SHORT-B 12-24 (17:15Z = Christmas Eve noon ET). After upload delete the ready/ files."
   }
  ],
  "ideas_reserved": [
