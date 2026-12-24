@@ -1223,7 +1223,23 @@
    "slot": "SHORT-B 22:30 PKT"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep88_fastest_animal",
+   "kind": "short",
+   "made": "2026-12-25",
+   "episode": "swirlverse/episodes/ep88_fastest_animal.py",
+   "video": "swirlverse/ready/swirlverse_ep88_fastest_animal.mp4",
+   "thumb": "swirlverse/ready/swirlverse_ep88_fastest_animal_thumb.png",
+   "title": "Which Animal Is REALLY the Fastest? 🌀 #Swirlverse",
+   "topic": "which animal is really the fastest / body-lengths-per-second ladder (fastest human sprinters ~6 - CS Monitor, Smithsonian; cheetah ~16 - TIME; Australian tiger beetle 171 (Smithsonian 122) - TIME, CS Monitor; mite Paratarsotomus macropalpis 322, sesame-seed size, Southern California, Rubin & Wright 2014 - Science News, Smithsonian, TIME, CS Monitor; a human at that pace ~1,300 mph - CS Monitor, Smithsonian)",
+   "category": "27",
+   "qa": "passed 2026-12-25: 26.4 s, -13.7 LUFS, TP -2.9 dB, decode ok",
+   "first_comment": "🏃 Fun fact: a mite the size of a sesame seed runs 322 of its own body lengths every second. A cheetah manages about 16! Who would you race? 🅰️ TEAM CHEETAH 🅱️ TEAM MITE 👇",
+   "ig_caption": "Which animal is REALLY the fastest? 🏃\nA sesame-seed-sized mite runs 322 body lengths per second. A cheetah? About 16!\nWho would you race? 🅰️ Cheetah 🅱️ Mite 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #fastest",
+   "note": "SHORT-A 12-25: Zapier upload_video returned 429 Too Many Requests twice (65 s apart); nothing uploaded. Use in the next free slot (SHORT-C/B via Buffer)."
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1235,6 +1251,6 @@
   ],
   "month": "2026-12",
   "calls": 35,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro)."
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded)."
  }
 }
