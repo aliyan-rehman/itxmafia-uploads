@@ -1,13 +1,6 @@
 {
  "jobs": [
   {
-   "op": "set_status",
-   "video_id": "BBIG_Fizsic",
-   "key": "2302920ceed15a6c3e577d752ddc80461d656ae9",
-   "ran": "2026-11-29T10:57:46Z",
-   "result": "ok"
-  },
-  {
    "op": "comment",
    "video_id": "BBIG_Fizsic",
    "text": "Real fact 🖐️ Fingers with damaged nerves stay smooth in water, so wrinkles are made by your nervous system, not just soggy skin!\n\nWhich world do you pick? 🅰️ Wrinkly grip  🅱️ Smooth fingers 👇",
@@ -4382,6 +4375,49 @@
    "key": "1454c6214ae5a86d81dae4e62062c9a25c2cc4a4",
    "ran": "2026-12-24T16:33:58Z",
    "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep86_tallest_tree.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep86_tallest_tree_thumb.png",
+   "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
+   "description": "How tall can a Christmas tree get? 🎄 Let's grow one tree, rung by rung:\n• Tallest LIVING Christmas tree: a giant redwood at Cragside, England, 147 ft (44.7 m)\n• Tallest CUT Christmas tree: a Douglas fir in Seattle, 1950, 212 ft (64.6 m)\n• Tallest tree on Earth: Hyperion, a coast redwood in California, about 380 ft (116 m)\n• The limit: scientists calculate that above about 400-426 ft (122-130 m), a tree can't pull water up to its top leaves (gravity + friction).\nWould you decorate it or climb it? 👇 Send this to whoever picked the biggest tree this year.\n\nSources: Guinness World Records, HistoryLink.org, NPR, Smithsonian Magazine, Live Science, Nature (Koch et al. 2004).\n\n#shorts #science #christmas #trees #funfacts #swirlverse",
+   "tags": [
+    "how tall can a christmas tree get",
+    "tallest christmas tree",
+    "tallest tree in the world",
+    "hyperion tree",
+    "redwood",
+    "how tall can trees grow",
+    "christmas science",
+    "tree facts",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🎄 Fun fact: the tallest tree on Earth, a redwood called Hyperion, is about 380 ft tall, and scientists think no tree can pass ~400-426 ft because water can't be pulled any higher! Your pick? 🅰️ DECORATE IT 🅱️ CLIMB IT 👇",
+   "ig_caption": "How TALL can a Christmas tree get? 🎄\nThe tallest tree on Earth is about 380 ft (116 m), and trees can't pull water much higher than that!\nWould you 🅰️ DECORATE IT or 🅱️ CLIMB IT? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #christmas #trees",
+   "files": [
+    "swirlverse_ep86_tallest_tree.mp4",
+    "swirlverse_ep86_tallest_tree_thumb.png"
+   ],
+   "key": "554d3acf3ef6b3d530283014d2d37bd5600d75fc",
+   "ran": "2026-12-24T17:11:06Z",
+   "via": "buffer",
+   "result": "Ji2W-8_NWgY",
+   "privacy": "public",
+   "thumbnail": "ok",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b2d522ca2e9933895f5f3ad"
+    },
+    "instagram": {
+     "buffer_post": "6b2d522c7d6a8c0c22806938"
+    }
+   }
   }
  ]
 }
