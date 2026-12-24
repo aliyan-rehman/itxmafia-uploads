@@ -887,7 +887,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-24 | ep86 TALLEST tree (ready/, not uploaded) | zoom-out ladder (grow then pull back, Kiko shrinks to a dot) + water-limit band; first PLANTS / TREE HEIGHT topic; §4d LADDER; Christmas Eve; 28.6 s | (not uploaded yet) |
+| 2026-12-24 | ep86 TALLEST tree (Ji2W-8_NWgY) | zoom-out ladder (grow then pull back, Kiko shrinks to a dot) + water-limit band; first PLANTS / TREE HEIGHT topic; §4d LADDER; Christmas Eve; 28.6 s; uploaded SHORT-B 12-24 17:11Z | (fill at 48 h) |
 
 ## Data check 2026-12-24 (SHORT-C run, stats.json 02:11Z)
 - Channel: 77,476 views (total not refreshed), 63 subscribers (up from 62), 97 videos. Snow WHITE 1,013 + 7 likes (~9 h); LOUDEST animal 1,028 + 7 (~29 h); SPICIEST pepper 1,258 + 7; MOST teeth 1,186 + 15. Still the ~1k wall. LONG18 3 views. DRIVE to the Moon (ep84, Buffer 'pending' since 12-23 01:56Z) still not on the channel after ~24 h. No unanswered viewer comments (0 replies queued, 0 hearts).
@@ -901,3 +901,12 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-24 | ep87 TURKEY sleepy (pending, Buffer 6b2c7aaab187c1e57c8f7881) | plate-driven shared SLEEPY meter + eyelids; first FOOD-COMA myth-bust; IS IT TRUE?; Christmas dinner; 24.5 s; SHORT-C 07:30 PKT | (fill at 48 h) |
+
+## Data check 2026-12-24 (SHORT-B run, stats.json 16:34Z)
+- Channel: 78,642 views (up from 77,476), 64 subscribers (up from 63), 97 videos. Snow WHITE 1,014 + 7 likes (~24 h); LOUDEST animal 1,029 + 7 (~44 h); SPICIEST pepper 1,272 + 7; MOST teeth 1,189 + 15. Still the ~1k wall. TURKEY sleepy (ep87, Buffer 'pending' since 01:51Z) not in the uploads list yet; its find_video job is still queued. No unanswered viewer comments (0 replies queued, 0 hearts).
+- Used the ready ep86 "How TALL Can a Christmas Tree Get?" (made for SHORT-A 12-24, Zapier 429). Different family from today's earlier Short (turkey: food + body). QA re-run passed (28.6 s, -13.6 LUFS, TP -1.9 dB, decode ok), contact sheet and thumbnail re-checked. Sound balance measured, not heard.
+- Uploaded through the free Buffer route (SHORT-B, job ran 17:11Z) -> Ji2W-8_NWgY, public, thumbnail ok, IG + FB Buffer posts created. Zapier not used (35/48 this month). ready/ is now empty.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-24 | ep86 TALLEST tree (Ji2W-8_NWgY) | see row above: zoom-out ladder + water-limit band; first PLANTS / TREE HEIGHT; SHORT-B 22:30 PKT (17:11Z = Christmas Eve noon ET) | (fill at 48 h) |

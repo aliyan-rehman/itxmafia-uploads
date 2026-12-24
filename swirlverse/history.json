@@ -1208,43 +1208,22 @@
    "thumb": "TURKEY / SLEEPY?! + haloed roast turkey + 'MYTH?!' burst + drowsy Kiko",
    "experiment": "PLATE-DRIVEN SLEEPY METER: one shared meter filled item by item, the character's eyelids follow it; first FOOD-COMA / myth-bust in Christmas-dinner framing",
    "via": "buffer (SHORT-C, free)"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep86_tallest_tree",
+   "date": "2026-12-24",
    "kind": "short",
-   "made": "2026-12-24",
-   "for_slot": "SHORT-A 12-24 (Zapier upload failed: 429 Too Many Requests twice, nothing uploaded)",
-   "files": [
-    "swirlverse/ready/swirlverse_ep86_tallest_tree.mp4",
-    "swirlverse/ready/swirlverse_ep86_tallest_tree_thumb.png"
-   ],
+   "video_id": "Ji2W-8_NWgY",
    "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
-   "description": "How tall can a Christmas tree get? 🎄 Let's grow one tree, rung by rung:\n• Tallest LIVING Christmas tree: a giant redwood at Cragside, England, 147 ft (44.7 m)\n• Tallest CUT Christmas tree: a Douglas fir in Seattle, 1950, 212 ft (64.6 m)\n• Tallest tree on Earth: Hyperion, a coast redwood in California, about 380 ft (116 m)\n• The limit: scientists calculate that above about 400-426 ft (122-130 m), a tree can't pull water up to its top leaves (gravity + friction).\nWould you decorate it or climb it? 👇 Send this to whoever picked the biggest tree this year.\n\nSources: Guinness World Records, HistoryLink.org, NPR, Smithsonian Magazine, Live Science, Nature (Koch et al. 2004).\n\n#shorts #science #christmas #trees #funfacts #swirlverse",
-   "tags": [
-    "how tall can a christmas tree get",
-    "tallest christmas tree",
-    "tallest tree in the world",
-    "hyperion tree",
-    "redwood",
-    "how tall can trees grow",
-    "christmas science",
-    "tree facts",
-    "science shorts",
-    "fun facts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🎄 Fun fact: the tallest tree on Earth, a redwood called Hyperion, is about 380 ft tall, and scientists think no tree can pass ~400-426 ft because water can't be pulled any higher! Your pick? 🅰️ DECORATE IT 🅱️ CLIMB IT 👇",
-   "ig_caption": "How TALL can a Christmas tree get? 🎄\nThe tallest tree on Earth is about 380 ft (116 m), and trees can't pull water much higher than that!\nWould you 🅰️ DECORATE IT or 🅱️ CLIMB IT? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #christmas #trees",
-   "qa": "passed 2026-12-24: 28.6 s, -13.6 LUFS, TP -1.9 dB, decode ok, stills + contact sheet + loop frame checked",
    "topic": "how tall can a christmas tree get / tree height ladder + height limit (Cragside giant redwood 147 ft / 44.7 m - Guinness 2026; Seattle 1950 cut Douglas fir 212 ft / 64.6 m - Guinness, HistoryLink; Hyperion 380 ft ~116 m - NPR, Smithsonian, Live Science; limit 122-130 m / 400-426 ft - Koch 2004 Nature, Nature news, Live Science)",
-   "note": "Christmas-themed: best used 24-25 Dec. Held back from SHORT-C 12-24 on purpose (Buffer SHORT-C posts made <9 h after a live SHORT-B keep coming back 'pending' and vanishing); use it in SHORT-B 12-24 (17:15Z = Christmas Eve noon ET). After upload delete the ready/ files."
+   "category": "plants / tree height",
+   "style": "toon v2, §4d LADDER, K.punch frame 0 ('TALLEST TREE?!' / '380 FEET TALL!' + redwood + Kiko), zoom-out ladder: tree grows then camera pulls back (Kiko shrinks to a dot), 4-row HOW TALL? board, WATER STOPS HERE band + 35-floor skyscraper, DECORATE!/CLIMB! poll, loop back to punch",
+   "thumb": "'THIS TREE IS 380 FT?!' (IS in gold) + tall redwood with star + TALLEST! burst + wide-eyed Kiko, blue burst",
+   "experiment": "zoom-out ladder + water-limit band; first PLANTS / TREE HEIGHT topic; Christmas Eve; 28.6 s; SHORT-B via Buffer (made in SHORT-A, held in ready/)",
+   "via": "buffer",
+   "slot": "SHORT-B 22:30 PKT"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
