@@ -166,15 +166,18 @@ def fb_post(video_url, description):
     return {"fb_video_id": vid, "link": f"https://www.facebook.com/reel/{vid}"}
 
 
-def social_post(video_url, caption, cover_url=None):
+def social_post(video_url, caption, cover_url=None, only=None):
+    """only: optional list like ["instagram"] to post to just those networks."""
     if os.environ.get("BUFFER_API_KEY", "").strip() and not os.environ.get("IG_TOKEN", "").strip():
         try:
-            return buffer_social(caption, video_url=video_url)
+            return buffer_social(caption, video_url=video_url, only=only)
         except Exception as e:
             return {"buffer": {"error": str(e)[:300]}}
     out = {}
     for name, fn in (("instagram", lambda: ig_post(video_url, caption, cover_url)),
                      ("facebook", lambda: fb_post(video_url, caption))):
+        if only and name not in only:
+            continue
         try:
             out[name] = fn()
         except Exception as e:
@@ -253,13 +256,15 @@ def buffer_post(ch_id, aid, text, meta, minutes=2):
     return r["post"]["id"]
 
 
-def buffer_social(caption, aid=None, chans=None, video_url=None):
+def buffer_social(caption, aid=None, chans=None, video_url=None, only=None):
     """Instagram + Facebook Reels through the same free Buffer account (if those channels are connected)."""
     if aid is None:
         _, aid, chans = buffer_asset(video_url)
     out = {}
     for c in chans:
         svc = c["service"].lower()
+        if only and svc not in only:
+            continue
         meta = {"instagram": "instagram: { type: reel, shouldShareToFeed: true }",
                 "facebook": "facebook: { type: reel }"}.get(svc)
         if not meta:
@@ -494,7 +499,7 @@ def run_queue(yt):
                     keep.append(extra)
             elif op == "ig_reel":
                 try:
-                    res["result"] = social_post(job["video_url"], job["caption"], job.get("cover_url"))
+                    res["result"] = social_post(job["video_url"], job["caption"], job.get("cover_url"), job.get("only"))
                 finally:
                     remove_media(job.get("files"))
             elif op == "comment":
