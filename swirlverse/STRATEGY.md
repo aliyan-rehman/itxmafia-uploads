@@ -918,3 +918,13 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Experiment: RELATIVE-SCALE LANE. Every runner is drawn at the same size on one lane whose ticks are one body length of THAT runner, so only the live counter and the tick blur change; the winner starts as a dot and a magnifier reveals it; then Kiko runs at mite pace with an MPH gauge to 1,300. Compare 40-90% retention with ep83 and ep86. Sound balance measured (-13.7 LUFS, TP -2.9 dB), not heard.
 - Build notes: reusable helpers in ep88: cheetah(), beetle(), mite() (running legs), lane() (body-length ticks with blur), speed_lines(), counter(), magnifier() with a clipped inner scene.
 - **Upload skipped:** Zapier upload_video returned '429 Too Many Requests' twice (65 s apart), the 2nd day in a row for SHORT-A. Nothing uploaded; the finished Short is in swirlverse/ready/ (history.json 'ready'). Ledger unchanged (35/48). The Zapier SHORT-A route looks blocked; the owner should check the Zapier YouTube connection.
+
+## Data check 2026-12-25 (SHORT-C run, stats.json 12-24 21:21Z)
+- Channel: 78,642 views, 65 subscribers (up from 64), 98 videos. TALLEST tree 1,042 + 4 likes (~8 h); Snow WHITE 1,014 + 7; LOUDEST animal 1,029 + 7; SPICIEST pepper 1,272 + 7. Still the ~1k wall. TURKEY sleepy (ep87, Buffer 'pending' since 12-24 01:51Z) still not on the channel, its find_video job still queued. No unanswered viewer comments (0 replies queued, 0 hearts). done.json: no new errors.
+- Used the ready ep88 "Which Animal Is REALLY the Fastest?" (made for SHORT-A 12-25, Zapier 429). Different family from yesterday's two Shorts (turkey: food + body; tallest tree: plants / height). QA re-run passed (26.4 s, -13.7 LUFS, TP -2.9 dB, decode ok), contact sheet and thumbnail re-checked. Sound balance measured, not heard.
+- Uploaded through the free Buffer route (SHORT-C, job ran 01:43Z, finished ~02:05Z) -> result 'pending' (Buffer post 6b2dca5a6a8dfd2bf79605fd, IG + FB Buffer posts created), find_video queued by the worker. Zapier not used (35/48 this month). ready/ is now empty.
+- Buffer pattern check: this SHORT-C went out ~8.5 h after yesterday's live SHORT-B (Ji2W-8_NWgY, 12-24 17:11Z) but on a new UTC day. If it goes live, the Buffer cap is per UTC day; if it stays 'pending' like ep87, the cap is a rolling 24 h window.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-25 | ep88 FASTEST animal (pending, Buffer 6b2dca5a6a8dfd2bf79605fd) | relative-scale lane (body-length ticks) + magnifier reveal; first body-lengths-per-second topic; §4d LADDER; 26.4 s; SHORT-C 07:30 PKT; also tests whether Buffer's 1/day cap resets at UTC midnight | (fill at 48 h) |
