@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-25T17:38:32Z",
+ "updated": "2026-12-25T20:51:43Z",
  "channel": {
-  "viewCount": 79721,
-  "subscriberCount": 65,
-  "videoCount": 99
+  "viewCount": 79765,
+  "subscriberCount": 66,
+  "videoCount": 100
  },
  "recent": [
   {
    "id": "VPRtsQTkZwk",
    "title": "How Many FOLDS to Reach the Moon? 🌀 #Swirlverse",
-   "published": "2026-12-25T17:38:15Z",
+   "published": "2026-12-25T17:38:39Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 1029,
+   "likeCount": 18,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "jB1WUehqCm0",
@@ -36,7 +36,7 @@
    "published": "2026-12-24T17:13:44Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1072,
+   "viewCount": 1073,
    "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +84,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1279,
+   "viewCount": 1280,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -168,7 +168,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 97,
+   "viewCount": 99,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -320,6 +320,17 @@
    "subscribersGained": 1
   },
   {
+   "video": "6SK1CRTs5wQ",
+   "views": 1275,
+   "estimatedMinutesWatched": 337,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 79.74,
+   "likes": 7,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "rXpsQ7EyV1c",
    "views": 1241,
    "estimatedMinutesWatched": 377,
@@ -342,15 +353,15 @@
    "subscribersGained": 0
   },
   {
-   "video": "6SK1CRTs5wQ",
-   "views": 1201,
-   "estimatedMinutesWatched": 321,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 80.92,
-   "likes": 6,
+   "video": "1Zn30G4mzcw",
+   "views": 1198,
+   "estimatedMinutesWatched": 342,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 105.29000000000002,
+   "likes": 15,
    "comments": 1,
    "shares": 0,
-   "subscribersGained": 1
+   "subscribersGained": 0
   },
   {
    "video": "JoB6ngqIr7w",
@@ -362,17 +373,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
-  },
-  {
-   "video": "1Zn30G4mzcw",
-   "views": 1189,
-   "estimatedMinutesWatched": 340,
-   "averageViewDuration": 27,
-   "averageViewPercentage": 105.3,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 0
   },
   {
    "video": "EBpZrBB77LA",
@@ -387,10 +387,10 @@
   },
   {
    "video": "RVyEpjQZu4w",
-   "views": 1161,
+   "views": 1162,
    "estimatedMinutesWatched": 301,
    "averageViewDuration": 27,
-   "averageViewPercentage": 91.65,
+   "averageViewPercentage": 91.6,
    "likes": 10,
    "comments": 1,
    "shares": 0,
@@ -398,10 +398,10 @@
   },
   {
    "video": "jRQJps1QIms",
-   "views": 1160,
+   "views": 1161,
    "estimatedMinutesWatched": 387,
    "averageViewDuration": 28,
-   "averageViewPercentage": 80.19,
+   "averageViewPercentage": 80.11,
    "likes": 11,
    "comments": 2,
    "shares": 0,
@@ -409,7 +409,7 @@
   },
   {
    "video": "FBQcX4C9_GM",
-   "views": 1151,
+   "views": 1154,
    "estimatedMinutesWatched": 296,
    "averageViewDuration": 27,
    "averageViewPercentage": 94.85,
@@ -541,10 +541,10 @@
   },
   {
    "video": "nYQJeAAT044",
-   "views": 1079,
+   "views": 1080,
    "estimatedMinutesWatched": 203,
    "averageViewDuration": 19,
-   "averageViewPercentage": 71.34,
+   "averageViewPercentage": 71.23,
    "likes": 7,
    "comments": 1,
    "shares": 0,
@@ -587,8 +587,8 @@
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 22,
-   "estimatedMinutesWatched": 39
+   "views": 23,
+   "estimatedMinutesWatched": 40
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -597,18 +597,18 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 187,
-   "estimatedMinutesWatched": 66
+   "views": 198,
+   "estimatedMinutesWatched": 69
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2321,
-   "estimatedMinutesWatched": 524
+   "views": 2449,
+   "estimatedMinutesWatched": 550
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 159,
-   "estimatedMinutesWatched": 278
+   "views": 162,
+   "estimatedMinutesWatched": 280
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 61188,
-   "estimatedMinutesWatched": 15716
+   "views": 62263,
+   "estimatedMinutesWatched": 16037
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",

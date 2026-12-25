@@ -12,20 +12,6 @@
     "swirlverse_ep88_fastest_animal_thumb.png"
    ],
    "since": "2026-12-25T01:43:52Z"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "VPRtsQTkZwk",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "VPRtsQTkZwk"
-  },
-  {
-   "op": "comment",
-   "video_id": "VPRtsQTkZwk",
-   "text": "📄 Fun fact: a sheet of paper folded 42 times would be about 440,000 km thick, past the Moon! But each fold needs about 4x more paper, so the record is just 12. Your pick? 🅰️ FOLD to the Moon 🅱️ FLY there 👇"
   }
  ]
 }
