@@ -1,41 +1,6 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep24_venus_day_year.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep24_venus_day_year_thumb.png",
-   "title": "Is 1 Day on Venus LONGER Than 1 Year? 🌀 #Swirlverse",
-   "description": "Is a day on Venus longer than a year? It depends! Venus takes about 243 Earth days to spin once, but only about 225 days to go around the Sun, so one spin is longer than its year. Venus also spins backwards, so the Sun rises in the west. But from one sunrise to the next is only about 117 Earth days. In this parallel world, Earth spins as slowly as Venus... 🪐\nVenus days or Earth days? Comment below 👇\n\nReal science: planets in our solar system spin at very different speeds. Venus rotates once every ~243 Earth days, orbits the Sun every ~225 days, and its solar day (sunrise to sunrise) is ~117 Earth days. Sources: NASA Science, NASA Space Place, Encyclopaedia Britannica.\n\n#shorts #science #space #venus #planets #swirlverse",
-   "tags": [
-    "day on venus",
-    "is a day on venus longer than a year",
-    "venus",
-    "planets in our solar system",
-    "solar system",
-    "space facts",
-    "venus day vs year",
-    "sun rises in the west",
-    "myth or fact",
-    "space science",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "Real fact 🪐 On Venus the Sun rises in the WEST, and one spin takes 243 Earth days, longer than its 225-day year!\n\nWhich world do you pick? 🅰️ Venus days  🅱️ Earth days 👇",
-   "files": [
-    "swirlverse_ep24_venus_day_year.mp4",
-    "swirlverse_ep24_venus_day_year_thumb.png"
-   ],
-   "key": "5daa0d946e588969212af3abfbf42452ac5e5f6d",
-   "ran": "2026-11-30T02:17:44Z",
-   "result": "WUH8RexgkzE",
-   "privacy": "public",
-   "thumbnail": "ok"
-  },
-  {
    "op": "playlist_add",
    "video_id": "WUH8RexgkzE",
    "playlist_id": "PLLQeg9yAzaS8",
@@ -4443,6 +4408,48 @@
    "key": "0235d12b0df686f8673ba9758cd7ae0044619d45",
    "ran": "2026-12-25T12:29:59Z",
    "result": "Ugypgun3UA7QvyMag6Z4AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep89_fold_to_moon.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep89_fold_to_moon_thumb.png",
+   "title": "How Many FOLDS to Reach the Moon? 🌀 #Swirlverse",
+   "description": "How many times would you fold paper to reach the Moon? 🌙 Every fold DOUBLES the thickness (a sheet is about 0.1 mm):\n• 7 folds: about 1.3 cm (1/2 in)\n• 27 folds: about 13 km (8 mi), taller than Mount Everest\n• 30 folds: about 107 km (67 mi), past the edge of space\n• 42 folds: about 440,000 km, past the Moon (384,000 km away)\nBut in real life, each new fold needs about 4x more paper, so the world record is just 12 folds!\nWould you fold to the Moon or fly there? 👇 Send this to whoever is folding the wrapping paper.\n\nSources: Scientific American, Big Think (Ethan Siegel), Guinness World Records.\n\n#shorts #science #math #moon #funfacts #swirlverse",
+   "tags": [
+    "fold paper to the moon",
+    "how many times can you fold paper",
+    "fold paper 42 times",
+    "paper folding",
+    "exponential growth",
+    "math facts",
+    "moon distance",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "📄 Fun fact: a sheet of paper folded 42 times would be about 440,000 km thick, past the Moon! But each fold needs about 4x more paper, so the record is just 12. Your pick? 🅰️ FOLD to the Moon 🅱️ FLY there 👇",
+   "ig_caption": "How many folds to reach the Moon? 🌙\nEvery fold doubles the paper: 42 folds would stack past the Moon, but the real record is just 12!\nWould you 🅰️ FOLD to the Moon or 🅱️ FLY there? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #math #moon",
+   "files": [
+    "swirlverse_ep89_fold_to_moon.mp4",
+    "swirlverse_ep89_fold_to_moon_thumb.png"
+   ],
+   "key": "70e6d86218dfdc69c4a5d1df5a9a075613aa6af2",
+   "ran": "2026-12-25T17:36:04Z",
+   "via": "buffer",
+   "result": "VPRtsQTkZwk",
+   "privacy": "public",
+   "thumbnail": "ok",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b2ea9862b0a871074e6dbcb"
+    },
+    "instagram": {
+     "buffer_post": "6b2ea98773b72b98a4c36ecd"
+    }
+   }
   }
  ]
 }
