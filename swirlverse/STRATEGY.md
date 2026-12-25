@@ -940,3 +940,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 |---|---|---|---|
 | 2026-12-25 | LONG19 FIREWORK colors (jB1WUehqCm0) | first chemistry long; seasonal New Year search question 6 days early; energy-staircase metaphor; wobbling BLUE rung as the mid re-hook; final wow = helium found in the Sun first; 6:55 | (fill at 48 h) |
 | 2026-12-23 | LONG18 LONGEST living (JlTbNPIiE2g) | 48 h fill | ~38 h (stats 12-25 02:04Z): 3 views; longs still get almost no browse traffic |
+
+## Data check 2026-12-25 (SHORT-B run, stats.json 16:38Z)
+- Channel: 79,765 views (up from 78,642), 65 subscribers, 99 videos. TALLEST tree 1,087 + 5 likes (~24 h); Snow WHITE 1,021 + 7; LOUDEST animal 1,033 + 7; SPICIEST pepper 1,277 + 7; MOST teeth 1,192 + 15. Still the ~1k wall. LONG19 fireworks 0 views at ~4 h. ep88 FASTEST animal (Buffer 'pending' since 01:43Z) still not on the channel; its find_video job is still queued, like ep87. No unanswered viewer comments (0 replies queued, 0 hearts). done.json: no new errors.
+- Made ep89 "How Many FOLDS to Reach the Moon?" (§4d LADDER, MATH / EXPONENTIAL GROWTH: first doubling topic; different family from today's earlier Short ep88 (animals / speed) and the LONG (chemistry); Boxing-Day wrapping-paper hook; 25.1 s, category 27). Gate 22/25 (curiosity 5, relatable 4, visual 5, certainty 5, freshness 3). Sources: Scientific American (folds-to-the-Moon table), Big Think (Ethan Siegel 2014), Guinness World Records (record page + Oct 2025 news).
+- Fact notes: Big Think's '20 folds passes Everest' is an arithmetic slip (20 folds = ~105 m), so Everest uses 27 folds = 13.4 km (arithmetic); the unofficial 13-fold result (NPR 2011) left out; no record-holder named.
+- Experiment: LIVE FOLD COUNTER. One readout (FOLD n + height) counts up continuously while the camera pulls back on a log scale from 1 cm to 440,000 km (Earth and Moon drawn with a minimum size so they stay visible). Compare 40-90% retention with ep86 (zoom-out ladder) and ep88. Sound balance measured (-13.7 LUFS, TP -1.5 dB), not heard.
+- Build notes: reusable helpers in ep89: tower() (striped wrapping-paper stack), folded() (side view of a sheet after n folds), wad() (fat folded block), everest(), counter() (FOLD n + height readout), fmt_h() (mm/cm/m/km). Still check caught: Everest polygon thousands of px tall at small zoom made the render hang (now skipped above 6,000 px), stamp and 'NOT 42!' over Kiko's face, follow badge over the Moon in the loop frame (Moon moved lower), 0.0 CM readout at fold 1 (now mm).
+- Uploaded through the free Buffer route (SHORT-B, job ran 17:36Z) -> VPRtsQTkZwk, public, thumbnail ok, IG + FB Buffer posts created. Zapier not used (36/48 this month). Buffer pattern: SHORT-B again went live while the same day's SHORT-C stayed 'pending'.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-25 | ep89 FOLD to the Moon (VPRtsQTkZwk) | live FOLD counter + continuous log zoom-out; first math / exponential-growth topic; §4d LADDER; reality-check twist (record 12); 25.1 s; SHORT-B 22:30 PKT (17:36Z) | (fill at 48 h) |
