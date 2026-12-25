@@ -952,3 +952,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-25 | ep89 FOLD to the Moon (VPRtsQTkZwk) | live FOLD counter + continuous log zoom-out; first math / exponential-growth topic; §4d LADDER; reality-check twist (record 12); 25.1 s; SHORT-B 22:30 PKT (17:36Z) | (fill at 48 h) |
+
+## Data check 2026-12-26 (SHORT-A run, stats.json 12-25 17:38Z)
+- Channel: 79,721 views, 65 subscribers, 99 videos. TALLEST tree 1,072 + 5 likes (~24 h); Snow WHITE 1,021 + 7 (~48 h); LOUDEST animal 1,033 + 7; SPICIEST pepper 1,279 + 7; MOST teeth 1,192 + 15. Still the ~1k wall. FOLD to the Moon and LONG19 fireworks 0 views at stats time (just out). ep87 / ep88 Buffer 'pending' find_video jobs still queued. No unanswered viewer comments (0 replies queued, 0 hearts). done.json: no new errors.
+- Made ep90 "Who Gets New Year FIRST?" (§4d LADDER, EARTH ROTATION / TIME ZONES: first time-zone topic; different family from yesterday's last Short ep89 (math / doubling); seasonal, 5 days before New Year's Eve; 33.5 s, category 27). Gate 22/25 (curiosity 5, relatable 5, visual 4, certainty 5, freshness 3). Sources: National Geographic (first/last map), EarthSky + Al Jazeera 2011 (Samoa skipped Dec 30), Gulf News 2024, Amusing Planet (Kiribati 1995 date-line move).
+- Fact notes: 25 h = UTC+14 to UTC-11 (last inhabited: American Samoa + Niue, NatGeo); uninhabited Baker/Howland (UTC-12, 26 h) left out of the script; Sydney +3 h uses summer time (UTC+11 on 31 Dec); Earth 15°/h is arithmetic. Samoa's reason (trade with Australia/NZ) left out for time.
+- Experiment: ONE SWEEPING MIDNIGHT LINE. A fixed gold MIDNIGHT line at screen centre while the world strip scrolls under it, a live '+N HOURS' counter and a hidden 5-row ladder that fills as each stop's fireworks go off. Also longer than recent ladders (33.5 s vs 25-27 s). Compare 40-90% retention with ep88/ep89. Sound balance measured (-14.1 LUFS, TP -3.2 dB), not heard.
+- Build notes: reusable helpers in ep90: earth() (orthographic night globe with rotating continents, city lights, midnight line, fireworks), fw() (light firework burst), strip() (time-zone world strip with date line, skylines, palms, live counter + ladder board), palm(), skyline(), page() (desk-calendar page with X). Still check caught: stop names hidden behind the midnight line (now drawn on top), the 25 H ring payoff on screen for only 0.5 s (fill now ends at 50% of the line), the hour counter lagging the captions (London key moved earlier).
+- Uploaded via Zapier upload_video (public, thumbnail set) -> LO4f4gY6Hmc at 21:01Z (02:01 PKT). First try 429 again (3rd SHORT-A in a row), the retry 65 s later worked. Zapier ledger 37/48. Playlist, status, first comment and ig_reel queued for the worker.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-26 | ep90 NEW YEAR first (LO4f4gY6Hmc) | one sweeping midnight line + live hour counter + hidden ladder; first time-zone topic; seasonal New Year 5 days early; 33.5 s; SHORT-A 02:30 PKT via Zapier | (fill at 48 h) |
+| 2026-12-23 | ep85 Snow WHITE (2pVEND9Hh8M) | 48 h fill | ~48 h (stats 12-25 17:38Z): 1,021 views, 7 likes (0.69%); ~1k wall |

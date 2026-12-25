@@ -12,6 +12,30 @@
     "swirlverse_ep88_fastest_animal_thumb.png"
    ],
    "since": "2026-12-25T01:43:52Z"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "LO4f4gY6Hmc",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "LO4f4gY6Hmc"
+  },
+  {
+   "op": "comment",
+   "video_id": "LO4f4gY6Hmc",
+   "text": "🎆 Fun fact: New Year takes 25 hours to reach every home on Earth, from Kiritimati in Kiribati to American Samoa. In 2011 Samoa even skipped Dec 30 completely! Your pick? 🅰️ PARTY FIRST 🅱️ PARTY LAST 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep90_new_year_first.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep90_new_year_first_thumb.png",
+   "caption": "Who gets New Year FIRST? 🎆\nMidnight takes 25 hours to sweep from Kiritimati to American Samoa, so New Year lasts more than a day!\nWould you party 🅰️ FIRST or 🅱️ LAST? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #newyear #timezones",
+   "files": [
+    "swirlverse_ep90_new_year_first.mp4",
+    "swirlverse_ep90_new_year_first_thumb.png"
+   ]
   }
  ]
 }
