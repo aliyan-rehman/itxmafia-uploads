@@ -1235,6 +1235,17 @@
    "experiment": "relative-scale lane (body-length ticks) + magnifier reveal; first body-lengths-per-second topic",
    "first_comment": "🏃 Fun fact: a mite the size of a sesame seed runs 322 of its own body lengths every second. A cheetah manages about 16! Who would you race? 🅰️ TEAM CHEETAH 🅱️ TEAM MITE 👇",
    "qa": "re-passed 2026-12-25 SHORT-C: 26.4 s, -13.7 LUFS, TP -2.9 dB, decode ok"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "long",
+   "video_id": "jB1WUehqCm0",
+   "title": "How Do Fireworks Get Their COLORS? (Explained) 🌀",
+   "topic": "how do fireworks get their colors / firework chemistry deep dive (strontium red, sodium yellow = table salt sodium, barium green, copper blue - The Conversation/Purdue 2019, PBS NOVA 2022, USGS 2020; heat excites electrons, they release the energy as light of set colors - Conversation, NOVA; shell = lift charge in a mortar, time fuse, burst charge, stars; star layout sets ring/smiley shape, several shells for all viewing angles - NNSA, HowStuffWorks, PBS NOVA; black powder China ~800 CE, brighter colors 1800s Italian hotter mixes - NOVA, Conversation; blue hardest, washes to white if too hot - Conversation, NOVA; sound ~1 km per 3 s / 1 mile per 5 s; helium yellow line 1868 eclipse India, Janssen + Lockyer, Helios, found on Earth 1895 Ramsay - Smithsonian, Purdue Chemistry)",
+   "category": "chemistry / light",
+   "style": "16:9 deep dive, 6:55, 10 chapters, procedural fireworks + energy-staircase electron + color ladder with a wobbling BLUE rung (re-hook) + light-vs-sound race; final wow = helium found in the Sun first",
+   "thumb": "IT'S / METAL?! / BLUE = HARD + red/green/blue bursts over Sr/Ba/Cu element chips + shocked Kiko",
+   "experiment": "first CHEMISTRY long + first seasonal New Year long (6 days early); ENERGY-STAIRCASE metaphor; search-first title 'how do fireworks get their colors'; 6:55 (longest so far)"
   }
  ],
  "ready": [],
@@ -1248,7 +1259,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 35,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded)."
+  "calls": 36,
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted."
  }
 }

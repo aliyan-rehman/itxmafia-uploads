@@ -25,6 +25,20 @@
     "swirlverse_ep88_fastest_animal_thumb.png"
    ],
    "since": "2026-12-25T01:43:52Z"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "jB1WUehqCm0",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "jB1WUehqCm0"
+  },
+  {
+   "op": "comment",
+   "video_id": "jB1WUehqCm0",
+   "text": "🎆 Fun fact: helium was spotted in the Sun's light in 1868, almost 30 years before anyone found it on Earth, using the same color trick that paints fireworks! Your favorite firework color? 🅰️ EASY RED 🅱️ TRICKY BLUE 👇"
   }
  ]
 }
