@@ -2,19 +2,6 @@
  "jobs": [
   {
    "op": "find_video",
-   "title": "Does Turkey REALLY Make You Sleepy? 🌀 #Swirlverse",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep87_turkey_sleepy_thumb.png",
-   "thumb_words": null,
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🦃 Fun fact: turkey has about the same tryptophan as chicken or beef, and cheddar cheese has even MORE! The real sleepy-maker is the giant holiday plate. After dinner you'd rather? 🅰️ NAP ON THE COUCH 🅱️ GO FOR A WALK 👇",
-   "files": [
-    "swirlverse_ep87_turkey_sleepy.mp4",
-    "swirlverse_ep87_turkey_sleepy_thumb.png"
-   ],
-   "since": "2026-12-24T01:51:37Z"
-  },
-  {
-   "op": "find_video",
    "title": "Which Animal Is REALLY the Fastest? 🌀 #Swirlverse",
    "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep88_fastest_animal_thumb.png",
    "thumb_words": null,
@@ -25,20 +12,6 @@
     "swirlverse_ep88_fastest_animal_thumb.png"
    ],
    "since": "2026-12-25T01:43:52Z"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "jB1WUehqCm0",
-   "playlist_id": "PLD1ZRgAZqkno"
-  },
-  {
-   "op": "set_status",
-   "video_id": "jB1WUehqCm0"
-  },
-  {
-   "op": "comment",
-   "video_id": "jB1WUehqCm0",
-   "text": "🎆 Fun fact: helium was spotted in the Sun's light in 1868, almost 30 years before anyone found it on Earth, using the same color trick that paints fireworks! Your favorite firework color? 🅰️ EASY RED 🅱️ TRICKY BLUE 👇"
   }
  ]
 }

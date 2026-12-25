@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-25T02:04:05Z",
+ "updated": "2026-12-25T12:30:01Z",
  "channel": {
-  "viewCount": 78642,
+  "viewCount": 79721,
   "subscriberCount": 65,
-  "videoCount": 98
+  "videoCount": 99
  },
  "recent": [
+  {
+   "id": "jB1WUehqCm0",
+   "title": "How Do Fireworks Get Their COLORS? (Explained) 🌀",
+   "published": "2026-12-25T12:29:38Z",
+   "duration": "PT6M56S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "Ji2W-8_NWgY",
    "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
    "published": "2026-12-24T17:13:44Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1068,
-   "likeCount": 4,
+   "viewCount": 1087,
+   "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -24,7 +36,7 @@
    "published": "2026-12-23T17:19:54Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1018,
+   "viewCount": 1021,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -48,7 +60,7 @@
    "published": "2026-12-22T20:59:53Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1029,
+   "viewCount": 1033,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1272,
+   "viewCount": 1277,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +132,7 @@
    "published": "2026-12-20T17:20:10Z",
    "duration": "PT36S",
    "privacy": "public",
-   "viewCount": 1161,
+   "viewCount": 1164,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +156,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 93,
+   "viewCount": 94,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +216,7 @@
    "published": "2026-12-17T12:10:21Z",
    "duration": "PT6M59S",
    "privacy": "public",
-   "viewCount": 35,
+   "viewCount": 37,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -228,7 +240,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1154,
+   "viewCount": 1158,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -240,7 +252,7 @@
    "published": "2026-12-15T20:58:56Z",
    "duration": "PT30S",
    "privacy": "public",
-   "viewCount": 1163,
+   "viewCount": 1164,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1025,
    "likeCount": 12,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "XH81rtyZBNU",
-   "title": "How Do Christmas Trees Survive −60°C? 🌀 #Swirlverse",
-   "published": "2026-12-14T01:54:55Z",
-   "duration": "PT37S",
-   "privacy": "public",
-   "viewCount": 1048,
-   "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -401,7 +401,7 @@
    "views": 1160,
    "estimatedMinutesWatched": 387,
    "averageViewDuration": 28,
-   "averageViewPercentage": 80.13,
+   "averageViewPercentage": 80.19,
    "likes": 11,
    "comments": 2,
    "shares": 0,
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2317,
-   "estimatedMinutesWatched": 522
+   "views": 2321,
+   "estimatedMinutesWatched": 524
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 61209,
-   "estimatedMinutesWatched": 15721
+   "views": 61188,
+   "estimatedMinutesWatched": 15716
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",

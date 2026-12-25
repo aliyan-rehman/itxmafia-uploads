@@ -2,64 +2,6 @@
  "jobs": [
   {
    "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep23_goldfish_memory.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep23_goldfish_memory_thumb.png",
-   "title": "Do Goldfish REALLY Have a 3-Second Memory? 🌀 #Swirlverse",
-   "description": "Do goldfish really have a 3-second memory? Myth! Goldfish can remember things for months. Scientists at the University of Plymouth trained goldfish to push a lever for food, then made the lever work for only 1 hour a day, and the fish learned the right time. Goldfish can also learn colours and simple mazes. But in this parallel world, goldfish really forget everything every 3 seconds... 🐠\nForgetful fish or clever fish? Comment below 👇\n\nReal science: fish researchers say goldfish memories last weeks, months and even years, and well-cared-for goldfish can live about 20 years. Nobody knows for sure where the 3-second myth started. Sources: University of Plymouth (Journal of the Experimental Analysis of Behavior, 1994), Live Science, BBC Wildlife.\n\n#shorts #science #goldfish #animals #mythbusting #swirlverse",
-   "tags": [
-    "goldfish memory",
-    "do goldfish have a 3 second memory",
-    "3 second memory",
-    "goldfish",
-    "fish memory",
-    "animal intelligence",
-    "pet fish",
-    "myth or fact",
-    "science myths",
-    "animal science",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "Real fact 🐠 Scientists made a food lever work for just 1 hour a day, and goldfish learned the right time to push it!\n\nWhich world do you pick? 🅰️ Forgetful fish  🅱️ Clever fish 👇",
-   "files": [
-    "swirlverse_ep23_goldfish_memory.mp4",
-    "swirlverse_ep23_goldfish_memory_thumb.png"
-   ],
-   "key": "8eee71494b8ce0eeb1b3ed407471cce004426d8a",
-   "ran": "2026-11-29T17:15:16Z",
-   "result": "IhRqpe_f6gU",
-   "privacy": "public",
-   "thumbnail": "ok"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "IhRqpe_f6gU",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "363a96be21d32a672d6ab884619a84960f9236e2",
-   "ran": "2026-11-29T17:55:23Z",
-   "result": "UExMUWVnOXlBemFTOC41QTY1Q0UxMTVCODczNThE"
-  },
-  {
-   "op": "set_status",
-   "video_id": "IhRqpe_f6gU",
-   "key": "6956aebb1892c7e54de4e5f456cb81a1bc53b522",
-   "ran": "2026-11-29T17:55:25Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "IhRqpe_f6gU",
-   "text": "Real fact 🐠 Scientists made a food lever work for just 1 hour a day, and goldfish learned the right time to push it!\n\nWhich world do you pick? 🅰️ Forgetful fish  🅱️ Clever fish 👇",
-   "key": "257d53b0d7ba1cc55d75e929cbd6daa6e79ff4e1",
-   "ran": "2026-11-29T17:55:26Z",
-   "result": "UgwirsMh1medGcL5jjx4AaABAg"
-  },
-  {
-   "op": "upload",
    "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep24_venus_day_year.mp4",
    "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep24_venus_day_year_thumb.png",
    "title": "Is 1 Day on Venus LONGER Than 1 Year? 🌀 #Swirlverse",
@@ -4462,6 +4404,45 @@
      "buffer_post": "6b2dca5b1444d0e1aa1b231c"
     }
    }
+  },
+  {
+   "op": "find_video",
+   "title": "Does Turkey REALLY Make You Sleepy? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep87_turkey_sleepy_thumb.png",
+   "thumb_words": null,
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🦃 Fun fact: turkey has about the same tryptophan as chicken or beef, and cheddar cheese has even MORE! The real sleepy-maker is the giant holiday plate. After dinner you'd rather? 🅰️ NAP ON THE COUCH 🅱️ GO FOR A WALK 👇",
+   "files": [
+    "swirlverse_ep87_turkey_sleepy.mp4",
+    "swirlverse_ep87_turkey_sleepy_thumb.png"
+   ],
+   "since": "2026-12-24T01:51:37Z",
+   "key": "98d1d2a8013ece5d4cf49e1371e52c4ead1c2cd0",
+   "ran": "2026-12-25T12:29:55Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "jB1WUehqCm0",
+   "playlist_id": "PLD1ZRgAZqkno",
+   "key": "7b4a798b21a7b515da8784c923385db52a9af81b",
+   "ran": "2026-12-25T12:29:56Z",
+   "result": "UExEMVpSZ0FacWtuby45RTgxNDRBMzUwRjQ0MDhC"
+  },
+  {
+   "op": "set_status",
+   "video_id": "jB1WUehqCm0",
+   "key": "7cbaf3f813cee48cc53989a5190f7b6fe99ee4f3",
+   "ran": "2026-12-25T12:29:58Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "jB1WUehqCm0",
+   "text": "🎆 Fun fact: helium was spotted in the Sun's light in 1868, almost 30 years before anyone found it on Earth, using the same color trick that paints fireworks! Your favorite firework color? 🅰️ EASY RED 🅱️ TRICKY BLUE 👇",
+   "key": "0235d12b0df686f8673ba9758cd7ae0044619d45",
+   "ran": "2026-12-25T12:29:59Z",
+   "result": "Ugypgun3UA7QvyMag6Z4AaABAg"
   }
  ]
 }
