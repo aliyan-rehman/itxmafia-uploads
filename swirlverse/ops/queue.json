@@ -14,33 +14,18 @@
    "since": "2026-12-26T01:50:18Z"
   },
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep92_oldest_thing.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep92_oldest_thing_thumb.png",
-   "title": "What's the OLDEST Thing on Earth? 🌀 #Swirlverse",
-   "description": "What's the oldest thing you could ever hold? 🪨 The age ladder:\n• Oldest rock: the Acasta Gneiss in Canada, about 4 billion years old\n• Oldest piece of Earth: a tiny zircon crystal from Australia's Jack Hills, about 4.4 billion years\n• Earth itself: about 4.5 billion years\n• Stardust inside the Murchison meteorite (fell in Australia in 1969): about 7 billion years, older than Earth AND the Sun (4.6 billion)! It was made by stars that died before our Sun was born.\nWould you hold the crystal or the stardust? 👇 Send this to the oldest person you know 😄\n\nSources: Live Science, Smithsonian Magazine, NPR, American Museum of Natural History, NASA Astrobiology (Heck et al. 2020, PNAS).\n\n#shorts #science #space #geology #funfacts #swirlverse",
-   "tags": [
-    "oldest thing on earth",
-    "oldest rock in the world",
-    "murchison meteorite",
-    "stardust",
-    "older than the sun",
-    "zircon crystal",
-    "age of the earth",
-    "space facts",
-    "science shorts",
-    "fun facts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "✨ Fun fact: the oldest thing ever found on Earth isn't from Earth! Stardust in a meteorite that fell in Australia in 1969 is about 7 billion years old, older than the Sun. Your pick? 🅰️ HOLD THE CRYSTAL 🅱️ HOLD THE STARDUST 👇",
-   "ig_caption": "What's the OLDEST thing on Earth? 🪨\nStardust inside a meteorite is about 7 billion years old, older than Earth AND the Sun!\nWould you hold 🅰️ the 4.4-billion-year-old crystal or 🅱️ the stardust? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #geology",
-   "files": [
-    "swirlverse_ep92_oldest_thing.mp4",
-    "swirlverse_ep92_oldest_thing_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "4xYlHMJ-TVc",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "4xYlHMJ-TVc"
+  },
+  {
+   "op": "comment",
+   "video_id": "4xYlHMJ-TVc",
+   "text": "✨ Fun fact: the oldest thing ever found on Earth isn't from Earth! Stardust in a meteorite that fell in Australia in 1969 is about 7 billion years old, older than the Sun. Your pick? 🅰️ HOLD THE CRYSTAL 🅱️ HOLD THE STARDUST 👇"
   }
  ]
 }
