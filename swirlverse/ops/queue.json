@@ -2,46 +2,16 @@
  "jobs": [
   {
    "op": "find_video",
-   "title": "Which Animal Is REALLY the Fastest? 🌀 #Swirlverse",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep88_fastest_animal_thumb.png",
+   "title": "Why Does Your Nose RUN When It's Cold? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep91_runny_nose_thumb.png",
    "thumb_words": null,
    "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🏃 Fun fact: a mite the size of a sesame seed runs 322 of its own body lengths every second. A cheetah manages about 16! Who would you race? 🅰️ TEAM CHEETAH 🅱️ TEAM MITE 👇",
-   "files": [
-    "swirlverse_ep88_fastest_animal.mp4",
-    "swirlverse_ep88_fastest_animal_thumb.png"
-   ],
-   "since": "2026-12-25T01:43:52Z"
-  },
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep91_runny_nose.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep91_runny_nose_thumb.png",
-   "title": "Why Does Your Nose RUN When It's Cold? 🌀 #Swirlverse",
-   "description": "Why does your nose run when it's cold? 🤧❄️\n• Your nose warms and moistens every breath before it reaches your lungs.\n• Cold, dry air sets off a reflex that makes your nose produce extra fluid and mucus (doctors call it cold-induced rhinitis, or 'skier's nose').\n• Then your warm, wet breath hits your cold nose tip and the water condenses into drops, just like breath fogging a cold window.\n• It's a normal reaction and usually eases once you're back in the warm. (If a runny nose lasts for weeks or comes with fever, talk to a doctor.)\nTissue or sleeve? 👇 Send this to someone whose nose always runs in winter!\n\nSources: NPR (Johns Hopkins Sinus Center), Ohio State University Wexner Medical Center, Mental Floss, Farmers' Almanac.\n\n#shorts #science #winter #funfacts #humanbody #swirlverse",
-   "tags": [
-    "why does your nose run when its cold",
-    "runny nose cold weather",
-    "why does my nose run",
-    "skiers nose",
-    "cold induced rhinitis",
-    "runny nose",
-    "winter science",
-    "human body facts",
-    "body science",
-    "science shorts",
-    "fun facts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
    "first_comment": "🤧 Fun fact: part of a cold-weather runny nose is your own breath! Warm, wet air hits your chilly nose tip and turns into drops, like fog on a cold window. Your pick? 🅰️ TISSUE 🅱️ SLEEVE 👇",
-   "ig_caption": "Why does your nose RUN in the cold? 🤧\nPart of the drip is your own breath turning into water on your cold nose tip, like fog on a window!\nTissue or sleeve? 🅰️ / 🅱️ 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #winter #humanbody",
    "files": [
     "swirlverse_ep91_runny_nose.mp4",
     "swirlverse_ep91_runny_nose_thumb.png"
-   ]
+   ],
+   "since": "2026-12-26T01:50:18Z"
   }
  ]
 }

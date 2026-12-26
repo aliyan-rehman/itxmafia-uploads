@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T02:04:07Z",
+ "updated": "2026-12-26T02:10:29Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickling",
-   "views": 31
+   "views": 34
   },
   {
    "insightTrafficSourceDetail": "koala",
@@ -15,7 +15,7 @@
   },
   {
    "insightTrafficSourceDetail": "pepper x",
-   "views": 14
+   "views": 18
   },
   {
    "insightTrafficSourceDetail": "planets",
@@ -38,10 +38,6 @@
    "views": 7
   },
   {
-   "insightTrafficSourceDetail": "choicer voice",
-   "views": 6
-  },
-  {
    "insightTrafficSourceDetail": "eurovision mascot",
    "views": 6
   },
@@ -58,7 +54,19 @@
    "views": 6
   },
   {
+   "insightTrafficSourceDetail": "tickle",
+   "views": 6
+  },
+  {
    "insightTrafficSourceDetail": "detroit smash",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "elf on the shelf",
+   "views": 5
+  },
+  {
+   "insightTrafficSourceDetail": "loudest animals on earth",
    "views": 5
   },
   {
@@ -78,10 +86,6 @@
    "views": 5
   },
   {
-   "insightTrafficSourceDetail": "tickle",
-   "views": 5
-  },
-  {
    "insightTrafficSourceDetail": "1 billion",
    "views": 4
   },
@@ -95,10 +99,6 @@
   },
   {
    "insightTrafficSourceDetail": "bulls",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "cracking",
    "views": 4
   }
  ],
@@ -144,10 +144,6 @@
    "views": 2
   },
   {
-   "insightTrafficSourceDetail": "POoyGM7Q3FU",
-   "views": 2
-  },
-  {
    "insightTrafficSourceDetail": "SFpBe2bhl1Y",
    "views": 2
   },
@@ -157,6 +153,10 @@
   },
   {
    "insightTrafficSourceDetail": "Ub8hFKEuFF8",
+   "views": 2
+  },
+  {
+   "insightTrafficSourceDetail": "Wn6X8pQdGF8",
    "views": 2
   },
   {
@@ -173,7 +173,7 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 23.3
+   "viewerPercentage": 23.6
   },
   {
    "ageGroup": "age18-24",
@@ -193,32 +193,32 @@
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13.2
+   "viewerPercentage": 13.3
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.2
+   "viewerPercentage": 14.3
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 11.7
+   "viewerPercentage": 11.6
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.3
+   "viewerPercentage": 5.2
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 5.7
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age55-64",
@@ -233,29 +233,29 @@
   {
    "ageGroup": "age65-",
    "gender": "male",
-   "viewerPercentage": 0.2
+   "viewerPercentage": 0.3
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 49665,
-   "averageViewPercentage": 70.6
+   "views": 49203,
+   "averageViewPercentage": 71.48
   },
   {
    "country": "PH",
-   "views": 2269,
-   "averageViewPercentage": 52.01
+   "views": 2245,
+   "averageViewPercentage": 52.27
   },
   {
    "country": "GB",
-   "views": 1753,
-   "averageViewPercentage": 50.529999999999994
+   "views": 1687,
+   "averageViewPercentage": 51.17
   },
   {
    "country": "IN",
-   "views": 822,
-   "averageViewPercentage": 52.910000000000004
+   "views": 806,
+   "averageViewPercentage": 52.239999999999995
   },
   {
    "country": "ID",
@@ -264,13 +264,13 @@
   },
   {
    "country": "ZA",
-   "views": 347,
-   "averageViewPercentage": 41.65
+   "views": 324,
+   "averageViewPercentage": 41.98
   },
   {
    "country": "DE",
-   "views": 288,
-   "averageViewPercentage": 51.12
+   "views": 259,
+   "averageViewPercentage": 50.62
   },
   {
    "country": "CA",
@@ -279,8 +279,8 @@
   },
   {
    "country": "AU",
-   "views": 218,
-   "averageViewPercentage": 45.96
+   "views": 203,
+   "averageViewPercentage": 45.12
   },
   {
    "country": "MY",
@@ -291,34 +291,124 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2345
+   "views": 2360
   },
   {
    "deviceType": "TV",
-   "views": 12170
+   "views": 11975
   },
   {
    "deviceType": "MOBILE",
-   "views": 37187
+   "views": 36631
   },
   {
    "deviceType": "TABLET",
-   "views": 12464
+   "views": 12314
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 64097,
-   "averageViewPercentage": 65.18
+   "views": 63206,
+   "averageViewPercentage": 65.89
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 169,
-   "averageViewPercentage": 58.07
+   "views": 167,
+   "averageViewPercentage": 57.879999999999995
   }
  ],
  "retention": {
+  "DzoN2vS7Uf8": {
+   "title": "Which Animal Is the LOUDEST in the World? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.38
+    ],
+    [
+     0.11,
+     1.19
+    ],
+    [
+     0.21,
+     1.06
+    ],
+    [
+     0.31,
+     0.95
+    ],
+    [
+     0.41,
+     0.89
+    ],
+    [
+     0.51,
+     0.83
+    ],
+    [
+     0.61,
+     0.78
+    ],
+    [
+     0.71,
+     0.75
+    ],
+    [
+     0.81,
+     0.7
+    ],
+    [
+     0.91,
+     0.67
+    ]
+   ]
+  },
+  "6SK1CRTs5wQ": {
+   "title": "Which Pepper Is the SPICIEST in the World? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.33
+    ],
+    [
+     0.11,
+     1.14
+    ],
+    [
+     0.21,
+     0.98
+    ],
+    [
+     0.31,
+     0.89
+    ],
+    [
+     0.41,
+     0.85
+    ],
+    [
+     0.51,
+     0.8
+    ],
+    [
+     0.61,
+     0.76
+    ],
+    [
+     0.71,
+     0.7
+    ],
+    [
+     0.81,
+     0.62
+    ],
+    [
+     0.91,
+     0.53
+    ]
+   ]
+  },
   "1Zn30G4mzcw": {
    "title": "Which Animal Has the MOST Teeth? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -348,7 +438,7 @@
     ],
     [
      0.61,
-     1.04
+     1.05
     ],
     [
      0.71,
@@ -369,43 +459,43 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.53
+     1.51
     ],
     [
      0.11,
-     1.45
+     1.43
     ],
     [
      0.21,
-     1.04
+     1.02
     ],
     [
      0.31,
-     0.9
+     0.88
     ],
     [
      0.41,
-     0.82
+     0.8
     ],
     [
      0.51,
-     0.78
+     0.76
     ],
     [
      0.61,
-     0.75
+     0.73
     ],
     [
      0.71,
-     0.69
+     0.67
     ],
     [
      0.81,
-     0.66
+     0.64
     ],
     [
      0.91,
-     0.65
+     0.62
     ]
    ]
   },
@@ -414,7 +504,7 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.39
+     1.38
     ],
     [
      0.11,
@@ -483,7 +573,7 @@
     ],
     [
      0.61,
-     0.7
+     0.69
     ],
     [
      0.71,
@@ -541,96 +631,6 @@
     [
      0.91,
      0.36
-    ]
-   ]
-  },
-  "LllnfXUolYk": {
-   "title": "Why Can't You TICKLE Yourself? (The Science of Tickling) 🌀",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1
-    ],
-    [
-     0.11,
-     0.56
-    ],
-    [
-     0.21,
-     0.33
-    ],
-    [
-     0.31,
-     0.22
-    ],
-    [
-     0.41,
-     0.22
-    ],
-    [
-     0.51,
-     0.22
-    ],
-    [
-     0.61,
-     0.22
-    ],
-    [
-     0.71,
-     0.17
-    ],
-    [
-     0.81,
-     0.17
-    ],
-    [
-     0.91,
-     0.11
-    ]
-   ]
-  },
-  "4fxPCcCYyPY": {
-   "title": "Why Do Christmas Lights ALWAYS Tangle? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.5
-    ],
-    [
-     0.11,
-     1.38
-    ],
-    [
-     0.21,
-     1.17
-    ],
-    [
-     0.31,
-     1.07
-    ],
-    [
-     0.41,
-     1.01
-    ],
-    [
-     0.51,
-     0.9
-    ],
-    [
-     0.61,
-     0.76
-    ],
-    [
-     0.71,
-     0.73
-    ],
-    [
-     0.81,
-     0.69
-    ],
-    [
-     0.91,
-     0.68
     ]
    ]
   }
