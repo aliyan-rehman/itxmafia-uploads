@@ -1328,7 +1328,23 @@
    "experiment": "GROW-AS-YOU-COUNT: one serpentine board, body grows segment by segment as the leg counter rolls (number seen as length)"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep95_hottest_thing",
+   "kind": "short",
+   "made": "2026-12-28",
+   "files": [
+    "swirlverse/ready/swirlverse_ep95_hottest_thing.mp4",
+    "swirlverse/ready/swirlverse_ep95_hottest_thing_thumb.png"
+   ],
+   "episode": "swirlverse/episodes/ep95_hottest_thing.py",
+   "title": "What's the HOTTEST Thing Humans Ever Made? 🌀 #Swirlverse",
+   "first_comment": "🔥 Fun fact: in 2012 a giant ring machine near Geneva smashed lead atoms and hit over 5 TRILLION degrees, 300,000x hotter than the Sun's core, for a split second! Would you rather visit? 🅰️ the LAVA 🅱️ the MACHINE 👇",
+   "ig_caption": "What's the hottest thing humans ever made? 🔥\nA machine near Geneva hit over 5 TRILLION degrees in 2012, 300,000x hotter than the Sun's core!\nWould you rather visit 🅰️ the LAVA or 🅱️ the MACHINE? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #physics #space",
+   "qa": "passed 2026-12-28 (29.38 s, -13.8 LUFS, TP -2.0 dB, decode ok, loop=True, K.punch frame 0, contact sheet + thumbnail checked)",
+   "note": "made for SHORT-A 12-28; Zapier upload_video 429 twice (21:07Z and 21:09Z), not uploaded"
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1340,6 +1356,6 @@
   ],
   "month": "2026-12",
   "calls": 38,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted."
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/)."
  }
 }
