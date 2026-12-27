@@ -1023,3 +1023,12 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-27 | LONG20 MOON moving away (lPL6O31SILA) | first Earth-Moon / deep-time long; past-and-future story; last-eclipse finale; search title 'Is the Moon moving away from Earth'; 6:42 | (fill at 48 h) |
+
+## Data check 2026-12-27 (SHORT-B run, stats.json 16:16Z)
+- Channel: 82,662 views, 66 subscribers, 103 videos. OLDEST thing (ep92) 1,002 + 11 likes at ~24 h; FOLD to the Moon 1,092 + 16; NEW YEAR first 948 + 4. Still the ~1k wall. ep94 balloons (SHORT-C, Buffer 'pending') not visible on YouTube yet; ep91 runny nose find_video expired after 24 h (never reached YouTube). No unanswered viewer comments (0 replies queued, 0 hearts).
+- Used the ready ep93 "Which Animal Has the MOST Legs?" (animals / bugs, a different family from today's ep94 balloons physics). QA re-run passed (28.0 s, -14.6 LUFS, TP -3.4 dB, decode ok, contact sheet + thumbnail checked). Facts re-checked: Marek et al. 2021 Sci Rep, NHM, NatGeo, NPR, Sci Am all give 1,306 legs and 750 for Illacme plenipes.
+- Uploaded through the free Buffer route (SHORT-B, job ran 17:11Z) -> RqfdFHG8qvQ, public, thumbnail ok, IG + FB Buffer posts created. Zapier not used (38/48 this month). SHORT-B Buffer again reached YouTube right away while SHORT-C posts stay 'pending': keep putting the best ready Short in SHORT-B.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-27 | ep93 MOST legs (RqfdFHG8qvQ) | grow-as-you-count serpentine body; first leg-count / bug topic; §4d LADDER; 28.0 s; SHORT-B 22:30 PKT (17:11Z) via Buffer | (fill at 48 h) |

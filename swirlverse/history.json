@@ -1315,25 +1315,20 @@
    "thumb": "THE MOON / IS DRIFTING / +3.8 cm / YEAR, Earth + drifting Moon face, scared Kiko",
    "experiment": "first Earth-Moon / deep-time long; story runs both ways in time (past short days, future last eclipse); eclipse finale as biggest wow; 6:42",
    "qa": "passed: 402.2 s, -13.9 LUFS, TP -2.6 dB, 65.5 MB, decode ok"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep93_most_legs",
+   "date": "2026-12-27",
    "kind": "short",
-   "made": "2026-12-27",
-   "episode": "swirlverse/episodes/ep93_most_legs.py",
-   "video": "swirlverse/ready/swirlverse_ep93_most_legs.mp4",
-   "thumb": "swirlverse/ready/swirlverse_ep93_most_legs_thumb.png",
+   "video_id": "RqfdFHG8qvQ",
    "title": "Which Animal Has the MOST Legs? 🌀 #Swirlverse",
    "topic": "which animal has the most legs / leg-count ladder (you 2, spider 8; leggiest centipede Gonibregmatus plurimipes 382 - Marek 2021 Sci Rep, NHM; Illacme plenipes up to 750, California, old record - Sci Rep, NHM, NatGeo, Live Science; Eumillipes persephone 1,306, first >1,000-leg millipede, ~60 m underground drill hole, Western Australia, eyeless, <1 mm wide, 2021 - Sci Rep, NHM, NatGeo, Sci Am; 'millipede' = thousand feet, none lived up to it before - NHM)",
-   "category": "27",
-   "qa": "passed 2026-12-27: 28.0 s, -14.6 LUFS, TP -3.4 dB, decode ok, loop frame checked",
-   "first_comment": "🐛 Fun fact: 'millipede' means 'a thousand feet', but no millipede had 1,000 legs until 2021! Eumillipes persephone, found 60 m underground in Australia, has 1,306. Which scares you more? 🅰️ SPIDER 🅱️ MILLIPEDE 👇",
-   "ig_caption": "Which animal has the MOST legs? 🐛\n'Millipede' means a thousand feet, but none had 1,000 legs until 2021. This one has 1,306!\nWhich scares you more? 🅰️ Spider 🅱️ Millipede 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #animals #millipede",
-   "note": "SHORT-A 12-27: Zapier upload_video returned 429 Too Many Requests twice (65 s apart); nothing uploaded. Use in the next free slot. SHORT-B Buffer posts reach YouTube; the last 5 SHORT-C Buffer posts did not, so prefer SHORT-B."
+   "category": "animals / anatomy (bugs)",
+   "style": "toon v2, §4d LADDER, K.punch 'MOST LEGS?!' / '1,306 LEGS!' + coiled pale millipede filling the board at frame 0 -> ONE live LEG COUNTER + ONE serpentine body growing leg by leg: you 2 -> spider 8 (legs pop) -> centipede 382 (one row) -> California millipede 750 (two rows) -> 'MILLI = 1,000?' goal line + NONE UNTIL 2021! stamp -> soil cross-section, ghost-white eyeless millipede grows to 1,306 and fills the board, counter smashes the 1,000 line -> punch frame with TEAM SPIDER / TEAM MILLIPEDE chips (loop=True), 28.0 s, made for SHORT-A 12-27 (Zapier 429), uploaded SHORT-B 22:30 PKT via Buffer (free route, job ran 17:11Z), category 27",
+   "thumb": "MOST LEGS?! + serpentine millipede + 1,306! burst + shocked Kiko",
+   "experiment": "GROW-AS-YOU-COUNT: one serpentine board, body grows segment by segment as the leg counter rolls (number seen as length)"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
