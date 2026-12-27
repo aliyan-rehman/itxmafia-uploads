@@ -1,13 +1,6 @@
 {
  "jobs": [
   {
-   "op": "set_status",
-   "video_id": "BaGaZz9fcNw",
-   "key": "7b893975fb4faa46c30be07e7131bde6941c3dd5",
-   "ran": "2026-12-01T06:05:57Z",
-   "result": "ok"
-  },
-  {
    "op": "comment",
    "video_id": "BaGaZz9fcNw",
    "text": "Real fact 🌍 In a 2018 supercomputer test, flipping Earth's spin turned the Sahara GREEN and shrank deserts by about 4 million sq mi, but Europe got freezing winters!\n\nWhich world do you pick? 🅰️ Backwards Earth  🅱️ Our Earth 👇",
@@ -4478,6 +4471,49 @@
    "key": "0abd68a5f8a686184c4ee40b5172735b24a5e3fd",
    "ran": "2026-12-26T19:41:52Z",
    "result": "UgwOYATsxV2Pfp801wl4AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep94_balloons_lift.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep94_balloons_lift_thumb.png",
+   "title": "How Many BALLOONS to Lift YOU? 🌀 #Swirlverse",
+   "description": "How many balloons would it take to lift YOU? 🎈\n• One normal party balloon (about 30 cm / 1 ft) lifts only about 14 grams, half an ounce\n• A phone: about 15 balloons\n• A 10-lb (4.5 kg) cat: over 300\n• A 110-lb (50 kg) kid: about 4,000\n• A 1.5-tonne (3,300 lb) car: over 100,000!\nWhy so many? Each litre of helium lifts only about 1 gram, because it is just a little lighter than the air it pushes away. (Please don't try it, it's a thought experiment!)\nWould you float away with 4,000 balloons? 👇 Send this to someone who loves balloons!\n\nSources: Smithsonian National Air and Space Museum (How Things Fly); UC Santa Barbara Physics lecture demos; HowStuffWorks; Union University Science Guys. Phone, cat and car counts are our arithmetic at 14 g per balloon.\n\n#shorts #science #physics #funfacts #balloons #swirlverse",
+   "tags": [
+    "how many balloons to lift a person",
+    "balloons lift",
+    "helium balloons",
+    "how many balloons to lift me",
+    "helium lift",
+    "balloon science",
+    "physics",
+    "buoyancy",
+    "science shorts",
+    "fun facts",
+    "what if",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🎈 Fun fact: one party balloon lifts only about 14 grams, half an ounce, because each litre of helium lifts just 1 gram. A 110-lb kid needs about 4,000! Your pick? 🅰️ FLY AWAY 🅱️ NO WAY 👇",
+   "ig_caption": "How many balloons would it take to lift YOU? 🎈\nOne party balloon lifts only about 14 grams. A 110-lb (50 kg) kid needs about 4,000!\nWould you float away? 🅰️ Fly away 🅱️ No way 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #physics #balloons",
+   "files": [
+    "swirlverse_ep94_balloons_lift.mp4",
+    "swirlverse_ep94_balloons_lift_thumb.png"
+   ],
+   "key": "566984aaba0962fd2179320602b3179ac459219c",
+   "ran": "2026-12-27T01:50:17Z",
+   "via": "buffer",
+   "result": "pending",
+   "buffer_post": "6b306edbc0bef71c69021e99",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b306edbe8ca6160c70e4231"
+    },
+    "instagram": {
+     "buffer_post": "6b306edceecc05c0d3c35246"
+    }
+   }
   }
  ]
 }

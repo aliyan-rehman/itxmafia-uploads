@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-26T02:10:29Z",
+ "updated": "2026-12-27T02:10:33Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickling",
-   "views": 34
+   "views": 33
   },
   {
    "insightTrafficSourceDetail": "koala",
    "views": 22
   },
   {
-   "insightTrafficSourceDetail": "coldest place on earth",
-   "views": 19
+   "insightTrafficSourceDetail": "pepper x",
+   "views": 20
   },
   {
-   "insightTrafficSourceDetail": "pepper x",
-   "views": 18
+   "insightTrafficSourceDetail": "coldest place on earth",
+   "views": 19
   },
   {
    "insightTrafficSourceDetail": "planets",
@@ -47,6 +47,10 @@
   },
   {
    "insightTrafficSourceDetail": "moon",
+   "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "redwood",
    "views": 6
   },
   {
@@ -86,19 +90,15 @@
    "views": 5
   },
   {
+   "insightTrafficSourceDetail": "which animal is the loudest",
+   "views": 5
+  },
+  {
    "insightTrafficSourceDetail": "1 billion",
    "views": 4
   },
   {
    "insightTrafficSourceDetail": "beckbroplays plants vs zombies",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "bodycam game",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "bulls",
    "views": 4
   }
  ],
@@ -173,17 +173,17 @@
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 23.6
+   "viewerPercentage": 23.8
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 1.9
+   "viewerPercentage": 1.8
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 5.9
+   "viewerPercentage": 5.7
   },
   {
    "ageGroup": "age25-34",
@@ -193,17 +193,17 @@
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13.3
+   "viewerPercentage": 13
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.3
+   "viewerPercentage": 14.5
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 11.6
+   "viewerPercentage": 11.7
   },
   {
    "ageGroup": "age45-54",
@@ -239,28 +239,28 @@
  "countries28": [
   {
    "country": "US",
-   "views": 49203,
-   "averageViewPercentage": 71.48
+   "views": 48663,
+   "averageViewPercentage": 71.03
   },
   {
    "country": "PH",
-   "views": 2245,
-   "averageViewPercentage": 52.27
+   "views": 2163,
+   "averageViewPercentage": 52.04
   },
   {
    "country": "GB",
-   "views": 1687,
-   "averageViewPercentage": 51.17
+   "views": 1645,
+   "averageViewPercentage": 51.32
   },
   {
    "country": "IN",
-   "views": 806,
-   "averageViewPercentage": 52.239999999999995
+   "views": 778,
+   "averageViewPercentage": 52.39
   },
   {
    "country": "ID",
-   "views": 596,
-   "averageViewPercentage": 55.169999999999995
+   "views": 495,
+   "averageViewPercentage": 56.779999999999994
   },
   {
    "country": "ZA",
@@ -291,34 +291,79 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2360
+   "views": 2367
   },
   {
    "deviceType": "TV",
-   "views": 11975
+   "views": 11968
   },
   {
    "deviceType": "MOBILE",
-   "views": 36631
+   "views": 35691
   },
   {
    "deviceType": "TABLET",
-   "views": 12314
+   "views": 12186
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 63206,
-   "averageViewPercentage": 65.89
+   "views": 62138,
+   "averageViewPercentage": 65.64
   },
   {
    "subscribedStatus": "SUBSCRIBED",
    "views": 167,
-   "averageViewPercentage": 57.879999999999995
+   "averageViewPercentage": 56.779999999999994
   }
  ],
  "retention": {
+  "2pVEND9Hh8M": {
+   "title": "Why Is Snow WHITE If Ice Is Clear? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.53
+    ],
+    [
+     0.11,
+     1.37
+    ],
+    [
+     0.21,
+     1.14
+    ],
+    [
+     0.31,
+     1.03
+    ],
+    [
+     0.41,
+     0.94
+    ],
+    [
+     0.51,
+     0.87
+    ],
+    [
+     0.61,
+     0.8
+    ],
+    [
+     0.71,
+     0.78
+    ],
+    [
+     0.81,
+     0.76
+    ],
+    [
+     0.91,
+     0.69
+    ]
+   ]
+  },
   "DzoN2vS7Uf8": {
    "title": "Which Animal Is the LOUDEST in the World? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -336,7 +381,7 @@
     ],
     [
      0.31,
-     0.95
+     0.96
     ],
     [
      0.41,
@@ -356,11 +401,11 @@
     ],
     [
      0.81,
-     0.7
+     0.71
     ],
     [
      0.91,
-     0.67
+     0.68
     ]
    ]
   },
@@ -397,7 +442,7 @@
     ],
     [
      0.71,
-     0.7
+     0.69
     ],
     [
      0.81,
@@ -434,7 +479,7 @@
     ],
     [
      0.51,
-     1.06
+     1.07
     ],
     [
      0.61,
@@ -442,7 +487,7 @@
     ],
     [
      0.71,
-     0.97
+     0.98
     ],
     [
      0.81,
@@ -541,96 +586,6 @@
     [
      0.91,
      0.5
-    ]
-   ]
-  },
-  "jRQJps1QIms": {
-   "title": "Why Does the Moon Look HUGE When It Rises? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.31
-    ],
-    [
-     0.11,
-     1.26
-    ],
-    [
-     0.21,
-     1.07
-    ],
-    [
-     0.31,
-     0.98
-    ],
-    [
-     0.41,
-     0.92
-    ],
-    [
-     0.51,
-     0.8
-    ],
-    [
-     0.61,
-     0.69
-    ],
-    [
-     0.71,
-     0.58
-    ],
-    [
-     0.81,
-     0.53
-    ],
-    [
-     0.91,
-     0.45
-    ]
-   ]
-  },
-  "AylMJS6n_cs": {
-   "title": "Why Isn't the SHORTEST Day the Coldest? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.26
-    ],
-    [
-     0.11,
-     1.17
-    ],
-    [
-     0.21,
-     0.84
-    ],
-    [
-     0.31,
-     0.63
-    ],
-    [
-     0.41,
-     0.57
-    ],
-    [
-     0.51,
-     0.54
-    ],
-    [
-     0.61,
-     0.48
-    ],
-    [
-     0.71,
-     0.45
-    ],
-    [
-     0.81,
-     0.41
-    ],
-    [
-     0.91,
-     0.36
     ]
    ]
   }
