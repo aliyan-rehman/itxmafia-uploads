@@ -12,20 +12,6 @@
     "swirlverse_ep94_balloons_lift_thumb.png"
    ],
    "since": "2026-12-27T01:50:17Z"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "RqfdFHG8qvQ",
-   "playlist_id": "PLLQeg9yAzaS8"
-  },
-  {
-   "op": "set_status",
-   "video_id": "RqfdFHG8qvQ"
-  },
-  {
-   "op": "comment",
-   "video_id": "RqfdFHG8qvQ",
-   "text": "🐛 Fun fact: 'millipede' means 'a thousand feet', but no millipede had 1,000 legs until 2021! Eumillipes persephone, found 60 m underground in Australia, has 1,306. Which scares you more? 🅰️ SPIDER 🅱️ MILLIPEDE 👇"
   }
  ]
 }

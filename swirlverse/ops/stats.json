@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T17:13:43Z",
+ "updated": "2026-12-27T19:59:46Z",
  "channel": {
   "viewCount": 82869,
   "subscriberCount": 66,
-  "videoCount": 103
+  "videoCount": 104
  },
  "recent": [
   {
@@ -12,11 +12,11 @@
    "published": "2026-12-27T17:13:42Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 777,
+   "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 0
+   "commentCount": 1
   },
   {
    "id": "lPL6O31SILA",
@@ -24,7 +24,7 @@
    "published": "2026-12-27T12:21:49Z",
    "duration": "PT6M43S",
    "privacy": "public",
-   "viewCount": 3,
+   "viewCount": 7,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +36,7 @@
    "published": "2026-12-26T17:21:30Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1002,
+   "viewCount": 1004,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +84,7 @@
    "published": "2026-12-24T17:13:44Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1077,
+   "viewCount": 1079,
    "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
