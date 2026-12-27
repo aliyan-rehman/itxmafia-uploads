@@ -1012,3 +1012,14 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-27 | ep94 BALLOONS lift (pending, Buffer 6b306edbc0bef71c69021e99) | lift-off payoff at the count + rung-by-rung camera pull-back; first physics / buoyancy topic; §4d LADDER + YOU; 27.25 s; SHORT-C 07:30 PKT via Buffer | (fill at 48 h) |
+
+## Data check 2026-12-27 (LONG run, stats.json 02:10Z)
+- Channel: 80,877 views, 66 subscribers, 102 videos. Shorts still at the ~1k wall (OLDEST thing 996 + 11, FOLD to the Moon 1,088 + 16). Longs still tiny: LONG19 fireworks 0 views at stats time (~14 h), LONG18 longest living 3. Search terms keep showing 'moon', 'planets', 'venus', 'coldest place on earth' (19, from LONG14). No unanswered viewer comments (0 replies queued, 0 hearts). done.json: only the known Buffer find_video expiries (ep87/88/91 never reached YouTube).
+- Made LONG20 "Is the Moon Moving AWAY From Earth? (Explained)" (16:9 deep dive, 6:42, 9 chapters, category 27). Search-first question; first Earth-Moon / deep-time long, after 3 animal longs and a chemistry long. Gate 20/25 (curiosity 4, relatable 4, visual 4, certainty 5, freshness 3). Sources: NASA GSFC, NASA JPL 2019, UW-Madison 2018 (PNAS), Columbia Earth Institute, Live Science + VUB (rudist clam 2020), Smithsonian NASM 2017, Space.com 2017, NPR 2017, Live Science ('Will Earth ever lose its moon?'), Universe Today.
+- Retention structure: frame 0 = Moon drifting off with '+3.8 cm EVERY YEAR'; promise card (how fast / how we know / will it fly away); re-hook 'this is where it gets weird' at ~2:57 (clam diary); biggest wow (last total solar eclipse in ~600 million years, ring eclipses only) at 4:24-5:23; recap + poll (dinosaur Earth vs future Earth).
+- Build notes: reusable helpers in long20: earth() with a visible tidal-bulge lens, moon() with optional face, disc() (dark Moon for eclipses), corona(), panel() (corner-mirror array), telescope(), beam(), photon(), clock() (day-length dial), clam() (rudist), dino() (original cartoon long-neck), rocks(). Still check caught: the bulge hidden behind Earth's glow (now drawn on top as a translucent lens), a lit grey Moon over the Sun in eclipse shots (now a dark disc), Kiko and Nova overlapping in the 'still right there' two-shot, the rudist reading as a vase (labelled RUDIST CLAM). Thumbnail text changed from 'IS LEAVING' to 'IS DRIFTING' to stay truthful (the video ends 'never really leaving'). Render took only ~8 min this time.
+- Uploaded via Zapier upload_video (1 call; ledger 38/48): lPL6O31SILA, public, thumbnail set. Playlist, status and first comment queued for the worker.
+
+| Date | Video | Tests | 48 h result |
+|---|---|---|---|
+| 2026-12-27 | LONG20 MOON moving away (lPL6O31SILA) | first Earth-Moon / deep-time long; past-and-future story; last-eclipse finale; search title 'Is the Moon moving away from Earth'; 6:42 | (fill at 48 h) |

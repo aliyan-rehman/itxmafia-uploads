@@ -1303,6 +1303,18 @@
    "style": "toon v2, §4d LADDER + YOU, K.punch frame 0 ('4,000 BALLOONS?!' / 'TO LIFT ONE KID!' + giant cluster + Kiko hanging), hidden 4-row ? BALLOONS board, one balloon + 14 G weight (HALF AN OUNCE!), ONE live BALLOON COUNTER + ONE phyllotaxis cluster growing over each load that LIFTS OFF at the count (phone 15 -> cat 324 -> Kiko 4,000 -> car 107,000, camera scale steps back per rung, tiny Kiko next to the car), '1 LITRE OF HELIUM = LIFTS 1 GRAM' card, FLY AWAY! / NO WAY! poll, loop=True, no portal, 27.25 s, SHORT-C 07:30 PKT via Buffer (free route), category 27",
    "thumb": "HOW MANY BALLOONS?! + giant cluster + Kiko hanging arms up + 4,000! burst",
    "experiment": "LIFT-OFF PAYOFF: each rung ends with a visible lift-off the moment the counter reaches the number; first physics / buoyancy topic"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "long",
+   "video_id": "lPL6O31SILA",
+   "title": "Is the Moon Moving AWAY From Earth? (Explained) 🌀",
+   "topic": "is the moon moving away from earth, deep dive (3.8 cm / 1.5 in a year - NASA GSFC, JPL 2019, UW-Madison; Apollo 11/14/15 corner-mirror panels 100/100/300, beam ~4 mi wide, ~1 photon back every few s, few-mm accuracy - NASA GSFC, JPL; ~2.5 s round trip; >2 m since 1969 = our arithmetic; tidal bulge ahead pulls Moon forward ~3 mm/month and brakes Earth's spin - JPL, NASA GSFC; rudist clam Torreites sanchezi ~70 Myr, Oman, daily rings, 372 days/yr, ~23.5 h days - Live Science, VUB (de Winter 2020); 1.4 Byr ago day just over 18 h, Moon closer - UW-Madison, Columbia (Meyers & Malinverno 2018 PNAS); Sun 400x wider and 400x farther - Smithsonian NASM, Space.com; last total solar eclipse ~600 Myr, then only annular - Smithsonian NASM, Space.com, NPR; Moon won't leave, Earth locks ~50 Byr but Sun red giant ~5 Byr first - Live Science, Universe Today)",
+   "category": "27",
+   "style": "toon v2 16:9 deep dive, 6:42, 9 chapters",
+   "thumb": "THE MOON / IS DRIFTING / +3.8 cm / YEAR, Earth + drifting Moon face, scared Kiko",
+   "experiment": "first Earth-Moon / deep-time long; story runs both ways in time (past short days, future last eclipse); eclipse finale as biggest wow; 6:42",
+   "qa": "passed: 402.2 s, -13.9 LUFS, TP -2.6 dB, 65.5 MB, decode ok"
   }
  ],
  "ready": [
@@ -1332,7 +1344,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2026-12",
-  "calls": 37,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/)."
+  "calls": 38,
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted."
  }
 }

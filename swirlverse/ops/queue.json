@@ -25,6 +25,20 @@
     "swirlverse_ep94_balloons_lift_thumb.png"
    ],
    "since": "2026-12-27T01:50:17Z"
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "lPL6O31SILA",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "lPL6O31SILA"
+  },
+  {
+   "op": "comment",
+   "video_id": "lPL6O31SILA",
+   "text": "🌙 Fun fact: astronauts left mirrors on the Moon in 1969, and we still bounce lasers off them. That's how we know the Moon drifts away about 3.8 cm (1.5 in) a year! Which Earth would you pick? 🅰️ DINOSAUR EARTH (shorter days) 🅱️ FUTURE EARTH (longer days) 👇"
   }
  ]
 }
