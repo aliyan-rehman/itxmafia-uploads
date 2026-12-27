@@ -2,19 +2,6 @@
  "jobs": [
   {
    "op": "find_video",
-   "title": "Why Does Your Nose RUN When It's Cold? 🌀 #Swirlverse",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep91_runny_nose_thumb.png",
-   "thumb_words": null,
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🤧 Fun fact: part of a cold-weather runny nose is your own breath! Warm, wet air hits your chilly nose tip and turns into drops, like fog on a cold window. Your pick? 🅰️ TISSUE 🅱️ SLEEVE 👇",
-   "files": [
-    "swirlverse_ep91_runny_nose.mp4",
-    "swirlverse_ep91_runny_nose_thumb.png"
-   ],
-   "since": "2026-12-26T01:50:18Z"
-  },
-  {
-   "op": "find_video",
    "title": "How Many BALLOONS to Lift YOU? 🌀 #Swirlverse",
    "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep94_balloons_lift_thumb.png",
    "thumb_words": null,
@@ -25,20 +12,6 @@
     "swirlverse_ep94_balloons_lift_thumb.png"
    ],
    "since": "2026-12-27T01:50:17Z"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "lPL6O31SILA",
-   "playlist_id": "PLD1ZRgAZqkno"
-  },
-  {
-   "op": "set_status",
-   "video_id": "lPL6O31SILA"
-  },
-  {
-   "op": "comment",
-   "video_id": "lPL6O31SILA",
-   "text": "🌙 Fun fact: astronauts left mirrors on the Moon in 1969, and we still bounce lasers off them. That's how we know the Moon drifts away about 3.8 cm (1.5 in) a year! Which Earth would you pick? 🅰️ DINOSAUR EARTH (shorter days) 🅱️ FUTURE EARTH (longer days) 👇"
   }
  ]
 }

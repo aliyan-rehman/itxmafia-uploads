@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-27T02:10:32Z",
+ "updated": "2026-12-27T12:22:26Z",
  "channel": {
-  "viewCount": 80877,
+  "viewCount": 82662,
   "subscriberCount": 66,
-  "videoCount": 102
+  "videoCount": 103
  },
  "recent": [
+  {
+   "id": "lPL6O31SILA",
+   "title": "Is the Moon Moving AWAY From Earth? (Explained) 🌀",
+   "published": "2026-12-27T12:21:49Z",
+   "duration": "PT6M43S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "4xYlHMJ-TVc",
    "title": "What's the OLDEST Thing on Earth? 🌀 #Swirlverse",
    "published": "2026-12-26T17:21:30Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 996,
+   "viewCount": 1001,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-25T21:01:49Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 773,
+   "viewCount": 948,
    "likeCount": 4,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-25T17:38:39Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1088,
+   "viewCount": 1092,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -60,7 +72,7 @@
    "published": "2026-12-24T17:13:44Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1074,
+   "viewCount": 1076,
    "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -96,7 +108,7 @@
    "published": "2026-12-22T20:59:53Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1037,
+   "viewCount": 1040,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -156,7 +168,7 @@
    "published": "2026-12-20T21:00:47Z",
    "duration": "PT32S",
    "privacy": "public",
-   "viewCount": 1049,
+   "viewCount": 1051,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -192,7 +204,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 105,
+   "viewCount": 106,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -276,7 +288,7 @@
    "published": "2026-12-16T21:05:09Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1158,
+   "viewCount": 1159,
    "likeCount": 3,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "HCaQ2sxvycA",
-   "title": "How FAST Does Santa Have to Fly? 🌀 #Swirlverse",
-   "published": "2026-12-15T17:25:10Z",
-   "duration": "PT32S",
-   "privacy": "public",
-   "viewCount": 1134,
-   "likeCount": 10,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -313,7 +313,7 @@
    "views": 1277,
    "estimatedMinutesWatched": 337,
    "averageViewDuration": 24,
-   "averageViewPercentage": 79.65,
+   "averageViewPercentage": 79.61,
    "likes": 7,
    "comments": 1,
    "shares": 0,
@@ -602,7 +602,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2429,
+   "views": 2431,
    "estimatedMinutesWatched": 526
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 59143,
-   "estimatedMinutesWatched": 15026
+   "views": 59132,
+   "estimatedMinutesWatched": 15023
   },
   {
    "insightTrafficSourceType": "SOUND_PAGE",
