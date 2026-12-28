@@ -1043,4 +1043,6 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-28 | ep95 HOTTEST thing (in ready/, not uploaded) | zero-stretch typed readout + bursting thermometer; first temperature / collider topic; §4d LADDER; 29.4 s | (fill after upload) |
+| 2026-12-28 | ep95 HOTTEST thing (SHORT-C 07:30 PKT via Buffer, pending) | zero-stretch typed readout + bursting thermometer; first temperature / collider topic; §4d LADDER; 29.4 s | (fill after upload) |
+- 2026-12-28 SHORT-C: used ep95 from ready/ (QA re-run passed; family PHYSICS / HEAT, different from yesterday's balloons buoyancy and millipede animals). Buffer upload job ran 01:43Z -> result "pending" (buffer_post 6b31bed8da623337d2647d90; FB + IG posts accepted). Replies: 0 open threads in comments.json, none queued.
+- **SHORT-C ALERT (2026-12-28):** done.json shows every SHORT-C Buffer upload since 12-23 (~01:45Z: drive to the Moon, turkey, fastest animal, runny nose, balloons) ended "pending" and the later find_video job said it never appeared on YouTube within 24 h, while every SHORT-B Buffer upload (~17:10Z) returned a real video id. The SHORT-C YouTube post appears to be getting lost on Buffer's side (owner: check Buffer's YouTube queue / failed posts). Until it is fixed, finished SHORT-C videos are probably better kept for SHORT-B.

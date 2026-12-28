@@ -1326,25 +1326,23 @@
    "style": "toon v2, §4d LADDER, K.punch 'MOST LEGS?!' / '1,306 LEGS!' + coiled pale millipede filling the board at frame 0 -> ONE live LEG COUNTER + ONE serpentine body growing leg by leg: you 2 -> spider 8 (legs pop) -> centipede 382 (one row) -> California millipede 750 (two rows) -> 'MILLI = 1,000?' goal line + NONE UNTIL 2021! stamp -> soil cross-section, ghost-white eyeless millipede grows to 1,306 and fills the board, counter smashes the 1,000 line -> punch frame with TEAM SPIDER / TEAM MILLIPEDE chips (loop=True), 28.0 s, made for SHORT-A 12-27 (Zapier 429), uploaded SHORT-B 22:30 PKT via Buffer (free route, job ran 17:11Z), category 27",
    "thumb": "MOST LEGS?! + serpentine millipede + 1,306! burst + shocked Kiko",
    "experiment": "GROW-AS-YOU-COUNT: one serpentine board, body grows segment by segment as the leg counter rolls (number seen as length)"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep95_hottest_thing",
+   "date": "2026-12-28",
    "kind": "short",
-   "made": "2026-12-28",
-   "files": [
-    "swirlverse/ready/swirlverse_ep95_hottest_thing.mp4",
-    "swirlverse/ready/swirlverse_ep95_hottest_thing_thumb.png"
-   ],
-   "episode": "swirlverse/episodes/ep95_hottest_thing.py",
+   "video_id": "pending",
+   "buffer_post": "6b31bed8da623337d2647d90",
    "title": "What's the HOTTEST Thing Humans Ever Made? 🌀 #Swirlverse",
-   "first_comment": "🔥 Fun fact: in 2012 a giant ring machine near Geneva smashed lead atoms and hit over 5 TRILLION degrees, 300,000x hotter than the Sun's core, for a split second! Would you rather visit? 🅰️ the LAVA 🅱️ the MACHINE 👇",
-   "ig_caption": "What's the hottest thing humans ever made? 🔥\nA machine near Geneva hit over 5 TRILLION degrees in 2012, 300,000x hotter than the Sun's core!\nWould you rather visit 🅰️ the LAVA or 🅱️ the MACHINE? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #physics #space",
-   "qa": "passed 2026-12-28 (29.38 s, -13.8 LUFS, TP -2.0 dB, decode ok, loop=True, K.punch frame 0, contact sheet + thumbnail checked)",
-   "note": "made for SHORT-A 12-28; Zapier upload_video 429 twice (21:07Z and 21:09Z), not uploaded"
+   "topic": "what's the hottest thing humans ever made / temperature ladder (Kilauea lava ~1,150-1,170 C / 2,100-2,140 F - USGS FAQ, USGS Volcano Watch 2017; Sun surface 5,500 C / 10,000 F, core 15 million C / 27 million F - NASA; LHC ALICE lead-ion collisions 2012 over 5 trillion K, quark-gluon plasma, highest man-made temperature - Guinness, Physics Today, NPR 'tiny fraction of a second'; 300,000x core + 9 trillion F = our arithmetic)",
+   "category": "physics / heat + particle physics",
+   "style": "toon v2, §4d LADDER, K.punch 'HOTTEST EVER?!' / '5 TRILLION DEGREES!' + collider ring flash + Sun + Kiko; HOW HOT? typed readout + bursting thermometer: lava 1,150 C -> Sun surface 5,500 C -> Sun core 15 million C -> LHC lead smash 5 trillion C (POP!), 300,000x HOTTER compare card, LAVA!/MACHINE! poll, loop=True, 29.4 s, made for SHORT-A 12-28 (Zapier 429), uploaded SHORT-C 07:30 PKT via Buffer (free route, job ran 01:43Z, result pending), category 27",
+   "thumb": "HOTTER THAN / THE SUN! (SUN in gold) + collider ring flash + Sun + 300,000X burst + shocked Kiko",
+   "experiment": "zero-stretch typed readout + bursting thermometer; first temperature / collider topic",
+   "qa": "re-run 2026-12-28 SHORT-C: passed (29.38 s, -13.8 LUFS, TP -2.0 dB, decode ok, contact sheet + thumbnail checked)",
+   "note": "Buffer accepted (pending). WARNING: every SHORT-C Buffer post since 12-23 stayed 'pending' and find_video later reported it never appeared on YouTube. If it never appears, media is recoverable from commit dfc2019."
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
