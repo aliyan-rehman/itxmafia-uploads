@@ -1353,7 +1353,23 @@
    "experiment": "BLINK-ALONG: on-screen blinks synced to ticks and to the rolling counter; first human-body / eyes topic in a week"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep97_how_fast_moving",
+   "kind": "short",
+   "made": "2026-12-29",
+   "files": [
+    "swirlverse/ready/swirlverse_ep97_how_fast_moving.mp4",
+    "swirlverse/ready/swirlverse_ep97_how_fast_moving_thumb.png"
+   ],
+   "episode": "swirlverse/episodes/ep97_how_fast_moving.py",
+   "title": "How FAST Are YOU Moving Right Now? 🌀 #Swirlverse",
+   "first_comment": "🚀 Fun fact: even sitting still, you're riding ~1,000 mph on Earth's spin, ~67,000 mph around the Sun and ~500,000 mph around the galaxy, and the whole galaxy races at over 1 MILLION mph! Fastest couch potato ever? 🅰️ WOW 🅱️ NO WAY 👇",
+   "ig_caption": "How fast are YOU moving right now? 🚀\nSitting still, you ride over 1 MILLION mph through space with our whole galaxy!\nYour reaction: 🅰️ WOW or 🅱️ NO WAY? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
+   "qa": "passed 2026-12-29 (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok, loop=True, K.punch frame 0, cut-side frames + contact sheet + thumbnail checked)",
+   "note": "made for SHORT-A 12-29; Zapier upload_video 429 twice (21:19Z and 21:20Z), not uploaded. Topic family SPACE / MOTION; New Year hook (one lap = one year), best used before Jan 1."
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1365,6 +1381,6 @@
   ],
   "month": "2026-12",
   "calls": 38,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/)."
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/)."
  }
 }
