@@ -1340,6 +1340,17 @@
    "experiment": "zero-stretch typed readout + bursting thermometer; first temperature / collider topic",
    "qa": "re-run 2026-12-28 SHORT-C: passed (29.38 s, -13.8 LUFS, TP -2.0 dB, decode ok, contact sheet + thumbnail checked)",
    "note": "Buffer accepted (pending). WARNING: every SHORT-C Buffer post since 12-23 stayed 'pending' and find_video later reported it never appeared on YouTube. If it never appears, media is recoverable from commit dfc2019."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "short",
+   "video_id": "8prXFPLbaNs",
+   "title": "How Many Times Do You BLINK a Day? 🌀 #Swirlverse",
+   "topic": "how many times do you blink a day / blink ladder (about 15 per minute - Smithsonian, Healthline, Cleveland Clinic 14-17, All About Vision 15; about 15,000 a day awake - Healthline 14,400-19,200, Cleveland Clinic 13,440-16,320; over 5 million a year - UW Neuroscience for Kids + arithmetic 5.26 M; blink 0.1-0.4 s - Healthline, UW; brain suppresses visual areas during blinks so we don't notice - Bristow et al. 2005 Current Biology (UCL) via Cell Press/EurekAlert + UW; screens about a third as often - Cleveland Clinic 5/min, All About Vision 1/3, Healthline 66% less)",
+   "category": "human body / eyes + brain",
+   "style": "toon v2, §4d LADDER + YOU, K.punch frame 0 ('15,000 BLINKS?!' / 'EVERY SINGLE DAY!' + giant half-closed eye + shocked Kiko), ONE giant eye blinking in sync with ticks while ONE BLINKS counter rolls (1 MINUTE 15 + stopwatch -> 1 DAY 15,000 + sun/moon sweep -> 1 YEAR 5,000,000+ + flying calendar pages), Kiko's-view eyelids sweeping over the room, cut-away head with the SEEING PART dimming (VISION: PAUSED / ON) at every blink, phone stare 15 vs 5 blinks-a-minute bars (1/3!), YES!/NO! poll, loop=True, no portal, 25.2 s, SHORT-B 22:30 PKT via Buffer (free route, job ran 17:17Z), category 27",
+   "thumb": "15,000 / BLINKS A DAY?! + giant eye + shocked Kiko + '5M A YEAR!' burst",
+   "experiment": "BLINK-ALONG: on-screen blinks synced to ticks and to the rolling counter; first human-body / eyes topic in a week"
   }
  ],
  "ready": [],
