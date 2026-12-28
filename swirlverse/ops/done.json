@@ -1,58 +1,6 @@
 {
  "jobs": [
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep29_brain_ten_percent.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep29_brain_ten_percent_thumb.png",
-   "title": "Do We REALLY Only Use 10% of Our Brain? 🌀 #Swirlverse",
-   "description": "Do we really only use 10% of our brain? Nope! Brain scans show almost every part of the brain becomes active during a normal day, just not all at the same moment. Your brain is only about 2% of your body weight but burns about 20% of your energy, so your body would never feed a brain that's 90% asleep. And damage to almost any small area causes a problem: there are no spare parts. The 10% idea spread through old self-help books nearly 100 years ago, but no study ever found it. Myth! But in this parallel world, people really DO use only 10%... 🧠\n10% world or full brain? Comment below 👇\n\nSources: Scientific American, MIT McGovern Institute, Britannica, BPS The Psychologist.\n\n#shorts #science #brain #neuroscience #mythbusting #swirlverse",
-   "tags": [
-    "10 percent of brain",
-    "do we only use 10 of our brain",
-    "10% brain myth",
-    "brain myth",
-    "how much of our brain do we use",
-    "brain facts",
-    "neuroscience",
-    "human brain",
-    "myth or fact",
-    "science myths",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🧠 Wild fact: your brain is only about 2% of your body weight but burns about 20% of your energy. No body would pay that bill for a brain that's 90% asleep!\nWhich world? 🅰️ 10% brain world 🅱️ full brain 👇",
-   "ig_caption": "Do we really only use 10% of our brain? 🧠\nYour brain is ~2% of your weight but burns ~20% of your energy.\nWhich world would you pick? 🅰️ 10% brain world 🅱️ full brain 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #brain #neuroscience",
-   "files": [
-    "swirlverse_ep29_brain_ten_percent.mp4",
-    "swirlverse_ep29_brain_ten_percent_thumb.png"
-   ],
-   "key": "ac031b110106d9e03af322596d92e76a41cb896d",
-   "ran": "2026-12-01T17:15:48Z",
-   "result": "-TBeuV31Ewg",
-   "privacy": "public",
-   "thumbnail": "ok",
-   "social": {
-    "instagram": {
-     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
-    },
-    "facebook": {
-     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
-    }
-   }
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "-TBeuV31Ewg",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "bf74cd2d296b52d08b0fa6bf75295128a9c91e23",
-   "ran": "2026-12-02T02:07:30Z",
-   "result": "UExMUWVnOXlBemFTOC4zRjM0MkVCRTg0MkYyQTM0"
-  },
-  {
    "op": "set_status",
    "video_id": "-TBeuV31Ewg",
    "key": "4cc059b74498eea7d6f886ee24580745a2fb6382",
@@ -4579,6 +4527,65 @@
     },
     "instagram": {
      "buffer_post": "6b31bed9cd21efd262d668d9"
+    }
+   }
+  },
+  {
+   "op": "find_video",
+   "title": "How Many BALLOONS to Lift YOU? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep94_balloons_lift_thumb.png",
+   "thumb_words": null,
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🎈 Fun fact: one party balloon lifts only about 14 grams, half an ounce, because each litre of helium lifts just 1 gram. A 110-lb kid needs about 4,000! Your pick? 🅰️ FLY AWAY 🅱️ NO WAY 👇",
+   "files": [
+    "swirlverse_ep94_balloons_lift.mp4",
+    "swirlverse_ep94_balloons_lift_thumb.png"
+   ],
+   "since": "2026-12-27T01:50:17Z",
+   "key": "936faa9df1e8d2a08ddb17ababdfed2337d3d2d5",
+   "ran": "2026-12-28T17:17:06Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep96_blinks_a_day.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep96_blinks_a_day_thumb.png",
+   "title": "How Many Times Do You BLINK a Day? 🌀 #Swirlverse",
+   "description": "How many times do you blink? 👁️ The blink ladder:\n• About 15 blinks every minute\n• About 15,000 blinks a day while you're awake\n• Over 5 million blinks a year!\nEach blink lasts only about a tenth of a second. So why doesn't the world go dark? A 2005 University College London study found the brain turns down its seeing areas during every blink, so you don't notice the change.\nAnd when you stare at a screen, you blink only about a third as often.\nDid you blink while watching? 👇 Send this to a friend and watch them start counting 😄\n\nSources: Cleveland Clinic, Healthline, All About Vision, Smithsonian, Bristow et al. 2005 (Current Biology, UCL), UW Neuroscience for Kids. (Yearly total is rounded arithmetic.)\n\n#shorts #science #humanbody #brain #funfacts #swirlverse",
+   "tags": [
+    "how many times do you blink a day",
+    "blinking",
+    "why do we blink",
+    "blink rate",
+    "human body facts",
+    "brain facts",
+    "eye facts",
+    "screen time eyes",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "👁️ Fun fact: you blink about 15,000 times a day, yet you never see the world go dark, because your brain turns down its seeing areas during every blink! Did you blink while watching? 🅰️ YES 🅱️ NO 👇",
+   "ig_caption": "How many times do you blink a day? 👁️\nAbout 15,000! And your brain hides every blink so you never see the dark.\nDid you blink while watching? 🅰️ Yes 🅱️ No 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #humanbody #brain",
+   "files": [
+    "swirlverse_ep96_blinks_a_day.mp4",
+    "swirlverse_ep96_blinks_a_day_thumb.png"
+   ],
+   "key": "d213e4105c8cdd43e476ae6990c32f5b30ab84a1",
+   "ran": "2026-12-28T17:17:08Z",
+   "via": "buffer",
+   "result": "8prXFPLbaNs",
+   "privacy": "public",
+   "thumbnail": "ok",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b3299979efd29bb47261851"
+    },
+    "instagram": {
+     "buffer_post": "6b329998342c77b8813cf1d4"
     }
    }
   }

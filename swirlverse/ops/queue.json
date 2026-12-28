@@ -2,19 +2,6 @@
  "jobs": [
   {
    "op": "find_video",
-   "title": "How Many BALLOONS to Lift YOU? 🌀 #Swirlverse",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep94_balloons_lift_thumb.png",
-   "thumb_words": null,
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🎈 Fun fact: one party balloon lifts only about 14 grams, half an ounce, because each litre of helium lifts just 1 gram. A 110-lb kid needs about 4,000! Your pick? 🅰️ FLY AWAY 🅱️ NO WAY 👇",
-   "files": [
-    "swirlverse_ep94_balloons_lift.mp4",
-    "swirlverse_ep94_balloons_lift_thumb.png"
-   ],
-   "since": "2026-12-27T01:50:17Z"
-  },
-  {
-   "op": "find_video",
    "title": "What's the HOTTEST Thing Humans Ever Made? 🌀 #Swirlverse",
    "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep95_hottest_thing_thumb.png",
    "thumb_words": null,
@@ -27,33 +14,18 @@
    "since": "2026-12-28T01:43:50Z"
   },
   {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep96_blinks_a_day.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep96_blinks_a_day_thumb.png",
-   "title": "How Many Times Do You BLINK a Day? 🌀 #Swirlverse",
-   "description": "How many times do you blink? 👁️ The blink ladder:\n• About 15 blinks every minute\n• About 15,000 blinks a day while you're awake\n• Over 5 million blinks a year!\nEach blink lasts only about a tenth of a second. So why doesn't the world go dark? A 2005 University College London study found the brain turns down its seeing areas during every blink, so you don't notice the change.\nAnd when you stare at a screen, you blink only about a third as often.\nDid you blink while watching? 👇 Send this to a friend and watch them start counting 😄\n\nSources: Cleveland Clinic, Healthline, All About Vision, Smithsonian, Bristow et al. 2005 (Current Biology, UCL), UW Neuroscience for Kids. (Yearly total is rounded arithmetic.)\n\n#shorts #science #humanbody #brain #funfacts #swirlverse",
-   "tags": [
-    "how many times do you blink a day",
-    "blinking",
-    "why do we blink",
-    "blink rate",
-    "human body facts",
-    "brain facts",
-    "eye facts",
-    "screen time eyes",
-    "science shorts",
-    "fun facts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "👁️ Fun fact: you blink about 15,000 times a day, yet you never see the world go dark, because your brain turns down its seeing areas during every blink! Did you blink while watching? 🅰️ YES 🅱️ NO 👇",
-   "ig_caption": "How many times do you blink a day? 👁️\nAbout 15,000! And your brain hides every blink so you never see the dark.\nDid you blink while watching? 🅰️ Yes 🅱️ No 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #humanbody #brain",
-   "files": [
-    "swirlverse_ep96_blinks_a_day.mp4",
-    "swirlverse_ep96_blinks_a_day_thumb.png"
-   ]
+   "op": "playlist_add",
+   "video_id": "8prXFPLbaNs",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "8prXFPLbaNs"
+  },
+  {
+   "op": "comment",
+   "video_id": "8prXFPLbaNs",
+   "text": "👁️ Fun fact: you blink about 15,000 times a day, yet you never see the world go dark, because your brain turns down its seeing areas during every blink! Did you blink while watching? 🅰️ YES 🅱️ NO 👇"
   }
  ]
 }

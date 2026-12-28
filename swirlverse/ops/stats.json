@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-28T02:04:01Z",
+ "updated": "2026-12-28T17:19:39Z",
  "channel": {
-  "viewCount": 82869,
+  "viewCount": 83943,
   "subscriberCount": 66,
   "videoCount": 104
  },
  "recent": [
+  {
+   "id": "8prXFPLbaNs",
+   "title": "How Many Times Do You BLINK a Day? 🌀 #Swirlverse",
+   "published": "2026-12-28T17:19:34Z",
+   "duration": "PT26S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 0
+  },
   {
    "id": "RqfdFHG8qvQ",
    "title": "Which Animal Has the MOST Legs? 🌀 #Swirlverse",
    "published": "2026-12-27T17:13:42Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1026,
+   "viewCount": 1029,
    "likeCount": 10,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -24,7 +36,7 @@
    "published": "2026-12-27T12:21:49Z",
    "duration": "PT6M43S",
    "privacy": "public",
-   "viewCount": 9,
+   "viewCount": 14,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-26T17:21:30Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1005,
+   "viewCount": 1006,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1285,
+   "viewCount": 1287,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +156,7 @@
    "published": "2026-12-21T21:00:13Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1199,
+   "viewCount": 1200,
    "likeCount": 14,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 3
-  },
-  {
-   "id": "FBQcX4C9_GM",
-   "title": "How Long to Count to a BILLION? 🌀 #Swirlverse",
-   "published": "2026-12-16T21:05:09Z",
-   "duration": "PT29S",
-   "privacy": "public",
-   "viewCount": 1159,
-   "likeCount": 3,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -597,7 +597,7 @@
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
-   "views": 197,
+   "views": 198,
    "estimatedMinutesWatched": 68
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 57758,
-   "estimatedMinutesWatched": 14497
+   "views": 57739,
+   "estimatedMinutesWatched": 14491
   }
  ]
 }
