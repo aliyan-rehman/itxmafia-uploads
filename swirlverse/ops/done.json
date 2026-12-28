@@ -1,14 +1,6 @@
 {
  "jobs": [
   {
-   "op": "comment",
-   "video_id": "VZ2qoHsdylY",
-   "text": "Real fact 🌌 The universe is 13.8 billion years old, yet the part we can see is about 93 BILLION light-years across, because space kept stretching while the light travelled.\n\nWhich blew your mind more? 🅰️ All planets fit between Earth & Moon 🅱️ Bigger than it is old 👇",
-   "key": "131a97daa30a80839c1f677760874e0c8371ed11",
-   "ran": "2026-12-01T12:05:46Z",
-   "result": "UgxBuYAf7JFyQtLG3qx4AaABAg"
-  },
-  {
    "op": "upload",
    "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep29_brain_ten_percent.mp4",
    "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep29_brain_ten_percent_thumb.png",
@@ -4546,6 +4538,49 @@
    "key": "6f5b09d2422554ee34e920b7757d75e96b71b42d",
    "ran": "2026-12-27T19:59:44Z",
    "result": "UgybQQe8UE8SSNxUbUl4AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep95_hottest_thing.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep95_hottest_thing_thumb.png",
+   "title": "What's the HOTTEST Thing Humans Ever Made? 🌀 #Swirlverse",
+   "description": "How hot can things get? 🔥 The heat ladder:\n• Lava (Hawaii): about 1,150°C / 2,100°F\n• The Sun's surface: about 5,500°C / 10,000°F\n• The Sun's core: about 15 million °C / 27 million °F\n• In 2012 the Large Hadron Collider near Geneva smashed lead atoms together and made a tiny 'quark-gluon plasma' at over 5 TRILLION degrees (about 9 trillion °F), the highest temperature people have ever made. That's over 300,000 times hotter than the Sun's core, for a tiny split second!\nWould you rather visit the lava or the machine? 👇 Send this to someone who says it's hot today 😄\n\nSources: USGS, NASA, Guinness World Records, Physics Today, NPR. (Trillion-degree °F figure and the 300,000x comparison are our arithmetic.)\n\n#shorts #science #physics #space #funfacts #swirlverse",
+   "tags": [
+    "hottest thing ever made",
+    "hottest temperature ever",
+    "large hadron collider",
+    "quark gluon plasma",
+    "how hot is the sun",
+    "sun core temperature",
+    "lava temperature",
+    "hotter than the sun",
+    "physics facts",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🔥 Fun fact: in 2012 a giant ring machine near Geneva smashed lead atoms and hit over 5 TRILLION degrees, 300,000x hotter than the Sun's core, for a split second! Would you rather visit? 🅰️ the LAVA 🅱️ the MACHINE 👇",
+   "ig_caption": "What's the hottest thing humans ever made? 🔥\nA machine near Geneva hit over 5 TRILLION degrees in 2012, 300,000x hotter than the Sun's core!\nWould you rather visit 🅰️ the LAVA or 🅱️ the MACHINE? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #physics #space",
+   "files": [
+    "swirlverse_ep95_hottest_thing.mp4",
+    "swirlverse_ep95_hottest_thing_thumb.png"
+   ],
+   "key": "4d9624224a1bd492388e34d7fd00aff988a940dc",
+   "ran": "2026-12-28T01:43:50Z",
+   "via": "buffer",
+   "result": "pending",
+   "buffer_post": "6b31bed8da623337d2647d90",
+   "social": {
+    "facebook": {
+     "buffer_post": "6b31bed8d04507edc8b5f223"
+    },
+    "instagram": {
+     "buffer_post": "6b31bed9cd21efd262d668d9"
+    }
+   }
   }
  ]
 }

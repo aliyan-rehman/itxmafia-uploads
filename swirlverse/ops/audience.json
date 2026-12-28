@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T02:10:33Z",
+ "updated": "2026-12-28T02:04:01Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickling",
-   "views": 33
+   "views": 35
   },
   {
    "insightTrafficSourceDetail": "koala",
@@ -20,14 +20,6 @@
   {
    "insightTrafficSourceDetail": "planets",
    "views": 14
-  },
-  {
-   "insightTrafficSourceDetail": "venus",
-   "views": 13
-  },
-  {
-   "insightTrafficSourceDetail": "goldfish",
-   "views": 8
   },
   {
    "insightTrafficSourceDetail": "animal heartbeat",
@@ -66,7 +58,7 @@
    "views": 5
   },
   {
-   "insightTrafficSourceDetail": "elf on the shelf",
+   "insightTrafficSourceDetail": "gıdıklama",
    "views": 5
   },
   {
@@ -90,15 +82,23 @@
    "views": 5
   },
   {
-   "insightTrafficSourceDetail": "which animal is the loudest",
-   "views": 5
-  },
-  {
    "insightTrafficSourceDetail": "1 billion",
    "views": 4
   },
   {
    "insightTrafficSourceDetail": "beckbroplays plants vs zombies",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "bodycam game",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "bulls",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "crackheads fighting",
    "views": 4
   }
  ],
@@ -168,32 +168,32 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 8
+   "viewerPercentage": 8.1
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 23.8
+   "viewerPercentage": 24
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 1.8
+   "viewerPercentage": 1.7
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 5.7
+   "viewerPercentage": 5.5
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 8.9
+   "viewerPercentage": 8.8
   },
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 13
+   "viewerPercentage": 12.8
   },
   {
    "ageGroup": "age35-44",
@@ -203,7 +203,7 @@
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 11.7
+   "viewerPercentage": 11.8
   },
   {
    "ageGroup": "age45-54",
@@ -213,12 +213,12 @@
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.7
+   "viewerPercentage": 5.8
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.6
+   "viewerPercentage": 0.5
   },
   {
    "ageGroup": "age55-64",
@@ -239,33 +239,33 @@
  "countries28": [
   {
    "country": "US",
-   "views": 48663,
-   "averageViewPercentage": 71.03
+   "views": 47760,
+   "averageViewPercentage": 72.29
   },
   {
    "country": "PH",
-   "views": 2163,
-   "averageViewPercentage": 52.04
+   "views": 1977,
+   "averageViewPercentage": 54.120000000000005
   },
   {
    "country": "GB",
-   "views": 1645,
-   "averageViewPercentage": 51.32
+   "views": 1613,
+   "averageViewPercentage": 52.1
   },
   {
    "country": "IN",
-   "views": 778,
-   "averageViewPercentage": 52.39
+   "views": 727,
+   "averageViewPercentage": 53.05
   },
   {
    "country": "ID",
-   "views": 495,
-   "averageViewPercentage": 56.779999999999994
+   "views": 467,
+   "averageViewPercentage": 58.21000000000001
   },
   {
    "country": "ZA",
-   "views": 324,
-   "averageViewPercentage": 41.98
+   "views": 296,
+   "averageViewPercentage": 43.37
   },
   {
    "country": "DE",
@@ -274,8 +274,8 @@
   },
   {
    "country": "CA",
-   "views": 249,
-   "averageViewPercentage": 60.980000000000004
+   "views": 234,
+   "averageViewPercentage": 61.870000000000005
   },
   {
    "country": "AU",
@@ -284,41 +284,86 @@
   },
   {
    "country": "MY",
-   "views": 201,
-   "averageViewPercentage": 45.31
+   "views": 179,
+   "averageViewPercentage": 43.08
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2367
+   "views": 2408
   },
   {
    "deviceType": "TV",
-   "views": 11968
+   "views": 11808
   },
   {
    "deviceType": "MOBILE",
-   "views": 35691
+   "views": 34558
   },
   {
    "deviceType": "TABLET",
-   "views": 12186
+   "views": 12021
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 62138,
-   "averageViewPercentage": 65.64
+   "views": 60735,
+   "averageViewPercentage": 66.54
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 167,
-   "averageViewPercentage": 56.779999999999994
+   "views": 162,
+   "averageViewPercentage": 56.66
   }
  ],
  "retention": {
+  "Ji2W-8_NWgY": {
+   "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.37
+    ],
+    [
+     0.11,
+     1.22
+    ],
+    [
+     0.21,
+     1.07
+    ],
+    [
+     0.31,
+     0.91
+    ],
+    [
+     0.41,
+     0.74
+    ],
+    [
+     0.51,
+     0.64
+    ],
+    [
+     0.61,
+     0.62
+    ],
+    [
+     0.71,
+     0.59
+    ],
+    [
+     0.81,
+     0.58
+    ],
+    [
+     0.91,
+     0.56
+    ]
+   ]
+  },
   "2pVEND9Hh8M": {
    "title": "Why Is Snow WHITE If Ice Is Clear? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -328,11 +373,11 @@
     ],
     [
      0.11,
-     1.37
+     1.38
     ],
     [
      0.21,
-     1.14
+     1.15
     ],
     [
      0.31,
@@ -414,15 +459,15 @@
    "curve_every_10pct": [
     [
      0.01,
-     1.33
+     1.32
     ],
     [
      0.11,
-     1.14
+     1.13
     ],
     [
      0.21,
-     0.98
+     0.97
     ],
     [
      0.31,
@@ -541,51 +586,6 @@
     [
      0.91,
      0.62
-    ]
-   ]
-  },
-  "IHrQNfjfK6k": {
-   "title": "Which Animal Has the BIGGEST Eyes? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.38
-    ],
-    [
-     0.11,
-     1.21
-    ],
-    [
-     0.21,
-     1.02
-    ],
-    [
-     0.31,
-     0.9
-    ],
-    [
-     0.41,
-     0.85
-    ],
-    [
-     0.51,
-     0.79
-    ],
-    [
-     0.61,
-     0.77
-    ],
-    [
-     0.71,
-     0.74
-    ],
-    [
-     0.81,
-     0.6
-    ],
-    [
-     0.91,
-     0.5
     ]
    ]
   }
