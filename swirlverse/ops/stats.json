@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-29T01:49:24Z",
+ "updated": "2026-12-29T12:02:42Z",
  "channel": {
-  "viewCount": 83943,
+  "viewCount": 84944,
   "subscriberCount": 66,
-  "videoCount": 105
+  "videoCount": 106
  },
  "recent": [
+  {
+   "id": "CcZKsK05Rt8",
+   "title": "What's the HOTTEST Pepper in the World? (Scoville Explained) 🌀",
+   "published": "2026-12-29T12:02:29Z",
+   "duration": "PT6M33S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "8prXFPLbaNs",
    "title": "How Many Times Do You BLINK a Day? 🌀 #Swirlverse",
    "published": "2026-12-28T17:19:34Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 984,
+   "viewCount": 999,
    "likeCount": 5,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-27T12:21:49Z",
    "duration": "PT6M43S",
    "privacy": "public",
-   "viewCount": 14,
+   "viewCount": 16,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -72,7 +84,7 @@
    "published": "2026-12-25T17:38:39Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 1096,
+   "viewCount": 1098,
    "likeCount": 16,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -84,7 +96,7 @@
    "published": "2026-12-25T12:29:38Z",
    "duration": "PT6M56S",
    "privacy": "public",
-   "viewCount": 3,
+   "viewCount": 4,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +132,7 @@
    "published": "2026-12-23T12:22:13Z",
    "duration": "PT6M7S",
    "privacy": "public",
-   "viewCount": 4,
+   "viewCount": 5,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -132,7 +144,7 @@
    "published": "2026-12-22T20:59:53Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1041,
+   "viewCount": 1043,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -144,7 +156,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1292,
+   "viewCount": 1294,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -228,7 +240,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 108,
+   "viewCount": 109,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "u47BHgr27Ho",
-   "title": "Why Is This Polar Bear GREEN? 🌀 #Swirlverse",
-   "published": "2026-12-17T01:57:08Z",
-   "duration": "PT32S",
-   "privacy": "public",
-   "viewCount": 1048,
-   "likeCount": 7,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 3
   }
  ],
  "top28": [
@@ -533,7 +533,7 @@
    "views": 1076,
    "estimatedMinutesWatched": 242,
    "averageViewDuration": 22,
-   "averageViewPercentage": 77.26,
+   "averageViewPercentage": 76.73,
    "likes": 5,
    "comments": 1,
    "shares": 0,
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2397,
-   "estimatedMinutesWatched": 503
+   "views": 2405,
+   "estimatedMinutesWatched": 505
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 284,
-   "estimatedMinutesWatched": 86
+   "views": 279,
+   "estimatedMinutesWatched": 85
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 55797,
-   "estimatedMinutesWatched": 13917
+   "views": 55789,
+   "estimatedMinutesWatched": 13915
   }
  ]
 }
