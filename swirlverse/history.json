@@ -1368,6 +1368,21 @@
    "ig_caption": "How fast are YOU moving right now? 🚀\nSitting still, you ride over 1 MILLION mph through space with our whole galaxy!\nYour reaction: 🅰️ WOW or 🅱️ NO WAY? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
    "qa": "passed 2026-12-29 (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok, loop=True, K.punch frame 0, cut-side frames + contact sheet + thumbnail checked)",
    "note": "made for SHORT-A 12-29; Zapier upload_video 429 twice (21:19Z and 21:20Z), not uploaded. Topic family SPACE / MOTION; New Year hook (one lap = one year), best used before Jan 1."
+  },
+  {
+   "id": "ep98_highest_bird",
+   "kind": "short",
+   "made": "2026-12-29",
+   "files": [
+    "swirlverse/ready/swirlverse_ep98_highest_bird.mp4",
+    "swirlverse/ready/swirlverse_ep98_highest_bird_thumb.png"
+   ],
+   "episode": "swirlverse/episodes/ep98_highest_bird.py",
+   "title": "Which Bird Flies the HIGHEST? 🌀 #Swirlverse",
+   "first_comment": "🦅 Fun fact: in 1973 a Rüppell's vulture met an airliner at about 37,000 ft (11,300 m) over Ivory Coast, and the plane landed safely! Special blood lets it breathe that thin air. Which bird wins? 🅰️ GOOSE 🅱️ VULTURE 👇",
+   "ig_caption": "How high can a bird fly? 🦅\nA vulture was once found at 37,000 ft, jet-plane height, and the plane landed safely!\nTeam 🅰️ GOOSE or 🅱️ VULTURE? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #birds #animals",
+   "qa": "passed 2026-12-29 (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok, loop=True, K.punch frame 0, cut-side frames + contact sheet + thumbnail checked)",
+   "note": "made for SHORT-C 12-29; Buffer createPost refused: 'already scheduled the maximum number of posts YouTube allows in a day (0)'. Not uploaded. Topic family ANIMALS / BIRDS + ALTITUDE; not seasonal, use any day (after ep97, which has the New Year line)."
   }
  ],
  "ideas_reserved": [
