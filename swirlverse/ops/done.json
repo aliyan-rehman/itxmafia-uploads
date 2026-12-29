@@ -1,21 +1,6 @@
 {
  "jobs": [
   {
-   "op": "playlist_add",
-   "video_id": "abvvVdilsEs",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "3c40c02b5b9aeb076d804ea9643791d422c109a4",
-   "ran": "2026-12-02T06:59:31Z",
-   "result": "UExMUWVnOXlBemFTOC45NzUwQkI1M0UxNThBMkU0"
-  },
-  {
-   "op": "set_status",
-   "video_id": "abvvVdilsEs",
-   "key": "409ac8ee2eae5d10790b369a7bb1b80d5027bf57",
-   "ran": "2026-12-02T06:59:33Z",
-   "result": "ok"
-  },
-  {
    "op": "comment",
    "video_id": "abvvVdilsEs",
    "text": "🦌 Real fact: Arctic reindeer eyes are GOLDEN in summer and deep BLUE in winter. Pressure in the eye squeezes the mirror layer at the back so it reflects blue and catches more dim light!\nWhich world? 🅰️ Gold all year 🅱️ Blue for winter 👇",
@@ -4552,6 +4537,53 @@
    "key": "1f368a52757208acd11a4d31f00badddcf28eec0",
    "ran": "2026-12-28T20:05:22Z",
    "result": "Ugw-hv5rDwljAetoM-d4AaABAg"
+  },
+  {
+   "op": "find_video",
+   "title": "What's the HOTTEST Thing Humans Ever Made? 🌀 #Swirlverse",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep95_hottest_thing_thumb.png",
+   "thumb_words": null,
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🔥 Fun fact: in 2012 a giant ring machine near Geneva smashed lead atoms and hit over 5 TRILLION degrees, 300,000x hotter than the Sun's core, for a split second! Would you rather visit? 🅰️ the LAVA 🅱️ the MACHINE 👇",
+   "files": [
+    "swirlverse_ep95_hottest_thing.mp4",
+    "swirlverse_ep95_hottest_thing_thumb.png"
+   ],
+   "since": "2026-12-28T01:43:50Z",
+   "key": "25d6e5d98405a2012b0d597fbcac335f6f9d22d1",
+   "ran": "2026-12-29T01:49:20Z",
+   "error": "video never appeared on YouTube within 24 h - check the Buffer post"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep98_highest_bird.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep98_highest_bird_thumb.png",
+   "title": "Which Bird Flies the HIGHEST? 🌀 #Swirlverse",
+   "description": "How high can a bird fly? 🦅 The altitude ladder:\n• Bar-headed goose: about 24,000 ft (7,290 m), tracked crossing the Himalayas (mostly through the valleys)\n• Whooper swans: about 27,000 ft (8,230 m), seen on air-traffic radar in 1967\n• Mount Everest for scale: 29,032 ft (8,849 m)\n• RECORD: a Rüppell's vulture at about 37,000 ft (11,300 m), jet-plane height! In 1973 one met an airliner over Ivory Coast, and the plane landed safely.\nHow? Special hemoglobin in its blood grabs oxygen from super thin air.\nTeam goose or team vulture? 👇 Send this to someone who's scared of flying 😄\n\nSources: Guinness World Records, Live Science, USGS (Hawkes et al. 2013, Proc. R. Soc. B), National Geographic, Sierra Club. (Feet/metre conversions rounded.)\n\n#shorts #science #animals #birds #funfacts #swirlverse",
+   "tags": [
+    "highest flying bird",
+    "how high can birds fly",
+    "ruppells vulture",
+    "bar headed goose",
+    "bird facts",
+    "animal facts",
+    "animal records",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🦅 Fun fact: in 1973 a Rüppell's vulture met an airliner at about 37,000 ft (11,300 m) over Ivory Coast, and the plane landed safely! Special blood lets it breathe that thin air. Which bird wins? 🅰️ GOOSE 🅱️ VULTURE 👇",
+   "ig_caption": "How high can a bird fly? 🦅\nA vulture was once found at 37,000 ft, jet-plane height, and the plane landed safely!\nTeam 🅰️ GOOSE or 🅱️ VULTURE? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #birds #animals",
+   "files": [
+    "swirlverse_ep98_highest_bird.mp4",
+    "swirlverse_ep98_highest_bird_thumb.png"
+   ],
+   "key": "833dcef63a5f3e4c58701265c1ebff1af21124b6",
+   "ran": "2026-12-29T01:49:21Z",
+   "error": "buffer createPost: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
   }
  ]
 }
