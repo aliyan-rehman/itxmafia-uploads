@@ -1,85 +1,6 @@
 {
  "jobs": [
   {
-   "op": "ig_reel",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep31_planets_collide.mp4",
-   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep31_planets_collide_thumb.png",
-   "caption": "What if two planets COLLIDED? 🌕\nIt already happened: a Mars-sized planet hit baby Earth 4.5 billion years ago, and the splash became our Moon.\nWhich world? 🅰️ Moon Earth 🅱️ No-Moon Earth 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #space #moon",
-   "files": [
-    "swirlverse_ep31_planets_collide.mp4",
-    "swirlverse_ep31_planets_collide_thumb.png"
-   ],
-   "key": "98bf76f1ffacf6e6fab48dbad9f52546106b4d90",
-   "ran": "2026-12-02T10:54:32Z",
-   "result": {
-    "instagram": {
-     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
-    },
-    "facebook": {
-     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
-    }
-   }
-  },
-  {
-   "op": "reply",
-   "parent_id": "Ugx6mE5f_XATo6VjP1Z4AaABAg",
-   "text": "Thank you so much! 😊 We're just getting started: a new parallel world every day.",
-   "key": "169d6c85f4f1ec34183d160920f569e7059a670f",
-   "ran": "2026-12-02T10:54:33Z",
-   "result": "Ugx6mE5f_XATo6VjP1Z4AaABAg.Adtrwxq76J3AdutdqLwMPa"
-  },
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep32_recorded_voice.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep32_recorded_voice_thumb.png",
-   "title": "Why Does Your Voice Sound WEIRD on Recordings? 🌀 #Swirlverse",
-   "description": "Why does your voice sound weird on recordings? Because the voice you hear in your head is not the one everyone else hears! When you talk, the sound reaches your ears two ways: through the air AND through the bones of your skull. Your head boosts the deep, low sounds, so you sound richer to yourself. A microphone only catches the air part, which is what everyone else hears. Try it: plug your ears and hum! Good news: in a 2013 study of 80 people, they rated their own recorded voice as MORE attractive when they didn't know it was theirs. But in this parallel world, sound only travels through bones... 🎤\nDo you like your recorded voice? Yes or cringe? Comment below 👇\n\nReal science: Scientific American (Dr. Timothy Hullar, Washington University in St. Louis), Hughes & Harrison 2013 (Perception, Albright College). Also: Wonderopolis.\n\n#shorts #science #voice #sound #funfacts #swirlverse",
-   "tags": [
-    "why does my voice sound weird on recordings",
-    "recorded voice",
-    "why do i hate my voice",
-    "voice on recording",
-    "bone conduction",
-    "own voice",
-    "voice confrontation",
-    "sound science",
-    "how hearing works",
-    "body facts",
-    "science shorts",
-    "parallel world",
-    "swirlverse"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🎤 Real fact: you hear your own voice through the air AND through the bones of your skull, which boost the deep sounds. A mic only catches the air part, the voice everyone else hears!\nYour recorded voice: 🅰️ I like it 🅱️ I cringe 👇",
-   "ig_caption": "Why does your voice sound WEIRD on recordings? 🎤\nYour skull boosts the deep sounds you hear when you talk, but a mic only catches the air part.\nYour recorded voice: 🅰️ I like it 🅱️ I cringe 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #voice #sound",
-   "files": [
-    "swirlverse_ep32_recorded_voice.mp4",
-    "swirlverse_ep32_recorded_voice_thumb.png"
-   ],
-   "key": "eb271e9905f7e543532822691b26ff8a8237b20e",
-   "ran": "2026-12-02T17:24:39Z",
-   "result": "4AJteuM-dWw",
-   "privacy": "public",
-   "thumbnail": "ok",
-   "social": {
-    "instagram": {
-     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
-    },
-    "facebook": {
-     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
-    }
-   }
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "4AJteuM-dWw",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "c4e7bdab1d0bd045b57fe133f6477b5f5e715dbc",
-   "ran": "2026-12-03T01:46:47Z",
-   "result": "UExMUWVnOXlBemFTOC43MTI1NDIwOTMwQjIxMzNG"
-  },
-  {
    "op": "set_status",
    "video_id": "4AJteuM-dWw",
    "key": "d924339f4048fceeb5253b8f3ac880673da05985",
@@ -4608,6 +4529,49 @@
    "key": "06f4fe4d54054815cfca8edb6ceab3e0632235e5",
    "ran": "2026-12-29T17:10:57Z",
    "error": "buffer createPost: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "R2oII1n9wbU",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "bcf630be32792f3e506d75a4a73d923c5846aeb0",
+   "ran": "2026-12-29T20:54:09Z",
+   "result": "UExMUWVnOXlBemFTOC4xNjIyNEE0MDEyRDlCMjBE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "R2oII1n9wbU",
+   "key": "f08af0895974c24cb1bbd707f40d753471756e7f",
+   "ran": "2026-12-29T20:54:10Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "R2oII1n9wbU",
+   "text": "🚀 Fun fact: even sitting still, you're riding ~1,000 mph on Earth's spin, ~67,000 mph around the Sun and ~500,000 mph around the galaxy, and the whole galaxy races at over 1 MILLION mph! Fastest couch potato ever? 🅰️ WOW 🅱️ NO WAY 👇",
+   "key": "31c0d0c8cc1aa3f0532832b14abb65ec8479f271",
+   "ran": "2026-12-29T20:54:12Z",
+   "result": "UgyhgrtsODlAfc815yl4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep97_how_fast_moving.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep97_how_fast_moving_thumb.png",
+   "caption": "How fast are YOU moving right now? 🚀\nSitting still, you ride over 1 MILLION mph through space with our whole galaxy!\nYour reaction: 🅰️ WOW or 🅱️ NO WAY? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
+   "files": [
+    "swirlverse_ep97_how_fast_moving.mp4",
+    "swirlverse_ep97_how_fast_moving_thumb.png"
+   ],
+   "key": "11aa0a73615f7aab8649ee79b41e38c008030544",
+   "ran": "2026-12-29T20:54:13Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b341df7929979eff76fe073"
+    },
+    "instagram": {
+     "buffer_post": "6b341df7816c717eb74dc6b2"
+    }
+   }
   }
  ]
 }

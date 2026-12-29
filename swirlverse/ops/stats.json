@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-29T17:19:58Z",
+ "updated": "2026-12-29T20:54:17Z",
  "channel": {
   "viewCount": 84981,
   "subscriberCount": 66,
-  "videoCount": 106
+  "videoCount": 107
  },
  "recent": [
+  {
+   "id": "R2oII1n9wbU",
+   "title": "How FAST Are YOU Moving Right Now? 🌀 #Swirlverse",
+   "published": "2026-12-29T20:53:41Z",
+   "duration": "PT35S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "CcZKsK05Rt8",
    "title": "What's the HOTTEST Pepper in the World? (Scoville Explained) 🌀",
@@ -293,24 +305,12 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "7ePpjPX_STY",
-   "title": "Are the Stars You See Already DEAD? (Explained) 🌀",
-   "published": "2026-12-17T12:10:21Z",
-   "duration": "PT6M59S",
-   "privacy": "public",
-   "viewCount": 38,
-   "likeCount": 0,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
   {
    "video": "6SK1CRTs5wQ",
-   "views": 1285,
+   "views": 1287,
    "estimatedMinutesWatched": 339,
    "averageViewDuration": 24,
    "averageViewPercentage": 79.45,
@@ -336,7 +336,7 @@
    "estimatedMinutesWatched": 342,
    "averageViewDuration": 27,
    "averageViewPercentage": 105.52,
-   "likes": 15,
+   "likes": 14,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
@@ -354,10 +354,10 @@
   },
   {
    "video": "RVyEpjQZu4w",
-   "views": 1171,
+   "views": 1173,
    "estimatedMinutesWatched": 304,
    "averageViewDuration": 27,
-   "averageViewPercentage": 91.61,
+   "averageViewPercentage": 91.66,
    "likes": 10,
    "comments": 1,
    "shares": 0,
@@ -387,10 +387,10 @@
   },
   {
    "video": "FBQcX4C9_GM",
-   "views": 1158,
-   "estimatedMinutesWatched": 296,
+   "views": 1159,
+   "estimatedMinutesWatched": 297,
    "averageViewDuration": 27,
-   "averageViewPercentage": 94.83,
+   "averageViewPercentage": 94.74,
    "likes": 3,
    "comments": 1,
    "shares": 0,
@@ -453,10 +453,10 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1114,
-   "estimatedMinutesWatched": 314,
+   "views": 1115,
+   "estimatedMinutesWatched": 315,
    "averageViewDuration": 24,
-   "averageViewPercentage": 55.98,
+   "averageViewPercentage": 56.00000000000001,
    "likes": 23,
    "comments": 1,
    "shares": 0,
@@ -496,22 +496,22 @@
    "subscribersGained": 1
   },
   {
-   "video": "l8xKgpyWutM",
-   "views": 1094,
-   "estimatedMinutesWatched": 180,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 48.64,
+   "video": "VPRtsQTkZwk",
+   "views": 1096,
+   "estimatedMinutesWatched": 248,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 92.64,
    "likes": 16,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 1
   },
   {
-   "video": "VPRtsQTkZwk",
-   "views": 1093,
-   "estimatedMinutesWatched": 247,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 92.58,
+   "video": "l8xKgpyWutM",
+   "views": 1094,
+   "estimatedMinutesWatched": 180,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 48.64,
    "likes": 16,
    "comments": 1,
    "shares": 0,
@@ -530,10 +530,10 @@
   },
   {
    "video": "Ji2W-8_NWgY",
-   "views": 1076,
+   "views": 1079,
    "estimatedMinutesWatched": 242,
    "averageViewDuration": 22,
-   "averageViewPercentage": 76.73,
+   "averageViewPercentage": 76.69,
    "likes": 5,
    "comments": 1,
    "shares": 0,
@@ -587,8 +587,8 @@
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 24,
-   "estimatedMinutesWatched": 39
+   "views": 25,
+   "estimatedMinutesWatched": 46
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
@@ -602,23 +602,23 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2405,
-   "estimatedMinutesWatched": 505
+   "views": 2459,
+   "estimatedMinutesWatched": 517
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 150,
-   "estimatedMinutesWatched": 270
+   "views": 162,
+   "estimatedMinutesWatched": 290
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 279,
-   "estimatedMinutesWatched": 85
+   "views": 286,
+   "estimatedMinutesWatched": 87
   },
   {
    "insightTrafficSourceType": "EXT_URL",
-   "views": 21,
-   "estimatedMinutesWatched": 7
+   "views": 23,
+   "estimatedMinutesWatched": 10
   },
   {
    "insightTrafficSourceType": "PLAYLIST",
@@ -632,8 +632,13 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 55789,
-   "estimatedMinutesWatched": 13915
+   "views": 56796,
+   "estimatedMinutesWatched": 14179
+  },
+  {
+   "insightTrafficSourceType": "HASHTAGS",
+   "views": 2,
+   "estimatedMinutesWatched": 0
   }
  ]
 }
