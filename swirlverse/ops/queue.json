@@ -1,3 +1,28 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "R2oII1n9wbU",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "R2oII1n9wbU"
+  },
+  {
+   "op": "comment",
+   "video_id": "R2oII1n9wbU",
+   "text": "🚀 Fun fact: even sitting still, you're riding ~1,000 mph on Earth's spin, ~67,000 mph around the Sun and ~500,000 mph around the galaxy, and the whole galaxy races at over 1 MILLION mph! Fastest couch potato ever? 🅰️ WOW 🅱️ NO WAY 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep97_how_fast_moving.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep97_how_fast_moving_thumb.png",
+   "caption": "How fast are YOU moving right now? 🚀\nSitting still, you ride over 1 MILLION mph through space with our whole galaxy!\nYour reaction: 🅰️ WOW or 🅱️ NO WAY? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
+   "files": [
+    "swirlverse_ep97_how_fast_moving.mp4",
+    "swirlverse_ep97_how_fast_moving_thumb.png"
+   ]
+  }
+ ]
 }

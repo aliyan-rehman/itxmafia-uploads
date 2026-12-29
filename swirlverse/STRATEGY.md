@@ -1069,7 +1069,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
-| 2026-12-29 | ep97 HOW FAST are you moving (held in ready/) | still subject + climbing gauge with zoom-out per rung; first speed-of-Earth topic; §4d LADDER + YOU; New Year lap; 34.7 s | (fill after upload) |
+| 2026-12-29 | ep97 HOW FAST are you moving (R2oII1n9wbU, live 12-29 20:53Z = 01:53 PKT 12-30, SHORT-A via Zapier) | still subject + climbing gauge with zoom-out per rung; first speed-of-Earth topic; §4d LADDER + YOU; New Year lap; 34.7 s | (fill after upload) |
 
 ## Data check 2026-12-29 (SHORT-C run, stats.json 01:49Z)
 - Channel: 83,943+ views, 66 subscribers, 105 videos. BLINKS a day (ep96) 982 + 5 likes at ~8 h; MOST legs 1,029 + 10; OLDEST thing 1,007 + 11; FOLD to the Moon 1,096 + 16. Still the ~1k wall. No unanswered viewer comments (0 replies queued, 0 hearts).
@@ -1100,3 +1100,11 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - ready/ had ep97 (space / motion, New Year line, best before Jan 1), so no new topic was made. QA re-run passed (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok); contact sheet and thumbnail checked.
 - NOT uploaded: the free-route upload job (ran 17:10:57Z) failed at Buffer createPost: "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead". This is new: Buffer's free plan no longer auto-publishes to YouTube, so the SHORT-B / SHORT-C free route is down until the owner finds another free route. ep97 is back in ready/. Zapier not used (39/48 this month).
 - Community: comments.json (12:02Z) had 0 unreplied viewer threads, so 0 replies queued.
+
+## Data check 2026-12-30 (SHORT-A run, stats.json 12-29 17:19Z)
+- Channel: 84,981 views, 66 subscribers, 106 videos. BLINKS 991 + 5 likes; MOST legs 1,029 + 10; OLDEST 1,010 + 11. Still the ~1k wall.
+- Used ep97 from ready/ (space / motion, different family from the last live Short, BLINKS = body). QA re-run passed (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok); contact sheet, thumbnail, frame 0 vs last frame checked (loop matches, follow pill only on last frame).
+- Zapier upload_video worked first try (no 429) at 20:53Z: R2oII1n9wbU, public, thumbnail set. Zapier 40/48. Queued playlist_add, set_status, first comment and ig_reel (worker deletes the media).
+- Note: this went live ~37 min before the 02:30 PKT target (upload is immediate). Watch whether 20:53Z does as well as ~21:00Z (LO4f4gY6Hmc, 954).
+- Community: comments.json had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+- ready/ still holds ep98 HIGHEST bird (animals / birds, any day).
