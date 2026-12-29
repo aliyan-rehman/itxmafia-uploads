@@ -1,14 +1,6 @@
 {
  "jobs": [
   {
-   "op": "comment",
-   "video_id": "EBpZrBB77LA",
-   "text": "🌕 Real fact: about 4.5 billion years ago a Mars-sized planet, Theia, smashed into baby Earth, and the splash became our Moon, maybe in just a few hours (NASA simulation)!\nWhich world? 🅰️ Moon Earth 🅱️ No-Moon Earth 👇",
-   "key": "331c09566e3e0e42f597614cff627cd15b64884f",
-   "ran": "2026-12-02T10:54:31Z",
-   "result": "Ugw3VDVaTQx5DyXa6Xh4AaABAg"
-  },
-  {
    "op": "ig_reel",
    "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep31_planets_collide.mp4",
    "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep31_planets_collide_thumb.png",
@@ -4584,6 +4576,38 @@
    "key": "a2beb2ff4824f326452d9e4cff796cb98f3940b4",
    "ran": "2026-12-29T12:02:40Z",
    "result": "Ugyp6bNaFSwH_riqd454AaABAg"
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep97_how_fast_moving.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep97_how_fast_moving_thumb.png",
+   "title": "How FAST Are YOU Moving Right Now? 🌀 #Swirlverse",
+   "description": "How fast are you moving while you sit still? 🚀 The speed ladder:\n• Earth's spin: about 1,000 mph (1,670 km/h) at the equator\n• Earth around the Sun: about 67,000 mph (108,000 km/h)\n• The Sun around our galaxy: about 500,000 mph (800,000 km/h), one lap takes 200+ million years\n• Our whole galaxy through space: over 1 million mph (about 600 km/s)\nSo why can't you feel it? You, the air and everything around you move together at a steady speed, like passengers in a smooth plane. You only feel changes in speed.\nAnd one lap around the Sun = one year: this year you rode about 584 million miles (940 million km). Happy New Year, space traveller! 🎆\nWow, or no way? 👇 Send this to the laziest person you know: they're the fastest too 😄\n\nSources: Scientific American, Live Science, BBC Science Focus, StarDate (McDonald Observatory), Chandra X-ray Center (Harvard-Smithsonian), NASA APOD. (Unit conversions and the yearly distance are rounded arithmetic.)\n\n#shorts #science #space #earth #funfacts #swirlverse",
+   "tags": [
+    "how fast is the earth moving",
+    "how fast are we moving",
+    "why cant we feel the earth spin",
+    "earth speed",
+    "milky way speed",
+    "space facts",
+    "earth orbit",
+    "new year science",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🚀 Fun fact: even sitting still, you're riding ~1,000 mph on Earth's spin, ~67,000 mph around the Sun and ~500,000 mph around the galaxy, and the whole galaxy races at over 1 MILLION mph! Fastest couch potato ever? 🅰️ WOW 🅱️ NO WAY 👇",
+   "ig_caption": "How fast are YOU moving right now? 🚀\nSitting still, you ride over 1 MILLION mph through space with our whole galaxy!\nYour reaction: 🅰️ WOW or 🅱️ NO WAY? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
+   "files": [
+    "swirlverse_ep97_how_fast_moving.mp4",
+    "swirlverse_ep97_how_fast_moving_thumb.png"
+   ],
+   "key": "06f4fe4d54054815cfca8edb6ceab3e0632235e5",
+   "ran": "2026-12-29T17:10:57Z",
+   "error": "buffer createPost: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
   }
  ]
 }
