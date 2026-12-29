@@ -1,3 +1,18 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "CcZKsK05Rt8",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "CcZKsK05Rt8"
+  },
+  {
+   "op": "comment",
+   "video_id": "CcZKsK05Rt8",
+   "text": "🌶️ Fun fact: birds barely feel chili heat! Their heat sensor hardly reacts to capsaicin, so they eat wild chilies and spread the seeds, while mice stay away. Which surprised you more? 🅰️ Birds can't feel the burn 🅱️ The 16 BILLION plant 👇"
+  }
+ ]
 }
