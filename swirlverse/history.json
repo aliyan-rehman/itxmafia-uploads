@@ -1377,8 +1377,8 @@
    "title": "How FAST Are YOU Moving Right Now? 🌀 #Swirlverse",
    "first_comment": "🚀 Fun fact: even sitting still, you're riding ~1,000 mph on Earth's spin, ~67,000 mph around the Sun and ~500,000 mph around the galaxy, and the whole galaxy races at over 1 MILLION mph! Fastest couch potato ever? 🅰️ WOW 🅱️ NO WAY 👇",
    "ig_caption": "How fast are YOU moving right now? 🚀\nSitting still, you ride over 1 MILLION mph through space with our whole galaxy!\nYour reaction: 🅰️ WOW or 🅱️ NO WAY? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #earth",
-   "qa": "passed 2026-12-29 (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok, loop=True, K.punch frame 0, cut-side frames + contact sheet + thumbnail checked)",
-   "note": "made for SHORT-A 12-29; Zapier upload_video 429 twice (21:19Z and 21:20Z), not uploaded. Topic family SPACE / MOTION; New Year hook (one lap = one year), best used before Jan 1."
+   "qa": "passed 2026-12-29 (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok, loop=True, K.punch frame 0, cut-side frames + contact sheet + thumbnail checked); re-run 2026-12-29 SHORT-B: passed again (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok, sheet + thumb checked)",
+   "note": "made for SHORT-A 12-29; Zapier upload_video 429 twice (21:19Z and 21:20Z), not uploaded. Topic family SPACE / MOTION; New Year hook (one lap = one year), best used before Jan 1. 2026-12-29 SHORT-B (17:10Z): free route upload job refused by Buffer: 'Automatic publishing to YouTube is not available on the Free plan right now'. Not uploaded; back in ready/."
   },
   {
    "id": "ep98_highest_bird",

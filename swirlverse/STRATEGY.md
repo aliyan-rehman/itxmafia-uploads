@@ -1094,3 +1094,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-29 | LONG21 HOTTEST pepper (CcZKsK05Rt8) | funnel long from the #1 Short + 'pepper x' search term; first food-science long; log-scale ladder chapter; 16 B plant finale; 6:32 | (fill at 48 h) |
+
+## Data check 2026-12-29 (SHORT-B run, stats.json 12:02Z)
+- Channel: 84,944 views, 66 subscribers, 106 videos. BLINKS a day (ep96) 999 + 5 likes at ~24 h; MOST legs 1,029 + 10; OLDEST thing 1,010 + 11. Still the ~1k wall. No Short went live on 12-29 (SHORT-A Zapier 429, SHORT-C Buffer daily cap).
+- ready/ had ep97 (space / motion, New Year line, best before Jan 1), so no new topic was made. QA re-run passed (34.67 s, -13.8 LUFS, TP -1.5 dB, decode ok); contact sheet and thumbnail checked.
+- NOT uploaded: the free-route upload job (ran 17:10:57Z) failed at Buffer createPost: "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead". This is new: Buffer's free plan no longer auto-publishes to YouTube, so the SHORT-B / SHORT-C free route is down until the owner finds another free route. ep97 is back in ready/. Zapier not used (39/48 this month).
+- Community: comments.json (12:02Z) had 0 unreplied viewer threads, so 0 replies queued.
