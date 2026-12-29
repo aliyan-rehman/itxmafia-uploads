@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T02:04:01Z",
+ "updated": "2026-12-29T00:17:47Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickling",
-   "views": 35
+   "views": 37
   },
   {
    "insightTrafficSourceDetail": "koala",
@@ -20,6 +20,10 @@
   {
    "insightTrafficSourceDetail": "planets",
    "views": 14
+  },
+  {
+   "insightTrafficSourceDetail": "shorts",
+   "views": 9
   },
   {
    "insightTrafficSourceDetail": "animal heartbeat",
@@ -50,7 +54,7 @@
    "views": 6
   },
   {
-   "insightTrafficSourceDetail": "tickle",
+   "insightTrafficSourceDetail": "which animal is the loudest",
    "views": 6
   },
   {
@@ -78,7 +82,7 @@
    "views": 5
   },
   {
-   "insightTrafficSourceDetail": "shorts",
+   "insightTrafficSourceDetail": "tickle",
    "views": 5
   },
   {
@@ -91,10 +95,6 @@
   },
   {
    "insightTrafficSourceDetail": "bodycam game",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "bulls",
    "views": 4
   },
   {
@@ -168,22 +168,22 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 8.1
+   "viewerPercentage": 8.3
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 24
+   "viewerPercentage": 24.6
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 1.7
+   "viewerPercentage": 1.6
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 5.5
+   "viewerPercentage": 5.1
   },
   {
    "ageGroup": "age25-34",
@@ -193,27 +193,27 @@
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 12.8
+   "viewerPercentage": 12.5
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.5
+   "viewerPercentage": 14.7
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 11.8
+   "viewerPercentage": 12
   },
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.2
+   "viewerPercentage": 5.1
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 5.9
   },
   {
    "ageGroup": "age55-64",
@@ -223,108 +223,198 @@
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.7
+   "viewerPercentage": 0.6
   },
   {
    "ageGroup": "age65-",
    "gender": "female",
-   "viewerPercentage": 0.3
+   "viewerPercentage": 0.2
   },
   {
    "ageGroup": "age65-",
    "gender": "male",
-   "viewerPercentage": 0.3
+   "viewerPercentage": 0.2
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 47760,
-   "averageViewPercentage": 72.29
+   "views": 46956,
+   "averageViewPercentage": 72.67
   },
   {
    "country": "PH",
-   "views": 1977,
-   "averageViewPercentage": 54.120000000000005
+   "views": 1731,
+   "averageViewPercentage": 58.5
   },
   {
    "country": "GB",
-   "views": 1613,
-   "averageViewPercentage": 52.1
+   "views": 1504,
+   "averageViewPercentage": 51.49
   },
   {
    "country": "IN",
-   "views": 727,
-   "averageViewPercentage": 53.05
+   "views": 643,
+   "averageViewPercentage": 54.37
   },
   {
    "country": "ID",
-   "views": 467,
-   "averageViewPercentage": 58.21000000000001
-  },
-  {
-   "country": "ZA",
-   "views": 296,
-   "averageViewPercentage": 43.37
+   "views": 400,
+   "averageViewPercentage": 50.59
   },
   {
    "country": "DE",
-   "views": 259,
-   "averageViewPercentage": 50.62
+   "views": 232,
+   "averageViewPercentage": 50.3
   },
   {
    "country": "CA",
-   "views": 234,
-   "averageViewPercentage": 61.870000000000005
+   "views": 218,
+   "averageViewPercentage": 63.79
+  },
+  {
+   "country": "ZA",
+   "views": 205,
+   "averageViewPercentage": 41.51
   },
   {
    "country": "AU",
-   "views": 203,
-   "averageViewPercentage": 45.12
+   "views": 171,
+   "averageViewPercentage": 48.37
   },
   {
    "country": "MY",
-   "views": 179,
-   "averageViewPercentage": 43.08
+   "views": 140,
+   "averageViewPercentage": 47.01
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2408
+   "views": 2404
   },
   {
    "deviceType": "TV",
-   "views": 11808
+   "views": 11941
   },
   {
    "deviceType": "MOBILE",
-   "views": 34558
+   "views": 32811
   },
   {
    "deviceType": "TABLET",
-   "views": 12021
+   "views": 11677
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 60735,
-   "averageViewPercentage": 66.54
+   "views": 58779,
+   "averageViewPercentage": 67.17
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 162,
-   "averageViewPercentage": 56.66
+   "views": 157,
+   "averageViewPercentage": 56.93
   }
  ],
  "retention": {
+  "LO4f4gY6Hmc": {
+   "title": "Who Gets New Year FIRST? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.2
+    ],
+    [
+     0.11,
+     1.13
+    ],
+    [
+     0.21,
+     0.84
+    ],
+    [
+     0.31,
+     0.7
+    ],
+    [
+     0.41,
+     0.64
+    ],
+    [
+     0.51,
+     0.59
+    ],
+    [
+     0.61,
+     0.56
+    ],
+    [
+     0.71,
+     0.5
+    ],
+    [
+     0.81,
+     0.45
+    ],
+    [
+     0.91,
+     0.42
+    ]
+   ]
+  },
+  "VPRtsQTkZwk": {
+   "title": "How Many FOLDS to Reach the Moon? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.49
+    ],
+    [
+     0.11,
+     1.36
+    ],
+    [
+     0.21,
+     1.19
+    ],
+    [
+     0.31,
+     1.06
+    ],
+    [
+     0.41,
+     0.96
+    ],
+    [
+     0.51,
+     0.88
+    ],
+    [
+     0.61,
+     0.85
+    ],
+    [
+     0.71,
+     0.8
+    ],
+    [
+     0.81,
+     0.76
+    ],
+    [
+     0.91,
+     0.68
+    ]
+   ]
+  },
   "Ji2W-8_NWgY": {
    "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
    "curve_every_10pct": [
     [
      0.01,
-     1.37
+     1.36
     ],
     [
      0.11,
@@ -332,23 +422,23 @@
     ],
     [
      0.21,
-     1.07
+     1.06
     ],
     [
      0.31,
-     0.91
+     0.9
     ],
     [
      0.41,
-     0.74
+     0.73
     ],
     [
      0.51,
-     0.64
+     0.63
     ],
     [
      0.61,
-     0.62
+     0.61
     ],
     [
      0.71,
@@ -360,7 +450,7 @@
     ],
     [
      0.91,
-     0.56
+     0.55
     ]
    ]
   },
@@ -438,7 +528,7 @@
     ],
     [
      0.61,
-     0.78
+     0.79
     ],
     [
      0.71,
@@ -496,96 +586,6 @@
     [
      0.91,
      0.53
-    ]
-   ]
-  },
-  "1Zn30G4mzcw": {
-   "title": "Which Animal Has the MOST Teeth? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.61
-    ],
-    [
-     0.11,
-     1.39
-    ],
-    [
-     0.21,
-     1.28
-    ],
-    [
-     0.31,
-     1.16
-    ],
-    [
-     0.41,
-     1.09
-    ],
-    [
-     0.51,
-     1.07
-    ],
-    [
-     0.61,
-     1.05
-    ],
-    [
-     0.71,
-     0.98
-    ],
-    [
-     0.81,
-     0.87
-    ],
-    [
-     0.91,
-     0.8
-    ]
-   ]
-  },
-  "_714ZecM5dI": {
-   "title": "Why Do Stars Twinkle But Planets DON'T? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.51
-    ],
-    [
-     0.11,
-     1.43
-    ],
-    [
-     0.21,
-     1.02
-    ],
-    [
-     0.31,
-     0.88
-    ],
-    [
-     0.41,
-     0.8
-    ],
-    [
-     0.51,
-     0.76
-    ],
-    [
-     0.61,
-     0.73
-    ],
-    [
-     0.71,
-     0.67
-    ],
-    [
-     0.81,
-     0.64
-    ],
-    [
-     0.91,
-     0.62
     ]
    ]
   }
