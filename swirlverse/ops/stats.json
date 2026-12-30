@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T01:44:47Z",
+ "updated": "2026-12-30T19:55:03Z",
  "channel": {
-  "viewCount": 84981,
+  "viewCount": 85015,
   "subscriberCount": 66,
   "videoCount": 107
  },
@@ -36,8 +36,8 @@
    "published": "2026-12-28T17:19:34Z",
    "duration": "PT26S",
    "privacy": "public",
-   "viewCount": 991,
-   "likeCount": 5,
+   "viewCount": 1014,
+   "likeCount": 6,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -72,7 +72,7 @@
    "published": "2026-12-26T17:21:30Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1010,
+   "viewCount": 1011,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -156,7 +156,7 @@
    "published": "2026-12-22T20:59:53Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1044,
+   "viewCount": 1047,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -204,7 +204,7 @@
    "published": "2026-12-21T12:22:03Z",
    "duration": "PT6M14S",
    "privacy": "public",
-   "viewCount": 10,
+   "viewCount": 11,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -368,7 +368,7 @@
    "views": 1165,
    "estimatedMinutesWatched": 292,
    "averageViewDuration": 21,
-   "averageViewPercentage": 54.89000000000001,
+   "averageViewPercentage": 54.83,
    "likes": 13,
    "comments": 1,
    "shares": 1,
@@ -511,7 +511,7 @@
    "views": 1093,
    "estimatedMinutesWatched": 247,
    "averageViewDuration": 24,
-   "averageViewPercentage": 92.64,
+   "averageViewPercentage": 92.73,
    "likes": 16,
    "comments": 1,
    "shares": 0,
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2352,
-   "estimatedMinutesWatched": 489
+   "views": 2365,
+   "estimatedMinutesWatched": 494
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -613,7 +613,7 @@
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
    "views": 271,
-   "estimatedMinutesWatched": 84
+   "estimatedMinutesWatched": 85
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 54179,
-   "estimatedMinutesWatched": 13122
+   "views": 54161,
+   "estimatedMinutesWatched": 13115
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
