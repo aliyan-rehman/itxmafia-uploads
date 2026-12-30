@@ -1108,3 +1108,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Note: this went live ~37 min before the 02:30 PKT target (upload is immediate). Watch whether 20:53Z does as well as ~21:00Z (LO4f4gY6Hmc, 954).
 - Community: comments.json had 0 unreplied viewer threads, so 0 replies queued, no hearts.
 - ready/ still holds ep98 HIGHEST bird (animals / birds, any day).
+
+## Data check 2026-12-30 (SHORT-C run, stats.json 12-29 21:55Z)
+- Channel: 84,981 views, 66 subscribers, 107 videos. BLINKS 991 + 5 likes; MOST legs 1,029 + 10; OLDEST 1,010 + 11. How FAST (R2oII1n9wbU) 0 views in the snapshot (just out). Still the ~1k wall.
+- Used ep98 HIGHEST bird from ready/ (animals / birds, a different family from the last two Shorts: BLINKS = body, How FAST = space). QA re-run passed (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok); contact sheet and thumbnail checked.
+- NOT uploaded: the free-route upload job (ran 01:44:44Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 2nd failure in a row, so it's not a one-off. Until the owner finds another free route (Pipedream has been 503 since 12-04), SHORT-B / SHORT-C can't upload, and ready/ videos should go out on the Zapier SHORT-A / LONG slots (Zapier 40/48 this month). ep98 stays in ready/, so no second new Short was built.
+- Community: comments.json (21:55Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.

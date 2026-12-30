@@ -1391,7 +1391,7 @@
    "first_comment": "🦅 Fun fact: in 1973 a Rüppell's vulture met an airliner at about 37,000 ft (11,300 m) over Ivory Coast, and the plane landed safely! Special blood lets it breathe that thin air. Which bird wins? 🅰️ GOOSE 🅱️ VULTURE 👇",
    "ig_caption": "How high can a bird fly? 🦅\nA vulture was once found at 37,000 ft, jet-plane height, and the plane landed safely!\nTeam 🅰️ GOOSE or 🅱️ VULTURE? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #birds #animals",
    "qa": "passed 2026-12-29 (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok, loop=True, K.punch frame 0, cut-side frames + contact sheet + thumbnail checked)",
-   "note": "made for SHORT-C 12-29; Buffer createPost refused: 'already scheduled the maximum number of posts YouTube allows in a day (0)'. Not uploaded. Topic family ANIMALS / BIRDS + ALTITUDE; not seasonal, use any day (after ep97, which has the New Year line)."
+   "note": "made for SHORT-C 12-29; Buffer createPost refused: 'already scheduled the maximum number of posts YouTube allows in a day (0)'. Not uploaded. Topic family ANIMALS / BIRDS + ALTITUDE; not seasonal, use any day (after ep97, which has the New Year line). | 2026-12-30 SHORT-C (01:44Z): free-route upload failed again, Buffer createPost 'Automatic publishing to YouTube is not available on the Free plan right now'. QA re-run passed (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok). Still in ready/; next Zapier SHORT-A or LONG-day slot."
   }
  ],
  "ideas_reserved": [
