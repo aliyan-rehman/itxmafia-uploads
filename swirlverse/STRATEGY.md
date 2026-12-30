@@ -1120,3 +1120,12 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Used ep98 HIGHEST bird from ready/ again (animals / birds, a different family from today's How FAST = space). QA re-run passed (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok); contact sheet checked. No new Short built, because a finished one is waiting.
 - NOT uploaded: the upload job was pushed at 17:10Z, but the GitHub Actions run stayed "pending" for 20 min (the 17:04Z scheduled run was also stuck "queued"), so done.json never answered. Job withdrawn from queue.json and root media removed so a late run can't post it outside the slot. Even if the worker had run, Buffer's free plan has refused YouTube auto-publish twice (12-29, 12-30), so the free route is effectively down. ep98 should go out on a Zapier SHORT-A / LONG-day slot (Zapier 40/48).
 - Community: comments.json (01:44Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+## Data check 2026-12-31 (SHORT-A run, stats.json 12-30 19:55Z)
+- Channel: 85,015 views, 66 subscribers, 107 videos. Recent Shorts all near the ~1k wall: FOLDS 1,098 + 16 likes, MOST legs 1,029 + 10, BLINKS 1,014 + 6, OLDEST 1,011 + 11. How FAST (R2oII1n9wbU) and the Scoville long still show 0 views in the snapshot, which looks like stats lag. Check it again next run.
+- Used ep98 HIGHEST bird from ready/ (animals / birds, a different family from yesterday's How FAST = space / motion). Facts re-checked (Guinness, Live Science, Sierra Club, Wilson Bulletin 1974). QA re-run passed (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok); contact sheet, thumbnail and frame 0 vs last frame (loop) checked.
+- Zapier upload_video worked on the first try at 20:53Z: tabsl1PHCJ4, public, thumbnail set. Zapier 41/48. Queued playlist_add, set_status, first comment and ig_reel (the worker deletes the root media). ready/ is now empty.
+- Community: comments.json had 0 unreplied viewer threads, so 0 replies queued and no hearts.
+
+| Date | Video | Tests | Result (48 h) |
+|---|---|---|---|
+| 2026-12-31 | ep98 Which bird flies HIGHEST (tabsl1PHCJ4, live 12-30 20:53Z = 01:53 PKT 12-31, SHORT-A via Zapier) | RISING CAMERA: one continuous climb up an altitude ruler, no cut per rung (vs ep97 zoom-out per rung); first bird-flight topic; §4d LADDER; gate 19/25; 33.7 s | (fill after upload) |
