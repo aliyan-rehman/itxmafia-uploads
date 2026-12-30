@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:49:25Z",
+ "updated": "2026-12-30T01:44:48Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickling",
@@ -54,6 +54,10 @@
    "views": 6
   },
   {
+   "insightTrafficSourceDetail": "spicy pepper",
+   "views": 6
+  },
+  {
    "insightTrafficSourceDetail": "which animal is the loudest",
    "views": 6
   },
@@ -70,6 +74,10 @@
    "views": 5
   },
   {
+   "insightTrafficSourceDetail": "millipede",
+   "views": 5
+  },
+  {
    "insightTrafficSourceDetail": "minecraft",
    "views": 5
   },
@@ -82,23 +90,15 @@
    "views": 5
   },
   {
-   "insightTrafficSourceDetail": "tickle",
-   "views": 5
-  },
-  {
    "insightTrafficSourceDetail": "1 billion",
    "views": 4
   },
   {
-   "insightTrafficSourceDetail": "beckbroplays plants vs zombies",
+   "insightTrafficSourceDetail": "6d",
    "views": 4
   },
   {
-   "insightTrafficSourceDetail": "bodycam game",
-   "views": 4
-  },
-  {
-   "insightTrafficSourceDetail": "crackheads fighting",
+   "insightTrafficSourceDetail": "american tickling",
    "views": 4
   }
  ],
@@ -106,6 +106,10 @@
   {
    "insightTrafficSourceDetail": "emc_6as3Koo",
    "views": 3
+  },
+  {
+   "insightTrafficSourceDetail": "13enScccIX4",
+   "views": 2
   },
   {
    "insightTrafficSourceDetail": "1ebHJgrdSIQ",
@@ -158,37 +162,33 @@
   {
    "insightTrafficSourceDetail": "Wn6X8pQdGF8",
    "views": 2
-  },
-  {
-   "insightTrafficSourceDetail": "Xz0f3Huv3dE",
-   "views": 2
   }
  ],
  "age_gender28": [
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 8.3
+   "viewerPercentage": 8.4
   },
   {
    "ageGroup": "age13-17",
    "gender": "male",
-   "viewerPercentage": 24.6
+   "viewerPercentage": 25.1
   },
   {
    "ageGroup": "age18-24",
    "gender": "female",
-   "viewerPercentage": 1.6
+   "viewerPercentage": 1.5
   },
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 5.1
+   "viewerPercentage": 4.9
   },
   {
    "ageGroup": "age25-34",
    "gender": "female",
-   "viewerPercentage": 8.8
+   "viewerPercentage": 8.6
   },
   {
    "ageGroup": "age25-34",
@@ -198,12 +198,12 @@
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.7
+   "viewerPercentage": 14.6
   },
   {
    "ageGroup": "age35-44",
    "gender": "male",
-   "viewerPercentage": 12
+   "viewerPercentage": 12.2
   },
   {
    "ageGroup": "age45-54",
@@ -213,17 +213,17 @@
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.9
+   "viewerPercentage": 5.8
   },
   {
    "ageGroup": "age55-64",
    "gender": "female",
-   "viewerPercentage": 0.5
+   "viewerPercentage": 0.4
   },
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.6
+   "viewerPercentage": 0.5
   },
   {
    "ageGroup": "age65-",
@@ -239,86 +239,131 @@
  "countries28": [
   {
    "country": "US",
-   "views": 46956,
-   "averageViewPercentage": 72.67
+   "views": 46724,
+   "averageViewPercentage": 71.59
   },
   {
    "country": "PH",
-   "views": 1731,
-   "averageViewPercentage": 58.5
+   "views": 1553,
+   "averageViewPercentage": 62.529999999999994
   },
   {
    "country": "GB",
-   "views": 1504,
-   "averageViewPercentage": 51.49
+   "views": 1048,
+   "averageViewPercentage": 58.79
   },
   {
    "country": "IN",
-   "views": 643,
-   "averageViewPercentage": 54.37
+   "views": 600,
+   "averageViewPercentage": 59.38
   },
   {
    "country": "ID",
-   "views": 400,
-   "averageViewPercentage": 50.59
-  },
-  {
-   "country": "DE",
-   "views": 232,
-   "averageViewPercentage": 50.3
+   "views": 372,
+   "averageViewPercentage": 52.900000000000006
   },
   {
    "country": "CA",
-   "views": 218,
-   "averageViewPercentage": 63.79
+   "views": 185,
+   "averageViewPercentage": 63.080000000000005
+  },
+  {
+   "country": "DE",
+   "views": 171,
+   "averageViewPercentage": 50.61
   },
   {
    "country": "ZA",
-   "views": 205,
-   "averageViewPercentage": 41.51
-  },
-  {
-   "country": "AU",
-   "views": 171,
-   "averageViewPercentage": 48.37
+   "views": 167,
+   "averageViewPercentage": 50.46000000000001
   },
   {
    "country": "MY",
-   "views": 140,
-   "averageViewPercentage": 47.01
+   "views": 109,
+   "averageViewPercentage": 47.32
+  },
+  {
+   "country": "AU",
+   "views": 97,
+   "averageViewPercentage": 55.7
   }
  ],
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2404
+   "views": 2402
   },
   {
    "deviceType": "TV",
-   "views": 11941
+   "views": 11676
   },
   {
    "deviceType": "MOBILE",
-   "views": 32811
+   "views": 31734
   },
   {
    "deviceType": "TABLET",
-   "views": 11677
+   "views": 11357
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 58779,
-   "averageViewPercentage": 67.17
+   "views": 57125,
+   "averageViewPercentage": 67.3
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 157,
-   "averageViewPercentage": 56.93
+   "views": 143,
+   "averageViewPercentage": 54.42
   }
  ],
  "retention": {
+  "4xYlHMJ-TVc": {
+   "title": "What's the OLDEST Thing on Earth? 🌀 #Swirlverse",
+   "curve_every_10pct": [
+    [
+     0.01,
+     1.31
+    ],
+    [
+     0.11,
+     1.17
+    ],
+    [
+     0.21,
+     1.02
+    ],
+    [
+     0.31,
+     0.89
+    ],
+    [
+     0.41,
+     0.83
+    ],
+    [
+     0.51,
+     0.8
+    ],
+    [
+     0.61,
+     0.76
+    ],
+    [
+     0.71,
+     0.66
+    ],
+    [
+     0.81,
+     0.61
+    ],
+    [
+     0.91,
+     0.52
+    ]
+   ]
+  },
   "LO4f4gY6Hmc": {
    "title": "Who Gets New Year FIRST? 🌀 #Swirlverse",
    "curve_every_10pct": [
@@ -442,7 +487,7 @@
     ],
     [
      0.71,
-     0.59
+     0.58
     ],
     [
      0.81,
@@ -541,51 +586,6 @@
     [
      0.91,
      0.68
-    ]
-   ]
-  },
-  "6SK1CRTs5wQ": {
-   "title": "Which Pepper Is the SPICIEST in the World? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.32
-    ],
-    [
-     0.11,
-     1.13
-    ],
-    [
-     0.21,
-     0.97
-    ],
-    [
-     0.31,
-     0.89
-    ],
-    [
-     0.41,
-     0.85
-    ],
-    [
-     0.51,
-     0.8
-    ],
-    [
-     0.61,
-     0.76
-    ],
-    [
-     0.71,
-     0.69
-    ],
-    [
-     0.81,
-     0.62
-    ],
-    [
-     0.91,
-     0.53
     ]
    ]
   }
