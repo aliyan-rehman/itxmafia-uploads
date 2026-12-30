@@ -1114,3 +1114,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Used ep98 HIGHEST bird from ready/ (animals / birds, a different family from the last two Shorts: BLINKS = body, How FAST = space). QA re-run passed (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok); contact sheet and thumbnail checked.
 - NOT uploaded: the free-route upload job (ran 01:44:44Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 2nd failure in a row, so it's not a one-off. Until the owner finds another free route (Pipedream has been 503 since 12-04), SHORT-B / SHORT-C can't upload, and ready/ videos should go out on the Zapier SHORT-A / LONG slots (Zapier 40/48 this month). ep98 stays in ready/, so no second new Short was built.
 - Community: comments.json (21:55Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+## Data check 2026-12-30 (SHORT-B run, stats.json 12-30 01:44Z)
+- Channel: 84,981 views, 66 subscribers, 107 videos (snapshot unchanged since the SHORT-C run; the 17:04Z worker refresh never started).
+- Used ep98 HIGHEST bird from ready/ again (animals / birds, a different family from today's How FAST = space). QA re-run passed (33.67 s, -13.9 LUFS, TP -2.6 dB, decode ok); contact sheet checked. No new Short built, because a finished one is waiting.
+- NOT uploaded: the upload job was pushed at 17:10Z, but the GitHub Actions run stayed "pending" for 20 min (the 17:04Z scheduled run was also stuck "queued"), so done.json never answered. Job withdrawn from queue.json and root media removed so a late run can't post it outside the slot. Even if the worker had run, Buffer's free plan has refused YouTube auto-publish twice (12-29, 12-30), so the free route is effectively down. ep98 should go out on a Zapier SHORT-A / LONG-day slot (Zapier 40/48).
+- Community: comments.json (01:44Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
