@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-30T19:55:40Z",
+ "updated": "2026-12-30T20:54:08Z",
  "channel": {
   "viewCount": 85015,
   "subscriberCount": 66,
-  "videoCount": 107
+  "videoCount": 108
  },
  "recent": [
+  {
+   "id": "tabsl1PHCJ4",
+   "title": "Which Bird Flies the HIGHEST? 🌀 #Swirlverse",
+   "published": "2026-12-30T20:53:10Z",
+   "duration": "PT34S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "R2oII1n9wbU",
    "title": "How FAST Are YOU Moving Right Now? 🌀 #Swirlverse",
@@ -204,7 +216,7 @@
    "published": "2026-12-21T12:22:03Z",
    "duration": "PT6M14S",
    "privacy": "public",
-   "viewCount": 11,
+   "viewCount": 10,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,27 +305,15 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "mYzVfMfuI38",
-   "title": "How DEEP Is the Deepest Hole on Earth? 🌀 #Swirlverse",
-   "published": "2026-12-17T20:53:05Z",
-   "duration": "PT35S",
-   "privacy": "public",
-   "viewCount": 1055,
-   "likeCount": 6,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
   {
    "video": "6SK1CRTs5wQ",
-   "views": 1287,
-   "estimatedMinutesWatched": 339,
+   "views": 1294,
+   "estimatedMinutesWatched": 340,
    "averageViewDuration": 24,
-   "averageViewPercentage": 79.45,
+   "averageViewPercentage": 79.37,
    "likes": 7,
    "comments": 1,
    "shares": 0,
@@ -332,10 +332,10 @@
   },
   {
    "video": "1Zn30G4mzcw",
-   "views": 1199,
+   "views": 1200,
    "estimatedMinutesWatched": 342,
    "averageViewDuration": 27,
-   "averageViewPercentage": 105.52,
+   "averageViewPercentage": 105.42,
    "likes": 14,
    "comments": 1,
    "shares": 0,
@@ -354,10 +354,10 @@
   },
   {
    "video": "RVyEpjQZu4w",
-   "views": 1173,
-   "estimatedMinutesWatched": 304,
+   "views": 1177,
+   "estimatedMinutesWatched": 305,
    "averageViewDuration": 27,
-   "averageViewPercentage": 91.66,
+   "averageViewPercentage": 91.68,
    "likes": 10,
    "comments": 1,
    "shares": 0,
@@ -420,10 +420,10 @@
   },
   {
    "video": "HCaQ2sxvycA",
-   "views": 1134,
+   "views": 1136,
    "estimatedMinutesWatched": 214,
    "averageViewDuration": 21,
-   "averageViewPercentage": 68.13,
+   "averageViewPercentage": 68.2,
    "likes": 10,
    "comments": 1,
    "shares": 0,
@@ -486,10 +486,21 @@
   },
   {
    "video": "wTO8s5SK_K4",
-   "views": 1110,
+   "views": 1111,
    "estimatedMinutesWatched": 299,
    "averageViewDuration": 22,
    "averageViewPercentage": 60.41,
+   "likes": 16,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
+   "video": "VPRtsQTkZwk",
+   "views": 1098,
+   "estimatedMinutesWatched": 247,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 92.65,
    "likes": 16,
    "comments": 1,
    "shares": 0,
@@ -507,23 +518,12 @@
    "subscribersGained": 1
   },
   {
-   "video": "VPRtsQTkZwk",
-   "views": 1093,
-   "estimatedMinutesWatched": 247,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 92.73,
-   "likes": 16,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
-  },
-  {
    "video": "nYQJeAAT044",
-   "views": 1080,
+   "views": 1081,
    "estimatedMinutesWatched": 203,
    "averageViewDuration": 19,
-   "averageViewPercentage": 71.23,
-   "likes": 7,
+   "averageViewPercentage": 71.15,
+   "likes": 8,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
@@ -602,18 +602,18 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2365,
-   "estimatedMinutesWatched": 494
+   "views": 2419,
+   "estimatedMinutesWatched": 508
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 161,
-   "estimatedMinutesWatched": 290
+   "views": 163,
+   "estimatedMinutesWatched": 291
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 271,
-   "estimatedMinutesWatched": 85
+   "views": 277,
+   "estimatedMinutesWatched": 86
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 54161,
-   "estimatedMinutesWatched": 13115
+   "views": 55138,
+   "estimatedMinutesWatched": 13373
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
