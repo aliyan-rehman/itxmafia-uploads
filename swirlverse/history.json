@@ -1401,28 +1401,24 @@
    "experiment": "first psychology / everyday-brain long; timely New Year search question published on Dec 31; myth-busting angle; re-hook at 3:05 (48%), biggest wow (saved copy of old habits) at 4:56 (77%)",
    "first_comment": "🧠 Fun fact: in MIT experiments, when an old reward came back, the rats' old habit pattern in the brain came right back too. Your brain keeps a saved copy! Which trick will you try? 🅰️ An if-then plan 🅱️ A start-doing goal 👇",
    "qa": "passed 2026-12-31: 386.1 s, -14.0 LUFS, TP -2.8 dB, decode ok, 68.7 MB, thumb 518 KB"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep99_stomach_growl",
+   "date": "2027-01-01",
    "kind": "short",
-   "made": "2026-12-31",
-   "files": [
-    "swirlverse/ready/swirlverse_ep99_stomach_growl.mp4",
-    "swirlverse/ready/swirlverse_ep99_stomach_growl_thumb.png"
-   ],
-   "episode": "swirlverse/episodes/ep99_stomach_growl.py",
+   "video_id": "hEhZwSSvH08",
    "title": "Why Does Your Stomach GROWL? 🌀 #Swirlverse",
    "topic": "why does your stomach growl / borborygmi (gut muscle contractions squeeze gas and fluid - Scientific American, Live Science, WSU, Harvard Health; cleaning wave after ~2 h empty, repeats every 1-2 h, clears leftovers + bacteria - Scientific American, Live Science, Wikipedia MMC; louder when empty, also when full - SA, WSU, Live Science; borborygmi Greek onomatopoeia - SA, WSU)",
    "category": "human body / digestion",
    "style": "toon v2, travelling squeeze wave in a cut-away gut tube, WHY format, loop",
+   "thumb": "TUMMY MONSTER?! + growling stomach monster + Kiko",
    "experiment": "TRAVELLING SQUEEZE WAVE (one continuous motion along a cut-away gut) instead of a ladder; first digestion topic; 30.8 s",
-   "qa": "passed 2026-12-31: 30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB; re-run 2026-12-31 SHORT-B: passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok)",
-   "first_comment": "🧹 Fun fact: when your gut has been empty for about 2 hours, a 'cleaning wave' sweeps leftovers and bacteria along, repeating every 1-2 hours until you eat. That's the growl! Which is it? 🅰️ Cleaning crew 🅱️ Hungry monster 👇",
-   "note": "SHORT-C 12-31 free-route upload failed (Buffer: no YouTube auto-publish on the Free plan). Not timely, works any day. SHORT-B 12-31 free-route retry (job ran 17:11:15Z) failed the same way (4th Buffer refusal in a row). Still held for a Zapier slot (Jan: ledger resets to 0/48)."
+   "slot": "SHORT-A 02:30 PKT",
+   "zapier": "upload_video",
+   "qa": "passed 2026-12-31: 30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB; re-run 2026-12-31 SHORT-B: passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok); re-run 2027-01-01 SHORT-A: passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB), contact sheet + frame0/last loop checked",
+   "made": "2026-12-31"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1432,8 +1428,8 @@
   "allowed_calls": [
    "upload_video (1 per video)"
   ],
-  "month": "2026-12",
-  "calls": 42,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/). 2026-12-29 LONG: upload_video OK (CcZKsK05Rt8) at ~12:01Z, counted. 2026-12-30 SHORT-A: upload_video OK first try (R2oII1n9wbU) at 20:53Z, counted. 2026-12-31 SHORT-A: upload_video OK first try (tabsl1PHCJ4) at 20:53Z 12-30, counted. 2026-12-31 LONG: upload_video OK first try (C0wH_UJxFzc) at 12:13Z, counted."
+  "month": "2027-01",
+  "calls": 1,
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/). 2026-12-29 LONG: upload_video OK (CcZKsK05Rt8) at ~12:01Z, counted. 2026-12-30 SHORT-A: upload_video OK first try (R2oII1n9wbU) at 20:53Z, counted. 2026-12-31 SHORT-A: upload_video OK first try (tabsl1PHCJ4) at 20:53Z 12-30, counted. 2026-12-31 LONG: upload_video OK first try (C0wH_UJxFzc) at 12:13Z, counted. 2027-01: month changed, ledger reset to 0. 2027-01-01 SHORT-A: upload_video OK first try (hEhZwSSvH08) at 20:53Z 12-31, counted (1/48)."
  }
 }

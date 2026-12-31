@@ -1,3 +1,28 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "hEhZwSSvH08",
+   "playlist_id": "PLLQeg9yAzaS8"
+  },
+  {
+   "op": "set_status",
+   "video_id": "hEhZwSSvH08"
+  },
+  {
+   "op": "comment",
+   "video_id": "hEhZwSSvH08",
+   "text": "🧹 Fun fact: when your gut has been empty for about 2 hours, a 'cleaning wave' sweeps leftovers and bacteria along, repeating every 1-2 hours until you eat. That's the growl! Which is it? 🅰️ Cleaning crew 🅱️ Hungry monster 👇"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep99_stomach_growl.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep99_stomach_growl_thumb.png",
+   "caption": "Why does your stomach GROWL? 🧟\nWhen your gut is empty for ~2 hours, a cleaning wave sweeps leftovers along, and with no food to muffle it, it booms!\n🅰️ Cleaning crew or 🅱️ hungry monster? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #humanbody #biology",
+   "files": [
+    "swirlverse_ep99_stomach_growl.mp4",
+    "swirlverse_ep99_stomach_growl_thumb.png"
+   ]
+  }
+ ]
 }

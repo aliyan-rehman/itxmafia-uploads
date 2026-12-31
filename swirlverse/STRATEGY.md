@@ -1140,7 +1140,7 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 
 | Date | Video | Tests | Result (48 h) |
 |---|---|---|---|
-| 2026-12-31 | ep99 Why stomach GROWL (held in ready/) | travelling squeeze wave in a cut-away gut, WHY format after 5 ladders; first digestion topic; gate 20/25; 30.8 s | (fill after upload) |
+| 2026-12-31 | ep99 Why stomach GROWL (hEhZwSSvH08, uploaded 2027-01-01 SHORT-A) | travelling squeeze wave in a cut-away gut, WHY format after 5 ladders; first digestion topic; gate 20/25; 30.8 s | (fill after upload) |
 
 ## Data check 2026-12-31 (LONG run, stats.json 01:49Z)
 - Channel: 85,015 views, 66 subscribers, 108 videos. Which bird HIGHEST (tabsl1PHCJ4) 280 views + 2 likes at ~5 h; How FAST and the Scoville long still show 0 in the snapshot (stats lag); Moon long 16, Fireworks long 5. Shorts still at the ~1k wall (BLINKS 1,014, MOST legs 1,029). 28-day search terms: 'tickling' 37, 'koala' 22, 'pepper x' 20, 'coldest place on earth' 19 (search keeps feeding the matching longs).
@@ -1161,3 +1161,11 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Used ep99 "Why Does Your Stomach GROWL?" from ready/ (digestion: different family from today's SHORT-A birds). QA re-run passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok); contact sheet checked.
 - NOT uploaded: the free-route upload job (ran 17:11:15Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 4th refusal in a row (12-29 B, 12-30 C, 12-31 C, 12-31 B). Root media removed; ep99 stays in ready/. No second new Short built while ready/ already holds one and the route is down. **Owner action needed:** the SHORT-B / SHORT-C free route needs a new free path (Pipedream secrets or another verified uploader); until then only the Zapier SHORT-A / LONG slots can publish (ledger resets to 0/48 on Jan 1).
 - Community: comments.json (12:14Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+## Data check 2027-01-01 (SHORT-A run, stats.json 12-31 17:16Z)
+- Channel: 85,521 views, 67 subscribers, 109 videos. Which bird HIGHEST (tabsl1PHCJ4) 503 views + 2 likes at ~20 h; BLINKS 1,014, MOST legs 1,029, OLDEST 1,013. How FAST (R2oII1n9wbU, 2 days old), the Scoville long and the Habit long still show 0 views in the snapshot: check in Studio if this persists (could be more than stats lag).
+- Month changed: Zapier ledger reset, now 1/48 for 2027-01.
+- Used ep99 "Why Does Your Stomach GROWL?" from ready/ (digestion / human body: a different family from yesterday's last Short, birds + altitude). QA re-run passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB); contact sheet, frame 0 and last frame checked (loop matches, K.punch frame 0). Sound balance measured, not heard.
+- Uploaded via Zapier upload_video (1 call): hEhZwSSvH08, public, thumbnail set, 20:53Z 12-31 (01:53 PKT). Playlist, status, first comment and ig_reel queued for the worker; removed from ready/.
+- Test: TRAVELLING SQUEEZE WAVE (one continuous motion) + WHY format after 5 ladders in a row; compare 48 h views / % viewed with the ladders.
+- Community: comments.json (12-31 17:16Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
