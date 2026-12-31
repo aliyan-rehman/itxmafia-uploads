@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:55:09Z",
+ "updated": "2026-12-31T21:31:25Z",
  "channel": {
   "viewCount": 85521,
   "subscriberCount": 67,
@@ -12,8 +12,8 @@
    "published": "2026-12-31T20:54:05Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 0,
-   "likeCount": 0,
+   "viewCount": 69,
+   "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -36,7 +36,7 @@
    "published": "2026-12-30T20:53:10Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 506,
+   "viewCount": 509,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
