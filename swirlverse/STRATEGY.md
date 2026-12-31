@@ -1155,3 +1155,9 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | 48 h result |
 |---|---|---|---|
 | 2026-12-31 | LONG22 FORM a habit (C0wH_UJxFzc) | first psychology long; timely New Year search question on Dec 31; myth-busting title '(21-Day MYTH)'; saved-copy finale; 6:26 | (fill at 48 h) |
+
+## Data check 2026-12-31 (SHORT-B run, stats.json 12:14Z)
+- Channel: 85,021 views, 67 subscribers (+1), 109 videos. Which bird HIGHEST (tabsl1PHCJ4) 490 views + 2 likes at ~15 h; BLINKS 1,014 + 6. Habit long, How FAST and the Scoville long still 0 in the snapshot (stats lag). Still the ~1k wall.
+- Used ep99 "Why Does Your Stomach GROWL?" from ready/ (digestion: different family from today's SHORT-A birds). QA re-run passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok); contact sheet checked.
+- NOT uploaded: the free-route upload job (ran 17:11:15Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 4th refusal in a row (12-29 B, 12-30 C, 12-31 C, 12-31 B). Root media removed; ep99 stays in ready/. No second new Short built while ready/ already holds one and the route is down. **Owner action needed:** the SHORT-B / SHORT-C free route needs a new free path (Pipedream secrets or another verified uploader); until then only the Zapier SHORT-A / LONG slots can publish (ledger resets to 0/48 on Jan 1).
+- Community: comments.json (12:14Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
