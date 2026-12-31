@@ -2,73 +2,6 @@
  "jobs": [
   {
    "op": "playlist_add",
-   "video_id": "nnSxJZAx2AA",
-   "playlist_id": "PLD1ZRgAZqkno",
-   "key": "2bc61df1be143115d96882c811f29ae6440f7179",
-   "ran": "2026-12-03T12:03:58Z",
-   "result": "UExEMVpSZ0FacWtuby5DQUNERDQ2NkIzRUQxNTY1"
-  },
-  {
-   "op": "set_status",
-   "video_id": "nnSxJZAx2AA",
-   "key": "611ebe3663ed45f63fd54f456e521c4e084af5b8",
-   "ran": "2026-12-03T12:04:00Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "nnSxJZAx2AA",
-   "text": "🪐 Wild but true: TrES-2b reflects less than 1% of the light that hits it, darker than coal! Which planet would you visit for 1 minute in a magic spacesuit? 🅰️ the glass rain planet or 🅱️ the giant rings? 👇",
-   "key": "ce253227e3c30ceecd307ec5b58d81dcf7073146",
-   "ran": "2026-12-03T12:04:01Z",
-   "result": "Ugw9sa8O5dwOxnlxmH54AaABAg"
-  },
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep35_mosquito_pee.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep35_mosquito_pee_thumb.png",
-   "title": "Do Mosquitoes PEE on You While They Bite? 🌀 #Swirlverse",
-   "description": "Do mosquitoes really pee on you while they bite? TRUE! While a mosquito is still drinking, it squeezes out drops of pee, and even a little blood, from its tail. Your blood is hot and it gulps a lot, fast, so it keeps one drop on its tail: as the drop dries, it cools the mosquito by about 2°C. Built-in air conditioning! And only female mosquitoes bite; males drink flower nectar. But in this parallel world, mosquitoes can't pee at all... 🎈\nGross or genius? Comment below 👇\n\nReal science: 'prediuresis' = mosquitoes excreting fluid while blood-feeding; Anopheles mosquitoes keep a drop on the abdomen that cools it by about 2°C (Lahondère & Lazzari, Current Biology 2012). Sources: ScienceDaily / Cell Press, Scientific American, Briegel 1990 (J Med Entomol), ASU Ask A Biologist.\n\n#shorts #science #mosquito #insects #funfacts #swirlverse",
-   "tags": [
-    "do mosquitoes pee",
-    "mosquito pee",
-    "mosquitoes pee on you",
-    "mosquito facts",
-    "why mosquitoes bite",
-    "do mosquitoes poop",
-    "insect facts",
-    "bug science",
-    "myth or fact",
-    "science facts",
-    "parallel world",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "🦟 TRUE: a mosquito keeps one tiny drop of pee on its tail while it drinks your blood, and as it dries it cools the bug by about 2°C. Built-in AC! Gross or genius? 🅰️ GROSS 🅱️ GENIUS 👇",
-   "ig_caption": "Do mosquitoes PEE on you while they bite? 🦟\nTRUE: they squeeze out drops while still drinking, and one drop on the tail cools them by about 2°C.\nGross or genius? 🅰️ GROSS 🅱️ GENIUS 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #mosquito #insects",
-   "files": [
-    "swirlverse_ep35_mosquito_pee.mp4",
-    "swirlverse_ep35_mosquito_pee_thumb.png"
-   ],
-   "key": "d2e49cfde4f96bdc565ac83a0848fca46029cbc3",
-   "ran": "2026-12-03T17:18:11Z",
-   "result": "r3rMXxaNsUo",
-   "privacy": "public",
-   "thumbnail": "ok",
-   "social": {
-    "instagram": {
-     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
-    },
-    "facebook": {
-     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
-    }
-   }
-  },
-  {
-   "op": "playlist_add",
    "video_id": "r3rMXxaNsUo",
    "playlist_id": "PLLQeg9yAzaS8",
    "key": "a1040d641077c0b7f074529eee6e9e207015e209",
@@ -4610,6 +4543,49 @@
    "key": "203e9c34e31834293b39570f5c292f3ae116333b",
    "ran": "2026-12-31T17:11:15Z",
    "error": "buffer createPost: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "hEhZwSSvH08",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "5e8f555cfb6c5343f1fbf3bbd7cb8b2427be13ab",
+   "ran": "2026-12-31T20:55:00Z",
+   "result": "UExMUWVnOXlBemFTOC4zQTkzRjgxRTY0OEU0MkM3"
+  },
+  {
+   "op": "set_status",
+   "video_id": "hEhZwSSvH08",
+   "key": "e33cbc0992a8df3e43f155dfb2a9096a3d94603b",
+   "ran": "2026-12-31T20:55:02Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "hEhZwSSvH08",
+   "text": "🧹 Fun fact: when your gut has been empty for about 2 hours, a 'cleaning wave' sweeps leftovers and bacteria along, repeating every 1-2 hours until you eat. That's the growl! Which is it? 🅰️ Cleaning crew 🅱️ Hungry monster 👇",
+   "key": "20ef2a92dd7087709eaab8292c4ff8bdeacca9ea",
+   "ran": "2026-12-31T20:55:03Z",
+   "result": "UgzKkCTPBgGhOsSdgLR4AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep99_stomach_growl.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep99_stomach_growl_thumb.png",
+   "caption": "Why does your stomach GROWL? 🧟\nWhen your gut is empty for ~2 hours, a cleaning wave sweeps leftovers along, and with no food to muffle it, it booms!\n🅰️ Cleaning crew or 🅱️ hungry monster? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #humanbody #biology",
+   "files": [
+    "swirlverse_ep99_stomach_growl.mp4",
+    "swirlverse_ep99_stomach_growl_thumb.png"
+   ],
+   "key": "eec8f1e97fb97e376b5f15b6e4821d825fc922a8",
+   "ran": "2026-12-31T20:55:05Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b36c12b392b2fb2d358e384"
+    },
+    "instagram": {
+     "buffer_post": "6b36c12b1ce30ac4b7ae5b26"
+    }
+   }
   }
  ]
 }

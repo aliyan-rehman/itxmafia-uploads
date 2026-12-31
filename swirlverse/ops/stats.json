@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-31T17:16:02Z",
+ "updated": "2026-12-31T20:55:09Z",
  "channel": {
   "viewCount": 85521,
   "subscriberCount": 67,
-  "videoCount": 109
+  "videoCount": 110
  },
  "recent": [
+  {
+   "id": "hEhZwSSvH08",
+   "title": "Why Does Your Stomach GROWL? 🌀 #Swirlverse",
+   "published": "2026-12-31T20:54:05Z",
+   "duration": "PT31S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "C0wH_UJxFzc",
    "title": "How Long Does It Take to Form a Habit? (21-Day MYTH) 🌀",
@@ -24,7 +36,7 @@
    "published": "2026-12-30T20:53:10Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 503,
+   "viewCount": 506,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -293,27 +305,15 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "QjRSLX8rzbY",
-   "title": "Which Animal Lives the LONGEST? 🌀 #Swirlverse",
-   "published": "2026-12-18T20:52:41Z",
-   "duration": "PT33S",
-   "privacy": "public",
-   "viewCount": 1140,
-   "likeCount": 11,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
   {
    "video": "6SK1CRTs5wQ",
-   "views": 1294,
-   "estimatedMinutesWatched": 340,
+   "views": 1299,
+   "estimatedMinutesWatched": 341,
    "averageViewDuration": 24,
-   "averageViewPercentage": 79.37,
+   "averageViewPercentage": 79.36,
    "likes": 7,
    "comments": 1,
    "shares": 0,
@@ -376,7 +376,7 @@
   },
   {
    "video": "FBQcX4C9_GM",
-   "views": 1159,
+   "views": 1160,
    "estimatedMinutesWatched": 297,
    "averageViewDuration": 27,
    "averageViewPercentage": 94.74,
@@ -431,7 +431,7 @@
   },
   {
    "video": "TVzGYYTa-K0",
-   "views": 1120,
+   "views": 1121,
    "estimatedMinutesWatched": 257,
    "averageViewDuration": 22,
    "averageViewPercentage": 66.96,
@@ -442,10 +442,10 @@
   },
   {
    "video": "r3rMXxaNsUo",
-   "views": 1115,
+   "views": 1117,
    "estimatedMinutesWatched": 315,
    "averageViewDuration": 24,
-   "averageViewPercentage": 56.00000000000001,
+   "averageViewPercentage": 55.96,
    "likes": 23,
    "comments": 1,
    "shares": 0,
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2305,
-   "estimatedMinutesWatched": 472
+   "views": 2326,
+   "estimatedMinutesWatched": 474
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -632,12 +632,12 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 52167,
-   "estimatedMinutesWatched": 12617
+   "views": 52190,
+   "estimatedMinutesWatched": 12622
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
-   "views": 2,
+   "views": 4,
    "estimatedMinutesWatched": 0
   }
  ]
