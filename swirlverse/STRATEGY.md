@@ -1129,3 +1129,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | Result (48 h) |
 |---|---|---|---|
 | 2026-12-31 | ep98 Which bird flies HIGHEST (tabsl1PHCJ4, live 12-30 20:53Z = 01:53 PKT 12-31, SHORT-A via Zapier) | RISING CAMERA: one continuous climb up an altitude ruler, no cut per rung (vs ep97 zoom-out per rung); first bird-flight topic; §4d LADDER; gate 19/25; 33.7 s | (fill after upload) |
+
+## Data check 2026-12-31 (SHORT-C run, stats.json 12-30 21:40Z)
+- Channel: 85,015 views, 66 subscribers, 108 videos. Which bird HIGHEST (tabsl1PHCJ4) 98 views at ~1 h; How FAST and the Scoville long still show 0 in the snapshot (stats lag). Recent Shorts still at the ~1k wall (BLINKS 1,014, MOST legs 1,029, OLDEST 1,011).
+- ready/ was empty, so made ep99 "Why Does Your Stomach GROWL?" (FORMATS.md WHY, HUMAN BODY / DIGESTION: first gut topic; different family from yesterday's How FAST = space and HIGHEST bird = animals; breaks a 5-ladder streak). Gate 20/25 (curiosity 4, relatable 5, visual 4, certainty 4, freshness 3). Sources: Scientific American (Andrews: MMC after ~2 h empty, repeats every 1-2 h, clears food, mucus, bacteria; louder when empty; borborygmi = Greek onomatopoeia), Live Science (peristalsis, also when full, microbial debris), Harvard Health, WSU Ask Dr. Universe 2025, Wikipedia MMC (90-120 min). Left out: motilin as trigger, ghrelin (sources disagree), 3/min + 12/min rhythms (one source).
+- Experiment: TRAVELLING SQUEEZE WAVE: one continuous squeeze ring the eye follows along a cut-away gut tube (gas + juice, then a broom-led cleaning wave, then LOUD vs QUIET with food). 30.8 s. QA passed (-14.2 LUFS, TP -2.9 dB, decode ok); stills, both sides of every cut, frame 0 vs last frame and thumbnail checked. Still check caught: meter over the intestine (moved top-right), Kiko standing on the tube (gut view zoomed out), sandwich on Kiko's head, GRRR under the follow pill. Sound balance measured, not heard.
+- Build notes: reusable helpers in ep99: gut() (variable-radius tube from GUT_PTS with a travelling squeeze(s), food fill), gut_at(s), contents() (gas, juice, crumbs, bacteria ahead of the ring), bug() (friendly bacterium), rings() (sound rings), clock(), meter(), broom(), sandwich().
+- NOT uploaded: the free-route upload job (ran 01:49:51Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 3rd failure in a row (12-29, 12-30, 12-31): the SHORT-B / SHORT-C free route is down until the owner finds another free route. ep99 is in swirlverse/ready/ for the next Zapier SHORT-A / LONG-day slot (Zapier 41/48, 7 left this month, but the month ends today).
+- Community: comments.json (12-30 21:40Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+| Date | Video | Tests | Result (48 h) |
+|---|---|---|---|
+| 2026-12-31 | ep99 Why stomach GROWL (held in ready/) | travelling squeeze wave in a cut-away gut, WHY format after 5 ladders; first digestion topic; gate 20/25; 30.8 s | (fill after upload) |

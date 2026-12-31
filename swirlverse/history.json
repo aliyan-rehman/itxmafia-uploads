@@ -1390,7 +1390,26 @@
    "zapier": "upload_video"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep99_stomach_growl",
+   "kind": "short",
+   "made": "2026-12-31",
+   "files": [
+    "swirlverse/ready/swirlverse_ep99_stomach_growl.mp4",
+    "swirlverse/ready/swirlverse_ep99_stomach_growl_thumb.png"
+   ],
+   "episode": "swirlverse/episodes/ep99_stomach_growl.py",
+   "title": "Why Does Your Stomach GROWL? 🌀 #Swirlverse",
+   "topic": "why does your stomach growl / borborygmi (gut muscle contractions squeeze gas and fluid - Scientific American, Live Science, WSU, Harvard Health; cleaning wave after ~2 h empty, repeats every 1-2 h, clears leftovers + bacteria - Scientific American, Live Science, Wikipedia MMC; louder when empty, also when full - SA, WSU, Live Science; borborygmi Greek onomatopoeia - SA, WSU)",
+   "category": "human body / digestion",
+   "style": "toon v2, travelling squeeze wave in a cut-away gut tube, WHY format, loop",
+   "experiment": "TRAVELLING SQUEEZE WAVE (one continuous motion along a cut-away gut) instead of a ladder; first digestion topic; 30.8 s",
+   "qa": "passed 2026-12-31: 30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB",
+   "first_comment": "🧹 Fun fact: when your gut has been empty for about 2 hours, a 'cleaning wave' sweeps leftovers and bacteria along, repeating every 1-2 hours until you eat. That's the growl! Which is it? 🅰️ Cleaning crew 🅱️ Hungry monster 👇",
+   "note": "SHORT-C 12-31 free-route upload failed (Buffer: no YouTube auto-publish on the Free plan). Not timely, works any day."
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
