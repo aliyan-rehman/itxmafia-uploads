@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:40:05Z",
+ "updated": "2026-12-31T01:49:54Z",
  "channel": {
   "viewCount": 85015,
   "subscriberCount": 66,
@@ -12,8 +12,8 @@
    "published": "2026-12-30T20:53:10Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 98,
-   "likeCount": 0,
+   "viewCount": 280,
+   "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -252,7 +252,7 @@
    "published": "2026-12-19T20:53:06Z",
    "duration": "PT38S",
    "privacy": "public",
-   "viewCount": 1054,
+   "viewCount": 1055,
    "likeCount": 11,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -362,17 +362,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 3
-  },
-  {
-   "video": "EBpZrBB77LA",
-   "views": 1165,
-   "estimatedMinutesWatched": 292,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 54.83,
-   "likes": 13,
-   "comments": 1,
-   "shares": 1,
-   "subscribersGained": 2
   },
   {
    "video": "jRQJps1QIms",
@@ -582,17 +571,28 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
+  },
+  {
+   "video": "AylMJS6n_cs",
+   "views": 1054,
+   "estimatedMinutesWatched": 303,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 61.51,
+   "likes": 11,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
   }
  ],
  "traffic28": [
   {
    "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 23,
-   "estimatedMinutesWatched": 45
+   "views": 18,
+   "estimatedMinutesWatched": 28
   },
   {
    "insightTrafficSourceType": "SUBSCRIBER",
-   "views": 47,
+   "views": 46,
    "estimatedMinutesWatched": 6
   },
   {
@@ -602,18 +602,18 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2419,
-   "estimatedMinutesWatched": 508
+   "views": 2307,
+   "estimatedMinutesWatched": 472
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 163,
+   "views": 161,
    "estimatedMinutesWatched": 291
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 277,
-   "estimatedMinutesWatched": 86
+   "views": 265,
+   "estimatedMinutesWatched": 84
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 55138,
-   "estimatedMinutesWatched": 13373
+   "views": 52171,
+   "estimatedMinutesWatched": 12619
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
