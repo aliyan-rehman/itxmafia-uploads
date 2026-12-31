@@ -1,3 +1,18 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "playlist_add",
+   "video_id": "C0wH_UJxFzc",
+   "playlist_id": "PLD1ZRgAZqkno"
+  },
+  {
+   "op": "set_status",
+   "video_id": "C0wH_UJxFzc"
+  },
+  {
+   "op": "comment",
+   "video_id": "C0wH_UJxFzc",
+   "text": "🧠 Fun fact: in MIT experiments, when an old reward came back, the rats' old habit pattern in the brain came right back too. Your brain keeps a saved copy! Which trick will you try? 🅰️ An if-then plan 🅱️ A start-doing goal 👇"
+  }
+ ]
 }
