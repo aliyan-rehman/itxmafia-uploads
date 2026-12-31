@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-31T01:49:54Z",
+ "updated": "2026-12-31T12:14:22Z",
  "channel": {
-  "viewCount": 85015,
-  "subscriberCount": 66,
-  "videoCount": 108
+  "viewCount": 85021,
+  "subscriberCount": 67,
+  "videoCount": 109
  },
  "recent": [
+  {
+   "id": "C0wH_UJxFzc",
+   "title": "How Long Does It Take to Form a Habit? (21-Day MYTH) 🌀",
+   "published": "2026-12-31T12:13:56Z",
+   "duration": "PT6M27S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "tabsl1PHCJ4",
    "title": "Which Bird Flies the HIGHEST? 🌀 #Swirlverse",
    "published": "2026-12-30T20:53:10Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 280,
+   "viewCount": 490,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +132,7 @@
    "published": "2026-12-25T12:29:38Z",
    "duration": "PT6M56S",
    "privacy": "public",
-   "viewCount": 5,
+   "viewCount": 8,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -264,7 +276,7 @@
    "published": "2026-12-19T12:19:12Z",
    "duration": "PT6M9S",
    "privacy": "public",
-   "viewCount": 109,
+   "viewCount": 110,
    "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -290,18 +302,6 @@
    "privacy": "public",
    "viewCount": 1140,
    "likeCount": 11,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
-  },
-  {
-   "id": "em440u9ZsL0",
-   "title": "Why Do Icicles Have RIPPLES? 🌀 #Swirlverse",
-   "published": "2026-12-18T01:58:58Z",
-   "duration": "PT34S",
-   "privacy": "public",
-   "viewCount": 1131,
-   "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -602,18 +602,18 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2307,
+   "views": 2305,
    "estimatedMinutesWatched": 472
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
-   "views": 161,
+   "views": 160,
    "estimatedMinutesWatched": 291
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 265,
-   "estimatedMinutesWatched": 84
+   "views": 264,
+   "estimatedMinutesWatched": 83
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 52171,
-   "estimatedMinutesWatched": 12619
+   "views": 52167,
+   "estimatedMinutesWatched": 12617
   },
   {
    "insightTrafficSourceType": "HASHTAGS",

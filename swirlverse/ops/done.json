@@ -1,29 +1,6 @@
 {
  "jobs": [
   {
-   "op": "playlist_add",
-   "video_id": "IBpTrDm7T_U",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "04ca17c28cf5a9829b6f83865e76a5d8cb161a09",
-   "ran": "2026-12-03T10:55:00Z",
-   "result": "UExMUWVnOXlBemFTOC4yQUE2Q0JEMTk4NTM3RTZC"
-  },
-  {
-   "op": "set_status",
-   "video_id": "IBpTrDm7T_U",
-   "key": "609fa2a543fbeba5ffb6b4516876d653c70a647c",
-   "ran": "2026-12-03T10:55:02Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
-   "video_id": "IBpTrDm7T_U",
-   "text": "🪐 Real fact: Saturn is about 95 times heavier than Earth, yet at its cloud tops you'd weigh about the same as here, because they're so far from its center! (No ground to stand on, though.)\nPick one: 🅰️ Super-jump Mars 🅱️ Heavy Jupiter 👇",
-   "key": "2a476983fbe8f6ad3bf941e9bcc4524ac1946b3e",
-   "ran": "2026-12-03T10:55:03Z",
-   "result": "UgxTLTtB5kedEvsTH7p4AaABAg"
-  },
-  {
    "op": "ig_reel",
    "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep34_planet_weight.mp4",
    "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep34_planet_weight_thumb.png",
@@ -4597,6 +4574,29 @@
    "key": "203e9c34e31834293b39570f5c292f3ae116333b",
    "ran": "2026-12-31T01:49:51Z",
    "error": "buffer createPost: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "C0wH_UJxFzc",
+   "playlist_id": "PLD1ZRgAZqkno",
+   "key": "0ebb965ff399d8143f0ff7c49e1c2a8bccdf755f",
+   "ran": "2026-12-31T12:14:17Z",
+   "result": "UExEMVpSZ0FacWtuby5GM0Q3M0MzMzY5NTJFNTdE"
+  },
+  {
+   "op": "set_status",
+   "video_id": "C0wH_UJxFzc",
+   "key": "f8ef3693ddc91c2f9d4e0898f646f4835f5892d8",
+   "ran": "2026-12-31T12:14:18Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "C0wH_UJxFzc",
+   "text": "🧠 Fun fact: in MIT experiments, when an old reward came back, the rats' old habit pattern in the brain came right back too. Your brain keeps a saved copy! Which trick will you try? 🅰️ An if-then plan 🅱️ A start-doing goal 👇",
+   "key": "26437cdad9285085b576043a7b302e0236588d17",
+   "ran": "2026-12-31T12:14:20Z",
+   "result": "UgzN_7q1vLp851rXs454AaABAg"
   }
  ]
 }
