@@ -1169,3 +1169,16 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - Uploaded via Zapier upload_video (1 call): hEhZwSSvH08, public, thumbnail set, 20:53Z 12-31 (01:53 PKT). Playlist, status, first comment and ig_reel queued for the worker; removed from ready/.
 - Test: TRAVELLING SQUEEZE WAVE (one continuous motion) + WHY format after 5 ladders in a row; compare 48 h views / % viewed with the ladders.
 - Community: comments.json (12-31 17:16Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+## Data check 2027-01-01 (SHORT-C run, stats.json 12-31 21:31Z)
+- Channel: 85,521 views, 67 subscribers, 110 videos. Stomach GROWL (hEhZwSSvH08) 69 views + 1 like at ~35 min (stats snapshot); Which bird HIGHEST 509 + 2; BLINKS 1,014, MOST legs 1,029. How FAST, the Scoville long and the Habit long still show 0 views in the snapshot: worth checking in Studio.
+- Skip rule: only SHORT-A (20:54Z) went out today, so this slot was free (max 3 Shorts/day).
+- Made ep100 "Why Is Earth CLOSEST to the Sun in Winter?" (WHY / IS IT TRUE?, EARTH ORBIT / SEASONS: a different family from yesterday's two Shorts, birds + altitude and digestion). Timely: perihelion 2027 is Jan 2 (US evening) / Jan 3 UTC, and the US is ~90% of views, so 'closest to the Sun in the middle of winter' is a US-winter paradox. Gate 21/25 (curiosity 5, relatable 4, visual 4, certainty 5, freshness 3). Sources (fetched): EarthSky 31 Dec 2026 (91,406,556 mi / 147,104,592 km, ~3.1 million mi / 5 million km closer, 30.3 km/s, winter ~5 days shorter), timeanddate (perihelion 9:38 pm EST Jan 2, aphelion Jul 5 94,510,857 mi), NASA Space Place (tilt causes seasons, 91.4 / 94.5 million mi), National Geographic (~7% more sunlight, 23.5 deg tilt), Scientific American (tilt, not distance).
+- Fact notes: the orbit is drawn stretched, with an on-screen '(ORBIT STRETCHED TO SHOW IT)' note; km values are rounded conversions (152.1 / 147.1). The 7% figure and season lengths are in the description only.
+- Build: 31.9 s, QA passed (-14.3 LUFS, TP -1.5 dB, decode ok). Still checks caught: snow cap floating above Kiko's cap, JULY label and the July ghost Earth off the right edge after the push-in, Earth overlapping the Sun at the January point, beam-lamp off-screen at a 62 deg slant, two labels under the captions. Sound balance measured, not heard.
+- NOT uploaded: the free-route upload job (ran 01:51:25Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 5th refusal in a row (12-29 B, 12-30 C, 12-31 C, 12-31 B, 01-01 C). ep100 moved to swirlverse/ready/, root media removed. **Use it in the next Zapier slot (SHORT-A 01-02, before perihelion).** Owner action still needed: SHORT-B / SHORT-C have no working free uploader (Buffer free plan refuses YouTube; Pipedream secrets missing / 503).
+- Community: comments.json (12-31 21:31Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+| Date | Video | Tests | Result (48 h) |
+|---|---|---|---|
+| 2027-01-01 | ep100 Earth CLOSEST to the Sun in winter (in ready/, not uploaded) | paradox readout (distance shrinks while Kiko turns into a snowman) + beam-slant demo; first perihelion / seasons-by-tilt topic; timely Jan 2-3; gate 21/25; 31.9 s | (fill after upload) |

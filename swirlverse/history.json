@@ -1418,7 +1418,27 @@
    "made": "2026-12-31"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep100_closest_sun_winter",
+   "kind": "short",
+   "made": "2027-01-01",
+   "files": [
+    "swirlverse/ready/swirlverse_ep100_closest_sun_winter.mp4",
+    "swirlverse/ready/swirlverse_ep100_closest_sun_winter_thumb.png"
+   ],
+   "episode": "swirlverse/episodes/ep100_closest_sun_winter.py",
+   "title": "Why Is Earth CLOSEST to the Sun in Winter? 🌀 #Swirlverse",
+   "topic": "why is earth closest to the sun in winter / perihelion + seasons (2027 perihelion Jan 2 US / Jan 3 UTC, 91,406,556 mi 147,104,592 km - EarthSky, timeanddate; aphelion Jul 5 94,510,857 mi - timeanddate, NASA 94.5M; ~3.1 million mi / 5 million km difference - EarthSky, NASA; ~7% more sunlight - National Geographic + arithmetic; seasons from the 23.5 deg tilt - NASA Space Place, EarthSky, National Geographic, Scientific American; slanted light spreads + short days - NASA Space Place; southern summer; fastest 30.3 km/s, northern winter ~5 days shorter than summer - EarthSky)",
+   "category": "earth / seasons",
+   "style": "toon v2, WHY / IS IT TRUE?, K.punch frame 0 ('CLOSEST TO SUN?!' / \"AND IT'S FREEZING!\"), shivering Kiko in snow, orbit with live SUN DISTANCE readout 94.5 -> 91.4 MILLION MI + July/January comparison, snowman pile-up, Earth tilting 0 -> 23.5 deg, sun-lamp beam slant demo (SUNLIGHT PER SPOT 100% -> 47%), north winter / Australia summer split, MIND BLOWN! / KNEW IT! poll, loop=True, 31.9 s, category 27",
+   "experiment": "PARADOX READOUT: a live distance counter shrinks to CLOSEST ALL YEAR while Kiko turns into a snowman, then one beam demo shows the real cause; first perihelion / seasons-by-tilt Short; gate 21/25",
+   "qa": "passed 2027-01-01: 31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB; contact sheet, frame 0, last frame (loop) and both sides of every cut checked",
+   "first_comment": "☀️ Fun fact: this weekend Earth is about 3 million miles closer to the Sun than in July, yet it's winter up north. Blame the 23.5° tilt, not the distance! Did you know? 🅰️ Mind blown 🅱️ Knew it 👇",
+   "ig_caption": "Why is Earth CLOSEST to the Sun in winter? ❄️\nThis weekend we're about 3 million miles closer to the Sun than in July. The tilt makes winter, not the distance!\n🅰️ Mind blown or 🅱️ knew it? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #winter",
+   "note": "SHORT-C 2027-01-01 free-route upload job ran 01:51:25Z and failed at Buffer createPost ('Automatic publishing to YouTube is not available on the Free plan right now'); 5th refusal in a row. TIMELY: perihelion is Jan 2 US evening / Jan 3 UTC, so use it in the NEXT Zapier slot (SHORT-A 2027-01-02, ~20:53Z Jan 1). Still accurate for the rest of early January (Earth stays near perihelion), but 'right now' fits best before ~Jan 10."
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
