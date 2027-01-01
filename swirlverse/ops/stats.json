@@ -1,18 +1,30 @@
 {
- "updated": "2027-01-01T17:30:19Z",
+ "updated": "2027-01-01T20:53:36Z",
  "channel": {
-  "viewCount": 85548,
+  "viewCount": 85935,
   "subscriberCount": 66,
-  "videoCount": 110
+  "videoCount": 111
  },
  "recent": [
+  {
+   "id": "72CTEIYCcOE",
+   "title": "Why Is Earth CLOSEST to the Sun in Winter? 🌀 #Swirlverse",
+   "published": "2027-01-01T20:53:13Z",
+   "duration": "PT32S",
+   "privacy": "public",
+   "viewCount": 0,
+   "likeCount": 0,
+   "dislikeCount": 0,
+   "favoriteCount": 0,
+   "commentCount": 1
+  },
   {
    "id": "hEhZwSSvH08",
    "title": "Why Does Your Stomach GROWL? 🌀 #Swirlverse",
    "published": "2026-12-31T20:54:05Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 366,
+   "viewCount": 377,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +48,7 @@
    "published": "2026-12-30T20:53:10Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 548,
+   "viewCount": 552,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -145,10 +157,10 @@
    "duration": "PT6M56S",
    "privacy": "public",
    "viewCount": 8,
-   "likeCount": 0,
+   "likeCount": 1,
    "dislikeCount": 0,
    "favoriteCount": 0,
-   "commentCount": 1
+   "commentCount": 2
   },
   {
    "id": "Ji2W-8_NWgY",
@@ -293,18 +305,6 @@
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
-  },
-  {
-   "id": "4fxPCcCYyPY",
-   "title": "Why Do Christmas Lights ALWAYS Tangle? 🌀 #Swirlverse",
-   "published": "2026-12-19T02:03:36Z",
-   "duration": "PT36S",
-   "privacy": "public",
-   "viewCount": 1006,
-   "likeCount": 11,
-   "dislikeCount": 0,
-   "favoriteCount": 0,
-   "commentCount": 1
   }
  ],
  "top28": [
@@ -354,7 +354,7 @@
   },
   {
    "video": "RVyEpjQZu4w",
-   "views": 1177,
+   "views": 1178,
    "estimatedMinutesWatched": 305,
    "averageViewDuration": 27,
    "averageViewPercentage": 91.68,
@@ -376,7 +376,7 @@
   },
   {
    "video": "FBQcX4C9_GM",
-   "views": 1160,
+   "views": 1161,
    "estimatedMinutesWatched": 297,
    "averageViewDuration": 27,
    "averageViewPercentage": 94.74,
@@ -529,6 +529,17 @@
    "subscribersGained": 1
   },
   {
+   "video": "AylMJS6n_cs",
+   "views": 1055,
+   "estimatedMinutesWatched": 303,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 61.51,
+   "likes": 11,
+   "comments": 1,
+   "shares": 0,
+   "subscribersGained": 1
+  },
+  {
    "video": "mYzVfMfuI38",
    "views": 1055,
    "estimatedMinutesWatched": 292,
@@ -538,17 +549,6 @@
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0
-  },
-  {
-   "video": "AylMJS6n_cs",
-   "views": 1054,
-   "estimatedMinutesWatched": 303,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 61.51,
-   "likes": 11,
-   "comments": 1,
-   "shares": 0,
-   "subscribersGained": 1
   },
   {
    "video": "cyUqwJ0k6ms",
@@ -573,15 +573,15 @@
    "subscribersGained": 3
   },
   {
-   "video": "XH81rtyZBNU",
-   "views": 1048,
-   "estimatedMinutesWatched": 160,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 39.38,
-   "likes": 3,
-   "comments": 1,
+   "video": "u47BHgr27Ho",
+   "views": 1050,
+   "estimatedMinutesWatched": 249,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 80.46,
+   "likes": 7,
+   "comments": 2,
    "shares": 0,
-   "subscribersGained": 0
+   "subscribersGained": 1
   }
  ],
  "traffic28": [
@@ -602,8 +602,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2242,
-   "estimatedMinutesWatched": 455
+   "views": 2260,
+   "estimatedMinutesWatched": 458
   },
   {
    "insightTrafficSourceType": "RELATED_VIDEO",
@@ -612,8 +612,8 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 253,
-   "estimatedMinutesWatched": 79
+   "views": 258,
+   "estimatedMinutesWatched": 82
   },
   {
    "insightTrafficSourceType": "EXT_URL",
@@ -632,12 +632,12 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 49065,
-   "estimatedMinutesWatched": 11763
+   "views": 49547,
+   "estimatedMinutesWatched": 11897
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
-   "views": 4,
+   "views": 5,
    "estimatedMinutesWatched": 0
   }
  ]

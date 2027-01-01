@@ -2,72 +2,6 @@
  "jobs": [
   {
    "op": "comment",
-   "video_id": "r3rMXxaNsUo",
-   "text": "🦟 TRUE: a mosquito keeps one tiny drop of pee on its tail while it drinks your blood, and as it dries it cools the bug by about 2°C. Built-in AC! Gross or genius? 🅰️ GROSS 🅱️ GENIUS 👇",
-   "key": "9fd7cd0afcf91d6a2a972945ec329f4fa882913a",
-   "ran": "2026-12-03T17:29:51Z",
-   "result": "UgwDMc24jm3U6NLVU9d4AaABAg"
-  },
-  {
-   "op": "upload",
-   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep36_twin_snowflakes.mp4",
-   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep36_twin_snowflakes_thumb.png",
-   "title": "Are No Two Snowflakes REALLY Alike? 🌀 #Swirlverse",
-   "description": "Is it true that no two snowflakes are alike? IT DEPENDS! In 1988, a scientist found two matching snow crystals in a Wisconsin snowstorm. Every flake takes its own path through the cloud, and each change in cold and wetness reshapes its arms, so fancy flakes almost never match. One man photographed over 5,000 of them. Today a scientist even grows 'twin' snowflakes side by side in the same air... but zoom in close enough and even twins differ a tiny bit. ❄️\nTeam UNIQUE or team TWINS? Comment below 👇\n\nReal science: Nancy Knight (NCAR), 'No Two Alike?', 1988, two matching hollow-column crystals; Ken Libbrecht (Caltech) grows 'identical twin' snowflakes; Wilson Bentley photographed 5,000+ snow crystals from 1885. Sources: UCAR/NCAR News, KQED Deep Look, McGill Office for Science and Society, Mental Floss.\n\n#shorts #science #snowflake #snow #winter #funfacts #swirlverse",
-   "tags": [
-    "no two snowflakes are alike",
-    "are snowflakes unique",
-    "identical snowflakes",
-    "snowflake facts",
-    "how snowflakes form",
-    "snow science",
-    "winter science",
-    "myth or fact",
-    "science facts",
-    "christmas science",
-    "science shorts",
-    "swirlverse",
-    "animation"
-   ],
-   "category_id": "27",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "first_comment": "❄️ TRUE: in 1988 a scientist found two matching snow crystals in a Wisconsin storm, and today twin snowflakes are even grown side by side in a lab! Team UNIQUE or team TWINS? 🅰️ UNIQUE 🅱️ TWINS 👇",
-   "ig_caption": "Are no two snowflakes REALLY alike? ❄️\nIn 1988 a scientist found two matching snow crystals in a Wisconsin snowstorm.\nTeam UNIQUE 🅰️ or team TWINS 🅱️? 👇\nFull deep dives on YouTube 🔗 link in bio\n#science #whatif #funfacts #sciencefacts #snowflake #winter",
-   "files": [
-    "swirlverse_ep36_twin_snowflakes.mp4",
-    "swirlverse_ep36_twin_snowflakes_thumb.png"
-   ],
-   "key": "43fd0335d88b0be902452dea949a9afec3d6f2d8",
-   "ran": "2026-12-04T01:49:20Z",
-   "result": "wTO8s5SK_K4",
-   "privacy": "public",
-   "thumbnail": "ok",
-   "social": {
-    "instagram": {
-     "skipped": "instagram not set up (IG_USER_ID / IG_TOKEN secrets missing)"
-    },
-    "facebook": {
-     "skipped": "facebook not set up (FB_PAGE_ID / IG_TOKEN secrets missing)"
-    }
-   }
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "wTO8s5SK_K4",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "87ebc285357ad3d90ed8e02d7ac1c7cf1931a37a",
-   "ran": "2026-12-04T10:56:19Z",
-   "result": "UExMUWVnOXlBemFTOC44Mjc5REFBRUE2MTdFRDU0"
-  },
-  {
-   "op": "set_status",
-   "video_id": "wTO8s5SK_K4",
-   "key": "59843a1b73aa56b04cfa9886607b2186b3e6070d",
-   "ran": "2026-12-04T10:56:21Z",
-   "result": "ok"
-  },
-  {
-   "op": "comment",
    "video_id": "wTO8s5SK_K4",
    "text": "❄️ TRUE: in 1988 a scientist found two matching snow crystals in a Wisconsin storm, and today twin snowflakes are even grown side by side in a lab! Team UNIQUE or team TWINS? 🅰️ UNIQUE 🅱️ TWINS 👇",
    "key": "b82a27922b5adb0ddd586587cf448488d35ead4e",
@@ -4639,6 +4573,49 @@
    "key": "53d9294ff50fa0fd3c12b9b9cf4a2debcaa3279b",
    "ran": "2027-01-01T17:11:43Z",
    "error": "buffer createPost: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  {
+   "op": "playlist_add",
+   "video_id": "72CTEIYCcOE",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "key": "19d77238fe6430eb689d0285405bc06733d147f3",
+   "ran": "2027-01-01T20:53:28Z",
+   "result": "UExMUWVnOXlBemFTOC4xNTZBNUQxMDZBQzFGMjkw"
+  },
+  {
+   "op": "set_status",
+   "video_id": "72CTEIYCcOE",
+   "key": "1e21cb2ab20a0ea716c66ffc60196a31c8c4eda0",
+   "ran": "2027-01-01T20:53:30Z",
+   "result": "ok"
+  },
+  {
+   "op": "comment",
+   "video_id": "72CTEIYCcOE",
+   "text": "☀️ Fun fact: this weekend Earth is about 3 million miles closer to the Sun than in July, yet it's winter up north. Blame the 23.5° tilt, not the distance! Did you know? 🅰️ Mind blown 🅱️ Knew it 👇",
+   "key": "7a63b47bcd71b7432d3cf6ea4e918ce7d1e0edb4",
+   "ran": "2027-01-01T20:53:31Z",
+   "result": "UgwEEc6-U9oBe8MN3J94AaABAg"
+  },
+  {
+   "op": "ig_reel",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep100_closest_sun_winter.mp4",
+   "cover_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep100_closest_sun_winter_thumb.png",
+   "caption": "Why is Earth CLOSEST to the Sun in winter? ❄️\nThis weekend we're about 3 million miles closer to the Sun than in July. The tilt makes winter, not the distance!\n🅰️ Mind blown or 🅱️ knew it? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #winter",
+   "files": [
+    "swirlverse_ep100_closest_sun_winter.mp4",
+    "swirlverse_ep100_closest_sun_winter_thumb.png"
+   ],
+   "key": "dc65c00190f310f051d19970c4a434d5e1065973",
+   "ran": "2027-01-01T20:53:33Z",
+   "result": {
+    "facebook": {
+     "buffer_post": "6b38124ebb0f54f22da4a275"
+    },
+    "instagram": {
+     "buffer_post": "6b38124f4ded4d9c91262dbb"
+    }
+   }
   }
  ]
 }
