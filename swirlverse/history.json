@@ -1416,29 +1416,24 @@
    "zapier": "upload_video",
    "qa": "passed 2026-12-31: 30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB; re-run 2026-12-31 SHORT-B: passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok); re-run 2027-01-01 SHORT-A: passed (30.79 s, -14.2 LUFS, TP -2.9 dB, decode ok, thumb 447 KB), contact sheet + frame0/last loop checked",
    "made": "2026-12-31"
-  }
- ],
- "ready": [
+  },
   {
-   "id": "ep100_closest_sun_winter",
+   "date": "2027-01-02",
    "kind": "short",
-   "made": "2027-01-01",
-   "files": [
-    "swirlverse/ready/swirlverse_ep100_closest_sun_winter.mp4",
-    "swirlverse/ready/swirlverse_ep100_closest_sun_winter_thumb.png"
-   ],
-   "episode": "swirlverse/episodes/ep100_closest_sun_winter.py",
+   "video_id": "72CTEIYCcOE",
    "title": "Why Is Earth CLOSEST to the Sun in Winter? 🌀 #Swirlverse",
    "topic": "why is earth closest to the sun in winter / perihelion + seasons (2027 perihelion Jan 2 US / Jan 3 UTC, 91,406,556 mi 147,104,592 km - EarthSky, timeanddate; aphelion Jul 5 94,510,857 mi - timeanddate, NASA 94.5M; ~3.1 million mi / 5 million km difference - EarthSky, NASA; ~7% more sunlight - National Geographic + arithmetic; seasons from the 23.5 deg tilt - NASA Space Place, EarthSky, National Geographic, Scientific American; slanted light spreads + short days - NASA Space Place; southern summer; fastest 30.3 km/s, northern winter ~5 days shorter than summer - EarthSky)",
    "category": "earth / seasons",
    "style": "toon v2, WHY / IS IT TRUE?, K.punch frame 0 ('CLOSEST TO SUN?!' / \"AND IT'S FREEZING!\"), shivering Kiko in snow, orbit with live SUN DISTANCE readout 94.5 -> 91.4 MILLION MI + July/January comparison, snowman pile-up, Earth tilting 0 -> 23.5 deg, sun-lamp beam slant demo (SUNLIGHT PER SPOT 100% -> 47%), north winter / Australia summer split, MIND BLOWN! / KNEW IT! poll, loop=True, 31.9 s, category 27",
+   "thumb": "CLOSEST TO SUN IN WINTER?! + Sun + snow-capped Earth + shivering Kiko + TRUE! stamp",
    "experiment": "PARADOX READOUT: a live distance counter shrinks to CLOSEST ALL YEAR while Kiko turns into a snowman, then one beam demo shows the real cause; first perihelion / seasons-by-tilt Short; gate 21/25",
-   "qa": "passed 2027-01-01: 31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB; contact sheet, frame 0, last frame (loop) and both sides of every cut checked",
-   "first_comment": "☀️ Fun fact: this weekend Earth is about 3 million miles closer to the Sun than in July, yet it's winter up north. Blame the 23.5° tilt, not the distance! Did you know? 🅰️ Mind blown 🅱️ Knew it 👇",
-   "ig_caption": "Why is Earth CLOSEST to the Sun in winter? ❄️\nThis weekend we're about 3 million miles closer to the Sun than in July. The tilt makes winter, not the distance!\n🅰️ Mind blown or 🅱️ knew it? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #winter",
-   "note": "SHORT-C 2027-01-01 free-route upload job ran 01:51:25Z and failed at Buffer createPost ('Automatic publishing to YouTube is not available on the Free plan right now'); 5th refusal in a row. TIMELY: perihelion is Jan 2 US evening / Jan 3 UTC, so use it in the NEXT Zapier slot (SHORT-A 2027-01-02, ~20:53Z Jan 1). Still accurate for the rest of early January (Earth stays near perihelion), but 'right now' fits best before ~Jan 10. 2027-01-01 SHORT-B: QA re-run passed, Buffer refused again (6th in a row); still in ready/ for the Zapier SHORT-A 01-02 slot, before perihelion."
+   "slot": "SHORT-A 02:30 PKT",
+   "zapier": "upload_video",
+   "made": "2027-01-01",
+   "qa": "passed 2027-01-01; re-run 2027-01-02 SHORT-A: passed (31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB), contact sheet + frame0/last loop + thumbnail checked"
   }
  ],
+ "ready": [],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],
@@ -1449,7 +1444,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2027-01",
-  "calls": 1,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/). 2026-12-29 LONG: upload_video OK (CcZKsK05Rt8) at ~12:01Z, counted. 2026-12-30 SHORT-A: upload_video OK first try (R2oII1n9wbU) at 20:53Z, counted. 2026-12-31 SHORT-A: upload_video OK first try (tabsl1PHCJ4) at 20:53Z 12-30, counted. 2026-12-31 LONG: upload_video OK first try (C0wH_UJxFzc) at 12:13Z, counted. 2027-01: month changed, ledger reset to 0. 2027-01-01 SHORT-A: upload_video OK first try (hEhZwSSvH08) at 20:53Z 12-31, counted (1/48)."
+  "calls": 2,
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/). 2026-12-29 LONG: upload_video OK (CcZKsK05Rt8) at ~12:01Z, counted. 2026-12-30 SHORT-A: upload_video OK first try (R2oII1n9wbU) at 20:53Z, counted. 2026-12-31 SHORT-A: upload_video OK first try (tabsl1PHCJ4) at 20:53Z 12-30, counted. 2026-12-31 LONG: upload_video OK first try (C0wH_UJxFzc) at 12:13Z, counted. 2027-01: month changed, ledger reset to 0. 2027-01-01 SHORT-A: upload_video OK first try (hEhZwSSvH08) at 20:53Z 12-31, counted (1/48). 2027-01-02 SHORT-A: upload_video OK first try (72CTEIYCcOE) at ~20:55Z 01-01, counted (2/48)."
  }
 }

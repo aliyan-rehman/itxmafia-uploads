@@ -1189,3 +1189,14 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 - NOT uploaded: the free-route upload job (ran 17:11:43Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 6th refusal in a row (12-29 B, 12-30 C, 12-31 C, 12-31 B, 01-01 C, 01-01 B). No worker or workflow change since 12-29, so the error is deterministic. Root media removed; ep100 stays in ready/ for the Zapier SHORT-A 01-02 slot (before perihelion). No new Short built: the route is down and ready/ already holds one.
 - **Owner action needed:** SHORT-B / SHORT-C have no working free uploader. Until a new free path exists, later B/C runs should only re-check this and skip, not build.
 - Community: comments.json (17:11Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+## Data check 2027-01-02 (SHORT-A run, stats.json 01-01 17:30Z)
+- Channel: 85,548 views, 66 subscribers, 110 videos. Stomach GROWL (hEhZwSSvH08) 366 views + 2 likes at ~20 h; Which bird HIGHEST 548 + 2; BLINKS 1,016. How FAST (R2oII1n9wbU) and the Scoville / Habit longs still show 0-1 views: owner should check them in Studio.
+- Skip rule: no Short went out in the last ±3 h (SHORT-B/C free route still refused by Buffer), so the slot was free.
+- Used ep100 "Why Is Earth CLOSEST to the Sun in Winter?" from ready/ (earth orbit / seasons: a different family from yesterday's last Short, digestion). Perihelion date re-confirmed this run (EarthSky; WSMV news 2026-12-29: closest approach this weekend). QA re-run passed (31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB); contact sheet, frame 0 vs last frame (loop) and thumbnail checked. Sound balance measured, not heard.
+- Uploaded via Zapier upload_video (1 call; ledger 2/48): 72CTEIYCcOE, public, thumbnail set, ~20:55Z 01-01 (01:55 PKT), the evening before US perihelion. Playlist, status, first comment and ig_reel queued for the worker; removed from ready/.
+- Community: comments.json (01-01 17:30Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
+
+| Date | Video | Tests | Result (48 h) |
+|---|---|---|---|
+| 2027-01-02 | ep100 Earth CLOSEST to the Sun in winter (72CTEIYCcOE) | paradox readout + beam-slant demo; TIMELY: published on perihelion day; gate 21/25; 31.9 s | (fill at 48 h) |
