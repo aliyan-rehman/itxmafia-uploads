@@ -1182,3 +1182,10 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | Result (48 h) |
 |---|---|---|---|
 | 2027-01-01 | ep100 Earth CLOSEST to the Sun in winter (in ready/, not uploaded) | paradox readout (distance shrinks while Kiko turns into a snowman) + beam-slant demo; first perihelion / seasons-by-tilt topic; timely Jan 2-3; gate 21/25; 31.9 s | (fill after upload) |
+
+## Data check 2027-01-01 (SHORT-B run, stats.json 17:11Z)
+- Channel: 85,935 views, 66 subscribers, 110 videos. Stomach GROWL (hEhZwSSvH08) 366 views + 2 likes at ~20 h; Which bird HIGHEST 548 + 2. How FAST (R2oII1n9wbU, 3 days old) and the Habit long still show 0-1 views: the owner should check these in Studio, this is no longer plausible as stats lag.
+- Used ep100 "Why Is Earth CLOSEST to the Sun in Winter?" from ready/ (earth orbit / seasons: a different family from today's SHORT-A digestion Short). QA re-run passed (31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB); contact sheet checked.
+- NOT uploaded: the free-route upload job (ran 17:11:43Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 6th refusal in a row (12-29 B, 12-30 C, 12-31 C, 12-31 B, 01-01 C, 01-01 B). No worker or workflow change since 12-29, so the error is deterministic. Root media removed; ep100 stays in ready/ for the Zapier SHORT-A 01-02 slot (before perihelion). No new Short built: the route is down and ready/ already holds one.
+- **Owner action needed:** SHORT-B / SHORT-C have no working free uploader. Until a new free path exists, later B/C runs should only re-check this and skip, not build.
+- Community: comments.json (17:11Z) had 0 unreplied viewer threads, so 0 replies queued, no hearts.
