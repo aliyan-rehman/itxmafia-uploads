@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T01:51:28Z",
+ "updated": "2027-01-01T17:11:46Z",
  "channel": {
-  "viewCount": 85521,
+  "viewCount": 85935,
   "subscriberCount": 66,
   "videoCount": 110
  },
@@ -12,7 +12,7 @@
    "published": "2026-12-31T20:54:05Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 260,
+   "viewCount": 366,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -36,7 +36,7 @@
    "published": "2026-12-30T20:53:10Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 521,
+   "viewCount": 548,
    "likeCount": 2,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -96,7 +96,7 @@
    "published": "2026-12-27T12:21:49Z",
    "duration": "PT6M43S",
    "privacy": "public",
-   "viewCount": 16,
+   "viewCount": 17,
    "likeCount": 0,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -120,7 +120,7 @@
    "published": "2026-12-25T21:01:49Z",
    "duration": "PT34S",
    "privacy": "public",
-   "viewCount": 954,
+   "viewCount": 955,
    "likeCount": 4,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -168,7 +168,7 @@
    "published": "2026-12-23T17:19:54Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1022,
+   "viewCount": 1024,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -192,8 +192,8 @@
    "published": "2026-12-22T20:59:53Z",
    "duration": "PT29S",
    "privacy": "public",
-   "viewCount": 1047,
-   "likeCount": 7,
+   "viewCount": 1048,
+   "likeCount": 8,
    "dislikeCount": 0,
    "favoriteCount": 0,
    "commentCount": 1
@@ -204,7 +204,7 @@
    "published": "2026-12-22T17:34:11Z",
    "duration": "PT31S",
    "privacy": "public",
-   "viewCount": 1299,
+   "viewCount": 1300,
    "likeCount": 7,
    "dislikeCount": 0,
    "favoriteCount": 0,
@@ -602,7 +602,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 2243,
+   "views": 2242,
    "estimatedMinutesWatched": 455
   },
   {
@@ -612,7 +612,7 @@
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 254,
+   "views": 253,
    "estimatedMinutesWatched": 79
   },
   {
@@ -632,8 +632,8 @@
   },
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 49069,
-   "estimatedMinutesWatched": 11764
+   "views": 49065,
+   "estimatedMinutesWatched": 11763
   },
   {
    "insightTrafficSourceType": "HASHTAGS",
