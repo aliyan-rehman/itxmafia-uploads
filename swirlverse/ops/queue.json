@@ -1,3 +1,35 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep100_closest_sun_winter.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep100_closest_sun_winter_thumb.png",
+   "title": "Why Is Earth CLOSEST to the Sun in Winter? 🌀 #Swirlverse",
+   "description": "Why is Earth closest to the Sun in the middle of winter? ❄️☀️\n• This year Earth reaches its closest point to the Sun (perihelion) on January 2 (US evening) / January 3 UTC: about 91.4 million miles (147.1 million km) away.\n• In early July it's farthest: about 94.5 million miles (152.1 million km). That's about 3 million miles (5 million km) closer in January!\n• So why is it cold? Seasons come from Earth's 23.5° tilt, not distance. In January the Northern Hemisphere leans away from the Sun, so sunlight hits at a slant, spreads over more ground, and the days are short.\n• Meanwhile the Southern Hemisphere (like Australia) leans toward the Sun: it's summer there!\n• Bonus: Earth moves fastest at perihelion (almost 19 miles / 30 km per second), so northern winter is the shortest season, almost 5 days shorter than summer.\nMind blown, or knew it? 👇 Send this to someone who says winter happens because we're far from the Sun!\n\nSources: NASA Space Place, EarthSky, National Geographic, timeanddate.com, Scientific American. (km conversions are rounded arithmetic.)\n\n#shorts #science #space #earth #winter #swirlverse",
+   "tags": [
+    "why is earth closest to the sun in winter",
+    "perihelion",
+    "perihelion 2027",
+    "earth closest to the sun",
+    "why is it cold in winter",
+    "what causes the seasons",
+    "earth tilt",
+    "axial tilt",
+    "seasons explained",
+    "winter science",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "☀️ Fun fact: this weekend Earth is about 3 million miles closer to the Sun than in July, yet it's winter up north. Blame the 23.5° tilt, not the distance! Did you know? 🅰️ Mind blown 🅱️ Knew it 👇",
+   "ig_caption": "Why is Earth CLOSEST to the Sun in winter? ❄️\nThis weekend we're about 3 million miles closer to the Sun than in July. The tilt makes winter, not the distance!\n🅰️ Mind blown or 🅱️ knew it? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #space #winter",
+   "files": [
+    "swirlverse_ep100_closest_sun_winter.mp4",
+    "swirlverse_ep100_closest_sun_winter_thumb.png"
+   ]
+  }
+ ]
 }
