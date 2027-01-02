@@ -1,22 +1,6 @@
 {
  "jobs": [
   {
-   "op": "comment",
-   "video_id": "wTO8s5SK_K4",
-   "text": "❄️ TRUE: in 1988 a scientist found two matching snow crystals in a Wisconsin storm, and today twin snowflakes are even grown side by side in a lab! Team UNIQUE or team TWINS? 🅰️ UNIQUE 🅱️ TWINS 👇",
-   "key": "b82a27922b5adb0ddd586587cf448488d35ead4e",
-   "ran": "2026-12-04T10:56:23Z",
-   "result": "UgzMI67SYkxdoC572-N4AaABAg"
-  },
-  {
-   "op": "playlist_add",
-   "video_id": "7GiVKkWLQlk",
-   "playlist_id": "PLLQeg9yAzaS8",
-   "key": "70a37dff3329798cbea54505b88bb8c1616f5f50",
-   "ran": "2026-12-04T10:56:24Z",
-   "result": "UExMUWVnOXlBemFTOC43NDhFRTgwOTRERTU4Rjg3"
-  },
-  {
    "op": "set_status",
    "video_id": "7GiVKkWLQlk",
    "key": "7a32bde8c289098d4eb3232c8033cedc6a4edaa3",
@@ -4616,6 +4600,47 @@
      "buffer_post": "6b38124f4ded4d9c91262dbb"
     }
    }
+  },
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep101_owl_head_turn.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep101_owl_head_turn_thumb.png",
+   "title": "How Do OWLS Turn Their Heads So FAR? 🌀 #Swirlverse",
+   "description": "How do owls turn their heads so far? 🦉\n• You can turn your head about 80 degrees each way. An owl can turn its head up to 270 degrees, three quarters of a circle, in either direction (not a full 360).\n• Why? Owl eyes are tube-shaped and fixed in their sockets, so they can barely move. The whole head turns instead.\n• Owls have 14 neck bones (vertebrae). Humans have 7.\n• A 2013 Johns Hopkins study found how they don't pinch their blood supply: arteries run through bone openings about 10 times wider than the vessel, and vessels under the jaw can swell to store blood as a backup.\nOwl neck: cool or creepy? 👇 Send this to someone who can't even look over their shoulder!\n\nSources: National Geographic, Countryfile (BBC), Washington State University (Ask Dr. Universe), Johns Hopkins University (Science, 2013).\n\n#shorts #science #owls #animals #funfacts #swirlverse",
+   "tags": [
+    "how do owls turn their heads",
+    "owl head turn",
+    "owl 270 degrees",
+    "why can owls turn their heads",
+    "owl neck",
+    "owl eyes",
+    "owl facts",
+    "animal facts",
+    "bird facts",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🦉 Wild fact: owls have 14 neck bones (you have 7), and their arteries run through bone holes about 10x wider than the vessel, so turning 270° doesn't pinch the blood! Owl neck: 🅰️ COOL or 🅱️ CREEPY?",
+   "ig_caption": "How do owls turn their heads SO far? 🦉\nYou turn about 80°. An owl turns up to 270°, because its tube-shaped eyes can barely move!\nOwl neck: 🅰️ cool or 🅱️ creepy? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #owls #animals",
+   "files": [
+    "swirlverse_ep101_owl_head_turn.mp4",
+    "swirlverse_ep101_owl_head_turn_thumb.png"
+   ],
+   "key": "9ed9e043dbdea8f2bd347455d15a24390412a213",
+   "ran": "2027-01-02T01:50:11Z",
+   "error": "buffer createPost: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+  },
+  {
+   "op": "reply",
+   "parent_id": "UgwP0LRF0c-oxb-umdF4AaABAg",
+   "text": "Thank you so much, and welcome to Swirlverse! 🌀 A new science mystery every day.",
+   "key": "8925be1056c0cdaee3b905f2d34d7d9a9c3c0680",
+   "ran": "2027-01-02T01:50:14Z",
+   "result": "UgwP0LRF0c-oxb-umdF4AaABAg.Af82vF8caSbAf8k-E0oPUi"
   }
  ]
 }

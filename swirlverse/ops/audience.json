@@ -1,13 +1,9 @@
 {
- "updated": "2027-01-01T01:51:29Z",
+ "updated": "2027-01-02T01:50:17Z",
  "search_terms28": [
   {
    "insightTrafficSourceDetail": "tickling",
    "views": 37
-  },
-  {
-   "insightTrafficSourceDetail": "koala",
-   "views": 22
   },
   {
    "insightTrafficSourceDetail": "pepper x",
@@ -19,10 +15,6 @@
   },
   {
    "insightTrafficSourceDetail": "animal heartbeat",
-   "views": 7
-  },
-  {
-   "insightTrafficSourceDetail": "shorts",
    "views": 7
   },
   {
@@ -39,6 +31,10 @@
   },
   {
    "insightTrafficSourceDetail": "redwood",
+   "views": 6
+  },
+  {
+   "insightTrafficSourceDetail": "shorts",
    "views": 6
   },
   {
@@ -99,6 +95,10 @@
   },
   {
    "insightTrafficSourceDetail": "funny videos 2026",
+   "views": 4
+  },
+  {
+   "insightTrafficSourceDetail": "icicles",
    "views": 4
   }
  ],
@@ -168,7 +168,7 @@
   {
    "ageGroup": "age13-17",
    "gender": "female",
-   "viewerPercentage": 8.6
+   "viewerPercentage": 8.7
   },
   {
    "ageGroup": "age13-17",
@@ -183,7 +183,7 @@
   {
    "ageGroup": "age18-24",
    "gender": "male",
-   "viewerPercentage": 4.9
+   "viewerPercentage": 4.8
   },
   {
    "ageGroup": "age25-34",
@@ -193,12 +193,12 @@
   {
    "ageGroup": "age25-34",
    "gender": "male",
-   "viewerPercentage": 12.5
+   "viewerPercentage": 12.4
   },
   {
    "ageGroup": "age35-44",
    "gender": "female",
-   "viewerPercentage": 14.8
+   "viewerPercentage": 14.9
   },
   {
    "ageGroup": "age35-44",
@@ -208,12 +208,12 @@
   {
    "ageGroup": "age45-54",
    "gender": "female",
-   "viewerPercentage": 5.1
+   "viewerPercentage": 4.9
   },
   {
    "ageGroup": "age45-54",
    "gender": "male",
-   "viewerPercentage": 5.8
+   "viewerPercentage": 6
   },
   {
    "ageGroup": "age55-64",
@@ -223,29 +223,19 @@
   {
    "ageGroup": "age55-64",
    "gender": "male",
-   "viewerPercentage": 0.4
-  },
-  {
-   "ageGroup": "age65-",
-   "gender": "female",
-   "viewerPercentage": 0.1
-  },
-  {
-   "ageGroup": "age65-",
-   "gender": "male",
-   "viewerPercentage": 0.1
+   "viewerPercentage": 0.5
   }
  ],
  "countries28": [
   {
    "country": "US",
-   "views": 43054,
-   "averageViewPercentage": 74.09
+   "views": 41598,
+   "averageViewPercentage": 74.81
   },
   {
    "country": "PH",
-   "views": 1318,
-   "averageViewPercentage": 63.82
+   "views": 1229,
+   "averageViewPercentage": 66.37
   },
   {
    "country": "GB",
@@ -259,8 +249,8 @@
   },
   {
    "country": "ID",
-   "views": 294,
-   "averageViewPercentage": 57.31
+   "views": 210,
+   "averageViewPercentage": 59.81999999999999
   },
   {
    "country": "DE",
@@ -291,31 +281,31 @@
  "devices28": [
   {
    "deviceType": "DESKTOP",
-   "views": 2338
+   "views": 2295
   },
   {
    "deviceType": "TV",
-   "views": 10955
+   "views": 10863
   },
   {
    "deviceType": "MOBILE",
-   "views": 28350
+   "views": 26969
   },
   {
    "deviceType": "TABLET",
-   "views": 10193
+   "views": 9832
   }
  ],
  "subscribed28": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 51793,
-   "averageViewPercentage": 69.74
+   "views": 49912,
+   "averageViewPercentage": 70.32
   },
   {
    "subscribedStatus": "SUBSCRIBED",
-   "views": 137,
-   "averageViewPercentage": 53.11
+   "views": 138,
+   "averageViewPercentage": 50.68
   }
  ],
  "retention": {
@@ -483,7 +473,7 @@
     ],
     [
      0.61,
-     0.76
+     0.77
     ],
     [
      0.71,
@@ -586,51 +576,6 @@
     [
      0.91,
      0.68
-    ]
-   ]
-  },
-  "Ji2W-8_NWgY": {
-   "title": "How TALL Can a Christmas Tree Get? 🌀 #Swirlverse",
-   "curve_every_10pct": [
-    [
-     0.01,
-     1.36
-    ],
-    [
-     0.11,
-     1.22
-    ],
-    [
-     0.21,
-     1.06
-    ],
-    [
-     0.31,
-     0.9
-    ],
-    [
-     0.41,
-     0.73
-    ],
-    [
-     0.51,
-     0.63
-    ],
-    [
-     0.61,
-     0.61
-    ],
-    [
-     0.71,
-     0.58
-    ],
-    [
-     0.81,
-     0.58
-    ],
-    [
-     0.91,
-     0.55
     ]
    ]
   }
