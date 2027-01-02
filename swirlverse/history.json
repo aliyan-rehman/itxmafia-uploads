@@ -1431,6 +1431,19 @@
    "zapier": "upload_video",
    "made": "2027-01-01",
    "qa": "passed 2027-01-01; re-run 2027-01-02 SHORT-A: passed (31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB), contact sheet + frame0/last loop + thumbnail checked"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "long",
+   "video_id": "SBZ_rAlD_lU",
+   "title": "Solar Eclipse 2027: Why Will It Last 6 MINUTES? (Explained) 🌀",
+   "topic": "solar eclipse 2027 / why the Aug 2 2027 total eclipse lasts 6 min 23 s (Luxor max, 258 km path, 89M people, longest on land until 2114 - Space.com x2, Wikipedia, The Week; perigee + aphelion + equator - Wikipedia, SciAm, Astronomy.com; 400x - NASA Space Place, NASA Science; 5 deg tilt - NASA, EarthSky; totality effects - NASA, JPL, Space.com, Planetary Society; safety - NASA; 1973 Concorde 74 min - Live Science, Wikipedia, SciAm)",
+   "category": "space / eclipses (category 27)",
+   "style": "16:9 deep dive, toon v2, 7:25, 10 chapters",
+   "thumb": "'6 MINUTES / OF NIGHT / AUG 2, 2027' + total eclipse corona + shocked Kiko",
+   "experiment": "TIMELY trend pick (2027 eclipse Shorts 2-4M views in niche_last7d); first eclipse topic; longest long so far (7:25); re-hook at 3:42 (50%), biggest wow (jet chases the shadow, 74 min) at ~5:35-5:55 (76-80%)",
+   "first_comment": "🌑 Wild fact: in 1973, scientists flew a supersonic jet inside the Moon's shadow and stayed in totality for 74 minutes! Would you travel to see the Aug 2, 2027 eclipse? 🅰️ Fly to Egypt 🅱️ Watch the livestream 👇",
+   "qa": "passed 2027-01-02: 444.9 s, -14.1 LUFS, TP -3.7 dB, decode ok, 71.5 MB, thumb 496 KB"
   }
  ],
  "ready": [
@@ -1463,7 +1476,7 @@
    "upload_video (1 per video)"
   ],
   "month": "2027-01",
-  "calls": 2,
-  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/). 2026-12-29 LONG: upload_video OK (CcZKsK05Rt8) at ~12:01Z, counted. 2026-12-30 SHORT-A: upload_video OK first try (R2oII1n9wbU) at 20:53Z, counted. 2026-12-31 SHORT-A: upload_video OK first try (tabsl1PHCJ4) at 20:53Z 12-30, counted. 2026-12-31 LONG: upload_video OK first try (C0wH_UJxFzc) at 12:13Z, counted. 2027-01: month changed, ledger reset to 0. 2027-01-01 SHORT-A: upload_video OK first try (hEhZwSSvH08) at 20:53Z 12-31, counted (1/48). 2027-01-02 SHORT-A: upload_video OK first try (72CTEIYCcOE) at ~20:55Z 01-01, counted (2/48)."
+  "calls": 3,
+  "note": "Count every successful Zapier call here. Calls made by hand on 2026-11-23/24 during setup are not counted; if Zapier says the task limit is reached, skip and notify. 2026-12-24 SHORT-A: upload_video returned 429 Too Many Requests twice (not counted, nothing uploaded; Zapier usage card showed 0 tasks used, trial Pro). 2026-12-25 SHORT-A: upload_video 429 Too Many Requests twice again (not counted, nothing uploaded). 2026-12-25 LONG: upload_video OK (jB1WUehqCm0), counted. 2026-12-26 SHORT-A: 1st upload_video try 429, retry after 65 s OK (LO4f4gY6Hmc), counted. 2026-12-27 SHORT-A: upload_video 429 Too Many Requests twice (not counted, nothing uploaded; ep93 held in ready/). 2026-12-27 LONG: upload_video OK (lPL6O31SILA), counted. 2026-12-28 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (not counted, nothing uploaded; ep95 held in ready/). 2026-12-29 SHORT-A: upload_video 429 Too Many Requests twice, 65 s apart (21:19Z/21:20Z; not counted, nothing uploaded; ep97 held in ready/). 2026-12-29 LONG: upload_video OK (CcZKsK05Rt8) at ~12:01Z, counted. 2026-12-30 SHORT-A: upload_video OK first try (R2oII1n9wbU) at 20:53Z, counted. 2026-12-31 SHORT-A: upload_video OK first try (tabsl1PHCJ4) at 20:53Z 12-30, counted. 2026-12-31 LONG: upload_video OK first try (C0wH_UJxFzc) at 12:13Z, counted. 2027-01: month changed, ledger reset to 0. 2027-01-01 SHORT-A: upload_video OK first try (hEhZwSSvH08) at 20:53Z 12-31, counted (1/48). 2027-01-02 SHORT-A: upload_video OK first try (72CTEIYCcOE) at ~20:55Z 01-01, counted (2/48). 2027-01-02 LONG: upload_video OK first try (SBZ_rAlD_lU) at 12:39Z, counted (3/48)."
  }
 }
