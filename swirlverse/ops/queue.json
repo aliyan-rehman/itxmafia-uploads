@@ -1,3 +1,39 @@
 {
- "jobs": []
+ "jobs": [
+  {
+   "op": "upload",
+   "video_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep101_owl_head_turn.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/aliyan-rehman/itxmafia-uploads/main/swirlverse_ep101_owl_head_turn_thumb.png",
+   "title": "How Do OWLS Turn Their Heads So FAR? 🌀 #Swirlverse",
+   "description": "How do owls turn their heads so far? 🦉\n• You can turn your head about 80 degrees each way. An owl can turn its head up to 270 degrees, three quarters of a circle, in either direction (not a full 360).\n• Why? Owl eyes are tube-shaped and fixed in their sockets, so they can barely move. The whole head turns instead.\n• Owls have 14 neck bones (vertebrae). Humans have 7.\n• A 2013 Johns Hopkins study found how they don't pinch their blood supply: arteries run through bone openings about 10 times wider than the vessel, and vessels under the jaw can swell to store blood as a backup.\nOwl neck: cool or creepy? 👇 Send this to someone who can't even look over their shoulder!\n\nSources: National Geographic, Countryfile (BBC), Washington State University (Ask Dr. Universe), Johns Hopkins University (Science, 2013).\n\n#shorts #science #owls #animals #funfacts #swirlverse",
+   "tags": [
+    "how do owls turn their heads",
+    "owl head turn",
+    "owl 270 degrees",
+    "why can owls turn their heads",
+    "owl neck",
+    "owl eyes",
+    "owl facts",
+    "animal facts",
+    "bird facts",
+    "science shorts",
+    "fun facts",
+    "swirlverse",
+    "animation"
+   ],
+   "category_id": "27",
+   "playlist_id": "PLLQeg9yAzaS8",
+   "first_comment": "🦉 Wild fact: owls have 14 neck bones (you have 7), and their arteries run through bone holes about 10x wider than the vessel, so turning 270° doesn't pinch the blood! Owl neck: 🅰️ COOL or 🅱️ CREEPY?",
+   "ig_caption": "How do owls turn their heads SO far? 🦉\nYou turn about 80°. An owl turns up to 270°, because its tube-shaped eyes can barely move!\nOwl neck: 🅰️ cool or 🅱️ creepy? 👇\nFollow @swirl.verse for a new science mystery every day 🌀\n#science #whatif #funfacts #sciencefacts #owls #animals",
+   "files": [
+    "swirlverse_ep101_owl_head_turn.mp4",
+    "swirlverse_ep101_owl_head_turn_thumb.png"
+   ]
+  },
+  {
+   "op": "reply",
+   "parent_id": "UgwP0LRF0c-oxb-umdF4AaABAg",
+   "text": "Thank you so much, and welcome to Swirlverse! 🌀 A new science mystery every day."
+  }
+ ]
 }
