@@ -1433,7 +1433,26 @@
    "qa": "passed 2027-01-01; re-run 2027-01-02 SHORT-A: passed (31.88 s, -14.3 LUFS, TP -1.5 dB, decode ok, thumb 631 KB), contact sheet + frame0/last loop + thumbnail checked"
   }
  ],
- "ready": [],
+ "ready": [
+  {
+   "id": "ep101_owl_head_turn",
+   "kind": "short",
+   "made": "2027-01-02",
+   "files": [
+    "swirlverse/ready/swirlverse_ep101_owl_head_turn.mp4",
+    "swirlverse/ready/swirlverse_ep101_owl_head_turn_thumb.png"
+   ],
+   "episode": "swirlverse/episodes/ep101_owl_head_turn.py",
+   "title": "How Do OWLS Turn Their Heads So FAR? 🌀 #Swirlverse",
+   "topic": "how do owls turn their heads so far / owl 270 deg head turn (up to 270 deg, either direction, not 360 - National Geographic on Johns Hopkins Science 2013, Countryfile 2026, WSU Ask Dr. Universe; tube-shaped eyes fixed in sockets - NatGeo, Countryfile, WSU; 14 neck vertebrae vs 7 in humans - Countryfile; arteries through bone openings ~10x the vessel, enlarged spaces, vessels under jaw store blood, backup arteries - WSU, Countryfile, NatGeo; human neck rotation ~70-90 deg each side - Harvard Mass Eye and Ear, Physiopedia)",
+   "category": "animals / birds anatomy",
+   "style": "toon v2, WHY format, K.punch frame 0 + loop",
+   "experiment": "ROTATING-SPHERE hero: owl face slides round its head with a live top-view dial 0 -> 270 deg vs Kiko stuck at ~80 deg; first owl / animal-anatomy topic; gate 21/25; 31.5 s",
+   "qa": "31.46 s, -13.8 LUFS, TP -2.5 dB, decode ok, thumb 475 KB",
+   "first_comment": "🦉 Wild fact: owls have 14 neck bones (you have 7), and their arteries run through bone holes about 10x wider than the vessel, so turning 270° doesn't pinch the blood! Owl neck: 🅰️ COOL or 🅱️ CREEPY?",
+   "note": "SHORT-C 01-02 free-route upload refused by Buffer (ran 01:50:11Z). Use in the next Zapier SHORT-A slot."
+  }
+ ],
  "ideas_reserved": [
   "what if smartphones/cameras never existed (planned long idea)"
  ],

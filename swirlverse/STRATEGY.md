@@ -1200,3 +1200,15 @@ Every run reads this file first and appends to the log at the bottom. Keep it sh
 | Date | Video | Tests | Result (48 h) |
 |---|---|---|---|
 | 2027-01-02 | ep100 Earth CLOSEST to the Sun in winter (72CTEIYCcOE) | paradox readout + beam-slant demo; TIMELY: published on perihelion day; gate 21/25; 31.9 s | (fill at 48 h) |
+
+## Data check 2027-01-02 (SHORT-C run, stats.json 01:50Z)
+- Channel: 85,935 views, 67 subscribers, 111 videos. Earth CLOSEST to the Sun (72CTEIYCcOE) 1,013 views + 6 likes at ~5 h: the fastest start in a week (timely perihelion hook). Stomach GROWL 397 + 2 at ~29 h. The Habit long still shows 1 view.
+- Skip rule: only SHORT-A (20:53Z 01-01) went out today, so this slot was free (max 3 Shorts/day).
+- Made ep101 "How Do OWLS Turn Their Heads So FAR?" (WHY, ANIMALS / ANATOMY, the first owl topic: a different family from yesterday's two Shorts, digestion + Earth orbit). Family-friendly, globally known animal for the US audience; animal words already bring search views. Gate 21/25 (curiosity 5, relatable 4, visual 5, certainty 4, freshness 3). Sources (fetched): National Geographic (max 270 deg, Johns Hopkins Science 2013, fixed eye sockets, backup arteries + swelling), Countryfile 30 Dec 2026 (270 both directions, tube eyes, 14 vs 7 neck vertebrae, enlarged spaces, vessels under the jaw store blood), WSU Ask Dr. Universe (270 left or right, bone opening ~10x the vessel), Harvard Mass Eye and Ear + Physiopedia (human rotation ~70-90 / ~80 deg).
+- Build: 31.5 s, QA passed (-13.8 LUFS, TP -2.5 dB, decode ok, thumb 475 KB). The stills check caught: the punch owl showing only the back of its head (now drawn from behind, looking at the viewer), the moon under the labels, an empty first frame in the bone shot, bone counts and blood pools under the captions, the bone slice reading as an eye (now labelled), and the follow badge over the punch dial. Loop frame 0 = last frame checked. Sound balance measured, not heard.
+- NOT uploaded: the free-route upload job (ran 01:50:11Z) failed at Buffer createPost again: "Automatic publishing to YouTube is not available on the Free plan right now". 7th refusal in a row. ep101 moved to swirlverse/ready/ and the root media removed. **Use it in the next Zapier slot (SHORT-A 01-03).** The owner still needs to act: SHORT-B / SHORT-C have no working free uploader.
+- Community: 1 kind comment (on jB1WUehqCm0) got a reply, which the worker posted at 01:50:14Z.
+
+| Date | Video | Tests | Result (48 h) |
+|---|---|---|---|
+| 2027-01-02 | ep101 OWLS turn heads 270 (in ready/, not uploaded) | ROTATING-SPHERE hero (the face slides round the head) + live dials, Kiko ~80 vs owl 270; first owl / animal-anatomy topic; gate 21/25; 31.5 s | (fill after upload) |
